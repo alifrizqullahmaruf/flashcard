@@ -9,11 +9,12 @@
 import { FieldValue } from 'firebase-admin/firestore'
 import { adminDb } from '@/lib/firebase/admin'
 import { getCurrentUserId } from '@/lib/auth'
+import { isSyncKey } from '@/lib/learn/keys'
 
 type Result<T> = { ok: true; data: T } | { ok: false; error: 'unauthenticated' | 'invalid' | 'server' }
 
-/** Same rule as isSyncKey in lib/de/progress.ts (kept here so the server validates input). */
-const SYNC_KEY = /^de:(srs|gsrs|topic|new|known):[a-z0-9:_-]+$|^de:(streak|profile)$/i
+/** The exact rule the client uses to mark keys for sync (lib/learn/keys.ts), so the two cannot drift apart. */
+const SYNC_KEY = { test: isSyncKey }
 const MAX_VALUE = 500_000 // bytes per document value (Firestore limit is 1 MiB)
 const MAX_ENTRIES = 450
 

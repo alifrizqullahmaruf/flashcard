@@ -16,8 +16,8 @@ export function proxy(request: NextRequest) {
     return session ? NextResponse.redirect(new URL('/de', request.url)) : NextResponse.next()
   }
 
-  // Klar requires an account (Google). The offline fallback page stays public.
-  if (/^\/(de|mulai)(\/|$)/.test(pathname)) {
+  // Klar and IELTS require an account (Google). The offline fallback page stays public.
+  if (/^\/(de|mulai|ielts)(\/|$)/.test(pathname)) {
     if (session || pathname === '/de/offline') return NextResponse.next()
     const url = new URL('/masuk', request.url)
     url.searchParams.set('next', pathname + request.nextUrl.search)

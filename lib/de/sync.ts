@@ -19,7 +19,8 @@ import { auth, hasFirebaseConfig } from '@/lib/firebase/client'
 import { createSession } from '@/lib/actions/auth.actions'
 import { deleteKlarState, pullKlarState, pushKlarState } from '@/lib/actions/klar-sync.actions'
 import type { ExamState } from './pruefung/store'
-import { PROGRESS_EVENT, clearDirty, dirtyKeys, isSyncKey, markDirty } from './progress'
+import { keyKind } from '@/lib/learn/keys'
+import { PROGRESS_EVENT, clearDirty, dirtyKeys, isSyncKey, markDirty } from '@/lib/learn/storage'
 
 type Card = { due?: string; last_review?: string | null; reps?: number }
 type Json = Record<string, unknown>
@@ -28,12 +29,14 @@ type Json = Record<string, unknown>
 
 const time = (c: Card | undefined) => Date.parse((c?.last_review as string) || '') || Date.parse(c?.due || '') || 0
 
+/** Merge a local and a remote value of the same synced key. Rules depend on the key kind, for every course (`de:`, `ielts:`). */
 export function mergeValue(key: string, local: unknown, remote: unknown): unknown {
   if (local == null) return remote
   if (remote == null) return local
+  const kind = keyKind(key)
 
   // FSRS maps: per item, the most recently reviewed card wins
-  if (/^de:(srs|gsrs):/.test(key)) {
+  if (kind === 'srs' || kind === 'gsrs') {
     const a = local as Record<string, Card>
     const b = remote as Record<string, Card>
     const out: Record<string, Card> = { ...b }
@@ -41,22 +44,22 @@ export function mergeValue(key: string, local: unknown, remote: unknown): unknow
     return out
   }
   // topic status: earliest read/mastered date, best score
-  if (key.startsWith('de:topic:')) {
+  if (kind === 'topic') {
     const a = local as Json
     const b = remote as Json
     const min = (x: unknown, y: unknown) => (x && y ? (String(x) < String(y) ? x : y) : x || y)
     return { read: min(a.read, b.read), mastered: min(a.mastered, b.mastered), best: Math.max(Number(a.best ?? 0), Number(b.best ?? 0)) || undefined }
   }
-  if (key.startsWith('de:new:')) return Math.max(Number(local), Number(remote))
-  if (key.startsWith('de:known:')) return [...new Set([...(local as string[]), ...(remote as string[])])]
-  if (key === 'de:streak') {
+  if (kind === 'new') return Math.max(Number(local), Number(remote))
+  if (kind === 'known') return [...new Set([...(local as string[]), ...(remote as string[])])]
+  if (kind === 'streak') {
     const a = local as { last: string; count: number }
     const b = remote as { last: string; count: number }
     if (a.last === b.last) return { last: a.last, count: Math.max(a.count, b.count) }
     return a.last > b.last ? a : b
   }
   // exam practice: best score per part, simulations merged by id (newest 30 kept)
-  if (key.startsWith('de:exam:')) {
+  if (kind === 'exam') {
     const a = local as ExamState
     const b = remote as ExamState
     const practice: ExamState['practice'] = { ...b.practice }
@@ -64,7 +67,7 @@ export function mergeValue(key: string, local: unknown, remote: unknown): unknow
     const sims = new Map([...(b.sims ?? []), ...(a.sims ?? [])].map((x) => [x.id, x]))
     return { practice, sims: [...sims.values()].sort((x, y) => (x.id < y.id ? 1 : -1)).slice(0, 30) }
   }
-  if (key === 'de:profile') return Number((local as Json).updatedAt ?? 0) >= Number((remote as Json).updatedAt ?? 0) ? local : remote
+  if (kind === 'profile') return Number((local as Json).updatedAt ?? 0) >= Number((remote as Json).updatedAt ?? 0) ? local : remote
   return local
 }
 

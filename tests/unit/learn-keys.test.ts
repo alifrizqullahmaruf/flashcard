@@ -1,0 +1,34 @@
+import { describe, expect, it } from 'vitest'
+import { isSyncKey, key, keyKind } from '@/lib/learn/keys'
+import { mergeValue } from '@/lib/de/sync'
+
+describe('sync keys (one rule for client and server)', () => {
+  it('accepts every key Klar writes — including exam results', () => {
+    for (const k of ['de:srs:a1:familie', 'de:gsrs:a1:perfekt', 'de:topic:a1:dativ', 'de:new:2026-11-30', 'de:known:a1:essen', 'de:exam:a1', 'de:streak', 'de:profile'])
+      expect(isSyncKey(k), k).toBe(true)
+  })
+  it('accepts the same kinds for IELTS', () => {
+    for (const k of ['ielts:srs:core:work', 'ielts:exam:gt', 'ielts:streak', 'ielts:profile']) expect(isSyncKey(k), k).toBe(true)
+  })
+  it('rejects device-only and unknown keys', () => {
+    for (const k of ['de:dirty', 'de:uid', 'de:card-mode', 'de:latihan:a1:x:y', 'fr:srs:a1:x', 'de:srs:a1:<script>', 'de:streak:x'])
+      expect(isSyncKey(k), k).toBe(false)
+  })
+  it('builds and classifies keys', () => {
+    expect(key('ielts', 'srs', 'core', 'work')).toBe('ielts:srs:core:work')
+    expect(keyKind('ielts:exam:gt')).toBe('exam')
+    expect(keyKind('nope')).toBeNull()
+  })
+})
+
+describe('merge rules work for every course', () => {
+  it('IELTS cards: the most recent review wins, like Klar', () => {
+    const older = { due: '2026-12-01T00:00:00.000Z', last_review: '2026-11-28T00:00:00.000Z', reps: 1 }
+    const newer = { due: '2026-12-09T00:00:00.000Z', last_review: '2026-11-30T00:00:00.000Z', reps: 3 }
+    const out = mergeValue('ielts:srs:core:work', { hire: older }, { hire: newer }) as Record<string, { reps: number }>
+    expect(out.hire.reps).toBe(3)
+  })
+  it('IELTS streak keeps the longer one on the same day', () => {
+    expect(mergeValue('ielts:streak', { last: '2026-11-30', count: 2 }, { last: '2026-11-30', count: 5 })).toEqual({ last: '2026-11-30', count: 5 })
+  })
+})
