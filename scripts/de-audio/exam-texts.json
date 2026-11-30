@@ -124,7 +124,7 @@
   "lines": [
    {
     "who": "f",
-    "text": "Die Passagiere für den Flug nach Wien kommen bitte jetzt zum Ausgang B zwölf. Der Flug ist bereit zum Einsteigen."
+    "text": "Die Passagiere für den Flug nach Wien kommen bitte jetzt zum Ausgang B zwölf. Wir beginnen jetzt mit dem Einsteigen."
    }
   ]
  },
@@ -160,7 +160,7 @@
   "lines": [
    {
     "who": "f",
-    "text": "Hi Max, hier ist Julia. Es regnet so stark! Wir treffen uns nicht vor dem Kino, treffen wir uns lieber im Café neben dem Kino. Bis gleich!"
+    "text": "Hi Max, hier ist Julia. Es regnet so stark! Wir treffen uns nicht vor dem Kino. Treffen wir uns lieber im Café neben dem Kino. Bis gleich!"
    }
   ]
  },
@@ -230,7 +230,7 @@
   "lines": [
    {
     "who": "f",
-    "text": "Guten Tag, Herr Hausmeister. Die Heizung in meiner Wohnung funktioniert nicht. Es ist so kalt!"
+    "text": "Guten Tag, Herr Krause. Die Heizung in meiner Wohnung funktioniert nicht. Es ist so kalt!"
    },
    {
     "who": "m",
@@ -287,7 +287,7 @@
   "lines": [
    {
     "who": "m",
-    "text": "Eine Information für die Teilnehmer vom Kurs A1: Der Kurs beginnt heute nicht um neun, sondern erst um zehn Uhr, in Raum fünf."
+    "text": "Eine Information für die Teilnehmer im Kurs A1: Der Kurs beginnt heute nicht um neun, sondern erst um zehn Uhr, in Raum fünf."
    }
   ]
  },

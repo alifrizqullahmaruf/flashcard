@@ -1,0 +1,1081 @@
+{
+ "Europa": {
+  "icon": "globe-showing-europe-africa"
+ },
+ "Sprache": {
+  "icon": "speaking-head"
+ },
+ "Geburtstag": {
+  "icon": "birthday-cake"
+ },
+ "Ausweis": {
+  "icon": "identification-card"
+ },
+ "Formular": {
+  "icon": "clipboard"
+ },
+ "Student": {
+  "icon": "student"
+ },
+ "Studentin": {
+  "icon": "woman-student"
+ },
+ "sprechen": {
+  "icon": "speech-balloon",
+  "doubt": true
+ },
+ "alt": {
+  "icon": "older-person",
+  "doubt": true
+ },
+ "Hallo": {
+  "icon": "waving-hand"
+ },
+ "Tschüss": {
+  "icon": "waving-hand"
+ },
+ "danke": {
+  "icon": "folded-hands"
+ },
+ "männlich": {
+  "icon": "male-sign"
+ },
+ "weiblich": {
+  "icon": "female-sign"
+ },
+ "ankreuzen": {
+  "icon": "check-box-with-check"
+ },
+ "Kindergarten": {
+  "icon": "teddy-bear",
+  "doubt": true
+ },
+ "Kind": {
+  "icon": "child"
+ },
+ "Mädchen": {
+  "icon": "girl"
+ },
+ "Junge": {
+  "icon": "boy"
+ },
+ "Baby": {
+  "icon": "baby"
+ },
+ "Mann": {
+  "icon": "man"
+ },
+ "Frau": {
+  "icon": "woman"
+ },
+ "Großvater": {
+  "icon": "old-man"
+ },
+ "Opa": {
+  "icon": "old-man"
+ },
+ "Großmutter": {
+  "icon": "old-woman"
+ },
+ "Oma": {
+  "icon": "old-woman"
+ },
+ "verheiratet": {
+  "icon": "ring",
+  "doubt": true
+ },
+ "Mensch": {
+  "icon": "person"
+ },
+ "Damen": {
+  "icon": "womens-room"
+ },
+ "Doktor": {
+  "icon": "health-worker"
+ },
+ "Feier": {
+  "icon": "confetti-ball"
+ },
+ "feiern": {
+  "icon": "partying-face"
+ },
+ "Hochzeit": {
+  "icon": "wedding"
+ },
+ "Einladung": {
+  "icon": "love-letter",
+  "doubt": true
+ },
+ "Geschenk": {
+  "icon": "wrapped-gift"
+ },
+ "Getränk": {
+  "icon": "cup-with-straw"
+ },
+ "Lied": {
+  "icon": "musical-note"
+ },
+ "Disco": {
+  "icon": "mirror-ball"
+ },
+ "grillen": {
+  "icon": "meat-on-bone",
+  "doubt": true
+ },
+ "wandern": {
+  "icon": "hiking-boot"
+ },
+ "Rad fahren": {
+  "icon": "person-biking"
+ },
+ "Glück": {
+  "icon": "four-leaf-clover"
+ },
+ "glücklich": {
+  "icon": "smiling-face-with-smiling-eyes"
+ },
+ "zufrieden": {
+  "icon": "relieved-face"
+ },
+ "lachen": {
+  "icon": "face-with-tears-of-joy"
+ },
+ "böse": {
+  "icon": "angry-face"
+ },
+ "Frühling": {
+  "icon": "tulip"
+ },
+ "Frühjahr": {
+  "icon": "tulip"
+ },
+ "Sommer": {
+  "icon": "sunflower"
+ },
+ "Herbst": {
+  "icon": "fallen-leaf"
+ },
+ "Winter": {
+  "icon": "snowman-without-snow"
+ },
+ "Uhr": {
+  "icon": "one-oclock"
+ },
+ "Morgen": {
+  "icon": "sunrise"
+ },
+ "Abend": {
+  "icon": "cityscape-at-dusk"
+ },
+ "Nacht": {
+  "icon": "crescent-moon"
+ },
+ "Datum": {
+  "icon": "calendar"
+ },
+ "Termin": {
+  "icon": "tear-off-calendar"
+ },
+ "Brot": {
+  "icon": "bread"
+ },
+ "Apfel": {
+  "icon": "red-apple"
+ },
+ "Milch": {
+  "icon": "glass-of-milk"
+ },
+ "Wasser": {
+  "icon": "droplet"
+ },
+ "Kaffee": {
+  "icon": "hot-beverage"
+ },
+ "Ei": {
+  "icon": "egg"
+ },
+ "Fisch": {
+  "icon": "fish"
+ },
+ "Kartoffel": {
+  "icon": "potato"
+ },
+ "essen": {
+  "icon": "fork-and-knife-with-plate"
+ },
+ "Tee": {
+  "icon": "teacup-without-handle"
+ },
+ "Saft": {
+  "icon": "beverage-box"
+ },
+ "Bier": {
+  "icon": "beer-mug"
+ },
+ "Wein": {
+  "icon": "wine-glass"
+ },
+ "Fleisch": {
+  "icon": "cut-of-meat"
+ },
+ "Hähnchen": {
+  "icon": "poultry-leg"
+ },
+ "Reis": {
+  "icon": "cooked-rice"
+ },
+ "Nudel": {
+  "icon": "spaghetti"
+ },
+ "Gemüse": {
+  "icon": "broccoli",
+  "doubt": true
+ },
+ "Banane": {
+  "icon": "banana"
+ },
+ "Orange": {
+  "icon": "tangerine"
+ },
+ "Tomate": {
+  "icon": "tomato"
+ },
+ "Salat": {
+  "icon": "green-salad"
+ },
+ "Suppe": {
+  "icon": "pot-of-food"
+ },
+ "Käse": {
+  "icon": "cheese-wedge"
+ },
+ "Wurst": {
+  "icon": "hot-dog",
+  "doubt": true
+ },
+ "Butter": {
+  "icon": "butter"
+ },
+ "Salz": {
+  "icon": "salt"
+ },
+ "Kuchen": {
+  "icon": "shortcake"
+ },
+ "Frühstück": {
+  "icon": "croissant",
+  "doubt": true
+ },
+ "Teller": {
+  "icon": "fork-and-knife-with-plate",
+  "doubt": true
+ },
+ "Rechnung": {
+  "icon": "receipt"
+ },
+ "lecker": {
+  "icon": "face-savoring-food"
+ },
+ "kochen": {
+  "icon": "cooking"
+ },
+ "bezahlen": {
+  "icon": "credit-card"
+ },
+ "Geschäft": {
+  "icon": "convenience-store"
+ },
+ "Supermarkt": {
+  "icon": "shopping-cart"
+ },
+ "Bäckerei": {
+  "icon": "baguette-bread",
+  "doubt": true
+ },
+ "Geld": {
+  "icon": "euro-banknote"
+ },
+ "Tasche": {
+  "icon": "handbag"
+ },
+ "Kleidung": {
+  "icon": "womans-clothes"
+ },
+ "Hose": {
+  "icon": "jeans"
+ },
+ "Hemd": {
+  "icon": "necktie"
+ },
+ "T-Shirt": {
+  "icon": "t-shirt"
+ },
+ "Mantel": {
+  "icon": "coat"
+ },
+ "Kleid": {
+  "icon": "dress"
+ },
+ "Schuh": {
+  "icon": "running-shoe"
+ },
+ "einkaufen": {
+  "icon": "shopping-bags"
+ },
+ "Haus": {
+  "icon": "house"
+ },
+ "Bad": {
+  "icon": "bathtub"
+ },
+ "Toilette": {
+  "icon": "toilet"
+ },
+ "Fenster": {
+  "icon": "window"
+ },
+ "Tür": {
+  "icon": "door"
+ },
+ "Aufzug": {
+  "icon": "elevator"
+ },
+ "Wand": {
+  "icon": "brick"
+ },
+ "Bett": {
+  "icon": "bed"
+ },
+ "Stuhl": {
+  "icon": "chair"
+ },
+ "Sofa": {
+  "icon": "couch-and-lamp"
+ },
+ "Lampe": {
+  "icon": "light-bulb"
+ },
+ "Schlüssel": {
+  "icon": "key"
+ },
+ "umziehen": {
+  "icon": "package",
+  "doubt": true
+ },
+ "putzen": {
+  "icon": "sponge"
+ },
+ "laut": {
+  "icon": "speaker-high-volume"
+ },
+ "duschen": {
+  "icon": "shower"
+ },
+ "Dusche": {
+  "icon": "shower"
+ },
+ "baden": {
+  "icon": "person-taking-bath"
+ },
+ "rauchen": {
+  "icon": "cigarette"
+ },
+ "Zigarette": {
+  "icon": "cigarette"
+ },
+ "danken": {
+  "icon": "folded-hands"
+ },
+ "gewinnen": {
+  "icon": "trophy"
+ },
+ "reparieren": {
+  "icon": "wrench"
+ },
+ "Reparatur": {
+  "icon": "wrench"
+ },
+ "Zeit": {
+  "icon": "alarm-clock"
+ },
+ "Hilfe": {
+  "icon": "sos-button"
+ },
+ "Gewicht": {
+  "icon": "balance-scale"
+ },
+ "Welt": {
+  "icon": "globe-showing-europe-africa"
+ },
+ "Dorf": {
+  "icon": "houses"
+ },
+ "Baum": {
+  "icon": "deciduous-tree"
+ },
+ "Blume": {
+  "icon": "tulip",
+  "doubt": true
+ },
+ "Feuer": {
+  "icon": "fire"
+ },
+ "Birne": {
+  "icon": "pear"
+ },
+ "Drucker": {
+  "icon": "printer"
+ },
+ "drucken": {
+  "icon": "printer"
+ },
+ "Fax": {
+  "icon": "fax-machine"
+ },
+ "CD": {
+  "icon": "optical-disk"
+ },
+ "Bahnhof": {
+  "icon": "station"
+ },
+ "Bus": {
+  "icon": "bus"
+ },
+ "Zug": {
+  "icon": "train"
+ },
+ "U-Bahn": {
+  "icon": "metro"
+ },
+ "S-Bahn": {
+  "icon": "light-rail"
+ },
+ "Straßenbahn": {
+  "icon": "tram"
+ },
+ "Taxi": {
+  "icon": "taxi"
+ },
+ "Auto": {
+  "icon": "automobile"
+ },
+ "Fahrrad": {
+  "icon": "bicycle"
+ },
+ "Haltestelle": {
+  "icon": "bus-stop"
+ },
+ "Fahrkarte": {
+  "icon": "ticket"
+ },
+ "Ticket": {
+  "icon": "ticket"
+ },
+ "Ampel": {
+  "icon": "vertical-traffic-light"
+ },
+ "Brücke": {
+  "icon": "bridge-at-night"
+ },
+ "Post": {
+  "icon": "postbox"
+ },
+ "Bank": {
+  "icon": "bank"
+ },
+ "Kino": {
+  "icon": "popcorn"
+ },
+ "Museum": {
+  "icon": "classical-building"
+ },
+ "Park": {
+  "icon": "national-park"
+ },
+ "Kirche": {
+  "icon": "church"
+ },
+ "Polizei": {
+  "icon": "police-car"
+ },
+ "Parkplatz": {
+  "icon": "p-button"
+ },
+ "gehen": {
+  "icon": "person-walking"
+ },
+ "links": {
+  "icon": "left-arrow"
+ },
+ "rechts": {
+  "icon": "right-arrow"
+ },
+ "geradeaus": {
+  "icon": "up-arrow"
+ },
+ "Urlaub": {
+  "icon": "desert-island"
+ },
+ "Hotel": {
+  "icon": "hotel"
+ },
+ "Gepäck": {
+  "icon": "luggage"
+ },
+ "Koffer": {
+  "icon": "luggage"
+ },
+ "Pass": {
+  "icon": "passport-control",
+  "doubt": true
+ },
+ "Flugzeug": {
+  "icon": "airplane"
+ },
+ "Meer": {
+  "icon": "water-wave"
+ },
+ "Strand": {
+  "icon": "beach-with-umbrella"
+ },
+ "Berg": {
+  "icon": "mountain"
+ },
+ "Foto": {
+  "icon": "camera"
+ },
+ "Stadtplan": {
+  "icon": "world-map"
+ },
+ "Ankunft": {
+  "icon": "airplane-arrival"
+ },
+ "Abflug": {
+  "icon": "airplane-departure"
+ },
+ "Autobahn": {
+  "icon": "motorway"
+ },
+ "Lkw": {
+  "icon": "delivery-truck"
+ },
+ "Zoll": {
+  "icon": "customs"
+ },
+ "verboten": {
+  "icon": "prohibited"
+ },
+ "Vorsicht": {
+  "icon": "warning"
+ },
+ "Achtung": {
+  "icon": "warning"
+ },
+ "Schild": {
+  "icon": "placard"
+ },
+ "Gesicht": {
+  "icon": "slightly-smiling-face"
+ },
+ "Auge": {
+  "icon": "eye"
+ },
+ "Ohr": {
+  "icon": "ear"
+ },
+ "Nase": {
+  "icon": "nose"
+ },
+ "Mund": {
+  "icon": "mouth"
+ },
+ "Zahn": {
+  "icon": "tooth"
+ },
+ "Arm": {
+  "icon": "flexed-biceps"
+ },
+ "Hand": {
+  "icon": "raised-hand"
+ },
+ "Finger": {
+  "icon": "index-pointing-up"
+ },
+ "Bein": {
+  "icon": "leg"
+ },
+ "Fuß": {
+  "icon": "foot"
+ },
+ "Herz": {
+  "icon": "red-heart"
+ },
+ "Arzt": {
+  "icon": "man-health-worker"
+ },
+ "Ärztin": {
+  "icon": "woman-health-worker"
+ },
+ "Krankenhaus": {
+  "icon": "hospital"
+ },
+ "Medikament": {
+  "icon": "pill"
+ },
+ "Tablette": {
+  "icon": "pill"
+ },
+ "krank": {
+  "icon": "face-with-thermometer"
+ },
+ "Erkältung": {
+  "icon": "sneezing-face"
+ },
+ "müde": {
+  "icon": "yawning-face"
+ },
+ "schlafen": {
+  "icon": "sleeping-face"
+ },
+ "Arbeit": {
+  "icon": "briefcase"
+ },
+ "Fabrik": {
+  "icon": "factory"
+ },
+ "Computer": {
+  "icon": "laptop"
+ },
+ "Koch": {
+  "icon": "cook"
+ },
+ "Mechaniker": {
+  "icon": "mechanic"
+ },
+ "Friseur": {
+  "icon": "person-getting-haircut"
+ },
+ "Polizist": {
+  "icon": "police-officer"
+ },
+ "schwer": {
+  "icon": "person-lifting-weights"
+ },
+ "leicht": {
+  "icon": "feather"
+ },
+ "Schule": {
+  "icon": "school"
+ },
+ "Lehrer": {
+  "icon": "man-teacher"
+ },
+ "Lehrerin": {
+  "icon": "woman-teacher"
+ },
+ "Buch": {
+  "icon": "closed-book"
+ },
+ "Heft": {
+  "icon": "notebook"
+ },
+ "Stift": {
+  "icon": "pen"
+ },
+ "Kugelschreiber": {
+  "icon": "pen"
+ },
+ "Bleistift": {
+  "icon": "pencil"
+ },
+ "Prüfung": {
+  "icon": "memo"
+ },
+ "lernen": {
+  "icon": "books"
+ },
+ "schreiben": {
+  "icon": "writing-hand"
+ },
+ "lesen": {
+  "icon": "open-book"
+ },
+ "Frage": {
+  "icon": "red-question-mark"
+ },
+ "hören": {
+  "icon": "ear"
+ },
+ "wiederholen": {
+  "icon": "repeat-button"
+ },
+ "richtig": {
+  "icon": "check-mark-button"
+ },
+ "falsch": {
+  "icon": "cross-mark"
+ },
+ "Papier": {
+  "icon": "page-facing-up"
+ },
+ "Universität": {
+  "icon": "graduation-cap"
+ },
+ "Buchstabe": {
+  "icon": "input-latin-letters"
+ },
+ "Sport": {
+  "icon": "sports-medal"
+ },
+ "Fußball": {
+  "icon": "soccer-ball"
+ },
+ "Ball": {
+  "icon": "basketball",
+  "doubt": true
+ },
+ "Musik": {
+  "icon": "musical-notes"
+ },
+ "Film": {
+  "icon": "clapper-board"
+ },
+ "Theater": {
+  "icon": "performing-arts"
+ },
+ "Party": {
+  "icon": "party-popper"
+ },
+ "Spiel": {
+  "icon": "game-die"
+ },
+ "Zeitung": {
+  "icon": "newspaper"
+ },
+ "Fernseher": {
+  "icon": "television"
+ },
+ "fernsehen": {
+  "icon": "television"
+ },
+ "Schwimmbad": {
+  "icon": "person-swimming"
+ },
+ "schwimmen": {
+  "icon": "person-swimming"
+ },
+ "Gitarre": {
+  "icon": "guitar"
+ },
+ "Klavier": {
+  "icon": "musical-keyboard"
+ },
+ "Bild": {
+  "icon": "framed-picture"
+ },
+ "malen": {
+  "icon": "artist-palette"
+ },
+ "Hund": {
+  "icon": "dog"
+ },
+ "Katze": {
+  "icon": "cat"
+ },
+ "tanzen": {
+  "icon": "woman-dancing"
+ },
+ "singen": {
+  "icon": "microphone"
+ },
+ "laufen": {
+  "icon": "person-running"
+ },
+ "Telefon": {
+  "icon": "telephone"
+ },
+ "Handy": {
+  "icon": "mobile-phone"
+ },
+ "anrufen": {
+  "icon": "telephone-receiver"
+ },
+ "E-Mail": {
+  "icon": "e-mail"
+ },
+ "Brief": {
+  "icon": "envelope"
+ },
+ "Paket": {
+  "icon": "package"
+ },
+ "Internet": {
+  "icon": "globe-with-meridians"
+ },
+ "Gespräch": {
+  "icon": "speech-balloon"
+ },
+ "Information": {
+  "icon": "information"
+ },
+ "Wetter": {
+  "icon": "sun-behind-rain-cloud"
+ },
+ "Sonne": {
+  "icon": "sun"
+ },
+ "Regen": {
+  "icon": "cloud-with-rain"
+ },
+ "Schnee": {
+  "icon": "cloud-with-snow"
+ },
+ "Wind": {
+  "icon": "wind-face"
+ },
+ "Wolke": {
+  "icon": "cloud"
+ },
+ "Gewitter": {
+  "icon": "cloud-with-lightning-and-rain"
+ },
+ "Temperatur": {
+  "icon": "thermometer"
+ },
+ "regnen": {
+  "icon": "umbrella-with-rain-drops"
+ },
+ "schneien": {
+  "icon": "cloud-with-snow"
+ },
+ "kalt": {
+  "icon": "cold-face"
+ },
+ "heiß": {
+  "icon": "hot-face"
+ },
+ "sonnig": {
+  "icon": "sun"
+ },
+ "windig": {
+  "icon": "wind-face"
+ },
+ "sehen": {
+  "icon": "eyes"
+ },
+ "zeigen": {
+  "icon": "backhand-index-pointing-left"
+ },
+ "warten": {
+  "icon": "hourglass-not-done"
+ },
+ "stehen": {
+  "icon": "person-standing"
+ },
+ "waschen": {
+  "icon": "soap"
+ },
+ "lieben": {
+  "icon": "smiling-face-with-heart-eyes",
+  "doubt": true
+ },
+ "heiraten": {
+  "icon": "wedding",
+  "doubt": true
+ },
+ "denken": {
+  "icon": "thinking-face"
+ },
+ "leise": {
+  "icon": "shushing-face"
+ },
+ "groß": {
+  "icon": "elephant",
+  "doubt": true
+ },
+ "klein": {
+  "icon": "mouse-face",
+  "doubt": true
+ },
+ "schnell": {
+  "icon": "rabbit",
+  "doubt": true
+ },
+ "langsam": {
+  "icon": "turtle",
+  "doubt": true
+ },
+ "sauber": {
+  "icon": "sparkles",
+  "doubt": true
+ },
+ "toll": {
+  "icon": "star-struck",
+  "doubt": true
+ },
+ "Deutschland": {
+  "color": "linear-gradient(#111 0 33%,#DD0000 33% 66%,#FFCE00 66%)"
+ },
+ "rot": {
+  "color": "#E53935"
+ },
+ "blau": {
+  "color": "#1E88E5"
+ },
+ "grün": {
+  "color": "#43A047"
+ },
+ "gelb": {
+  "color": "#FDD835"
+ },
+ "schwarz": {
+  "color": "#111111"
+ },
+ "weiß": {
+  "color": "#FFFFFF"
+ },
+ "braun": {
+  "color": "#795548"
+ },
+ "grau": {
+  "color": "#9E9E9E"
+ },
+ "orange": {
+  "color": "#FB8C00"
+ },
+ "rosa": {
+  "color": "#F48FB1"
+ },
+ "bunt": {
+  "color": "linear-gradient(135deg,#E53935,#FDD835,#43A047,#1E88E5)"
+ },
+ "null": {
+  "number": "0"
+ },
+ "eins": {
+  "number": "1"
+ },
+ "zwei": {
+  "number": "2"
+ },
+ "drei": {
+  "number": "3"
+ },
+ "vier": {
+  "number": "4"
+ },
+ "fünf": {
+  "number": "5"
+ },
+ "sechs": {
+  "number": "6"
+ },
+ "sieben": {
+  "number": "7"
+ },
+ "acht": {
+  "number": "8"
+ },
+ "neun": {
+  "number": "9"
+ },
+ "zehn": {
+  "number": "10"
+ },
+ "elf": {
+  "number": "11"
+ },
+ "zwölf": {
+  "number": "12"
+ },
+ "dreizehn": {
+  "number": "13"
+ },
+ "vierzehn": {
+  "number": "14"
+ },
+ "fünfzehn": {
+  "number": "15"
+ },
+ "sechzehn": {
+  "number": "16"
+ },
+ "siebzehn": {
+  "number": "17"
+ },
+ "achtzehn": {
+  "number": "18"
+ },
+ "neunzehn": {
+  "number": "19"
+ },
+ "zwanzig": {
+  "number": "20"
+ },
+ "einundzwanzig": {
+  "number": "21"
+ },
+ "dreißig": {
+  "number": "30"
+ },
+ "vierzig": {
+  "number": "40"
+ },
+ "fünfzig": {
+  "number": "50"
+ },
+ "sechzig": {
+  "number": "60"
+ },
+ "siebzig": {
+  "number": "70"
+ },
+ "achtzig": {
+  "number": "80"
+ },
+ "neunzig": {
+  "number": "90"
+ },
+ "hundert": {
+  "number": "100"
+ },
+ "tausend": {
+  "number": "1000"
+ },
+ "Million": {
+  "number": "1 Mio."
+ },
+ "Milliarde": {
+  "number": "1 Mrd."
+ },
+ "erste": {
+  "number": "1."
+ },
+ "zweite": {
+  "number": "2."
+ },
+ "dritte": {
+  "number": "3."
+ },
+ "vierte": {
+  "number": "4."
+ },
+ "halb": {
+  "number": "½"
+ },
+ "Viertel": {
+  "number": "¼"
+ },
+ "Hälfte": {
+  "number": "½"
+ },
+ "Prozent": {
+  "number": "%"
+ },
+ "Euro": {
+  "number": "€"
+ },
+ "Cent": {
+  "number": "ct"
+ }
+}

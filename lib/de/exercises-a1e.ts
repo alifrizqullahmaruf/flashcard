@@ -29,6 +29,6 @@ export const ZEIT: TopicPractice = {
     { section: 'datum', type: 'mcq', q: 'Bagaimana menyebut 3. Juni?', sentence: 'Heute ist der ___ Juni.', options: ['dritte', 'dreite', 'dreiste'], answer: 'dritte', explain: 'Pengecualian: 3. = der dritte.' },
     { section: 'datum', type: 'gap', sentence: 'Mein Geburtstag ist am ___ Juli. (20.)', translation: 'Ulang tahunku tanggal dua puluh Juli.', base: 'zwanzig', answer: ['zwanzigsten'], explain: '20 ke atas → -ste; setelah "am" → -sten: am zwanzigsten.' },
     { section: 'datum', type: 'tf', statement: 'Tanggal "4.5." dalam tulisan Jerman berarti 4 Mei.', answer: true, explain: 'Benar. Urutannya hari.bulan, sama seperti di Indonesia.' },
-    { section: 'datum', type: 'match', q: 'Pasangkan tanggal dengan ucapannya', pairs: [['1.', 'erste'], ['7.', 'siebte'], ['10.', 'zehnte'], ['21.', 'einundzwanzigste']], explain: '1–19 → -te (pengecualian erste, dritte, siebte), 20+ → -ste.' },
+    { section: 'datum', type: 'match', q: 'Pasangkan tanggal dengan ucapannya', pairs: [['1.', 'erste'], ['7.', 'siebte'], ['10.', 'zehnte'], ['21.', 'einundzwanzigste']], explain: '1–19 → -te (pengecualian erste, dritte, siebte, achte), 20+ → -ste.' },
   ],
 }

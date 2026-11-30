@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { CATEGORIES, LEVELS } from '@/lib/de/content'
 import { PRACTICE } from '@/lib/de/exercises'
-import { audioKey, lessonExamples, lessonSpeech, matchSpeakable, solution, spoken } from '@/lib/de/speech-texts'
+import { audioKey, lessonExamples, lessonSpeech, matchSpeakable, pairSpeech, solution, spoken } from '@/lib/de/speech-texts'
 import MANIFEST from '@/lib/de/audio-manifest.json'
 
 const manifest = MANIFEST as Record<string, { tts: string }>
@@ -69,9 +69,19 @@ describe('audio manifest', () => {
     for (const topics of Object.values(PRACTICE)) for (const p of Object.values(topics)) for (const ex of p.items) {
       const s = solution(ex)
       if (s) needed.add(audioKey(s))
-      if (ex.type === 'match') for (const [l] of ex.pairs) if (matchSpeakable(l)) needed.add(audioKey(l))
+      if (ex.type === 'match') for (const [l] of ex.pairs) if (matchSpeakable(l)) needed.add(audioKey(pairSpeech(l)))
     }
     const missing = [...needed].filter((k) => !manifest[k])
     expect(missing, `run scripts/de-audio (collect + build) — missing ${missing.length}`).toEqual([])
+  })
+})
+
+describe('card pictures', () => {
+  it('every picture belongs to an existing A1 word and every icon is bundled', async () => {
+    const visuals = (await import('@/lib/de/visuals-a1.json')).default as Record<string, { icon?: string }>
+    const icons = (await import('@/lib/de/visual-icons.json')).default as Record<string, string>
+    const a1 = new Set(CATEGORIES.a1.flatMap((c) => c.words.map((w) => w.de)))
+    expect(Object.keys(visuals).filter((w) => !a1.has(w)), 'run scripts/de-visual/build.ts').toEqual([])
+    expect(Object.values(visuals).filter((v) => v.icon && !icons[v.icon])).toEqual([])
   })
 })

@@ -10,11 +10,13 @@ export type TypedResult = { grade: Grade; msg: string }
 
 export function gradeTyped(input: string, w: Word): TypedResult {
   const target = spoken(w) // nouns include their article: "der Tisch"
-  const typed = input.trim().replace(/\s+/g, ' ')
+  // sentence-final punctuation never decides the grade ("der Tisch." = "der Tisch", "Wie bitte" = "Wie bitte?")
+  const unp = (s: string) => s.replace(/[.!?,]+$/, '')
+  const typed = unp(input.trim().replace(/\s+/g, ' '))
   if (!typed) return { grade: 'lupa', msg: `Jawaban: ${target}` }
-  if (typed === target) return { grade: 'hafal', msg: 'Tepat!' }
-  if (fold(typed) === fold(target)) {
-    const caseOnly = typed.toLowerCase() === target.toLowerCase()
+  if (typed === unp(target)) return { grade: 'hafal', msg: 'Tepat!' }
+  if (fold(typed) === fold(unp(target))) {
+    const caseOnly = typed.toLowerCase() === unp(target).toLowerCase()
     return { grade: 'sulit', msg: caseOnly ? `Hampir — perhatikan huruf besar: ${target}` : `Hampir — ejaan yang tepat: ${target}` }
   }
   if (w.gender && fold(typed) === fold(w.de)) return { grade: 'sulit', msg: `Hampir — jangan lupa artikelnya: ${target}` }

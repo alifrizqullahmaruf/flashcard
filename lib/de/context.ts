@@ -24,7 +24,9 @@ export function cloze(w: Word): { before: string; answer: string; after: string 
   const tokens = w.example.split(/(\s+)/) // keep whitespace so the sentence can be rebuilt exactly
   const lemma = fold(w.de)
   const stem = lemma.slice(0, Math.max(3, Math.min(lemma.length, lemma.length - 2)))
-  for (let i = 0; i < tokens.length; i++) {
+  // the exact word wins over a longer word that merely starts the same (frei vs. Freitag)
+  const exact = tokens.findIndex((t) => strip(t) && fold(strip(t)) === lemma)
+  for (let i = Math.max(0, exact); i < tokens.length; i++) {
     const core = strip(tokens[i])
     if (!core) continue
     const f = fold(core)

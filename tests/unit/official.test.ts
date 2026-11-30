@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { CATEGORIES } from '@/lib/de/content'
 import { isOfficial, officialCoverage } from '@/lib/de/official'
 import { getNewWords, levelReadiness } from '@/lib/de/progress'
-import { GOETHE_A1_WORDS } from '@/lib/de/wortliste-a1'
+import { GOETHE_A1_GROUPS, GOETHE_A1_WORDS } from '@/lib/de/wortliste-a1'
 
 const a1 = CATEGORIES.a1.flatMap((c) => c.words)
 const find = (de: string) => a1.find((w) => w.de === de)!
@@ -11,10 +11,10 @@ const find = (de: string) => a1.find((w) => w.de === de)!
 beforeEach(() => localStorage.clear())
 
 describe('official Goethe A1 list', () => {
-  it('Klar covers at least 95% of the official headwords', () => {
+  it('Klar covers every official headword (alphabetical list + Wortgruppen)', () => {
     const r = officialCoverage('a1', a1)
-    expect(r.total).toBe(new Set(GOETHE_A1_WORDS.map((w) => w.toLowerCase())).size)
-    expect(r.covered / r.total, `missing: ${r.missing.join(', ')}`).toBeGreaterThanOrEqual(0.95)
+    expect(r.total).toBe(new Set([...GOETHE_A1_WORDS, ...GOETHE_A1_GROUPS].map((w) => w.toLowerCase())).size)
+    expect(r.missing).toEqual([])
   })
 
   it('recognises official words, including spelling aliases', () => {

@@ -9,7 +9,7 @@ Kabar baiknya: **semua kata benda jamak memakai artikel die**, apa pun gendernya
 | **-er** (+ umlaut bila bisa) | das Kind → die Kind**er**, das Buch → die B**ü**ch**er** | banyak kata netral pendek |
 | **-n / -en** | die Lampe → die Lampe**n**, die Frau → die Frau**en** | hampir semua feminin |
 | **-s** | das Auto → die Auto**s**, das Kino → die Kino**s** | kata serapan, akhiran vokal |
-| **tanpa akhiran** (kadang + umlaut) | der Lehrer → die Lehrer, der Vater → die V**ä**ter | akhiran -er, -el, -en, -chen, -lein |
+| **tanpa akhiran** (kadang + umlaut) | der Lehrer → die Lehrer, der Vater → die V**ä**ter | maskulin/netral berakhiran -er, -el, -en, -chen, -lein |
 
 ~~~contoh
 der Tisch → die Tische | meja → meja-meja
@@ -23,7 +23,7 @@ das Mädchen → die Mädchen | anak perempuan → anak-anak perempuan
 - **Feminin** hampir selalu **-(e)n**: die Schule → Schule**n**, die Zeitung → Zeitung**en**.
 - **-in** → **-innen**: die Lehrerin → die Lehrer**innen**.
 - **-ung, -heit, -keit, -ion** → **-en**: die Wohnung → Wohnung**en**.
-- **-chen, -lein, -er, -el** → **tidak berubah** (kadang umlaut): das Brötchen → die Brötchen, der Apfel → die **Ä**pfel.
+- **-chen, -lein, -er, -el** (maskulin/netral) → **tidak berubah** (kadang umlaut): das Brötchen → die Brötchen, der Apfel → die **Ä**pfel. Feminin tetap **+n**: die Schwester → die Schwester**n**, die Kartoffel → die Kartoffel**n**.
 - Kata serapan & berakhiran vokal (selain -e) → **-s**: das Hotel → Hotel**s**, die Oma → Oma**s**.
 
 ### Umlaut: a → ä, o → ö, u → ü

@@ -87,7 +87,21 @@ function field(sec: string, name: string): string[] {
   return [...sec.matchAll(re)].map((m) => m[1].trim()).filter(Boolean)
 }
 
+/**
+ * Nouns Wiktionary cannot check reliably:
+ * - adjectival nouns (der Verwandte / ein Verwandter): the page under the bare form
+ *   describes the feminine word, so our der + "-n" plural looks like a mismatch.
+ * (TRUSTED: per-word notes for other pages Wiktionary gets wrong; empty for now.)
+ */
+const ADJ_NOUNS = new Set(['Verwandte', 'Erwachsene', 'Jugendliche', 'Bekannte', 'Beamte', 'Deutsche'])
+const TRUSTED: Record<string, string> = {}
+
 async function checkNoun(w: Word): Promise<{ status: Report['status']; note: string }> {
+  if (ADJ_NOUNS.has(w.de)) {
+    const ok = w.gender === 'der' && w.plural === `die ${w.de}n`
+    return ok ? { status: 'OK', note: 'kata sifat jadi kata benda (dicek manual)' } : { status: 'MISMATCH', note: `kata sifat jadi kata benda: harus der + die ${w.de}n` }
+  }
+  if (TRUSTED[w.de]) return { status: 'OK', note: TRUSTED[w.de] }
   const text = await wikitext(w.de)
   if (!text) return { status: 'NOT_FOUND', note: 'halaman tidak ada' }
   const sec = germanSection(text)

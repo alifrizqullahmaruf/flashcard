@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { Lightbulb, Mic } from 'lucide-react'
 import { GENDER_STYLE, type Word } from '@/lib/de/content'
 import Speak, { audioFor } from '@/components/de/Speak'
+import WordVisual from '@/components/de/WordVisual'
 
 export { spoken } from '@/lib/de/speech-texts'
 import { spoken } from '@/lib/de/speech-texts'
@@ -17,7 +18,7 @@ export function haptic(pattern: number | number[]) {
 
 /** Swiss-style metadata label, e.g. NOMEN · FEMININ */
 const KIND_DE: Record<Word['kind'], string> = { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', num: 'Zahl', other: 'Wort' }
-const GENDER_DE = { der: 'Maskulin', die: 'Feminin', das: 'Neutrum' } as const
+const GENDER_DE = { der: 'Maskulinum', die: 'Femininum', das: 'Neutrum' } as const
 
 export function wordMeta(w: Word) {
   if (w.plural === 'Pl.') return `${KIND_DE[w.kind]} · Plural`
@@ -58,6 +59,9 @@ export function FrontReverse({ w, hint = 'Ketuk untuk melihat jawaban' }: { w: W
       <span className="absolute left-0 top-6 bottom-6 w-[3px] rounded-r bg-ink-faint" />
       <span className="de-label">Indonesia → Jerman · {KIND_DE[w.kind]}</span>
       <div>
+        <div className="mb-3">
+          <WordVisual w={w} size={72} />
+        </div>
         <p className="text-[2rem] font-semibold tracking-tight leading-tight break-words">{w.id}</p>
         {w.gender && <p className="text-sm text-ink-muted mt-2">Jawab lengkap dengan artikel: der, die, atau das</p>}
       </div>
@@ -85,8 +89,9 @@ export function Details({ w }: { w: Word }) {
         <span className="de-label">{wordMeta(w)}</span>
         <Speak text={spoken(w)} withSlow size="sm" />
       </div>
-      <div className="mt-2 mb-3">
+      <div className="mt-2 mb-3 flex items-center justify-between gap-3">
         <WordTitle w={w} size="text-[2rem]" />
+        <WordVisual w={w} size={60} />
       </div>
       <Row k="Arti">
         <span className="font-semibold">{w.id}</span>

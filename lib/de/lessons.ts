@@ -57,7 +57,7 @@ Die Universität ist groß. | Universitasnya besar.
 Kata ganti: **es**. Pola yang paling bisa diandalkan:
 - **Akhiran -chen, -lein** (bentuk kecil): das Mädchen, das Brötchen, das Büchlein
 - **Kata kerja jadi kata benda**: das Essen, das Lernen, das Schwimmen
-- **Akhiran -um, -ment, -ma**: das Museum, das Zentrum, das Dokument, das Thema
+- **Akhiran -um, -ment, -ma** (kebanyakan kata serapan): das Museum, das Zentrum, das Dokument, das Thema. Pengecualian A1: **die** Firma, **die** Oma, **der** Moment.
 - **Makhluk muda**: das Kind, das Baby
 - **Banyak kata serapan internasional**: das Hotel, das Café, das Kino, das Restaurant, das Handy
 - **Bahasa & warna sebagai kata benda**: das Deutsch, das Rot
@@ -282,6 +282,6 @@ Untuk mengoreksi ("bukan A, melainkan B"), pakai **sondern**, bukan *aber*.
 
 ~~~contoh
 Das ist kein Tee, sondern Kaffee. | Ini bukan teh, melainkan kopi.
-Ich wohne nicht in Berlin, sondern in München. | Aku tidak tinggal di Berlin, tetapi di München.
+Ich wohne nicht in Berlin, sondern in München. | Aku tidak tinggal di Berlin, melainkan di München.
 ~~~
 `

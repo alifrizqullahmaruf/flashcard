@@ -54,8 +54,8 @@ const ARTIKEL: TopicPractice = {
     { section: 'der', type: 'gap', sentence: '___ Student lernt Deutsch.', translation: 'Mahasiswa itu belajar bahasa Jerman.', base: 'der/die/das', answer: ['der'], explain: 'Akhiran -ent untuk orang (der Student, der Patient) → maskulin.' },
     { section: 'der', type: 'tf', statement: 'Kata berakhiran -ling biasanya maskulin, misalnya der Frühling.', answer: true, explain: 'Benar: der Frühling, der Schmetterling, der Lehrling.' },
     { section: 'der', type: 'mcq', q: 'Ganti kata bendanya dengan kata ganti', sentence: 'Der Tisch ist neu. → ___ ist neu.', options: ['er', 'sie', 'es'], answer: 'er', explain: 'der → er. Kata ganti mengikuti gender gramatikal, juga untuk benda.' },
-    { section: 'der', type: 'match', q: 'Pasangkan kata dengan artinya', pairs: [['der Sommer', 'musim panas'], ['der Regen', 'hujan'], ['der Januar', 'Januari'], ['der Norden', 'utara']], explain: 'Musim, cuaca, bulan, dan arah mata angin semuanya der.' },
-    { section: 'der', type: 'order', translation: 'Ayah memasak hari ini.', tokens: ['der', 'Vater', 'kocht', 'heute'], end: '.', explain: 'Der Vater (subjek) + kocht (verba di posisi 2) + heute.' },
+    { section: 'der', type: 'match', q: 'Pasangkan kata dengan artinya', pairs: [['der Sommer', 'musim panas'], ['der Regen', 'hujan'], ['der Januar', 'Januari'], ['der Norden', 'utara']], explain: 'Musim, bulan, arah mata angin, serta Regen/Schnee/Wind → der. (Tapi: das Wetter, die Sonne.)' },
+    { section: 'der', type: 'order', translation: 'Ayah memasak hari ini.', tokens: ['der', 'Vater', 'kocht', 'heute'], alt: [['heute', 'kocht', 'der', 'Vater']], end: '.', explain: 'Der Vater (subjek) + kocht (verba di posisi 2) + heute.' },
 
     // die
     { section: 'die', type: 'mcq', q: 'Pilih artikelnya', sentence: '___ Zeitung', options: G, answer: 'die', explain: 'Akhiran -ung selalu feminin: die Zeitung, die Wohnung, die Übung.' },
@@ -63,7 +63,7 @@ const ARTIKEL: TopicPractice = {
     { section: 'die', type: 'tf', statement: 'Semua kata berakhiran -e pasti feminin.', answer: false, explain: 'Sebagian besar ya, tapi ada pengecualian: der Name, der Junge, der Käse, das Auge, das Ende.' },
     { section: 'die', type: 'gap', sentence: 'Das ist ___ Lehrerin.', translation: 'Itu seorang guru (perempuan).', base: 'ein/eine', answer: ['eine'], explain: 'Akhiran -in = perempuan → feminin → artikel tak tentunya eine.' },
     { section: 'die', type: 'mcq', q: 'Ganti kata bendanya dengan kata ganti', sentence: 'Die Lampe ist kaputt. → ___ ist kaputt.', options: ['er', 'sie', 'es'], answer: 'sie', explain: 'die → sie.' },
-    { section: 'die', type: 'match', q: 'Pasangkan kata dengan artinya', pairs: [['die Freiheit', 'kebebasan'], ['die Information', 'informasi'], ['die Freundschaft', 'persahabatan'], ['die Musik', 'musik']], explain: 'Akhiran -heit, -ion, -schaft, -ik → selalu die.' },
+    { section: 'die', type: 'match', q: 'Pasangkan kata dengan artinya', pairs: [['die Freiheit', 'kebebasan'], ['die Information', 'informasi'], ['die Freundschaft', 'persahabatan'], ['die Musik', 'musik']], explain: 'Akhiran -heit, -schaft → selalu die; -ion, -ik → hampir selalu die.' },
     { section: 'die', type: 'order', translation: 'Ibu membaca koran.', tokens: ['die', 'Mutter', 'liest', 'eine', 'Zeitung'], end: '.', explain: 'Die Mutter + liest (posisi 2) + eine Zeitung.' },
 
     // das
@@ -131,7 +131,7 @@ const SATZ: TopicPractice = {
     { section: 'posisi', type: 'order', translation: 'Di akhir pekan aku main tenis.', start: 'am', tokens: ['am', 'Wochenende', 'spiele', 'ich', 'Tennis'], end: '.', explain: '"Am Wochenende" = satu posisi, jadi verba spiele langsung setelahnya.' },
     { section: 'posisi', type: 'mcq', q: 'Kalimat mana yang benar?', options: ['Ich kann gut schwimmen.', 'Ich kann schwimmen gut.', 'Ich schwimmen kann gut.'], answer: 'Ich kann gut schwimmen.', explain: 'Dua verba: kann di posisi 2, schwimmen (infinitiv) di akhir.' },
     { section: 'posisi', type: 'gap', sentence: 'In Berlin ___ meine Schwester.', translation: 'Di Berlin tinggal kakak/adik perempuanku.', base: 'wohnen', answer: ['wohnt'], explain: 'Verba di posisi 2, subjek (meine Schwester) setelahnya → wohnt.' },
-    { section: 'posisi', type: 'match', q: 'Pasangkan awal kalimat dengan lanjutannya', pairs: [['Ich', 'lerne heute.'], ['Heute', 'lerne ich.'], ['Morgen', 'fahre ich nach Bandung.'], ['Wir', 'möchten Kaffee trinken.']], explain: 'Kalau posisi 1 bukan subjek, subjek datang setelah verba.' },
+    { section: 'posisi', type: 'match', q: 'Pasangkan awal kalimat dengan lanjutannya', pairs: [['Ich', 'lerne heute.'], ['Heute', 'lerne ich.'], ['Nach Bandung', 'fahre ich morgen.'], ['Wir', 'möchten Kaffee trinken.']], explain: 'Kalau posisi 1 bukan subjek, subjek datang setelah verba.' },
 
     { section: 'w', type: 'mcq', q: 'Pilih kata tanya', sentence: '___ kommst du? – Aus Indonesien.', options: ['Wo', 'Woher', 'Wohin', 'Wann'], answer: 'Woher', explain: 'Woher = dari mana. Jawabannya "aus …".' },
     { section: 'w', type: 'mcq', q: 'Pilih kata tanya', sentence: '___ heißt du? – Ich heiße Rina.', options: ['Wer', 'Wie', 'Was'], answer: 'Wie', explain: 'Bahasa Jerman bertanya nama dengan "Wie" (bagaimana): Wie heißt du?' },
@@ -156,7 +156,7 @@ const NEGASI: TopicPractice = {
     { id: 'campur', label: 'Campuran & sondern' },
   ],
   items: [
-    { section: 'kein', type: 'mcq', q: 'Pilih negasi yang benar', sentence: 'Das ist ___ Hund.', options: ['kein', 'keine', 'keinen', 'nicht'], answer: 'kein', explain: 'der Hund, sebagai subjek (Nominativ) → kein.' },
+    { section: 'kein', type: 'mcq', q: 'Pilih negasi yang benar', sentence: 'Das ist ___ Hund.', options: ['kein', 'keine', 'keinen', 'nicht'], answer: 'kein', explain: 'der Hund sebagai pelengkap setelah sein (tetap Nominativ) → kein.' },
     { section: 'kein', type: 'mcq', q: 'Pilih negasi yang benar', sentence: 'Wir haben ___ Zeit.', options: ['kein', 'keine', 'keinen'], answer: 'keine', explain: 'die Zeit → feminin → keine.' },
     { section: 'kein', type: 'gap', sentence: 'Ich habe ___ Bruder.', translation: 'Aku tidak punya saudara laki-laki.', base: 'kein', answer: ['keinen'], explain: 'der Bruder sebagai objek haben (Akkusativ) → keinen.' },
     { section: 'kein', type: 'gap', sentence: 'Ich trinke ___ Milch.', translation: 'Aku tidak minum susu.', base: 'kein', answer: ['keine'], explain: 'die Milch → keine.' },

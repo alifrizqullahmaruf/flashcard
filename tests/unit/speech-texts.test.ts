@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Exercise } from '@/lib/de/exercises'
 import type { Word } from '@/lib/de/content'
-import { lessonExamples, orderText, solution, spoken } from '@/lib/de/speech-texts'
+import { lessonExamples, orderText, pairSpeech, solution, spoken } from '@/lib/de/speech-texts'
 
 describe('spoken()', () => {
   it('nouns are read with their article, plural-only with "die"', () => {
@@ -34,5 +34,17 @@ describe('lessonExamples()', () => {
       ['Ich bin hier.', 'Aku di sini.'],
       ['Du bist da.', 'Kamu di sana.'],
     ])
+  })
+})
+
+describe('the German voice never reads Indonesian', () => {
+  const base = { section: 's', explain: 'e' }
+  it('drops bracketed glosses like (Anda) or (11:50)', () => {
+    expect(solution({ ...base, type: 'mcq', q: '', sentence: 'Wie geht es ___? (Anda)', options: ['Ihnen'], answer: 'Ihnen' } as Exercise)).toBe('Wie geht es Ihnen?')
+    expect(pairSpeech('die (jamak)')).toBe('die')
+  })
+  it('"Apa arti kalimat ini?" reads the German sentence, not the Indonesian answer', () => {
+    const ex = { ...base, type: 'mcq', q: 'Apa arti kalimat ini?', sentence: 'Du musst nicht kommen.', options: ['Kamu tidak perlu datang.'], answer: 'Kamu tidak perlu datang.' } as Exercise
+    expect(solution(ex)).toBe('Du musst nicht kommen.')
   })
 })

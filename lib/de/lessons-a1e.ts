@@ -53,7 +53,7 @@ Die Praxis ist von acht bis zwölf Uhr offen. | Tempat praktik buka dari jam 8 s
 
 ### Tanggal: pakai bilangan urutan
 Tanggal memakai **bilangan urutan** (Ordinalzahl): 1–19 → **-te**, 20 ke atas → **-ste**.
-Pengecualian: der **erste** (1.), der **dritte** (3.), der **siebte** (7.).
+Pengecualian: der **erste** (1.), der **dritte** (3.), der **siebte** (7.), der **achte** (8., bukan *achtte*).
 
 | | Heute ist … | am … (tanggal berapa) |
 |---|---|---|

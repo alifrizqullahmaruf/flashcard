@@ -57,3 +57,9 @@ describe('session building', () => {
     expect(todaysKind(new Date('2026-11-24T10:00:00'))).toBe('dikte') // Tuesday
   })
 })
+
+describe('cloze picks the exact word over a longer look-alike', () => {
+  it('frei in "Am Freitag habe ich frei." blanks frei, not Freitag', () => {
+    expect(cloze({ de: 'frei', id: 'libur', kind: 'adj', example: 'Am Freitag habe ich frei.', exampleId: '' } as Word)?.answer).toBe('frei')
+  })
+})

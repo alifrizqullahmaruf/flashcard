@@ -7,7 +7,7 @@ import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { CATEGORIES, LEVELS } from '../../lib/de/content'
 import { PRACTICE } from '../../lib/de/exercises'
-import { audioKey, lessonExamples, lessonSpeech, matchSpeakable, solution, spoken } from '../../lib/de/speech-texts'
+import { audioKey, lessonExamples, lessonSpeech, matchSpeakable, pairSpeech, solution, spoken } from '../../lib/de/speech-texts'
 
 type Item = { key: string; lemma?: string }
 const items = new Map<string, Item>()
@@ -32,7 +32,7 @@ for (const topics of Object.values(PRACTICE)) {
   for (const p of Object.values(topics)) {
     for (const ex of p.items) {
       add(solution(ex))
-      if (ex.type === 'match') for (const [l] of ex.pairs) if (matchSpeakable(l)) add(l)
+      if (ex.type === 'match') for (const [l] of ex.pairs) if (matchSpeakable(l)) add(pairSpeech(l))
     }
   }
 }

@@ -20,6 +20,7 @@ const ALIAS: Record<string, string> = {
   'lieblings-': 'lieblings',
   meistens: 'meist',
   'ein bisschen': 'bisschen',
+  'sich freuen': 'freuen',
 }
 
 const OFFICIAL: Partial<Record<LevelId, Set<string>>> = {
@@ -33,11 +34,11 @@ export function isOfficial(level: LevelId, w: Word): boolean {
   return set.has(k) || set.has(ALIAS[k] ?? '')
 }
 
-/** Share of the official alphabetical list that Klar covers (0–1). */
+/** How many unique official headwords (alphabetical list + Wortgruppen) Klar covers. */
 export function officialCoverage(level: LevelId, words: Word[]): { covered: number; total: number; missing: string[] } {
   if (level !== 'a1') return { covered: 0, total: 0, missing: [] }
   const ours = new Set(words.map((w) => ALIAS[norm(w.de)] ?? norm(w.de)))
-  const list = [...new Set(GOETHE_A1_WORDS.map(norm))]
+  const list = [...new Set([...GOETHE_A1_WORDS, ...GOETHE_A1_GROUPS].map(norm))]
   const missing = list.filter((x) => !ours.has(x))
   return { covered: list.length - missing.length, total: list.length, missing }
 }

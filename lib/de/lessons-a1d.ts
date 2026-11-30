@@ -55,7 +55,7 @@ export const A1_IMPERATIV = `
 
 | Untuk | Cara membuat | kommen | warten |
 |---|---|---|---|
-| **du** | bentuk *du* tanpa **-st** dan tanpa *du* | **Komm!** | **Warte!** |
+| **du** | bentuk *du* tanpa akhiran **-(s)t** dan tanpa *du* (du liest → Lies!) | **Komm!** | **Warte!** |
 | **ihr** | bentuk *ihr* tanpa *ihr* | **Kommt!** | **Wartet!** |
 | **Sie** | kata kerja + **Sie** (verba di depan) | **Kommen Sie!** | **Warten Sie!** |
 

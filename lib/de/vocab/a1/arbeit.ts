@@ -6,7 +6,7 @@ const arbeit: Category = {
   titleDe: 'Arbeit und Beruf',
   words: [
     { de: 'Arbeit', id: 'pekerjaan, kerja', kind: 'noun', gender: 'die', plural: 'die Arbeiten', example: 'Die Arbeit macht mir Spaß.', exampleId: 'Aku senang dengan pekerjaanku.' },
-    { de: 'Job', id: 'pekerjaan (santai)', kind: 'noun', gender: 'der', plural: 'die Jobs', example: 'Ich suche einen neuen Job.', exampleId: 'Aku mencari pekerjaan baru.' },
+    { de: 'Job', id: 'pekerjaan (informal), kerja sampingan', kind: 'noun', gender: 'der', plural: 'die Jobs', example: 'Ich suche einen neuen Job.', exampleId: 'Aku mencari pekerjaan baru.' },
     { de: 'Firma', id: 'perusahaan', kind: 'noun', gender: 'die', plural: 'die Firmen', example: 'Die Firma ist in Hamburg.', exampleId: 'Perusahaannya di Hamburg.' },
     { de: 'Büro', id: 'kantor', kind: 'noun', gender: 'das', plural: 'die Büros', example: 'Ich arbeite im Büro.', exampleId: 'Aku bekerja di kantor.' },
     { de: 'Fabrik', id: 'pabrik', kind: 'noun', gender: 'die', plural: 'die Fabriken', example: 'Mein Vater arbeitet in einer Fabrik.', exampleId: 'Ayahku bekerja di pabrik.' },
@@ -30,7 +30,7 @@ const arbeit: Category = {
     { de: 'Kellner', id: 'pelayan restoran', kind: 'noun', gender: 'der', plural: 'die Kellner', example: 'Der Kellner bringt die Rechnung.', exampleId: 'Pelayan membawa bonnya.' },
     { de: 'Koch', id: 'juru masak', kind: 'noun', gender: 'der', plural: 'die Köche', example: 'Der Koch kocht sehr gut.', exampleId: 'Juru masaknya masak sangat enak.' },
     { de: 'Mechaniker', id: 'montir', kind: 'noun', gender: 'der', plural: 'die Mechaniker', example: 'Der Mechaniker repariert das Auto.', exampleId: 'Montir itu memperbaiki mobil.' },
-    { de: 'Friseur', id: 'tukang cukur', kind: 'noun', gender: 'der', plural: 'die Friseure', example: 'Ich gehe heute zum Friseur.', exampleId: 'Hari ini aku pergi ke tukang cukur.' },
+    { de: 'Friseur', id: 'penata rambut, tukang cukur', kind: 'noun', gender: 'der', plural: 'die Friseure', example: 'Ich gehe heute zum Friseur.', exampleId: 'Hari ini aku pergi ke salon (potong rambut).', hint: 'Perempuan: die Friseurin.' },
     { de: 'Polizist', id: 'polisi (orang)', kind: 'noun', gender: 'der', plural: 'die Polizisten', example: 'Der Polizist hilft uns.', exampleId: 'Polisi itu membantu kami.', hint: 'Akhiran -ist untuk orang → der.' },
     { de: 'Hausfrau', id: 'ibu rumah tangga', kind: 'noun', gender: 'die', plural: 'die Hausfrauen', example: 'Meine Mutter ist Hausfrau.', exampleId: 'Ibuku ibu rumah tangga.' },
     { de: 'Rentner', id: 'pensiunan', kind: 'noun', gender: 'der', plural: 'die Rentner', example: 'Mein Opa ist Rentner.', exampleId: 'Kakekku pensiunan.' },

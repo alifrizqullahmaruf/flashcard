@@ -12,7 +12,7 @@ const kommunikation: Category = {
     { de: 'Brief', id: 'surat', kind: 'noun', gender: 'der', plural: 'die Briefe', example: 'Der Brief ist für dich.', exampleId: 'Surat itu untukmu.' },
     { de: 'Postkarte', id: 'kartu pos', kind: 'noun', gender: 'die', plural: 'die Postkarten', example: 'Ich schicke eine Postkarte aus Bali.', exampleId: 'Aku mengirim kartu pos dari Bali.' },
     { de: 'Paket', id: 'paket', kind: 'noun', gender: 'das', plural: 'die Pakete', example: 'Das Paket ist angekommen.', exampleId: 'Paketnya sudah tiba.' },
-    { de: 'Briefmarke', id: 'perangko', kind: 'noun', gender: 'die', plural: 'die Briefmarken', example: 'Ich brauche eine Briefmarke.', exampleId: 'Aku butuh perangko.' },
+    { de: 'Briefmarke', id: 'prangko', kind: 'noun', gender: 'die', plural: 'die Briefmarken', example: 'Ich brauche eine Briefmarke.', exampleId: 'Aku butuh prangko.' },
     { de: 'Absender', id: 'pengirim', kind: 'noun', gender: 'der', plural: 'die Absender', example: 'Der Absender steht oben links.', exampleId: 'Pengirim ditulis di kiri atas.' },
     { de: 'Empfänger', id: 'penerima', kind: 'noun', gender: 'der', plural: 'die Empfänger', example: 'Wer ist der Empfänger?', exampleId: 'Siapa penerimanya?' },
     { de: 'Internet', id: 'internet', kind: 'noun', gender: 'das', plural: '–', example: 'Das Internet ist heute langsam.', exampleId: 'Internetnya hari ini lambat.' },

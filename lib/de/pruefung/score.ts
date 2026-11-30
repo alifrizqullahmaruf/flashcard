@@ -52,7 +52,7 @@ export function grade(total: number): string {
 /* ── Schreiben ─────────────────────────────────────── */
 
 const squash = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim()
-const noSpace = (s: string) => squash(s).replace(/[\s.]/g, '')
+const noSpace = (s: string) => squash(s).replace(/[\s./-]/g, '')
 
 export function fieldCorrect(f: FormField, value: string): boolean {
   const v = squash(value)
@@ -61,7 +61,8 @@ export function fieldCorrect(f: FormField, value: string): boolean {
 }
 
 const GREETING = /^(liebe[rs]?|hallo|hi|sehr geehrte[rs]?|guten (tag|morgen|abend))\b/i
-const CLOSING = /(viele|liebe|herzliche|beste|mit freundlichen)\s+grüße|\bgruß\b|bis (bald|dann|später)|tschüss|lg\b|vg\b/i
+const CLOSING =
+  /(viele|liebe|herzliche|beste|schöne|freundliche|mit freundlichen)\s+grüße|gruß(?!\p{L})|alles liebe|bis\s+(bald|dann|später|morgen|gleich|montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag)(?!\p{L})|tschüs|(?<!\p{L})(lg|vg)(?!\p{L})/iu
 
 export function analyzeMessage(text: string, task: Nachricht) {
   const t = text.trim()

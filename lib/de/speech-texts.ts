@@ -14,14 +14,23 @@ export function orderText(tokens: string[], end: string) {
   return cap(tokens.join(' ')) + end
 }
 
+/** Drop bracketed hints for the learner — "(Anda)", "(11:50)", "(dia pr)" — so the German voice never reads them. */
+export const stripGloss = (s: string) => s.replace(/\s*\([^)]*\)/g, '').trim()
+
+function sayOrNull(s: string): string | null {
+  return stripGloss(s) || null
+}
+
 /** German sentence to read aloud after answering an exercise (null = nothing). */
 export function solution(ex: Exercise): string | null {
   if (ex.type === 'mcq') {
-    if (!ex.sentence || !ex.sentence.includes('___')) return /[a-zäöüß]{3,} /i.test(ex.answer) ? ex.answer : null
+    // "Apa arti kalimat ini?": the options are Indonesian, so read the German sentence instead
+    if (/\barti\b/i.test(ex.q) && ex.sentence && !ex.sentence.includes('___')) return sayOrNull(ex.sentence)
+    if (!ex.sentence || !ex.sentence.includes('___')) return /[a-zäöüß]{3,} /i.test(ex.answer) ? sayOrNull(ex.answer) : null
     const s = ex.sentence.split(/[→=]/).pop()!.trim()
-    return cap(s.replace('___', ex.answer))
+    return sayOrNull(cap(s.replace('___', ex.answer)))
   }
-  if (ex.type === 'gap') return cap(ex.sentence.replace('___', ex.answer[0]))
+  if (ex.type === 'gap') return sayOrNull(cap(ex.sentence.replace('___', ex.answer[0])))
   if (ex.type === 'order') return orderText(ex.tokens, ex.end)
   if (ex.type === 'tf') return ex.sentence && ex.answer ? ex.sentence : null
   return null
@@ -29,6 +38,9 @@ export function solution(ex: Exercise): string | null {
 
 /** Match-pair items that get read aloud when matched. */
 export const matchSpeakable = (s: string) => /[a-zäöüß]/i.test(s) && !s.includes('___')
+
+/** What is spoken for a matched pair item, e.g. "die (jamak)" → "die". */
+export const pairSpeech = (s: string) => stripGloss(s)
 
 /** Lesson example line → what is spoken (arrows become pauses). */
 export const lessonSpeech = (de: string) => de.replace(/[→–]/g, ',')

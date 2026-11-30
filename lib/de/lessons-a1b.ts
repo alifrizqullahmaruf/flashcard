@@ -72,7 +72,7 @@ export const A1_MODAL = `
 | **wollen** | mau (keinginan kuat) | Ich will nach Berlin fahren. |
 | **möchten** | ingin (sopan) | Ich möchte einen Kaffee. |
 | **dürfen** | boleh | Darf ich hier rauchen? |
-| **sollen** | sebaiknya, disuruh | Der Arzt sagt, ich soll viel trinken. |
+| **sollen** | disuruh, harus (kata orang lain) | Der Arzt sagt, ich soll viel trinken. |
 
 ### Aturan "kurung": verba kedua di akhir
 Modalverb di **posisi 2** (dikonjugasikan), kata kerja utama di **akhir kalimat** dalam bentuk dasar (*Infinitiv*).

@@ -50,6 +50,14 @@ describe('scoring (official Start Deutsch 1 rules)', () => {
     expect(analyzeMessage('ich komme nicht', task)).toMatchObject({ hasGreeting: false, hasClosing: false })
   })
 
+  it('recognises the usual German closings (incl. ß and weekday "bis …")', () => {
+    const task = SCHREIBEN[0].teil2
+    const closes = (end: string) => analyzeMessage(`Liebe Anna,\nich komme nicht.\n${end}\nRina`, task).hasClosing
+    for (const end of ['Viele Grüße', 'Schöne Grüße', 'Freundliche Grüße', 'Mit freundlichen Grüßen', 'Herzlichen Gruß', 'Gruß', 'Alles Liebe', 'Bis Samstag', 'Bis bald', 'Tschüs', 'Tschüss', 'LG'])
+      expect(closes(end), end).toBe(true)
+    expect(closes('Viel Erfolg'), 'Erfolg ends in -lg but is not a closing').toBe(false)
+  })
+
   it('message points: 3 / 1.5 / 0 per point + 1 for greeting & closing', () => {
     expect(nachrichtPoints(['full', 'full', 'full'], true, true)).toBe(10)
     expect(nachrichtPoints(['full', 'half', 'none'], true, false)).toBe(5)

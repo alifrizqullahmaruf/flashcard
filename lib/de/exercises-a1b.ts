@@ -18,12 +18,12 @@ export const AKKUSATIV: TopicPractice = {
     { section: 'artikel', type: 'match', q: 'Pasangkan Nominativ dengan Akkusativ', pairs: [['der Tisch', 'den Tisch'], ['die Tasche', 'die Tasche'], ['das Auto', 'das Auto'], ['ein Apfel', 'einen Apfel']], explain: 'Hanya maskulin yang berubah: der → den, ein → einen.' },
 
     { section: 'kein', type: 'mcq', q: 'Pilih bentuk yang benar', sentence: 'Wir haben ___ Hunger.', options: ['kein', 'keine', 'keinen'], answer: 'keinen', explain: 'der Hunger + haben (Akkusativ) → keinen.' },
-    { section: 'kein', type: 'mcq', q: 'Pilih bentuk yang benar', sentence: 'Er sucht ___ Schlüssel.', options: ['sein', 'seinen', 'seine'], answer: 'seinen', explain: 'der Schlüssel → seinen (seperti einen).' },
+    { section: 'kein', type: 'mcq', q: 'Pilih bentuk yang benar', sentence: 'Er sucht ___ Hund.', options: ['sein', 'seinen', 'seine'], answer: 'seinen', explain: 'der Hund → seinen (seperti einen).' },
     { section: 'kein', type: 'gap', sentence: 'Ich besuche ___ Vater.', translation: 'Aku mengunjungi ayahku.', base: 'mein', answer: ['meinen'], explain: 'der Vater sebagai objek → meinen Vater.' },
     { section: 'kein', type: 'gap', sentence: 'Sie hat ___ Zeit.', translation: 'Dia tidak punya waktu.', base: 'kein', answer: ['keine'], explain: 'die Zeit (feminin) → keine (tidak berubah).' },
     { section: 'kein', type: 'tf', statement: 'Kalimat ini benar.', sentence: 'Es gibt einen Park in der Nähe.', answer: true, explain: 'Benar. "es gibt" selalu diikuti Akkusativ: einen Park.' },
     { section: 'kein', type: 'order', translation: 'Dia tidak punya mobil.', tokens: ['er', 'hat', 'kein', 'Auto'], end: '.', explain: 'das Auto (netral) → kein Auto, tidak berubah.' },
-    { section: 'kein', type: 'match', q: 'Pasangkan kalimat dengan bentuk yang tepat', pairs: [['Ich habe ___ Hund.', 'einen'], ['Ich habe ___ Katze.', 'eine'], ['Ich habe ___ Haus.', 'ein'], ['Ich habe ___ Geschwister.', 'keine']], explain: 'der → einen, die → eine, das → ein, jamak → keine.' },
+    { section: 'kein', type: 'match', q: 'Pasangkan kalimat dengan bentuk yang tepat', pairs: [['Ich habe ___ Hund.', 'keinen'], ['Ich habe ___ Katze.', 'keine'], ['Ich habe ___ Haus.', 'kein'], ['Ich habe ___ Geschwister.', 'keine']], explain: 'der → keinen, die → keine, das → kein, jamak → keine.' },
 
     { section: 'pronomen', type: 'mcq', q: 'Ganti dengan kata ganti', sentence: 'Ich kenne den Lehrer. → Ich kenne ___.', options: ['er', 'ihn', 'ihm'], answer: 'ihn', explain: 'er → ihn di Akkusativ.' },
     { section: 'pronomen', type: 'mcq', q: 'Pilih kata ganti', sentence: 'Liebst du ___? – Ja, ich liebe dich.', options: ['ich', 'mich', 'mir'], answer: 'mich', explain: 'ich → mich di Akkusativ.' },
@@ -56,7 +56,7 @@ export const MODAL: TopicPractice = {
     { section: 'kalimat', type: 'tf', statement: 'Kalimat ini benar.', sentence: 'Wir wollen nach Berlin fahren.', answer: true, explain: 'Benar: wollen posisi 2, fahren di akhir.' },
     { section: 'kalimat', type: 'mcq', q: 'Lengkapi kalimatnya', sentence: 'Was möchten Sie ___?', options: ['trinken', 'trinkt', 'trinkst'], answer: 'trinken', explain: 'Setelah Modalverb, kata kerja utama selalu dalam bentuk dasar (Infinitiv).' },
 
-    { section: 'arti', type: 'mcq', q: 'Pilih Modalverb yang cocok', sentence: 'Hier ___ man nicht rauchen.', options: ['darf', 'muss', 'kann'], answer: 'darf', explain: 'Larangan: nicht dürfen = tidak boleh.' },
+    { section: 'arti', type: 'mcq', q: 'Pilih Modalverb yang cocok (larangan)', sentence: 'Hier ___ man nicht rauchen.', options: ['darf', 'muss', 'kann'], answer: 'darf', explain: 'Larangan: nicht dürfen = tidak boleh.' },
     { section: 'arti', type: 'mcq', q: 'Apa arti kalimat ini?', sentence: 'Du musst nicht kommen.', options: ['Kamu tidak perlu datang.', 'Kamu tidak boleh datang.', 'Kamu tidak bisa datang.'], answer: 'Kamu tidak perlu datang.', explain: 'nicht müssen = tidak perlu (bukan dilarang).' },
     { section: 'arti', type: 'match', q: 'Pasangkan Modalverb dengan artinya', pairs: [['können', 'bisa'], ['müssen', 'harus'], ['dürfen', 'boleh'], ['möchten', 'ingin (sopan)']], explain: 'wollen = mau (tegas), sollen = sebaiknya/disuruh.' },
     { section: 'arti', type: 'mcq', q: 'Di restoran, mana yang paling sopan?', options: ['Ich möchte bitte zahlen.', 'Ich will zahlen!', 'Ich muss zahlen.'], answer: 'Ich möchte bitte zahlen.', explain: 'möchten + bitte terdengar paling sopan.' },

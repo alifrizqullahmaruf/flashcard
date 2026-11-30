@@ -270,6 +270,6 @@ Ich trinke gern Kaffee, aber nicht am Abend. | Aku suka minum kopi, tapi tidak d
 ~~~contoh
 Lieber Tom, ich kann am Samstag leider nicht kommen, denn ich bin krank. | Tom, sayangnya aku tidak bisa datang hari Sabtu, karena aku sakit.
 Hast du am Sonntag Zeit? Dann können wir zusammen essen. | Kamu ada waktu hari Minggu? Kalau begitu kita bisa makan bersama.
-Viele Grüße, Rina | Salam, Rina
+Viele Grüße – Rina | Salam – Rina (di surat: tanpa koma, nama di baris baru)
 ~~~
 `

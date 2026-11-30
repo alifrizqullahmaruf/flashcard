@@ -23,7 +23,7 @@ const wetter: Category = {
     { de: 'heiß', id: 'panas', kind: 'adj', example: 'In Jakarta ist es immer heiß.', exampleId: 'Di Jakarta selalu panas.' },
     { de: 'kühl', id: 'sejuk', kind: 'adj', example: 'Am Abend wird es kühl.', exampleId: 'Malam hari menjadi sejuk.' },
     { de: 'sonnig', id: 'cerah', kind: 'adj', example: 'Morgen wird es sonnig.', exampleId: 'Besok akan cerah.' },
-    { de: 'windig', id: 'berangin', kind: 'adj', example: 'Am Meer ist es oft windig.', exampleId: 'Di laut sering berangin.' },
+    { de: 'windig', id: 'berangin', kind: 'adj', example: 'Am Meer ist es oft windig.', exampleId: 'Di pantai sering berangin.' },
     { de: 'schön', id: 'indah, bagus, cerah', kind: 'adj', example: 'Das Wetter ist schön.', exampleId: 'Cuacanya cerah.' },
   ],
 }

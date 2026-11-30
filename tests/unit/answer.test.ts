@@ -35,3 +35,10 @@ describe('gradeTyped (Indonesia → Jerman, diketik)', () => {
     expect(gradeTyped('   ', mutter).grade).toBe('lupa')
   })
 })
+
+describe('gradeTyped ignores sentence-final punctuation', () => {
+  it('"die Mutter." is still exact', () => {
+    expect(gradeTyped('die Mutter.', mutter).grade).toBe('hafal')
+    expect(gradeTyped('essen!', essen).grade).toBe('hafal')
+  })
+})

@@ -16,7 +16,7 @@ const kleinwoerter: Category = {
     { de: 'welcher', id: 'yang mana', kind: 'other', example: 'Welcher Bus fährt zum Bahnhof?', exampleId: 'Bus yang mana yang ke stasiun?', hint: 'Ikut gender: welcher, welche, welches.' },
     { de: 'in', id: 'di dalam, ke dalam', kind: 'other', example: 'Ich wohne in Berlin.', exampleId: 'Aku tinggal di Berlin.' },
     { de: 'an', id: 'di (pada), ke (tepi)', kind: 'other', example: 'Das Bild hängt an der Wand.', exampleId: 'Lukisannya tergantung di dinding.' },
-    { de: 'auf', id: 'di atas', kind: 'other', example: 'Das Buch liegt auf dem Tisch.', exampleId: 'Buku itu ada di atas meja.' },
+    { de: 'auf', id: 'di atas (permukaan)', kind: 'other', example: 'Das Buch liegt auf dem Tisch.', exampleId: 'Buku itu ada di atas meja.' },
     { de: 'mit', id: 'dengan', kind: 'other', example: 'Ich fahre mit dem Bus.', exampleId: 'Aku naik bus.', hint: 'mit + Dativ: mit dem Bus, mit der Bahn.' },
     { de: 'von', id: 'dari (milik/asal)', kind: 'other', example: 'Das ist ein Geschenk von meiner Mutter.', exampleId: 'Ini hadiah dari ibuku.' },
     { de: 'zu', id: 'ke (orang/tempat); terlalu', kind: 'other', example: 'Ich gehe zum Arzt.', exampleId: 'Aku pergi ke dokter.', hint: 'zu + dem = zum, zu + der = zur. zu teuer = terlalu mahal.' },

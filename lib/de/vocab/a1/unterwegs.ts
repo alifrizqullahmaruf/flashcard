@@ -7,8 +7,11 @@ const unterwegs: Category = {
   words: [
     { de: 'Abfahrt', id: 'keberangkatan (kendaraan)', kind: 'noun', gender: 'die', plural: 'die Abfahrten', example: 'Die Abfahrt ist um 8.15 Uhr.', exampleId: 'Keberangkatannya jam 8.15.' },
     { de: 'Ankunft', id: 'kedatangan', kind: 'noun', gender: 'die', plural: 'die Ankünfte', example: 'Die Ankunft in Berlin ist um zehn Uhr.', exampleId: 'Kedatangan di Berlin jam sepuluh.' },
+    { de: 'Kilometer', id: 'kilometer', kind: 'noun', gender: 'der', plural: 'die Kilometer', example: 'Bis Berlin sind es noch 50 Kilometer.', exampleId: 'Sampai Berlin masih 50 kilometer.' },
+    { de: 'Meter', id: 'meter', kind: 'noun', gender: 'der', plural: 'die Meter', example: 'Die Haltestelle ist 100 Meter weiter.', exampleId: 'Halte itu 100 meter lagi.' },
+    { de: 'Zentimeter', id: 'sentimeter', kind: 'noun', gender: 'der', plural: 'die Zentimeter', example: 'Der Tisch ist 80 Zentimeter breit.', exampleId: 'Meja itu lebarnya 80 sentimeter.' },
     { de: 'Abflug', id: 'keberangkatan (pesawat)', kind: 'noun', gender: 'der', plural: 'die Abflüge', example: 'Der Abflug ist um 14 Uhr.', exampleId: 'Pesawatnya berangkat jam 14.' },
-    { de: 'abfliegen', id: 'lepas landas, berangkat (pesawat)', kind: 'verb', forms: 'er fliegt ab · ist abgeflogen', example: 'Wann müssen wir abfliegen?', exampleId: 'Kapan kita harus berangkat?' },
+    { de: 'abfliegen', id: 'lepas landas, berangkat (pesawat)', kind: 'verb', forms: 'er fliegt ab · ist abgeflogen', example: 'Wann müssen wir abfliegen?', exampleId: 'Kapan kita harus berangkat?', hint: 'Terpisah: Das Flugzeug fliegt um 9 Uhr ab.' },
     { de: 'Bahn', id: 'kereta (layanan kereta)', kind: 'noun', gender: 'die', plural: 'die Bahnen', example: 'Ich fahre mit der Bahn.', exampleId: 'Aku naik kereta.' },
     { de: 'Bahnsteig', id: 'peron', kind: 'noun', gender: 'der', plural: 'die Bahnsteige', example: 'Der Zug fährt von Bahnsteig 4 ab.', exampleId: 'Kereta berangkat dari peron 4.' },
     { de: 'Anschluss', id: 'sambungan, kereta lanjutan', kind: 'noun', gender: 'der', plural: 'die Anschlüsse', example: 'In Köln haben Sie Anschluss nach Bonn.', exampleId: 'Di Köln ada kereta lanjutan ke Bonn.' },
@@ -30,7 +33,7 @@ const unterwegs: Category = {
     { de: 'übernachten', id: 'menginap', kind: 'verb', forms: 'er übernachtet · hat übernachtet', example: 'Wir übernachten in einem Hotel.', exampleId: 'Kami menginap di hotel.' },
     { de: 'Halbpension', id: 'paket menginap + sarapan & makan malam', kind: 'noun', gender: 'die', plural: '–', example: 'Das Zimmer mit Halbpension kostet 80 Euro.', exampleId: 'Kamar dengan sarapan & makan malam harganya 80 euro.' },
     { de: 'Eintritt', id: 'tiket masuk', kind: 'noun', gender: 'der', plural: 'die Eintritte', example: 'Der Eintritt ist frei.', exampleId: 'Masuknya gratis.' },
-    { de: 'geöffnet', id: 'buka', kind: 'adj', example: 'Heute geöffnet von 9 bis 18 Uhr.', exampleId: 'Hari ini buka jam 9 sampai 18.', hint: 'Di papan: geöffnet / geschlossen.' },
+    { de: 'geöffnet', id: 'buka (jam buka di papan)', kind: 'adj', example: 'Heute geöffnet von 9 bis 18 Uhr.', exampleId: 'Hari ini buka jam 9 sampai 18.', hint: 'Di papan: geöffnet / geschlossen.' },
     { de: 'verboten', id: 'dilarang', kind: 'adj', example: 'Rauchen verboten!', exampleId: 'Dilarang merokok!' },
     { de: 'Vorsicht', id: 'hati-hati', kind: 'noun', gender: 'die', plural: '–', example: 'Vorsicht, Stufe!', exampleId: 'Hati-hati, ada anak tangga!' },
     { de: 'Achtung', id: 'perhatian!', kind: 'other', example: 'Achtung! Der Zug fährt ab.', exampleId: 'Perhatian! Kereta akan berangkat.' },
@@ -38,8 +41,8 @@ const unterwegs: Category = {
     { de: 'Kiosk', id: 'kios', kind: 'noun', gender: 'der', plural: 'die Kioske', example: 'Die Zeitung kaufe ich am Kiosk.', exampleId: 'Korannya aku beli di kios.' },
     { de: 'drücken', id: 'menekan, mendorong', kind: 'verb', forms: 'er drückt · hat gedrückt', example: 'Bitte drücken!', exampleId: 'Silakan dorong!', hint: 'Di pintu: Drücken (dorong) / Ziehen (tarik).' },
     { de: 'Licht', id: 'lampu, cahaya', kind: 'noun', gender: 'das', plural: 'die Lichter', example: 'Mach bitte das Licht an!', exampleId: 'Tolong nyalakan lampunya!' },
-    { de: 'anmachen', id: 'menyalakan', kind: 'verb', forms: 'er macht an · hat angemacht', example: 'Kannst du den Computer anmachen?', exampleId: 'Bisa kamu nyalakan komputernya?' },
-    { de: 'ausmachen', id: 'mematikan', kind: 'verb', forms: 'er macht aus · hat ausgemacht', example: 'Bitte das Handy ausmachen.', exampleId: 'Silakan matikan HP.' },
+    { de: 'anmachen', id: 'menyalakan', kind: 'verb', forms: 'er macht an · hat angemacht', example: 'Kannst du den Computer anmachen?', exampleId: 'Bisa kamu nyalakan komputernya?', hint: 'Terpisah: Ich mache das Licht an.' },
+    { de: 'ausmachen', id: 'mematikan', kind: 'verb', forms: 'er macht aus · hat ausgemacht', example: 'Bitte das Handy ausmachen.', exampleId: 'Silakan matikan HP.', hint: 'Terpisah: Ich mache das Handy aus.' },
   ],
 }
 

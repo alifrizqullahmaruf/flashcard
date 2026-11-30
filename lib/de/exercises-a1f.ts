@@ -28,8 +28,8 @@ export const PERFEKT: TopicPractice = {
 
     { section: 'praeteritum', type: 'mcq', q: 'Pilih bentuk yang tepat', sentence: 'Gestern ___ ich sehr müde.', options: ['war', 'warst', 'hatte'], answer: 'war', explain: 'sein, ich → war.' },
     { section: 'praeteritum', type: 'mcq', q: 'Pilih bentuk yang tepat', sentence: 'Wo ___ du am Wochenende?', options: ['warst', 'war', 'wart'], answer: 'warst', explain: 'sein, du → warst.' },
-    { section: 'praeteritum', type: 'gap', sentence: 'Ich ___ leider keine Zeit.', translation: 'Sayangnya aku tidak punya waktu.', base: 'haben', answer: ['hatte'], explain: 'haben, ich → hatte.' },
-    { section: 'praeteritum', type: 'gap', sentence: 'Wir ___ einen Termin beim Arzt.', translation: 'Kami punya janji di dokter.', base: 'haben', answer: ['hatten'], explain: 'haben, wir → hatten.' },
+    { section: 'praeteritum', type: 'gap', sentence: 'Gestern ___ ich leider keine Zeit.', translation: 'Sayangnya kemarin aku tidak punya waktu.', base: 'haben', answer: ['hatte'], explain: 'haben, ich → hatte.' },
+    { section: 'praeteritum', type: 'gap', sentence: 'Letzte Woche ___ wir einen Termin beim Arzt.', translation: 'Minggu lalu kami ada janji di dokter.', base: 'haben', answer: ['hatten'], explain: 'haben, wir → hatten.' },
     { section: 'praeteritum', type: 'match', q: 'Pasangkan subjek dengan bentuk "sein"', pairs: [['ich', 'war'], ['du', 'warst'], ['wir', 'waren'], ['ihr', 'wart']], explain: 'ich/er war, du warst, wir/sie waren, ihr wart.' },
   ],
 }
@@ -62,7 +62,7 @@ export const DATIV: TopicPractice = {
     { section: 'praepositionen', type: 'gap', sentence: 'Wir warten ___ Bahnhof.', translation: 'Kami menunggu di stasiun.', base: 'an + dem', answer: ['am'], explain: 'an + dem = am.' },
     { section: 'praepositionen', type: 'tf', statement: '"Ich bin nach Hause" berarti aku sedang di rumah.', answer: false, explain: 'Salah. Di rumah = zu Hause; nach Hause = pulang ke rumah.' },
     { section: 'praepositionen', type: 'match', q: 'Pasangkan gabungan kata depan', pairs: [['zu + dem', 'zum'], ['zu + der', 'zur'], ['in + dem', 'im'], ['bei + dem', 'beim']], explain: 'Gabungan wajib dengan artikel dem/der.' },
-    { section: 'praepositionen', type: 'order', translation: 'Aku naik kereta ke Köln.', tokens: ['ich', 'fahre', 'mit', 'dem', 'Zug', 'nach', 'Köln'], end: '.', explain: 'mit dem Zug (cara), lalu nach Köln (tujuan).' },
+    { section: 'praepositionen', type: 'order', translation: 'Aku naik kereta ke Köln.', tokens: ['ich', 'fahre', 'mit', 'dem', 'Zug', 'nach', 'Köln'], alt: [['ich', 'fahre', 'nach', 'Köln', 'mit', 'dem', 'Zug']], end: '.', explain: 'mit dem Zug (cara), lalu nach Köln (tujuan).' },
   ],
 }
 
@@ -78,11 +78,11 @@ export const HOEFLICH: TopicPractice = {
     { section: 'bitten', type: 'gap', sentence: 'Du ___ auch ein Eis, oder?', translation: 'Kamu juga mau es krim, kan?', base: 'möchten', answer: ['möchtest'], explain: 'du → möchtest.' },
     { section: 'bitten', type: 'mcq', q: 'Pilih yang tepat', sentence: 'Ich ___ gern ein Kilo Äpfel.', options: ['hätte', 'würde', 'habe'], answer: 'hätte', explain: 'hätte gern + benda = memesan dengan sopan.' },
     { section: 'bitten', type: 'mcq', q: 'Pilih yang tepat', sentence: 'Ich ___ gern am Montag kommen.', options: ['würde', 'hätte', 'möchten'], answer: 'würde', explain: 'würde gern + infinitiv (kommen) di akhir.' },
-    { section: 'bitten', type: 'order', translation: 'Bisakah Anda mengulanginya?', tokens: ['könnten', 'Sie', 'das', 'bitte', 'wiederholen'], end: '?', explain: 'Könnten di depan, infinitiv wiederholen di akhir.' },
+    { section: 'bitten', type: 'order', translation: 'Bisakah Anda mengulanginya?', tokens: ['könnten', 'Sie', 'das', 'bitte', 'wiederholen'], alt: [['könnten', 'Sie', 'bitte', 'das', 'wiederholen']], end: '?', explain: 'Könnten di depan, infinitiv wiederholen di akhir.' },
 
     { section: 'gern', type: 'mcq', q: 'Tee oder Kaffee? (kamu lebih suka teh)', options: ['Lieber Tee, bitte.', 'Gern Tee, bitte.', 'Am liebsten Kaffee.'], answer: 'Lieber Tee, bitte.', explain: 'Membandingkan dua pilihan → lieber.' },
     { section: 'gern', type: 'gap', sentence: 'Ich koche nicht ___.', translation: 'Aku tidak suka memasak.', base: 'gern', answer: ['gern', 'gerne'], explain: 'nicht gern = tidak suka.' },
-    { section: 'gern', type: 'gap', sentence: 'Am ___ trinke ich Wasser.', translation: 'Yang paling aku suka minum air.', base: 'gern', answer: ['liebsten'], explain: 'gern → lieber → am liebsten.' },
+    { section: 'gern', type: 'gap', sentence: 'Am ___ trinke ich Wasser.', translation: 'Aku paling suka minum air.', base: 'gern', answer: ['liebsten'], explain: 'gern → lieber → am liebsten.' },
     { section: 'gern', type: 'mcq', q: 'Pilih bentuk dieser', sentence: 'Wie viel kostet ___ Tisch?', options: ['dieser', 'diese', 'dieses'], answer: 'dieser', explain: 'der Tisch → dieser.' },
     { section: 'gern', type: 'gap', sentence: '___ Jacke gefällt mir.', translation: 'Aku suka jaket ini.', base: 'dieser', answer: ['Diese', 'diese'], explain: 'die Jacke → diese.' },
     { section: 'gern', type: 'match', q: 'Pasangkan dengan artinya', pairs: [['gern', 'suka'], ['lieber', 'lebih suka'], ['am liebsten', 'paling suka'], ['nicht gern', 'tidak suka']], explain: 'gern – lieber – am liebsten.' },

@@ -19,7 +19,7 @@ import {
 import { GENDER_STYLE, type Gender } from '@/lib/de/content'
 import { EX_TYPE_LABEL, type Exercise, type ExType, type TopicPractice as Practice } from '@/lib/de/exercises'
 import Speak, { speakDe } from '@/components/de/Speak'
-import { cap, matchSpeakable, orderText, solution } from '@/lib/de/speech-texts'
+import { cap, matchSpeakable, orderText, pairSpeech, solution } from '@/lib/de/speech-texts'
 import { MASTERY_PCT, bumpStreak, recordPracticeScore, reviewGrammar } from '@/lib/de/progress'
 import { BottomSheet, Confetti, IconBadge, haptic } from '@/components/de/WordFaces'
 
@@ -591,7 +591,7 @@ function Match({ ex, seed, locked, onAnswer }: BodyProps<'match'>) {
       setDoneL(nl)
       setDoneR((d) => [...d, rIdx])
       haptic(10)
-      if (matchSpeakable(ex.pairs[l][0])) speakDe(ex.pairs[l][0])
+      if (matchSpeakable(ex.pairs[l][0])) speakDe(pairSpeech(ex.pairs[l][0]))
       if (nl.length === ex.pairs.length) {
         onAnswer(mistakes === 0, mistakes ? `${mistakes}× salah pasang. Coba lagi nanti supaya sempurna.` : '')
       }

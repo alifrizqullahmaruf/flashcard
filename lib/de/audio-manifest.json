@@ -59,6 +59,42 @@
  "Aus welchem Land kommst du?": {
   "tts": "/audio/de/tts/278370fe2d0d.mp3"
  },
+ "Deutschland": {
+  "tts": "/audio/de/tts/ac87ea886903.mp3"
+ },
+ "Ich möchte in Deutschland arbeiten.": {
+  "tts": "/audio/de/tts/1f4dab3d040b.mp3"
+ },
+ "der Deutsche": {
+  "tts": "/audio/de/tts/6598375a7e99.mp3"
+ },
+ "Mein Nachbar ist Deutscher.": {
+  "tts": "/audio/de/tts/3a3dfe2901b7.mp3"
+ },
+ "deutsch": {
+  "tts": "/audio/de/tts/9a43f58aed74.mp3"
+ },
+ "Ich mag das deutsche Brot.": {
+  "tts": "/audio/de/tts/d7291214def0.mp3"
+ },
+ "Europa": {
+  "tts": "/audio/de/tts/b546630750a5.mp3"
+ },
+ "Deutschland liegt in Europa.": {
+  "tts": "/audio/de/tts/108c3e386313.mp3"
+ },
+ "der Europäer": {
+  "tts": "/audio/de/tts/576e51925f6f.mp3"
+ },
+ "Viele Europäer machen im Sommer Urlaub.": {
+  "tts": "/audio/de/tts/0d18cec332b2.mp3"
+ },
+ "europäisch": {
+  "tts": "/audio/de/tts/243b1d11dd6c.mp3"
+ },
+ "Berlin ist eine europäische Hauptstadt.": {
+  "tts": "/audio/de/tts/97550124f390.mp3"
+ },
  "die Stadt": {
   "tts": "/audio/de/tts/79a274266557.mp3"
  },
@@ -314,8 +350,8 @@
  "herzlich": {
   "tts": "/audio/de/tts/e5f2525dfa7c.mp3"
  },
- "Herzliche Grüße, deine Lisa.": {
-  "tts": "/audio/de/tts/c6b54666812b.mp3"
+ "Herzliche Grüße und bis bald!": {
+  "tts": "/audio/de/tts/bcf341dd3604.mp3"
  },
  "der Ausländer": {
   "tts": "/audio/de/tts/73c08a439d37.mp3"
@@ -326,8 +362,8 @@
  "ausländisch": {
   "tts": "/audio/de/tts/61f3ec6745fa.mp3"
  },
- "Er hat eine ausländische Firma.": {
-  "tts": "/audio/de/tts/067f47ef8567.mp3"
+ "Er arbeitet bei einer ausländischen Firma.": {
+  "tts": "/audio/de/tts/7215b28d75a1.mp3"
  },
  "die Heimat": {
   "tts": "/audio/de/tts/14d2493db521.mp3"
@@ -347,20 +383,20 @@
  "Mein Partner kommt aus Spanien.": {
   "tts": "/audio/de/tts/5c4d9c7e6656.mp3"
  },
- "die Verwandte": {
-  "tts": "/audio/de/tts/fb49d2859990.mp3"
+ "der Verwandte": {
+  "tts": "/audio/de/tts/87c568637173.mp3"
  },
  "Meine Verwandten wohnen in Jakarta.": {
   "tts": "/audio/de/tts/2a017d5c7473.mp3"
  },
- "die Erwachsene": {
-  "tts": "/audio/de/tts/f16c02424e3a.mp3"
+ "der Erwachsene": {
+  "tts": "/audio/de/tts/29bf9ce63f92.mp3"
  },
  "Erwachsene zahlen fünf Euro.": {
   "tts": "/audio/de/tts/1c8d8ba0a21b.mp3"
  },
- "die Jugendliche": {
-  "tts": "/audio/de/tts/22e05c0d0898.mp3"
+ "der Jugendliche": {
+  "tts": "/audio/de/tts/fa10ad2310f1.mp3"
  },
  "Der Kurs ist für Jugendliche.": {
   "tts": "/audio/de/tts/f6a7f84b7864.mp3"
@@ -617,14 +653,14 @@
  "Wir haben heute Gäste.": {
   "tts": "/audio/de/tts/8778cadb6467.mp3"
  },
- "die Bekannte": {
-  "tts": "/audio/de/tts/93d0714fd3ef.mp3"
+ "der Bekannte": {
+  "tts": "/audio/de/tts/14e6eadb7a90.mp3"
  },
  "Meine Bekannten wohnen in Köln.": {
   "tts": "/audio/de/tts/7324fb13384f.mp3"
  },
- "die Beamte": {
-  "tts": "/audio/de/tts/7857b2fabd3d.mp3"
+ "der Beamte": {
+  "tts": "/audio/de/tts/71dcceca8f12.mp3"
  },
  "Die Beamten arbeiten im Rathaus.": {
   "tts": "/audio/de/tts/ff7ab313108b.mp3"
@@ -791,8 +827,8 @@
  "Die Kinder lachen viel.": {
   "tts": "/audio/de/tts/83ce103da579.mp3"
  },
- "freuen": {
-  "tts": "/audio/de/tts/956328573835.mp3"
+ "sich freuen": {
+  "tts": "/audio/de/tts/98cf5be88d12.mp3"
  },
  "Ich freue mich auf das Wochenende.": {
   "tts": "/audio/de/tts/318a99011cfc.mp3"
@@ -953,6 +989,18 @@
  "Sie ist dreizehn.": {
   "tts": "/audio/de/tts/94b5c89093ea.mp3"
  },
+ "vierzehn": {
+  "tts": "/audio/de/tts/b248966bf972.mp3"
+ },
+ "Der Kurs dauert vierzehn Tage.": {
+  "tts": "/audio/de/tts/87dbe82523a2.mp3"
+ },
+ "fünfzehn": {
+  "tts": "/audio/de/tts/f78e9c2bdef5.mp3"
+ },
+ "Der Bus kommt in fünfzehn Minuten.": {
+  "tts": "/audio/de/tts/ea43a2518aee.mp3"
+ },
  "sechzehn": {
   "tts": "/audio/de/tts/6c6850bfade3.mp3"
  },
@@ -964,6 +1012,18 @@
  },
  "Bus siebzehn fährt zum Bahnhof.": {
   "tts": "/audio/de/tts/bb25f3460d60.mp3"
+ },
+ "achtzehn": {
+  "tts": "/audio/de/tts/7e75d35856ad.mp3"
+ },
+ "Mit achtzehn darf man Auto fahren.": {
+  "tts": "/audio/de/tts/f0de10c3deab.mp3"
+ },
+ "neunzehn": {
+  "tts": "/audio/de/tts/1361a9b6fa52.mp3"
+ },
+ "Meine Schwester ist neunzehn.": {
+  "tts": "/audio/de/tts/f54ab81225e5.mp3"
  },
  "dreißig": {
   "tts": "/audio/de/tts/4b15263011d0.mp3"
@@ -1019,6 +1079,12 @@
  "Berlin hat fast vier Millionen Einwohner.": {
   "tts": "/audio/de/tts/11b7b002684a.mp3"
  },
+ "die Milliarde": {
+  "tts": "/audio/de/tts/3c58578441ca.mp3"
+ },
+ "Auf der Welt leben acht Milliarden Menschen.": {
+  "tts": "/audio/de/tts/40c89488d49f.mp3"
+ },
  "erste": {
   "tts": "/audio/de/tts/66910c5088cb.mp3"
  },
@@ -1036,6 +1102,12 @@
  },
  "Heute ist der dritte Mai.": {
   "tts": "/audio/de/tts/eee97aa40734.mp3"
+ },
+ "vierte": {
+  "tts": "/audio/de/tts/68d1edcf05c3.mp3"
+ },
+ "Heute ist der vierte Juli.": {
+  "tts": "/audio/de/tts/ff97a65dbdae.mp3"
  },
  "der Euro": {
   "tts": "/audio/de/tts/cab5bb46be24.mp3"
@@ -1072,6 +1144,24 @@
  },
  "Ich nehme die Hälfte.": {
   "tts": "/audio/de/tts/283597dfe2ce.mp3"
+ },
+ "halb": {
+  "tts": "/audio/de/tts/2e9f10516046.mp3"
+ },
+ "Es ist halb acht.": {
+  "tts": "/audio/de/tts/3fef87b93caa.mp3"
+ },
+ "das Viertel": {
+  "tts": "/audio/de/tts/bb6c466706d2.mp3"
+ },
+ "Es ist Viertel nach drei.": {
+  "tts": "/audio/de/tts/b02bf77284b5.mp3"
+ },
+ "das Prozent": {
+  "tts": "/audio/de/tts/39f808b5ee2e.mp3"
+ },
+ "Heute gibt es 20 Prozent Rabatt.": {
+  "tts": "/audio/de/tts/e4053b66ac5e.mp3"
  },
  "die Nummer": {
   "tts": "/audio/de/tts/cec652127815.mp3"
@@ -1120,6 +1210,12 @@
  },
  "Am Samstag schlafe ich lange.": {
   "tts": "/audio/de/tts/f6926a8ee289.mp3"
+ },
+ "der Sonnabend": {
+  "tts": "/audio/de/tts/cfe4ee17c124.mp3"
+ },
+ "Am Sonnabend ist der Markt offen.": {
+  "tts": "/audio/de/tts/2d974a2a06e3.mp3"
  },
  "der Sonntag": {
   "tts": "/audio/de/tts/264774238dca.mp3"
@@ -1205,6 +1301,12 @@
  "Im Frühling ist es warm.": {
   "tts": "/audio/de/tts/0eff98c676bd.mp3"
  },
+ "das Frühjahr": {
+  "tts": "/audio/de/tts/0ddb9ce30c98.mp3"
+ },
+ "Im Frühjahr fahren wir nach Berlin.": {
+  "tts": "/audio/de/tts/ea46c4dd88af.mp3"
+ },
  "der Sommer": {
   "tts": "/audio/de/tts/849581327900.mp3"
  },
@@ -1256,6 +1358,12 @@
  "Der Bus kommt in fünf Minuten.": {
   "tts": "/audio/de/tts/cdca7cccfc23.mp3"
  },
+ "die Sekunde": {
+  "tts": "/audio/de/tts/e7d88b51ef02.mp3"
+ },
+ "Warte eine Sekunde!": {
+  "tts": "/audio/de/tts/b31b61526213.mp3"
+ },
  "die Uhr": {
   "tts": "/audio/de/tts/997b78dec697.mp3"
  },
@@ -1303,6 +1411,12 @@
  },
  "Was machst du am Wochenende?": {
   "tts": "/audio/de/tts/68bac61f6acf.mp3"
+ },
+ "der Wochentag": {
+  "tts": "/audio/de/tts/8c7e745fb891.mp3"
+ },
+ "Welcher Wochentag ist heute?": {
+  "tts": "/audio/de/tts/72cb747fc314.mp3"
  },
  "das Datum": {
   "tts": "/audio/de/tts/4a55b05ca735.mp3"
@@ -1765,6 +1879,24 @@
  },
  "Ich kaufe zwei Liter Milch.": {
   "tts": "/audio/de/tts/0e7dd667ee3d.mp3"
+ },
+ "das Gramm": {
+  "tts": "/audio/de/tts/538a9a3808ce.mp3"
+ },
+ "Ich möchte 200 Gramm Käse.": {
+  "tts": "/audio/de/tts/986c74b8a7ff.mp3"
+ },
+ "das Kilogramm": {
+  "tts": "/audio/de/tts/636219bc1913.mp3"
+ },
+ "Der Koffer wiegt 20 Kilogramm.": {
+  "tts": "/audio/de/tts/711c3346ef7c.mp3"
+ },
+ "das Pfund": {
+  "tts": "/audio/de/tts/339f69eac8f2.mp3"
+ },
+ "Ein Pfund Tomaten, bitte.": {
+  "tts": "/audio/de/tts/01ac787e6c18.mp3"
  },
  "die Packung": {
   "tts": "/audio/de/tts/400b3a8c2672.mp3"
@@ -2267,8 +2399,8 @@
  "anklicken": {
   "tts": "/audio/de/tts/1a0ac70a67a3.mp3"
  },
- "Klicken Sie hier an.": {
-  "tts": "/audio/de/tts/e746ba7451bb.mp3"
+ "Klicken Sie das Feld an.": {
+  "tts": "/audio/de/tts/8e697fedc371.mp3"
  },
  "abgeben": {
   "tts": "/audio/de/tts/3dc30067a9de.mp3"
@@ -2477,8 +2609,8 @@
  "das Gewicht": {
   "tts": "/audio/de/tts/c9c41558c860.mp3"
  },
- "Das Gewicht vom Koffer ist 20 Kilo.": {
-  "tts": "/audio/de/tts/409ba90aee6b.mp3"
+ "Das Gewicht ist 20 Kilo.": {
+  "tts": "/audio/de/tts/3643e516b391.mp3"
  },
  "die Welt": {
   "tts": "/audio/de/tts/9a588aa1bc5f.mp3"
@@ -2891,6 +3023,30 @@
  "Im August mache ich Urlaub.": {
   "tts": "/audio/de/tts/621d3395eba9.mp3"
  },
+ "der Norden": {
+  "tts": "/audio/de/tts/80fc0ec4e0c2.mp3"
+ },
+ "Hamburg liegt im Norden.": {
+  "tts": "/audio/de/tts/ccf41e7b72f3.mp3"
+ },
+ "der Süden": {
+  "tts": "/audio/de/tts/2a6c093f9d13.mp3"
+ },
+ "München liegt im Süden.": {
+  "tts": "/audio/de/tts/a14df794ced0.mp3"
+ },
+ "der Westen": {
+  "tts": "/audio/de/tts/2be50b551973.mp3"
+ },
+ "Köln liegt im Westen.": {
+  "tts": "/audio/de/tts/c95e30b79d78.mp3"
+ },
+ "der Osten": {
+  "tts": "/audio/de/tts/50f7d0edb176.mp3"
+ },
+ "Dresden liegt im Osten.": {
+  "tts": "/audio/de/tts/0fcc260ad42d.mp3"
+ },
  "die Ferien": {
   "tts": "/audio/de/tts/4ee99a4d4f16.mp3"
  },
@@ -3070,6 +3226,24 @@
  },
  "Die Ankunft in Berlin ist um zehn Uhr.": {
   "tts": "/audio/de/tts/6810a68f016d.mp3"
+ },
+ "der Kilometer": {
+  "tts": "/audio/de/tts/b5e9dd417938.mp3"
+ },
+ "Bis Berlin sind es noch 50 Kilometer.": {
+  "tts": "/audio/de/tts/087d081d8593.mp3"
+ },
+ "der Meter": {
+  "tts": "/audio/de/tts/0d0c7f0d46d9.mp3"
+ },
+ "Die Haltestelle ist 100 Meter weiter.": {
+  "tts": "/audio/de/tts/7258944199b2.mp3"
+ },
+ "der Zentimeter": {
+  "tts": "/audio/de/tts/15b8b67fa16c.mp3"
+ },
+ "Der Tisch ist 80 Zentimeter breit.": {
+  "tts": "/audio/de/tts/4912fd8131c8.mp3"
  },
  "der Abflug": {
   "tts": "/audio/de/tts/161ae71dac60.mp3"
@@ -3905,8 +4079,8 @@
  "das Beispiel": {
   "tts": "/audio/de/tts/a10b90c752a5.mp3"
  },
- "Kannst du mir ein Beispiel sagen?": {
-  "tts": "/audio/de/tts/1cad3851f061.mp3"
+ "Kannst du mir ein Beispiel geben?": {
+  "tts": "/audio/de/tts/ad728ab0e19a.mp3"
  },
  "die Lösung": {
   "tts": "/audio/de/tts/e89121268717.mp3"
@@ -4820,8 +4994,8 @@
  "leben": {
   "tts": "/audio/de/tts/6342c7ee7977.mp3"
  },
- "Meine Eltern leben in Bali.": {
-  "tts": "/audio/de/tts/2ac6137a4679.mp3"
+ "Meine Eltern leben auf Bali.": {
+  "tts": "/audio/de/tts/92b595b1a619.mp3"
  },
  "gehören": {
   "tts": "/audio/de/tts/5fd8ac704f55.mp3"
@@ -4940,8 +5114,8 @@
  "automatisch": {
   "tts": "/audio/de/tts/dd2cc8217ca3.mp3"
  },
- "Die Tür öffnet automatisch.": {
-  "tts": "/audio/de/tts/2bbcc5f75971.mp3"
+ "Die Tür öffnet sich automatisch.": {
+  "tts": "/audio/de/tts/1fded49d6ff0.mp3"
  },
  "besser": {
   "tts": "/audio/de/tts/a6f0deaff089.mp3"
@@ -5528,8 +5702,8 @@
  "Mit freundlichen Grüßen": {
   "tts": "/audio/de/tts/e0abfd13c544.mp3"
  },
- "Mit freundlichen Grüßen, Anna Weber": {
-  "tts": "/audio/de/tts/11fb66e01292.mp3"
+ "Mit freundlichen Grüßen – Anna Weber": {
+  "tts": "/audio/de/tts/4d31e0dd3261.mp3"
  },
  "Auf Wiederhören": {
   "tts": "/audio/de/tts/3127ab03f933.mp3"
@@ -5999,8 +6173,8 @@
  "Hast du am Sonntag Zeit? Dann können wir zusammen essen.": {
   "tts": "/audio/de/tts/1be6360a5102.mp3"
  },
- "Viele Grüße, Rina": {
-  "tts": "/audio/de/tts/38393afc3636.mp3"
+ "Viele Grüße , Rina": {
+  "tts": "/audio/de/tts/d4dac60f7d3b.mp3"
  },
  "Der Montag": {
   "tts": "/audio/de/tts/7b631d92ee79.mp3"
@@ -6013,9 +6187,6 @@
  },
  "Er ist neu.": {
   "tts": "/audio/de/tts/9ef36c485b18.mp3"
- },
- "der Norden": {
-  "tts": "/audio/de/tts/80fc0ec4e0c2.mp3"
  },
  "Der Vater kocht heute.": {
   "tts": "/audio/de/tts/c7f6fc1ce54c.mp3"
@@ -6065,14 +6236,11 @@
  "Wo sind die Kinder?": {
   "tts": "/audio/de/tts/26f8a4f4bd6e.mp3"
  },
- "die (tunggal)": {
-  "tts": "/audio/de/tts/af0974da6d73.mp3"
+ "die": {
+  "tts": "/audio/de/tts/1fdc5bcbf425.mp3"
  },
  "das": {
   "tts": "/audio/de/tts/a0c06bc93049.mp3"
- },
- "die (jamak)": {
-  "tts": "/audio/de/tts/3338b26988c7.mp3"
  },
  "Ich wohne in Jakarta.": {
   "tts": "/audio/de/tts/fd4c7dd7f1ed.mp3"
@@ -6110,8 +6278,8 @@
  "Heute": {
   "tts": "/audio/de/tts/e3468e64ca19.mp3"
  },
- "Morgen": {
-  "tts": "/audio/de/tts/d80a4cc8f9b3.mp3"
+ "Nach Bandung": {
+  "tts": "/audio/de/tts/059d903edb6a.mp3"
  },
  "Wir": {
   "tts": "/audio/de/tts/edce31bf7340.mp3"
@@ -6200,6 +6368,9 @@
  "ein Apfel": {
   "tts": "/audio/de/tts/8070f7b251e6.mp3"
  },
+ "Er sucht seinen Hund.": {
+  "tts": "/audio/de/tts/638b7173e698.mp3"
+ },
  "Ich besuche meinen Vater.": {
   "tts": "/audio/de/tts/db61a753c989.mp3"
  },
@@ -6229,9 +6400,6 @@
  },
  "Ich möchte einen Kaffee trinken.": {
   "tts": "/audio/de/tts/5e3554d96fc5.mp3"
- },
- "Kamu tidak perlu datang.": {
-  "tts": "/audio/de/tts/004c236fb1fb.mp3"
  },
  "Ich will Deutsch lernen, ich fahre nach Berlin!": {
   "tts": "/audio/de/tts/bec9ac809a93.mp3"
@@ -6290,23 +6458,14 @@
  "Das ist Lisa und ihr Bruder.": {
   "tts": "/audio/de/tts/3647c4224ac9.mp3"
  },
- "Wie ist dein Name? (du)": {
-  "tts": "/audio/de/tts/d661d04efcf0.mp3"
- },
  "Ist das Ihr Koffer, Herr Weber?": {
   "tts": "/audio/de/tts/b293bbd03d45.mp3"
- },
- "ihr (kalian)": {
-  "tts": "/audio/de/tts/ec8c07537b70.mp3"
  },
  "Die Kinder suchen ihren Hund.": {
   "tts": "/audio/de/tts/85d2e0fa193e.mp3"
  },
- "Unsere Kinder spielen draußen. (wir)": {
-  "tts": "/audio/de/tts/b64feca50237.mp3"
- },
- "Wo ist eure Wohnung? (ihr)": {
-  "tts": "/audio/de/tts/7fc4765c1219.mp3"
+ "Anna sucht ihren Hund.": {
+  "tts": "/audio/de/tts/31407c267743.mp3"
  },
  "Vater": {
   "tts": "/audio/de/tts/8fd2bdf8a48e.mp3"
@@ -6344,9 +6503,6 @@
  "Viertel vor neun": {
   "tts": "/audio/de/tts/418c41961737.mp3"
  },
- "Es ist zehn vor zwölf. (11:50)": {
-  "tts": "/audio/de/tts/391d35389fe4.mp3"
- },
  "Der Kurs beginnt um neun Uhr.": {
   "tts": "/audio/de/tts/0dc5e903d2ad.mp3"
  },
@@ -6373,9 +6529,6 @@
  },
  "Heute ist der dritte Juni.": {
   "tts": "/audio/de/tts/31a522c683c9.mp3"
- },
- "Mein Geburtstag ist am zwanzigsten Juli. (20.)": {
-  "tts": "/audio/de/tts/22bbf766e649.mp3"
  },
  "Ich habe gestern bis 20 Uhr gearbeitet.": {
   "tts": "/audio/de/tts/68679a3f5cff.mp3"
@@ -6404,20 +6557,17 @@
  "Gestern war ich sehr müde.": {
   "tts": "/audio/de/tts/6fc33e45372e.mp3"
  },
- "Ich hatte leider keine Zeit.": {
-  "tts": "/audio/de/tts/952cd70860e2.mp3"
+ "Gestern hatte ich leider keine Zeit.": {
+  "tts": "/audio/de/tts/bdd590203eea.mp3"
  },
- "Wie geht es Ihnen? (Anda)": {
-  "tts": "/audio/de/tts/583353bfa8ab.mp3"
+ "Letzte Woche hatten wir einen Termin beim Arzt.": {
+  "tts": "/audio/de/tts/9af035d1e5d5.mp3"
  },
- "Kannst du mir helfen? (aku)": {
-  "tts": "/audio/de/tts/7c3ff281d3b5.mp3"
+ "Wie geht es Ihnen?": {
+  "tts": "/audio/de/tts/75853d54cfbc.mp3"
  },
  "Danke, mir geht es gut.": {
   "tts": "/audio/de/tts/05f575eba6dd.mp3"
- },
- "sie (dia pr)": {
-  "tts": "/audio/de/tts/192c1bf98bf1.mp3"
  },
  "Sie": {
   "tts": "/audio/de/tts/ccef562e9eee.mp3"

@@ -28,7 +28,7 @@ export const PLURAL: TopicPractice = {
     { section: 'kalimat', type: 'gap', sentence: 'Wir haben ___ Stühle.', translation: 'Kami tidak punya kursi.', base: 'kein', answer: ['keine'], explain: 'Jamak → keine.' },
     { section: 'kalimat', type: 'order', translation: 'Buku-buku itu baru.', tokens: ['die', 'Bücher', 'sind', 'neu'], end: '.', explain: 'Subjek jamak → sind (bukan ist).' },
     { section: 'kalimat', type: 'tf', statement: 'Kalimat ini benar.', sentence: 'Ich kaufe drei Äpfel.', answer: true, explain: 'Benar: drei + jamak (Äpfel).' },
-    { section: 'kalimat', type: 'order', translation: 'Anak-anak bermain di kebun.', tokens: ['die', 'Kinder', 'spielen', 'im', 'Garten'], end: '.', explain: 'die Kinder (jamak) → spielen.' },
+    { section: 'kalimat', type: 'order', translation: 'Anak-anak bermain di kebun.', tokens: ['die', 'Kinder', 'spielen', 'im', 'Garten'], alt: [['im', 'Garten', 'spielen', 'die', 'Kinder']], end: '.', explain: 'die Kinder (jamak) → spielen.' },
   ],
 }
 
@@ -39,7 +39,7 @@ export const TRENNBAR: TopicPractice = {
     { id: 'prefiks', label: 'Terpisah atau tidak?' },
   ],
   items: [
-    { section: 'posisi', type: 'order', translation: 'Aku bangun jam tujuh.', tokens: ['ich', 'stehe', 'um', 'sieben', 'Uhr', 'auf'], end: '.', explain: 'aufstehen: stehe di posisi 2, auf di akhir.' },
+    { section: 'posisi', type: 'order', translation: 'Aku bangun jam tujuh.', tokens: ['ich', 'stehe', 'um', 'sieben', 'Uhr', 'auf'], alt: [['um', 'sieben', 'Uhr', 'stehe', 'ich', 'auf']], end: '.', explain: 'aufstehen: stehe di posisi 2, auf di akhir.' },
     { section: 'posisi', type: 'mcq', q: 'Kalimat mana yang benar?', options: ['Ich rufe dich morgen an.', 'Ich anrufe dich morgen.', 'Ich rufe an dich morgen.'], answer: 'Ich rufe dich morgen an.', explain: 'Awalan an- pindah ke akhir kalimat.' },
     { section: 'posisi', type: 'gap', sentence: 'Der Zug kommt um neun Uhr ___.', translation: 'Keretanya tiba jam sembilan.', base: 'ankommen', answer: ['an'], explain: 'ankommen → kommt … an.' },
     { section: 'posisi', type: 'gap', sentence: 'Wir ___ im Supermarkt ein.', translation: 'Kami berbelanja di supermarket.', base: 'einkaufen', answer: ['kaufen'], explain: 'einkaufen → wir kaufen … ein.' },

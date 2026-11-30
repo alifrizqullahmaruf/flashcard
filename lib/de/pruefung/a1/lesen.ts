@@ -13,7 +13,7 @@ export const LESEN: LesenSet[] = [
         items: [
           { statement: 'Die Party ist am Abend.', answer: true, explain: 'Sie beginnt um 19 Uhr → abends.' },
           { statement: 'Sophie soll Getränke mitbringen.', answer: false, explain: 'Maria hat schon Getränke; Sophie soll einen Salat mitbringen.' },
-          { statement: 'Maria wohnt jetzt in einer anderen Straße.', answer: true, explain: '„Meine Adresse ist neu“ → sie wohnt jetzt woanders.' },
+          { statement: 'Maria hat eine neue Wohnung.', answer: true, explain: '„Meine Adresse ist neu: Gartenstraße 12.“' },
         ],
       },
       {
@@ -23,7 +23,7 @@ export const LESEN: LesenSet[] = [
         text: 'Hallo Jonas,\nich bin heute bis 20 Uhr im Büro. Mama ist bei Oma. Im Kühlschrank ist Pizza, du musst sie nur 15 Minuten in den Ofen stellen. Bitte mach deine Hausaufgaben und geh nicht zu spät ins Bett!\nPapa',
         items: [
           { statement: 'Jonas isst heute mit seinem Vater.', answer: false, explain: 'Papa ist bis 20 Uhr im Büro, Mama bei Oma → Jonas isst allein.' },
-          { statement: 'Das Essen ist schon fertig im Kühlschrank.', answer: true, explain: 'Die Pizza ist im Kühlschrank, er muss sie nur warm machen.' },
+          { statement: 'Jonas muss heute nicht kochen.', answer: true, explain: 'Im Kühlschrank ist Pizza, er muss sie nur 15 Minuten in den Ofen stellen.' },
         ],
       },
     ],
@@ -70,7 +70,7 @@ export const LESEN: LesenSet[] = [
       },
     ],
     teil3: [
-      { id: 's1-t3-1', place: 'An der Tür einer Arztpraxis', sign: 'Praxis Dr. Weber\nVom 3. bis 14. August Urlaub.\nVertretung: Dr. Klein, Bahnhofstraße 5', statement: 'Im August können Sie zu Dr. Klein gehen.', answer: true, explain: 'Dr. Klein ist die Vertretung während des Urlaubs.' },
+      { id: 's1-t3-1', place: 'An der Tür einer Arztpraxis', sign: 'Praxis Dr. Weber\nVom 3. bis 14. August Urlaub.\nVertretung: Dr. Klein, Bahnhofstraße 5', statement: 'Vom 3. bis 14. August können Sie zu Dr. Klein gehen.', answer: true, explain: 'Dr. Klein ist die Vertretung während des Urlaubs.' },
       { id: 's1-t3-2', place: 'Im Supermarkt', sign: 'Kasse 3 – nur Kartenzahlung!\nKein Bargeld.', statement: 'An Kasse 3 können Sie bar bezahlen.', answer: false, explain: 'Kein Bargeld → nur mit Karte.' },
       { id: 's1-t3-3', place: 'Am Bahnhof', sign: 'Achtung! Der Zug nach Hamburg fährt heute von Gleis 7 ab, nicht von Gleis 5.', statement: 'Der Zug nach Hamburg fährt heute von einem anderen Gleis.', answer: true, explain: 'Heute Gleis 7 statt Gleis 5.' },
       { id: 's1-t3-4', place: 'An einer Schule', sign: 'Sprachschule Lingua\nSekretariat: Mo–Do 9–16 Uhr, Fr 9–12 Uhr', statement: 'Am Freitagnachmittag ist das Sekretariat offen.', answer: false, explain: 'Freitag nur bis 12 Uhr → nachmittags geschlossen.' },
@@ -150,7 +150,7 @@ export const LESEN: LesenSet[] = [
       { id: 's2-t3-2', place: 'Im Hotel', sign: 'Frühstück im Restaurant\n6.30–10.00 Uhr\nAm Wochenende bis 11.00 Uhr', statement: 'Am Sonntag gibt es um 10.30 Uhr noch Frühstück.', answer: true, explain: 'Am Wochenende bis 11 Uhr.' },
       { id: 's2-t3-3', place: 'In der Sprachschule', sign: 'Der Kurs A1 von Frau Lang ist heute nicht in Raum 12, sondern in Raum 20 (2. Stock).', statement: 'Der Kurs ist heute im ersten Stock.', answer: false, explain: 'Raum 20 ist im 2. Stock.' },
       { id: 's2-t3-4', place: 'Im Park', sign: 'Hunde bitte an die Leine!\nRadfahren verboten.', statement: 'Im Park darf man Rad fahren.', answer: false, explain: 'Radfahren verboten.' },
-      { id: 's2-t3-5', place: 'Am Kino', sign: 'Kinotag!\nJeden Dienstag alle Filme nur 6 €', statement: 'Am Dienstag sind die Kinokarten billiger.', answer: true, explain: 'Dienstag: alle Filme nur 6 €.' },
+      { id: 's2-t3-5', place: 'Vor dem Kino', sign: 'Kinotag!\nJeden Dienstag alle Filme nur 6 €', statement: 'Am Dienstag sind die Kinokarten billiger.', answer: true, explain: 'Dienstag: alle Filme nur 6 €.' },
     ],
   },
 ]

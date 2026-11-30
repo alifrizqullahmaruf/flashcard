@@ -22,7 +22,7 @@ const wohnen: Category = {
     { de: 'Wand', id: 'dinding', kind: 'noun', gender: 'die', plural: 'die Wände', example: 'An der Wand hängt ein Bild.', exampleId: 'Di dinding tergantung lukisan.' },
     { de: 'Boden', id: 'lantai', kind: 'noun', gender: 'der', plural: 'die Böden', example: 'Die Tasche liegt auf dem Boden.', exampleId: 'Tasnya ada di lantai.' },
     { de: 'Miete', id: 'sewa', kind: 'noun', gender: 'die', plural: 'die Mieten', example: 'Die Miete ist 600 Euro.', exampleId: 'Sewanya 600 euro.' },
-    { de: 'Vermieter', id: 'pemilik sewaan', kind: 'noun', gender: 'der', plural: 'die Vermieter', example: 'Ich rufe den Vermieter an.', exampleId: 'Aku menelepon pemilik sewaan.' },
+    { de: 'Vermieter', id: 'pemilik rumah sewa, induk semang', kind: 'noun', gender: 'der', plural: 'die Vermieter', example: 'Ich rufe den Vermieter an.', exampleId: 'Aku menelepon pemilik rumah sewa.' },
     { de: 'Nachbar', id: 'tetangga (lk)', kind: 'noun', gender: 'der', plural: 'die Nachbarn', example: 'Mein Nachbar ist sehr nett.', exampleId: 'Tetanggaku sangat baik.' },
     { de: 'Nachbarin', id: 'tetangga (pr)', kind: 'noun', gender: 'die', plural: 'die Nachbarinnen', example: 'Die Nachbarin hat einen Hund.', exampleId: 'Tetangga itu punya anjing.' },
     { de: 'Möbel', id: 'perabot', kind: 'noun', gender: 'die', plural: 'Pl.', example: 'Die Möbel sind neu.', exampleId: 'Perabotnya baru.', hint: 'Biasanya dipakai dalam bentuk jamak.' },

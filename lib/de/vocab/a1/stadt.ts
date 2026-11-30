@@ -40,7 +40,7 @@ const stadt: Category = {
     { de: 'gehen', id: 'pergi (jalan kaki)', kind: 'verb', forms: 'er geht · ist gegangen', example: 'Ich gehe zu Fuß.', exampleId: 'Aku jalan kaki.' },
     { de: 'einsteigen', id: 'naik (ke kendaraan)', kind: 'verb', forms: 'er steigt ein · ist eingestiegen', example: 'Bitte schnell einsteigen!', exampleId: 'Silakan cepat naik!', hint: 'Terpisah: Ich steige hier ein.' },
     { de: 'aussteigen', id: 'turun (dari kendaraan)', kind: 'verb', forms: 'er steigt aus · ist ausgestiegen', example: 'Wir müssen am Bahnhof aussteigen.', exampleId: 'Kita harus turun di stasiun.', hint: 'Terpisah: Wir steigen hier aus.' },
-    { de: 'umsteigen', id: 'ganti kendaraan, transit', kind: 'verb', forms: 'er steigt um · ist umgestiegen', example: 'In Köln müssen Sie umsteigen.', exampleId: 'Di Köln Anda harus ganti kereta.' },
+    { de: 'umsteigen', id: 'ganti kendaraan, transit', kind: 'verb', forms: 'er steigt um · ist umgestiegen', example: 'In Köln müssen Sie umsteigen.', exampleId: 'Di Köln Anda harus ganti kereta.', hint: 'Terpisah: Ich steige in Köln um.' },
     { de: 'abfahren', id: 'berangkat', kind: 'verb', forms: 'er fährt ab · ist abgefahren', example: 'Der Bus muss gleich abfahren.', exampleId: 'Busnya sebentar lagi harus berangkat.', hint: 'Terpisah: Der Zug fährt um 8 Uhr ab.' },
     { de: 'ankommen', id: 'tiba', kind: 'verb', forms: 'er kommt an · ist angekommen', example: 'Wir möchten um neun ankommen.', exampleId: 'Kami ingin tiba jam sembilan.', hint: 'Terpisah: Der Zug kommt um 9 Uhr an.' },
     { de: 'links', id: 'kiri', kind: 'other', example: 'Gehen Sie hier links.', exampleId: 'Belok kiri di sini.' },

@@ -57,7 +57,7 @@ export const LEVELS: Level[] = [
     id: 'a1',
     label: 'A1',
     exam: 'Goethe-Zertifikat A1: Start Deutsch 1',
-    vocab: '±650 kata (Wortliste resmi)',
+    vocab: '786 kata (Wortliste resmi)',
     color: '#00D4A8',
     topics: [
       { slug: 'artikel', title: 'Artikel & Gender (der/die/das)', summary: 'Maskulin, feminin, netral dan pola akhiran kata', body: A1_ARTIKEL },
@@ -106,7 +106,7 @@ export const LEVELS: Level[] = [
       { slug: 'passiv', title: 'Passiv', summary: 'wird gebaut, wurde gebaut' },
       { slug: 'relativ', title: 'Relativsätze', summary: 'der Mann, der …; die Frau, die …' },
       { slug: 'konnektoren', title: 'obwohl, damit, um … zu', summary: 'Konektor sebab, tujuan, pertentangan' },
-      { slug: 'infinitiv', title: 'Infinitiv mit zu', summary: 'Ich habe keine Lust, zu …' },
+      { slug: 'infinitiv', title: 'Infinitiv mit zu', summary: 'Ich habe keine Lust, ins Kino zu gehen.' },
       { slug: 'genitiv', title: 'Genitiv', summary: 'des Mannes, wegen, trotz' },
       { slug: 'futur', title: 'Futur I', summary: 'Ich werde … machen' },
     ],

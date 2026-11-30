@@ -56,7 +56,7 @@ export const HOEREN: HoerenSet[] = [
     teil2: [
       { id: 's1-h2-1', statement: 'Der Zug nach Frankfurt hat zwanzig Minuten Verspätung.', answer: true, explain: '„… hat heute circa zwanzig Minuten Verspätung.“', lines: [{ who: 'f', text: 'Achtung an Gleis drei. Der ICE nach Frankfurt hat heute circa zwanzig Minuten Verspätung. Wir bitten um Entschuldigung.' }] },
       { id: 's1-h2-2', statement: 'Die Kunden sollen zur Kasse eins kommen.', answer: false, explain: 'Kasse eins ist geschlossen; sie sollen zu Kasse vier gehen.', lines: [{ who: 'm', text: 'Liebe Kundinnen und Kunden, Kasse eins ist jetzt geschlossen. Bitte gehen Sie zu Kasse vier. Vielen Dank.' }] },
-      { id: 's1-h2-3', statement: 'Der Flug nach Wien geht von Ausgang B 12.', answer: true, explain: '„… bitte zum Ausgang B zwölf.“', lines: [{ who: 'f', text: 'Die Passagiere für den Flug nach Wien kommen bitte jetzt zum Ausgang B zwölf. Der Flug ist bereit zum Einsteigen.' }] },
+      { id: 's1-h2-3', statement: 'Der Flug nach Wien geht von Ausgang B 12.', answer: true, explain: '„… bitte zum Ausgang B zwölf.“', lines: [{ who: 'f', text: 'Die Passagiere für den Flug nach Wien kommen bitte jetzt zum Ausgang B zwölf. Wir beginnen jetzt mit dem Einsteigen.' }] },
       { id: 's1-h2-4', statement: 'Das Museum ist heute bis 20 Uhr offen.', answer: false, explain: 'Heute schließt das Museum schon um 16 Uhr.', lines: [{ who: 'm', text: 'Liebe Besucher, das Museum schließt heute schon um sechzehn Uhr. Morgen sind wir wieder von zehn bis zwanzig Uhr für Sie da.' }] },
     ],
     teil3: [
@@ -70,7 +70,7 @@ export const HOEREN: HoerenSet[] = [
       },
       {
         id: 's1-h3-3', q: 'Wo treffen sich die beiden?', options: ['Am Bahnhof', 'Vor dem Kino', 'Im Café'], answer: 2, explain: '„Treffen wir uns lieber im Café neben dem Kino.“',
-        lines: [{ who: 'f', text: 'Hi Max, hier ist Julia. Es regnet so stark! Wir treffen uns nicht vor dem Kino, treffen wir uns lieber im Café neben dem Kino. Bis gleich!' }],
+        lines: [{ who: 'f', text: 'Hi Max, hier ist Julia. Es regnet so stark! Wir treffen uns nicht vor dem Kino. Treffen wir uns lieber im Café neben dem Kino. Bis gleich!' }],
       },
       {
         id: 's1-h3-4', q: 'Welche Telefonnummer hat Frau Schulz?', options: ['0341 66 78 21', '0341 66 87 21', '0341 76 78 21'], answer: 0, explain: 'null drei vier eins, sechs sechs, sieben acht, zwei eins.',
@@ -86,7 +86,7 @@ export const HOEREN: HoerenSet[] = [
     id: 's2',
     teil1: [
       {
-        id: 's2-h1-1', q: 'Was trinkt der Mann?', options: ['Kaffee', 'Tee', 'Wasser'], answer: 1, explain: 'Kaffee ist ihm zu spät am Abend; er nimmt einen Tee.',
+        id: 's2-h1-1', q: 'Was trinkt der Mann?', options: ['Kaffee', 'Tee', 'Wasser'], answer: 1, explain: 'Am Abend trinkt er keinen Kaffee; er nimmt einen Tee.',
         lines: [
           { who: 'f', text: 'Möchtest du einen Kaffee?' },
           { who: 'm', text: 'Nein danke, am Abend trinke ich keinen Kaffee. Ich nehme lieber einen Tee.' },
@@ -110,7 +110,7 @@ export const HOEREN: HoerenSet[] = [
       {
         id: 's2-h1-4', q: 'Was ist das Problem?', options: ['Die Frau hat ihren Schlüssel verloren.', 'Die Heizung ist kaputt.', 'Das Licht geht nicht.'], answer: 1, explain: '„Die Heizung in meiner Wohnung funktioniert nicht.“',
         lines: [
-          { who: 'f', text: 'Guten Tag, Herr Hausmeister. Die Heizung in meiner Wohnung funktioniert nicht. Es ist so kalt!' },
+          { who: 'f', text: 'Guten Tag, Herr Krause. Die Heizung in meiner Wohnung funktioniert nicht. Es ist so kalt!' },
           { who: 'm', text: 'Oh, das tut mir leid. Ich komme heute Nachmittag.' },
         ],
       },
@@ -131,8 +131,8 @@ export const HOEREN: HoerenSet[] = [
     ],
     teil2: [
       { id: 's2-h2-1', statement: 'Die U-Bahn-Linie 2 fährt heute nicht.', answer: true, explain: '„Die Linie U zwei fährt heute wegen Bauarbeiten nicht.“', lines: [{ who: 'm', text: 'Liebe Fahrgäste, die Linie U zwei fährt heute wegen Bauarbeiten nicht. Bitte nehmen Sie den Bus Nummer acht.' }] },
-      { id: 's2-h2-2', statement: 'Im Kaufhaus gibt es heute Schuhe billiger.', answer: false, explain: 'Heute sind die Jacken billiger, nicht die Schuhe.', lines: [{ who: 'f', text: 'Liebe Kunden, heute im zweiten Stock: alle Jacken dreißig Prozent billiger! Nur heute!' }] },
-      { id: 's2-h2-3', statement: 'Der Kurs beginnt heute später.', answer: true, explain: 'Er beginnt erst um zehn Uhr statt um neun.', lines: [{ who: 'm', text: 'Eine Information für die Teilnehmer vom Kurs A1: Der Kurs beginnt heute nicht um neun, sondern erst um zehn Uhr, in Raum fünf.' }] },
+      { id: 's2-h2-2', statement: 'Im Kaufhaus sind heute die Schuhe billiger.', answer: false, explain: 'Heute sind die Jacken billiger, nicht die Schuhe.', lines: [{ who: 'f', text: 'Liebe Kunden, heute im zweiten Stock: alle Jacken dreißig Prozent billiger! Nur heute!' }] },
+      { id: 's2-h2-3', statement: 'Der Kurs beginnt heute später.', answer: true, explain: 'Er beginnt erst um zehn Uhr statt um neun.', lines: [{ who: 'm', text: 'Eine Information für die Teilnehmer im Kurs A1: Der Kurs beginnt heute nicht um neun, sondern erst um zehn Uhr, in Raum fünf.' }] },
       { id: 's2-h2-4', statement: 'Der Wetterbericht sagt: Am Wochenende regnet es.', answer: false, explain: 'Am Wochenende scheint die Sonne; Regen gibt es nur am Freitag.', lines: [{ who: 'f', text: 'Und jetzt das Wetter: Am Freitag gibt es noch Regen, aber am Wochenende scheint die Sonne, bei bis zu fünfundzwanzig Grad.' }] },
     ],
     teil3: [
