@@ -3,10 +3,10 @@ import { useRef, useState, useSyncExternalStore } from 'react'
 import Link from 'next/link'
 import { CalendarCheck, Check, Eye, Keyboard, PartyPopper, RotateCcw, Waves, X } from 'lucide-react'
 import type { Category, Word } from '@/lib/de/content'
-import { bumpStreak, getResting, nextDueLabel, review, type Grade } from '@/lib/de/progress'
+import type { Grade } from '@/lib/de/progress'
 import { gradeTyped, type TypedResult } from '@/lib/de/answer'
 import { useProgress } from '@/lib/de/useProgress'
-import { speakDe } from '@/components/de/Speak'
+import { useCourse } from '@/components/learn/course'
 import { Details, Front, FrontReverse, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
 
 const THRESHOLD = 90
@@ -55,6 +55,7 @@ function useMode(): Mode {
  * Hafal (swipe right, FSRS Good — rests until due).
  */
 export default function SwipeDeck({ level, cat, onRestart }: { level: string; cat: Category; onRestart: () => void }) {
+  const { getResting, nextDueLabel, base, langName } = useCourse()
   const mode = useMode()
   // read once per mount; the deck itself is not affected by later writes
   const snapshot = useProgress(() => ({ resting: [...getResting(level, cat.slug)], next: nextDueLabel(level, cat.slug) }))
@@ -75,7 +76,7 @@ export default function SwipeDeck({ level, cat, onRestart }: { level: string; ca
         <p className="text-ink-muted text-sm">
           Kartu yang kamu tandai <b>Hafal</b> akan muncul lagi saat waktunya diulang ({deck.next ?? '-'}). Mengulang terlalu cepat kurang efektif.
         </p>
-        <Link href="/de/hari-ini" className="w-full h-12 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center">Lihat tugas Hari ini</Link>
+        <Link href={`${base}/hari-ini`} className="w-full h-12 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center">Lihat tugas Hari ini</Link>
         <button onClick={() => setDeck({ ...deck, words: cat.words, cram: true })} className="text-sm font-medium text-ink-muted underline">
           Tetap latihan semua kartu
         </button>
@@ -91,7 +92,7 @@ export default function SwipeDeck({ level, cat, onRestart }: { level: string; ca
             role="radio"
             aria-checked={mode === m.id}
             onClick={() => setMode(m.id)}
-            title={m.hint}
+            title={m.hint.replace('Jerman', langName)}
             className={`flex-1 h-8 rounded-[8px] text-[13px] font-medium flex items-center justify-center gap-1.5 transition ${
               mode === m.id ? 'bg-surface text-ink shadow-sm' : 'text-ink-muted'
             }`}
@@ -113,6 +114,7 @@ const GRADE_UI: Record<Grade, { label: string; cls: string }> = {
 }
 
 function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Category; words: Word[]; mode: Mode; onRestart: () => void }) {
+  const { bumpStreak, review, speaker, langName } = useCourse()
   const [order, setOrder] = useState<Word[]>(words)
   const [idx, setIdx] = useState(0)
   const [flipped, setFlipped] = useState(false)
@@ -160,7 +162,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
 
   function flip() {
     setFlipped((f) => {
-      if (!f && reverse && w) speakDe(spoken(w)) // reveal → hear the German word
+      if (!f && reverse && w) speaker.speak(spoken(w)) // reveal → hear the word in the course language
       return !f
     })
   }
@@ -171,7 +173,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
     setResult(r)
     haptic(r.grade === 'hafal' ? 15 : r.grade === 'sulit' ? 10 : [25, 30, 25])
     setFlipped(true)
-    speakDe(spoken(w))
+    speaker.speak(spoken(w))
   }
 
   function onPointerDown(e: React.PointerEvent) {
@@ -320,7 +322,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
             autoCapitalize="none"
             autoCorrect="off"
             spellCheck={false}
-            placeholder={w.gender ? 'contoh: der Tisch' : 'ketik kata Jermannya…'}
+            placeholder={w.gender ? 'contoh: der Tisch' : `ketik kata ${langName}nya…`}
             className="w-full px-4 h-12 rounded-btn border border-ink-faint text-lg font-medium bg-surface outline-none focus:border-ink"
           />
           <div className="flex gap-2">

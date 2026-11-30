@@ -111,6 +111,17 @@ Setiap tugas: tsc, lint, tes, uji browser lebar HP. Setiap fase: build, commit, 
 - Visa **care worker UK tertutup** untuk pelamar dari luar UK sejak 22 Jul 2025 → disebut di aplikasi.
 - **K1 diperbarui:** perawat jadi pilihan tujuan (profil `testType = 'academic'`), latihan Academic menyusul (Fase 7). Kosakata, grammar, Listening & Speaking tetap berlaku untuk mereka.
 
+### Fase 2 — kosakata, dipecah per langkah
+| Langkah | Isi | Status |
+|---|---|---|
+| 2a | Daftar kata resmi: `scripts/en-vocab/import.ts` → `lib/en/wordlist.ts` (NGSL 2.809 · BSL 1.744 · NGSL-Spoken 720 = **4.577 headword unik** + peringkat frekuensi, kredit CC BY-SA di header) | ✅ 30 Nov |
+| 2b | Layar kartu dibuat **per kursus** lewat `components/learn/course.tsx` (Klar Deutsch = default) + mesin audio `components/learn/audio.ts`. Klar Deutsch identik (3 mode kartu dibandingkan dengan kode lama: struktur sama). English: `lib/en/progress.ts` (kunci `en:`), `components/en/course.tsx` (suara en-GB, label "Noun/Verb", "Indonesia → Inggris", tanpa mode Artikel), rute `/en/kartu/[level]/[cat]`. Diuji ujung-ke-ujung dengan dek uji sementara | ✅ 30 Nov |
+| 2b-sisa | "Hari ini" (DailySession) & Latihan konteks untuk English — dikerjakan bersama 2c, saat kartu English pertama ada | |
+| 2c | Isi kartu per topik GT (arti Indonesia, contoh + terjemahan, kolokasi, UK/US, level CEFR); ±300 kata per batch, mulai dari topik Listening P1–2; audit bahasa tiap batch | |
+| 2d | Audio (suara Piper "Boleh") + gambar kartu (emoji dicari dari label bahasa Inggris) | |
+| 2e | Mode ejaan/dikte (UK & US diterima) + kartu kolokasi | |
+| 2f | Halaman Kredit Klar English (NGSL/BSL CC BY-SA, CEFR-J, suara, Fluent Emoji) | |
+
 ### UI bersama (30 Nov 2026) — Klar English = tampilan Klar Deutsch
 Komponen di `components/learn/` dipakai **kedua** kursus. Ubah satu tempat → keduanya ikut berubah.
 - `BottomNav`: tab bar.

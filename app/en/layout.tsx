@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { geist } from '@/lib/de/font'
 import EnNav from '@/components/en/EnNav'
 import { EnGate } from '@/components/en/EnGate'
+import { EnCourse } from '@/components/en/course'
 import { PwaRegister } from '@/components/de/Pwa'
 
 export const metadata: Metadata = {
@@ -17,7 +18,9 @@ export const viewport: Viewport = { themeColor: '#FAFAFA' }
 export default function EnLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className={`de-ui ${geist.variable} min-h-dvh`}>
-      <main className="mx-auto max-w-md px-5 pt-6 pb-8">{children}</main>
+      <main className="mx-auto max-w-md px-5 pt-6 pb-8">
+        <EnCourse>{children}</EnCourse>
+      </main>
       <EnNav />
       <PwaRegister />
       <EnGate />

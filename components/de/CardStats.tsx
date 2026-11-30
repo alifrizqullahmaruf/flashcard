@@ -2,7 +2,8 @@
 import { useState } from 'react'
 import { ChevronDown, TriangleAlert } from 'lucide-react'
 import type { Category } from '@/lib/de/content'
-import { cardStates, type CardState } from '@/lib/de/progress'
+import type { CardState } from '@/lib/de/progress'
+import { useCourse } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
 import { spoken } from '@/lib/de/speech-texts'
 
@@ -26,6 +27,7 @@ export function StateBar({ counts, total, h = 'h-2.5' }: { counts: Record<CardSt
 }
 
 export default function CardStats({ level, cat }: { level: string; cat: Category }) {
+  const { cardStates } = useCourse()
   const states = useProgress(() => cardStates(level, cat.slug))
   const [open, setOpen] = useState(false)
   if (!states) return <div className="skeleton h-14 rounded-card" />

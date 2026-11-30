@@ -3,8 +3,8 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useProgress } from '@/lib/de/useProgress'
 import { ArrowRight, Brain, CircleCheck, CircleX, Ear, Keyboard, Snail, Sprout, Target, TreeDeciduous, Trophy, Volume2, type LucideIcon } from 'lucide-react'
 import { GENDER_STYLE, type Category, type Gender, type Word } from '@/lib/de/content'
-import { bumpStreak, dailyNewTarget, getDue, hasSrs, newLeftToday, nextDueLabel, review } from '@/lib/de/progress'
-import Speak, { speakDe } from '@/components/de/Speak'
+import Speak from '@/components/de/Speak'
+import { useCourse } from '@/components/learn/course'
 import { BottomSheet, Details, IconBadge, WordTitle, haptic, spoken } from '@/components/de/WordFaces'
 
 /**
@@ -49,6 +49,7 @@ const norm = (s: string) =>
 type Feedback = { ok: boolean; msg: string } | null
 
 export default function SmartSession({ level, cat, onRestart }: { level: string; cat: Category; onRestart: () => void }) {
+  const { bumpStreak, dailyNewTarget, getDue, hasSrs, newLeftToday, nextDueLabel, review, speaker } = useCourse()
   const [queue, setQueue] = useState<Task[] | null>(null)
   const [plan, setPlan] = useState<Map<string, Step[]>>(new Map())
   const [doneCount, setDoneCount] = useState(0)
@@ -89,10 +90,10 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
   // Auto-play audio for intro & listening steps
   useEffect(() => {
     if (task && (task.step === 'intro' || task.step === 'listen')) {
-      const t = window.setTimeout(() => speakDe(spoken(task.w)), 250)
+      const t = window.setTimeout(() => speaker.speak(spoken(task.w)), 250)
       return () => window.clearTimeout(t)
     }
-  }, [task])
+  }, [task, speaker])
 
   if (!queue) return <div className="skeleton h-80 rounded-card-lg" />
 
@@ -145,7 +146,7 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
       setMistakes((m) => ({ ...m, [task.w.de]: (m[task.w.de] ?? 0) + 1 }))
       haptic([30, 40, 30])
     }
-    speakDe(spoken(task.w))
+    speaker.speak(spoken(task.w))
   }
 
   function advance() {
@@ -215,7 +216,9 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
 }
 
 function StepLabel({ step }: { step: Step }) {
-  const { text, Icon } = STEP_LABEL[step]
+  const { langName } = useCourse()
+  const { Icon } = STEP_LABEL[step]
+  const text = STEP_LABEL[step].text.replace('Jerman', langName)
   return (
     <p className="text-sm font-extrabold text-ink-muted flex items-center gap-1.5">
       <Icon size={16} strokeWidth={2.4} />
@@ -244,6 +247,7 @@ function TaskBody({
   feedback: Feedback
   onAnswer: (ok: boolean, msg: string) => void
 }) {
+  const { speaker } = useCourse()
   const { w, step } = task
   const [picked, setPicked] = useState<string | null>(null)
 
@@ -311,14 +315,14 @@ function TaskBody({
           ) : (
             <>
               <button
-                onClick={() => speakDe(spoken(w))}
+                onClick={() => speaker.speak(spoken(w))}
                 className="w-24 h-24 rounded-pill bg-sky text-white text-4xl flex items-center justify-center btn-press"
                
                 aria-label="Putar lagi"
               >
                 <Volume2 size={40} strokeWidth={2.2} />
               </button>
-              <button onClick={() => speakDe(spoken(w), 0.55)} className="text-sm font-extrabold text-sky-dark flex items-center gap-1.5"><Snail size={16} strokeWidth={2.4} />Putar pelan</button>
+              <button onClick={() => speaker.speak(spoken(w), 0.55)} className="text-sm font-extrabold text-sky-dark flex items-center gap-1.5"><Snail size={16} strokeWidth={2.4} />Putar pelan</button>
             </>
           )}
         </div>

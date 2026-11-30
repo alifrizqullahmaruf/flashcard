@@ -2,7 +2,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight, Brain, Layers, Target, type LucideIcon } from 'lucide-react'
 import { GENDER_STYLE, type Category, type Gender } from '@/lib/de/content'
-import { speakDe } from '@/components/de/Speak'
+import { useCourse } from '@/components/learn/course'
 import SmartSession from '@/components/de/SmartSession'
 import SwipeDeck from '@/components/de/SwipeDeck'
 import { Hint, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
@@ -16,14 +16,17 @@ const MODES: { id: Mode; label: string; Icon: LucideIcon }[] = [
 ]
 
 export default function CardStudy({ level, cat }: { level: string; cat: Category }) {
+  const { hasGender } = useCourse()
+  // the article drill only exists for languages with der/die/das
+  const modes = hasGender ? MODES : MODES.filter((m) => m.id !== 'artikel')
   const [mode, setMode] = useState<Mode>('pintar')
   const [run, setRun] = useState(0) // bump to restart the current mode
   const restart = () => setRun((r) => r + 1)
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="grid grid-cols-3 gap-1 p-1 rounded-pill bg-bg-soft">
-        {MODES.map((m) => (
+      <div className={`grid ${modes.length === 3 ? 'grid-cols-3' : 'grid-cols-2'} gap-1 p-1 rounded-pill bg-bg-soft`}>
+        {modes.map((m) => (
           <button
             key={m.id}
             onClick={() => {
@@ -50,6 +53,7 @@ export default function CardStudy({ level, cat }: { level: string; cat: Category
 }
 
 function ArticleQuiz({ cat, onRestart }: { cat: Category; onRestart: () => void }) {
+  const { speaker } = useCourse()
   const deck = useMemo(() => cat.words.filter((w) => w.gender && w.plural !== 'Pl.'), [cat.words])
   const [i, setI] = useState(0)
   const [pick, setPick] = useState<Gender | null>(null)
@@ -114,7 +118,7 @@ function ArticleQuiz({ cat, onRestart }: { cat: Category; onRestart: () => void 
                 setPick(g)
                 setAnim(ok ? 'pop-good' : 'shake')
                 haptic(ok ? 15 : [30, 40, 30])
-                speakDe(spoken(w))
+                speaker.speak(spoken(w))
                 if (ok) setScore((s) => s + 1)
               }}
               className="py-4 rounded-btn font-display font-extrabold text-xl text-white btn-press"

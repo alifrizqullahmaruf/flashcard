@@ -1,19 +1,58 @@
+import Link from 'next/link'
+import { ChevronRight, Layers } from 'lucide-react'
 import { ComingSoon } from '@/components/en/ComingSoon'
+import { Heading, ListCard } from '@/components/learn/ui'
+import { EN_CATEGORIES } from '@/lib/en/content'
+import { EN_LEVELS } from '@/lib/en/levels'
 
 export const metadata = { title: 'Kartu' }
 
+/** Klar English decks, laid out like Klar Deutsch's Kartu page (per level → decks). */
 export default function EnKartu() {
+  const total = EN_LEVELS.reduce((n, lv) => n + EN_CATEGORIES[lv.id].reduce((m, c) => m + c.words.length, 0), 0)
+  if (!total)
+    return (
+      <ComingSoon
+        label="Vocabulary"
+        title="Kartu"
+        subtitle="Kosakata kerja & sehari-hari untuk IELTS General Training"
+        items={[
+          '±3.000 kata inti dari daftar terbuka NGSL & BSL, dengan arti Indonesia dan level CEFR',
+          'Topik kerja & sehari-hari: sewa rumah, melamar kerja, kontrak, kesehatan, transportasi …',
+          'Kolokasi yang sering salah karena terjemahan langsung (make a conclusion ✗ → reach a conclusion)',
+          'Latihan ejaan: dengar lalu ketik (ejaan UK & US diterima)',
+        ]}
+      />
+    )
+
   return (
-    <ComingSoon
-      label="Vocabulary"
-      title="Kartu"
-      subtitle="Kosakata kerja & sehari-hari untuk IELTS General Training"
-      items={[
-        '±3.000 kata inti dari daftar terbuka NGSL & BSL, dengan arti Indonesia dan level CEFR',
-        'Topik kerja & sehari-hari: sewa rumah, melamar kerja, kontrak, kesehatan, transportasi …',
-        'Kolokasi yang sering salah karena terjemahan langsung (make a conclusion ✗ → reach a conclusion)',
-        'Latihan ejaan: dengar lalu ketik (ejaan UK & US diterima)',
-      ]}
-    />
+    <div className="flex flex-col gap-6">
+      <Heading label="Vocabulary" title="Kartu" subtitle="Kosakata kerja & sehari-hari, per level & topik." />
+      {EN_LEVELS.map((lv) => {
+        const cats = EN_CATEGORIES[lv.id]
+        if (!cats.length) return null
+        const words = cats.reduce((n, c) => n + c.words.length, 0)
+        return (
+          <section key={lv.id} className="flex flex-col gap-3">
+            <div className="flex items-baseline gap-2">
+              <span className="text-xl font-semibold tracking-tight">{lv.label}</span>
+              <span className="text-sm text-ink-subtle">
+                band {lv.bands} · {cats.length} topik · {words} kata
+              </span>
+            </div>
+            <ListCard>
+              {cats.map((c) => (
+                <Link key={c.slug} href={`/en/kartu/${lv.id}/${c.slug}`} className="flex items-center gap-3 px-4 py-3 active:bg-bg-soft transition-colors">
+                  <Layers size={16} className="text-ink-muted" />
+                  <span className="flex-1 font-medium">{c.title}</span>
+                  <span className="text-sm text-ink-subtle">{c.words.length}</span>
+                  <ChevronRight size={16} strokeWidth={1.75} className="text-ink-subtle" />
+                </Link>
+              ))}
+            </ListCard>
+          </section>
+        )
+      })}
+    </div>
   )
 }

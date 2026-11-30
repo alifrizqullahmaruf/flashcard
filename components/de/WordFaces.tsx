@@ -2,7 +2,8 @@
 import { useState } from 'react'
 import { Lightbulb, Mic } from 'lucide-react'
 import { GENDER_STYLE, type Word } from '@/lib/de/content'
-import Speak, { audioFor } from '@/components/de/Speak'
+import Speak from '@/components/de/Speak'
+import { useCourse } from '@/components/learn/course'
 import WordVisual from '@/components/de/WordVisual'
 
 export { spoken } from '@/lib/de/speech-texts'
@@ -20,9 +21,9 @@ export function haptic(pattern: number | number[]) {
 const KIND_DE: Record<Word['kind'], string> = { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', num: 'Zahl', other: 'Wort' }
 const GENDER_DE = { der: 'Maskulinum', die: 'Femininum', das: 'Neutrum' } as const
 
-export function wordMeta(w: Word) {
-  if (w.plural === 'Pl.') return `${KIND_DE[w.kind]} · Plural`
-  return w.gender ? `${KIND_DE[w.kind]} · ${GENDER_DE[w.gender]}` : KIND_DE[w.kind]
+export function wordMeta(w: Word, kinds: Record<Word['kind'], string> = KIND_DE) {
+  if (w.plural === 'Pl.') return `${kinds[w.kind]} · Plural`
+  return w.gender ? `${kinds[w.kind]} · ${GENDER_DE[w.gender]}` : kinds[w.kind]
 }
 
 export const genderColor = (w: Word) => (w.gender ? GENDER_STYLE[w.plural === 'Pl.' ? 'die' : w.gender].color : '#0A0A0A')
@@ -39,11 +40,12 @@ export function WordTitle({ w, size = 'text-5xl' }: { w: Word; size?: string }) 
 
 /** Front of a card: the German word, big and left-aligned, with a gender rule on the left. */
 export function Front({ w, hint = true }: { w: Word; hint?: boolean }) {
+  const { kindLabels } = useCourse()
   return (
     <div className="relative flex flex-col justify-between h-full p-6 pl-7 text-left">
       <span className="absolute left-0 top-6 bottom-6 w-[3px] rounded-r" style={{ background: genderColor(w) }} />
       <div className="flex items-start justify-between gap-2">
-        <span className="de-label">{wordMeta(w)}</span>
+        <span className="de-label">{wordMeta(w, kindLabels)}</span>
         <Speak text={spoken(w)} withSlow size="sm" />
       </div>
       <WordTitle w={w} />
@@ -54,10 +56,11 @@ export function Front({ w, hint = true }: { w: Word; hint?: boolean }) {
 
 /** Reverse front (Indonesian → German): shows the meaning, the learner recalls the German word. */
 export function FrontReverse({ w, hint = 'Ketuk untuk melihat jawaban' }: { w: Word; hint?: string }) {
+  const { kindLabels, langName } = useCourse()
   return (
     <div className="relative flex flex-col justify-between h-full p-6 pl-7 text-left">
       <span className="absolute left-0 top-6 bottom-6 w-[3px] rounded-r bg-ink-faint" />
-      <span className="de-label">Indonesia → Jerman · {KIND_DE[w.kind]}</span>
+      <span className="de-label">Indonesia → {langName} · {kindLabels[w.kind]}</span>
       <div>
         <div className="mb-3">
           <WordVisual w={w} size={72} />
@@ -81,12 +84,13 @@ function Row({ k, children }: { k: string; children: React.ReactNode }) {
 
 /** Back of a card / word detail: Swiss grid of label → value. */
 export function Details({ w }: { w: Word }) {
-  const native = audioFor(spoken(w))?.native
+  const { speaker, kindLabels } = useCourse()
+  const native = speaker.audioFor(spoken(w))?.native
   return (
     <div className="relative flex flex-col text-left pl-3">
       <span className="absolute left-[-0.25rem] top-1 bottom-1 w-[3px] rounded-r" style={{ background: genderColor(w) }} />
       <div className="flex items-start justify-between gap-2">
-        <span className="de-label">{wordMeta(w)}</span>
+        <span className="de-label">{wordMeta(w, kindLabels)}</span>
         <Speak text={spoken(w)} withSlow size="sm" />
       </div>
       <div className="mt-2 mb-3 flex items-center justify-between gap-3">

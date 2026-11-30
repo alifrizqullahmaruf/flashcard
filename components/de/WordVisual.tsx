@@ -2,23 +2,19 @@
 /**
  * Picture for a vocabulary card: Fluent Emoji Flat icon (MIT, © Microsoft),
  * a colour swatch, or a written number. Words without one render nothing.
- * Data: lib/de/visuals-a1.json + visual-icons.json, built by scripts/de-visual/build.ts.
+ * Which word gets which picture comes from the course (components/learn/course.tsx);
+ * icon bodies: lib/de/visual-icons.json, built by scripts/de-visual/build.ts.
  * The icon bodies (~350 KB) are loaded lazily so they stay out of the main bundle.
  */
 import { useEffect, useState } from 'react'
 import type { Word } from '@/lib/de/content'
-import VISUALS from '@/lib/de/visuals-a1.json'
-
-type Visual = { icon?: string; color?: string; number?: string }
-const MAP = VISUALS as Record<string, Visual>
+import { useCourse } from '@/components/learn/course'
 
 let iconsPromise: Promise<Record<string, string>> | null = null
 const loadIcons = () => (iconsPromise ??= import('@/lib/de/visual-icons.json').then((m) => m.default as Record<string, string>))
 
-export const hasVisual = (w: Word) => !!MAP[w.de]
-
 export default function WordVisual({ w, size = 64 }: { w: Word; size?: number }) {
-  const v = MAP[w.de]
+  const v = useCourse().visual(w)
   const [body, setBody] = useState<string | null>(null)
   useEffect(() => {
     if (!v?.icon) return
