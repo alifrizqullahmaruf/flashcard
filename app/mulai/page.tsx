@@ -5,7 +5,7 @@ import { Logo } from '@/components/de/Logo'
 // Language codes instead of flags: a flag is a country, not a language.
 const LANGS = [
   { code: 'DE', name: 'Bahasa Jerman', native: 'Deutsch', target: 'Goethe-Zertifikat A1–C2', href: '/de', ready: true },
-  { code: 'EN', name: 'Bahasa Inggris', native: 'English', target: 'IELTS / TOEFL', ready: false },
+  { code: 'EN', name: 'Bahasa Inggris', native: 'English', target: 'IELTS General Training · untuk kerja', href: '/en', ready: true },
   { code: 'JA', name: 'Bahasa Jepang', native: '日本語', target: 'JLPT N5–N1', ready: false },
 ]
 

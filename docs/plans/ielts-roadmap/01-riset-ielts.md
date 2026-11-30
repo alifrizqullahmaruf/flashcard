@@ -162,6 +162,27 @@ Yang tidak dipublikasikan resmi ditandai ⚠️.
 
 ⚠️ Negara Teluk dan Taiwan belum diriset. Profesi non-kesehatan (insinyur, akuntan, guru) belum dicek.
 
+## 6b. Fokus Eropa (riset 30 Nov 2026) — keputusan user: fokus Eropa saja
+
+**Kesimpulan:** di Eropa, **hanya UK** yang mewajibkan tes bahasa Inggris untuk visa kerja. Izin kerja EU/EEA tidak mencantumkan tes bahasa; pemberi kerja & regulator profesi yang menentukan.
+
+| Tujuan | Syarat bahasa dari negara | Sumber |
+|---|---|---|
+| **UK** Skilled Worker / Health & Care | **IELTS for UKVI**, GT atau Academic (menurut British Council & ielts.org; gov.uk tidak menyebut modul), **B2 = 5,5 tiap skill** untuk pelamar baru sejak 8 Jan 2026 | [gov.uk](https://www.gov.uk/skilled-worker-visa/knowledge-of-english), [BC UKVI](https://takeielts.britishcouncil.org/uk/ukvi) |
+| UK care worker / senior care worker | **Tertutup untuk pelamar dari luar UK sejak 22 Jul 2025** (HC 997) | [HC 997](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-997-1-july-2025/statement-of-changes-to-the-immigration-rules-hc-997-1-july-2025-accessible-version), [gov.uk your job](https://www.gov.uk/health-care-worker-visa/your-job) |
+| **Jerman Chancenkarte** (jalur poin) | **Inggris B2 (IELTS/TOEFL/ALTE) atau Jerman A1**, sertifikat < 1 tahun | [diplo.de](https://uk.diplo.de/uk-en/chancenkarte/2659588) |
+| Jerman EU Blue Card | Tidak ada tes | [Arbeitsagentur](https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/iss-en/issue-03-2026/blue-card) |
+| Belanda, Irlandia, Polandia, Ceko, Portugal, Spanyol, Swedia, Denmark, Finlandia, Norwegia | Tidak ada tes tercantum di halaman resmi izin kerja | [IND](https://ind.nl/en/residence-permits/work/highly-skilled-migrant), [enterprise.gov.ie](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/), [Migrationsverket](https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/employees.html) dll. |
+| Malta Single Permit | Bahasa Inggris dicek lewat wawancara kursus pra-keberangkatan (bukan IELTS) | [homeaffairs.gov.mt](https://homeaffairs.gov.mt/predeparture-course/) |
+| **Perawat UK (NMC)** | **IELTS Academic** L7 R7 W6,5 S7 atau OET; GT tidak diterima | [NMC](https://www.nmc.org.uk/registration/joining-the-register/english-language-requirements/accepted-tests/) |
+| **Perawat Irlandia (NMBI)** | IELTS Academic overall 7, satu skill boleh 6,5; satu kali tes | [NMBI](https://www.nmbi.ie/Registration/Qualified-outside-the-EU/Application-Process/English-Language-Requirements) |
+| **Perawat Malta** | IELTS Academic rata-rata ≥6 atau OET | [CNM Malta](https://nursesandmidwivescouncil.gov.mt/en/registration-menu/registration-for-non-eu-qualified/) |
+| Pelaut (STCW) / pilot (ICAO) | Bahasa Inggris dinilai, tapi **bukan IELTS** | [IMO](https://wwwcdn.imo.org/localresources/en/OurWork/HumanElement/Documents/34.pdf), [EASA](https://www.easa.europa.eu/sites/default/files/dfu/AMC%20and%20GM%20to%20Part-FCL.pdf) |
+
+⚠️ Belum diverifikasi:
+- tes apa yang biasanya diterima pemberi kerja swasta di EU (tidak ada sumber resmi tingkat EU)
+- dokter (Medical Council Irlandia), HCPC UK, aturan bahasa perawat Norwegia/Finlandia
+
 ## 7. Profil peserta Indonesia & kesalahan khas
 **Rata-rata band resmi 2024–25, nasionalitas Indonesia** [RESMI] [Test statistics](https://ielts.org/researchers/our-research/test-statistics):
 

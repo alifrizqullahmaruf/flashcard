@@ -1,7 +1,11 @@
 # Rencana — Persiapan IELTS General Training untuk kerja
 
 - Versi 2 (30 Nov 2026), disusun ulang dari riset [01-riset-ielts.md](01-riset-ielts.md). Semua angka & aturan di sini bersumber dari dokumen itu.
-- Status: **Fase 0 selesai** (belum di-push) · Fase 1 berikutnya.
+- Status:
+- **Fase 0 selesai & live** (`7e09b3b`).
+- **Fase 1 selesai** (belum di-push).
+- Fase 2 berikutnya.
+- K1–K3 memakai default (Academic opsional · "Klar English" di `/en` · data kata CC BY-SA).
 
 ## Tujuan
 Pekerja Indonesia mencapai **band yang disyaratkan negara tujuannya** lewat modul bahasa Inggris di aplikasi yang sama dengan Klar.
@@ -93,7 +97,35 @@ Inti bersama `lib/learn/*` (Fase 0) dipakai Klar (`de`) dan Klar English (`en`).
 
 Setiap tugas: tsc, lint, tes, uji browser lebar HP. Setiap fase: build, commit, push, cek deploy.
 
-### Fase 0 — Inti bersama ✅ (30 Nov 2026, belum di-push)
+### Fokus Eropa + "sama seperti Klar Deutsch" (keputusan user, 30 Nov 2026)
+- **Klar English = struktur Klar Deutsch, topik IELTS, tujuan kerja di Eropa.**
+  - Navigasi sama: Beranda · Materi · Kartu · Tes · Progress.
+  - Level CEFR B1 → B2 → C1, ditampilkan dengan band IELTS (B2 ≈ 5,5–6,5, C1 ≈ 7–8; `lib/en/levels.ts`).
+- **Negara tujuan diganti ke Eropa** (riset §6b):
+  - UK (wajib IELTS for UKVI, 5,5 tiap skill)
+  - Jerman Chancenkarte (Inggris B2 atau Jerman A1 → tautan ke Klar Deutsch)
+  - Negara EU lain (tidak ada tes dari negara; pemberi kerja menentukan; target 5,5 bisa diubah)
+  - Perawat UK/Irlandia/Malta (Academic ±7)
+  - Lainnya
+  - Australia/Kanada/Selandia Baru dihapus; profil lama jatuh ke "Lainnya" tanpa error.
+- Visa **care worker UK tertutup** untuk pelamar dari luar UK sejak 22 Jul 2025 → disebut di aplikasi.
+- **K1 diperbarui:** perawat jadi pilihan tujuan (profil `testType = 'academic'`), latihan Academic menyusul (Fase 7). Kosakata, grammar, Listening & Speaking tetap berlaku untuk mereka.
+
+### Fase 1 — hasil ✅ (30 Nov 2026)
+- `lib/en/score.ts`: tabel Listening & Reading GT, band Writing (T1 + 2×T2)/3, pembulatan overall dengan 3 contoh resmi, selisih ke target.
+- `lib/en/targets.ts`: tujuan kerja di Eropa (lihat di atas), masing-masing dengan sumber resmi & tanggal cek.
+- `lib/en/profile.ts` (`en:profile`, tersinkron).
+- Halaman:
+  - onboarding `/en/mulai-belajar` (tujuan → target → tanggal tes & kata per hari)
+  - beranda `/en` (hitung mundur, target vs perkiraan)
+  - `/en/progress` (target, sumber, tautan dokumen resmi)
+  - Kartu/Latihan/Tes = halaman "segera hadir" yang jujur
+  - pilihan bahasa `/mulai` membuka Klar English
+- Logo "Klar ENGLISH" tanpa merek IELTS; pernyataan tidak berafiliasi di setiap halaman.
+- 101 tes lulus (11 baru), build OK.
+- Uji browser 390 px (profil incognito): alur pilih bahasa → onboarding → beranda, tidak ada scroll ke samping. Klar Deutsch tidak terpengaruh (profil & onboarding terpisah).
+
+### Fase 0 — Inti bersama ✅ (30 Nov 2026, live di `7e09b3b`)
 - [x] `lib/learn/keys.ts`: satu aturan kunci sinkron untuk klien & server. Ini memperbaiki **bug produksi**: server menolak `de:exam:a1` sehingga sinkron berhenti.
 - [x] `lib/learn/storage.ts`, `lib/learn/srs.ts`. `lib/de/progress.ts` jadi lapisan tipis tanpa mengubah ekspor.
 - [x] Aturan merge sinkron berlaku untuk semua kursus.

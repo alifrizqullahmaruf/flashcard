@@ -29,7 +29,7 @@ type Json = Record<string, unknown>
 
 const time = (c: Card | undefined) => Date.parse((c?.last_review as string) || '') || Date.parse(c?.due || '') || 0
 
-/** Merge a local and a remote value of the same synced key. Rules depend on the key kind, for every course (`de:`, `ielts:`). */
+/** Merge a local and a remote value of the same synced key. Rules depend on the key kind, for every course (`de:`, `en:`). */
 export function mergeValue(key: string, local: unknown, remote: unknown): unknown {
   if (local == null) return remote
   if (remote == null) return local
