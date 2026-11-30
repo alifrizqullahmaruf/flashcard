@@ -5,8 +5,9 @@ export const metadata = { title: 'Kartu' }
 export default function EnKartu() {
   return (
     <ComingSoon
-      label="Kosakata"
-      title="Kartu kata"
+      label="Vocabulary"
+      title="Kartu"
+      subtitle="Kosakata kerja & sehari-hari untuk IELTS General Training"
       items={[
         '±3.000 kata inti dari daftar terbuka NGSL & BSL, dengan arti Indonesia dan level CEFR',
         'Topik kerja & sehari-hari: sewa rumah, melamar kerja, kontrak, kesehatan, transportasi …',

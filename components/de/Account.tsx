@@ -1,37 +1,19 @@
 'use client'
-import { useEffect } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { usePathname, useRouter } from 'next/navigation'
 import { CircleUserRound } from 'lucide-react'
-import { hasFirebaseConfig } from '@/lib/firebase/client'
 import { getProfile } from '@/lib/de/progress'
-import { useProgress } from '@/lib/de/useProgress'
-import { startSync, useSyncStatus } from '@/lib/de/sync'
+import { useSyncStatus } from '@/lib/de/sync'
+import { OnboardingGate } from '@/components/learn/OnboardingGate'
 
-/** Starts progress sync + sends new learners to onboarding. Mounted once in the Klar layout. */
+const hasDeProfile = () => getProfile() !== null
+
+/** Starts progress sync + sends new Klar Deutsch learners to onboarding. Mounted once in the /de layout. */
 export function AccountGate() {
-  const status = useSyncStatus()
-  // null = not read yet (server render / hydration); { p: null } = no profile saved
-  const loaded = useProgress(() => ({ p: getProfile() }))
-  const pathname = usePathname()
-  const router = useRouter()
-
-  useEffect(() => startSync(), [])
-
-  // Wait until the first sync settled (so a returning learner on a new device keeps their profile)
-  const settled = !hasFirebaseConfig() || status.state === 'ok' || status.state === 'offline' || status.state === 'error' || (status.state === 'off' && status.ready)
-  const exempt = /^\/de\/(mulai-belajar|offline|akun)(\/|$)/.test(pathname)
-  const needsOnboarding = settled && loaded !== null && loaded.p === null && !exempt && pathname.startsWith('/de')
-
-  useEffect(() => {
-    if (needsOnboarding) router.replace(`/de/mulai-belajar?next=${encodeURIComponent(pathname)}`)
-  }, [needsOnboarding, pathname, router])
-
-  return null
+  return <OnboardingGate base="/de" hasProfile={hasDeProfile} exempt={/^\/de\/(mulai-belajar|offline|akun)(\/|$)/} />
 }
 
-/** Small avatar (Google photo) linking to the account page. */
+/** Small avatar (Google photo) linking to the account page (one account for every course). */
 export function AccountChip() {
   const { user } = useSyncStatus()
   return (

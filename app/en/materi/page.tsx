@@ -7,6 +7,7 @@ export default function EnMateri() {
     <ComingSoon
       label="Grammar"
       title="Materi"
+      subtitle="Grammar yang paling sering menurunkan band pelajar Indonesia"
       items={[
         'Jamak -s & countable/uncountable',
         'Tenses: present perfect vs past simple, bentuk masa depan',

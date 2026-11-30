@@ -1,68 +1,82 @@
 'use client'
-import Link from 'next/link'
-import { BookOpenText, CalendarDays, Headphones, Layers, PenLine, Mic } from 'lucide-react'
-import { EnLogo } from '@/components/en/EnLogo'
-import { TargetBands } from '@/components/en/TargetBands'
-import { Disclaimer } from '@/components/en/Disclaimer'
+import { BookOpen, Layers } from 'lucide-react'
+import { Logo } from '@/components/learn/Logo'
+import { CountsCard, CourseSwitcher, Heading, ProgressRow, RowLink, Section, StreakChip } from '@/components/learn/ui'
 import { AccountChip } from '@/components/de/Account'
+import { Disclaimer } from '@/components/en/Disclaimer'
 import { useProgress } from '@/lib/de/useProgress'
+import { levelForBand, EN_LEVELS } from '@/lib/en/levels'
 import { daysUntil, getEnProfile } from '@/lib/en/profile'
+import { overallBand } from '@/lib/en/score'
 import { destination } from '@/lib/en/targets'
 
-// What the learner will be able to do, in the order we build it (Listening first: it is the weakest
-// skill of Indonesian GT test takers, mean band 5.59 in the official 2024–25 data).
-const NEXT = [
-  { Icon: Layers, title: 'Kosakata kerja & sehari-hari', hint: '±3.000 kata inti, dengan audio dan latihan ejaan' },
-  { Icon: Headphones, title: 'Listening', hint: 'Prioritas: skill paling lemah peserta Indonesia' },
-  { Icon: BookOpenText, title: 'Reading General Training', hint: 'Teks sehari-hari, teks kerja, teks panjang' },
-  { Icon: PenLine, title: 'Writing', hint: 'Surat (3 poin wajib, nada yang tepat) & esai' },
-  { Icon: Mic, title: 'Speaking', hint: 'Rekam jawaban, bandingkan contoh' },
-]
+const fmt = (b: number) => b.toFixed(1).replace('.', ',')
 
+/** Klar English home — same sections as Klar Deutsch: Hari ini · Target · Lanjut grammar · Kosakata. */
 export default function EnHome() {
   const data = useProgress(() => ({ p: getEnProfile() }))
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const p = data.p
   const d = destination(p.destination)
   const days = daysUntil(p.examDate)
+  const target = overallBand(p.target)
+  const level = EN_LEVELS.find((l) => l.id === levelForBand(target))!
+  const test = p.testType === 'academic' ? 'IELTS Academic' : 'IELTS General Training'
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className="flex flex-col gap-8">
       <header className="flex items-center justify-between">
-        <EnLogo />
-        <AccountChip />
+        <Logo course="en" />
+        <div className="flex items-center gap-4">
+          <CourseSwitcher label={`English · ${level.label}`} />
+          <StreakChip course="en" />
+          <AccountChip />
+        </div>
       </header>
 
-      <div>
-        <p className="de-label">Persiapan IELTS General Training</p>
-        <h1 className="text-[2rem] font-semibold tracking-tight leading-tight mt-1">{d.label}</h1>
-        <p className="text-sm text-ink-muted mt-1 flex items-center gap-1.5">
-          <CalendarDays size={15} />
-          {days == null ? 'Tanggal tes belum diatur' : days === 0 ? 'Tes hari ini. Semangat!' : `Tes ${days} hari lagi`}
-        </p>
-      </div>
-
-      <TargetBands target={p.target} />
-      <p className="text-xs text-ink-subtle -mt-2">Perkiraan band muncul setelah kamu mengerjakan latihan atau tes simulasi.</p>
-
       <section className="flex flex-col gap-3">
-        <p className="de-label">Segera hadir</p>
-        <div className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint">
-          {NEXT.map(({ Icon, title, hint }) => (
-            <div key={title} className="flex items-center gap-3 px-4 py-3">
-              <Icon size={18} className="text-ink-subtle shrink-0" />
-              <span className="flex-1">
-                <span className="block font-medium text-sm">{title}</span>
-                <span className="block text-[13px] text-ink-subtle">{hint}</span>
-              </span>
-            </div>
-          ))}
-        </div>
+        <Heading as="div" label="Today" title="Hari ini" />
+        <CountsCard
+          counts={[
+            { n: 0, label: 'Ulang' },
+            { n: 0, label: 'Kata baru' },
+            { n: 0, label: 'Grammar' },
+          ]}
+          cta={null}
+          emptyText="Kosakata & latihan sedang disiapkan. Targetmu sudah tersimpan."
+          footnote={`Kata baru hari ini 0/${p.dailyNew}`}
+        />
       </section>
 
-      <Link href="/en/mulai-belajar" className="text-sm font-bold text-ink-muted underline w-fit">
-        Ubah negara tujuan, target, atau tanggal tes
-      </Link>
+      <Section label="Target tes">
+        <ProgressRow
+          href="/en/progress"
+          title={test}
+          subtitle={`${d.label} · ${days == null ? 'tanggal tes belum diatur' : days === 0 ? 'tes hari ini' : `tes ${days} hari lagi`}`}
+          value="–"
+          unit={`/ band ${fmt(target)}`}
+          pct={0}
+        />
+      </Section>
+
+      <Section label="Lanjut grammar">
+        <RowLink
+          href="/en/materi"
+          icon={<BookOpen size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
+          title="Jamak -s & countable/uncountable"
+          subtitle="Segera hadir · kesalahan paling sering pelajar Indonesia"
+        />
+      </Section>
+
+      <Section label={`Kosakata ${level.label}`} action={{ href: '/en/kartu', text: 'Semua' }}>
+        <RowLink
+          href="/en/kartu"
+          icon={<Layers size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
+          title="Kosakata kerja & sehari-hari"
+          subtitle="±3.000 kata inti · segera hadir"
+        />
+      </Section>
+
       <Disclaimer />
     </div>
   )

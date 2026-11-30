@@ -7,6 +7,7 @@ import { CategoryIcon } from '@/components/de/icons'
 import { STATE_STYLE, StateBar } from '@/components/de/CardStats'
 import { TopicStageIcon } from '@/components/de/TopicStatus'
 import { InstallCard, OfflineDownload } from '@/components/de/Pwa'
+import { Heading, StatHero } from '@/components/learn/ui'
 
 export default function ProgressPage() {
   const lv = LEVELS[0]
@@ -24,34 +25,19 @@ export default function ProgressPage() {
 
   return (
     <div className="flex flex-col gap-4">
-      <header>
-        <p className="de-label">Fortschritt</p>
-        <h1 className="text-[2rem] font-semibold tracking-tight leading-tight">Progress</h1>
-      </header>
+      <Heading label="Fortschritt" title="Progress" />
 
-      <div className="bg-surface border border-ink-faint rounded-card-lg p-5 flex flex-col gap-4">
-        <div className="flex items-end justify-between">
-          <div>
-            <p className="de-label">Kesiapan {lv.label}</p>
-            <p className="text-5xl font-semibold tracking-tight leading-none mt-2">{r.pct}%</p>
-          </div>
-          <span className="text-xs font-extrabold text-ink-muted">Streak {data.streak} hari</span>
-        </div>
-        <div className="h-1 rounded-pill bg-bg-soft overflow-hidden">
-          <div className="h-full bg-ink transition-all" style={{ width: `${r.pct}%` }} />
-        </div>
-        <div className="grid grid-cols-2 divide-x divide-ink-faint border-t border-ink-faint pt-3 text-sm">
-          <div className="pr-3">
-            <p className="text-xl font-semibold">{r.mastered}/{r.topics}</p>
-            <p className="text-xs text-ink-muted">materi dikuasai (50%)</p>
-          </div>
-          <div className="pl-3">
-            <p className="text-xl font-semibold">{r.hafal}/{r.words}</p>
-            <p className="text-xs text-ink-muted">kata hafal permanen (50%)</p>
-          </div>
-        </div>
-        <p className="text-[11px] text-ink-subtle">Dihitung dari materi & kosakata yang sudah tersedia di MVP ini. Kata dianggap hafal permanen setelah jarak ulangnya ≥ 21 hari.</p>
-      </div>
+      <StatHero
+        label={`Kesiapan ${lv.label}`}
+        value={`${r.pct}%`}
+        aside={<span className="text-xs font-extrabold text-ink-muted">Streak {data.streak} hari</span>}
+        pct={r.pct}
+        stats={[
+          { value: `${r.mastered}/${r.topics}`, label: 'materi dikuasai (50%)' },
+          { value: `${r.hafal}/${r.words}`, label: 'kata hafal permanen (50%)' },
+        ]}
+        note="Dihitung dari materi & kosakata yang sudah tersedia di MVP ini. Kata dianggap hafal permanen setelah jarak ulangnya ≥ 21 hari."
+      />
 
       <Link href="/de/ujian" className="bg-surface border border-ink-faint rounded-card-lg px-4 py-3 flex items-center gap-3 text-sm">
         <span className="flex-1">

@@ -1,11 +1,12 @@
 import Link from 'next/link'
-import { ChevronDown, ChevronRight } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
 import { CATEGORIES, LEVELS } from '@/lib/de/content'
 import { CategoryIcon } from '@/components/de/icons'
 import { Logo } from '@/components/de/Logo'
 import { ContextCard, NextTopicCard, ReadinessRow, StreakChip, TodayCard } from '@/components/de/HomeToday'
 import { InstallCard } from '@/components/de/Pwa'
 import { AccountChip } from '@/components/de/Account'
+import { CourseSwitcher, Heading, Section } from '@/components/learn/ui'
 
 export default function DeHome() {
   const a1 = LEVELS[0]
@@ -15,41 +16,29 @@ export default function DeHome() {
       <header className="flex items-center justify-between">
         <Logo />
         <div className="flex items-center gap-4">
-          <Link href="/mulai" className="text-sm font-medium text-ink-muted flex items-center gap-1">
-            Deutsch · {a1.label}
-            <ChevronDown size={15} strokeWidth={1.75} />
-          </Link>
+          <CourseSwitcher label={`Deutsch · ${a1.label}`} />
           <StreakChip />
           <AccountChip />
         </div>
       </header>
 
       <section className="flex flex-col gap-3">
-        <div>
-          <p className="de-label">Heute</p>
-          <h1 className="text-[2rem] font-semibold tracking-tight leading-tight">Hari ini</h1>
-        </div>
+        <Heading as="div" label="Heute" title="Hari ini" />
         <TodayCard />
         <ContextCard />
       </section>
 
       <InstallCard variant="home" />
 
-      <section className="flex flex-col gap-3">
-        <p className="de-label">Target ujian</p>
+      <Section label="Target ujian">
         <ReadinessRow />
-      </section>
+      </Section>
 
-      <section className="flex flex-col gap-3">
-        <p className="de-label">Lanjut grammar</p>
+      <Section label="Lanjut grammar">
         <NextTopicCard />
-      </section>
+      </Section>
 
-      <section className="flex flex-col gap-3">
-        <div className="flex items-baseline justify-between">
-          <p className="de-label">Kosakata {a1.label}</p>
-          <Link href="/de/kartu" className="text-xs font-medium text-ink-muted">Semua ({cats.length})</Link>
-        </div>
+      <Section label={`Kosakata ${a1.label}`} action={{ href: '/de/kartu', text: `Semua (${cats.length})` }}>
         <ul className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint overflow-hidden">
           {cats.slice(0, 5).map((c) => (
             <li key={c.slug}>
@@ -62,7 +51,7 @@ export default function DeHome() {
             </li>
           ))}
         </ul>
-      </section>
+      </Section>
     </div>
   )
 }

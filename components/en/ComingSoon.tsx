@@ -1,24 +1,26 @@
-import Link from 'next/link'
+import { Clock } from 'lucide-react'
+import { Heading, ListCard } from '@/components/learn/ui'
+import { Disclaimer } from './Disclaimer'
 
-/** Honest placeholder for parts of Klar English that are planned but not built yet. */
-export function ComingSoon({ label, title, items }: { label: string; title: string; items: string[] }) {
+/** Honest placeholder for parts of Klar English that are planned but not built yet (same page frame as Klar Deutsch). */
+export function ComingSoon({ label, title, subtitle, items }: { label: string; title: string; subtitle?: string; items: string[] }) {
   return (
     <div className="flex flex-col gap-5">
-      <header>
-        <p className="de-label">{label}</p>
-        <h1 className="text-[2rem] font-semibold tracking-tight leading-tight">{title}</h1>
-        <p className="text-ink-muted mt-1">Sedang disiapkan. Yang akan ada di sini:</p>
-      </header>
-      <ul className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint">
-        {items.map((x) => (
-          <li key={x} className="px-4 py-3 text-sm">
-            {x}
-          </li>
-        ))}
-      </ul>
-      <Link href="/en" className="text-sm font-bold text-ink-muted underline w-fit">
-        Kembali ke beranda
-      </Link>
+      <Heading label={label} title={title} subtitle={subtitle} />
+      <section className="flex flex-col gap-3">
+        <p className="de-label flex items-center gap-1">
+          <Clock size={11} />
+          Segera hadir
+        </p>
+        <ListCard>
+          {items.map((x) => (
+            <div key={x} className="px-4 py-3 text-sm">
+              {x}
+            </div>
+          ))}
+        </ListCard>
+      </section>
+      <Disclaimer />
     </div>
   )
 }

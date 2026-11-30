@@ -5,6 +5,7 @@ import { levelReadiness } from '@/lib/de/progress'
 import { useProgress } from '@/lib/de/useProgress'
 import { examReadiness, MODULES, PASS_TOTAL, verdict } from '@/lib/de/pruefung/score'
 import { bestModule, bestSimulation, getExam, practiceBest } from '@/lib/de/pruefung/store'
+import { Heading, StatHero } from '@/components/learn/ui'
 
 export default function UjianPage() {
   const data = useProgress(() => {
@@ -24,35 +25,18 @@ export default function UjianPage() {
 
   return (
     <div className="flex flex-col gap-5">
-      <header>
-        <p className="de-label">Prüfung</p>
-        <h1 className="text-[2rem] font-semibold tracking-tight leading-tight">Ujian A1</h1>
-        <p className="text-ink-muted mt-1">Goethe-Zertifikat A1: Start Deutsch 1</p>
-      </header>
+      <Heading label="Prüfung" title="Ujian A1" subtitle="Goethe-Zertifikat A1: Start Deutsch 1" />
 
-      <div className="bg-surface border border-ink-faint rounded-card-lg p-5 flex flex-col gap-4">
-        <div>
-          <p className="de-label">Siap ujian</p>
-          <p className="text-5xl font-semibold tracking-tight leading-none mt-2">{data.pct}%</p>
-        </div>
-        <div className="h-1 rounded-pill bg-bg-soft overflow-hidden">
-          <div className="h-full bg-ink transition-all" style={{ width: `${data.pct}%` }} />
-        </div>
-        <div className="grid grid-cols-3 divide-x divide-ink-faint border-t border-ink-faint pt-3 text-sm">
-          <div className="pr-2">
-            <p className="text-lg font-semibold">{r.hafal}/{r.words}</p>
-            <p className="text-[11px] text-ink-muted">kata resmi hafal (30%)</p>
-          </div>
-          <div className="px-2">
-            <p className="text-lg font-semibold">{r.mastered}/{r.topics}</p>
-            <p className="text-[11px] text-ink-muted">grammar dikuasai (20%)</p>
-          </div>
-          <div className="pl-2">
-            <p className="text-lg font-semibold">{best ? `${best.total}` : '–'}</p>
-            <p className="text-[11px] text-ink-muted">simulasi terbaik /100 (50%)</p>
-          </div>
-        </div>
-      </div>
+      <StatHero
+        label="Siap ujian"
+        value={`${data.pct}%`}
+        pct={data.pct}
+        stats={[
+          { value: `${r.hafal}/${r.words}`, label: 'kata resmi hafal (30%)' },
+          { value: `${r.mastered}/${r.topics}`, label: 'grammar dikuasai (20%)' },
+          { value: best ? `${best.total}` : '–', label: 'simulasi terbaik /100 (50%)' },
+        ]}
+      />
 
       <Link href="/de/ujian/simulasi" className="rounded-card-lg bg-ink text-white p-5 flex items-center gap-4 btn-press">
         <Timer size={28} strokeWidth={1.6} />

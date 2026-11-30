@@ -5,8 +5,9 @@ export const metadata = { title: 'Tes' }
 export default function EnTes() {
   return (
     <ComingSoon
-      label="Latihan format tes"
-      title="Tes"
+      label="Test"
+      title="Tes IELTS"
+      subtitle="General Training · format komputer"
       items={[
         'Listening (didahulukan): 4 bagian, audio diputar sekali seperti tes komputer',
         'Reading General Training: teks sehari-hari, teks kerja, satu teks panjang',

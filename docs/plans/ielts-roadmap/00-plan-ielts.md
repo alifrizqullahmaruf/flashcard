@@ -111,6 +111,23 @@ Setiap tugas: tsc, lint, tes, uji browser lebar HP. Setiap fase: build, commit, 
 - Visa **care worker UK tertutup** untuk pelamar dari luar UK sejak 22 Jul 2025 → disebut di aplikasi.
 - **K1 diperbarui:** perawat jadi pilihan tujuan (profil `testType = 'academic'`), latihan Academic menyusul (Fase 7). Kosakata, grammar, Listening & Speaking tetap berlaku untuk mereka.
 
+### UI bersama (30 Nov 2026) — Klar English = tampilan Klar Deutsch
+Komponen di `components/learn/` dipakai **kedua** kursus. Ubah satu tempat → keduanya ikut berubah.
+- `BottomNav`: tab bar.
+- `OnboardingGate`: sinkron + arahkan pengguna baru ke onboarding.
+- `Logo`: bentuk "Klar" yang sama untuk semua kursus; Deutsch pakai warna gender, English pakai bar netral + nama bahasa.
+- `ui.tsx`:
+  - `Heading`, `Section`, `CourseSwitcher`, `StreakChip`
+  - `RowLink`, `ProgressRow`, `CountsCard`, `StatHero`, `ListCard`
+  - `OnboardingFrame`, `ChoiceList`, `StepTitle`, `DailyPacePicker`
+
+Klar Deutsch dipindah ke komponen ini **tanpa perubahan tampilan**: 5 halaman dibandingkan sebelum/sesudah (teks + posisi setiap elemen di 390 px), hasilnya identik.
+
+Pola halaman Klar English mengikuti Klar Deutsch:
+- label kecil dalam bahasa target + judul Indonesia: Today/Hari ini, Vocabulary/Kartu, Grammar/Materi, Test/Tes IELTS
+- urutan beranda sama: Hari ini → Target tes → Lanjut grammar → Kosakata
+- Progress diawali kartu kesiapan besar
+
 ### Fase 1 — hasil ✅ (30 Nov 2026)
 - `lib/en/score.ts`: tabel Listening & Reading GT, band Writing (T1 + 2×T2)/3, pembulatan overall dengan 3 contoh resmi, selisih ke target.
 - `lib/en/targets.ts`: tujuan kerja di Eropa (lihat di atas), masing-masing dengan sumber resmi & tanggal cek.

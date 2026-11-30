@@ -1,57 +1,75 @@
 'use client'
 import Link from 'next/link'
+import { Heading, ListCard, Section, StatHero } from '@/components/learn/ui'
 import { TargetBands } from '@/components/en/TargetBands'
 import { Disclaimer } from '@/components/en/Disclaimer'
 import { useProgress } from '@/lib/de/useProgress'
+import { getStreak } from '@/lib/learn/srs'
+import { EN_LEVELS, levelForBand } from '@/lib/en/levels'
 import { getEnProfile } from '@/lib/en/profile'
+import { overallBand } from '@/lib/en/score'
 import { CHECKED, destination } from '@/lib/en/targets'
 
-const DESCRIPTORS = [
-  { label: 'Writing (kriteria penilaian resmi)', href: 'https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf' },
-  { label: 'Speaking (kriteria penilaian resmi)', href: 'https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-speaking-band-descriptors.pdf' },
+const fmt = (b: number) => b.toFixed(1).replace('.', ',')
+
+const DOCS = [
+  { label: 'Writing — kriteria penilaian resmi', href: 'https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf' },
+  { label: 'Speaking — kriteria penilaian resmi', href: 'https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-speaking-band-descriptors.pdf' },
   { label: 'Cara skor & band dihitung', href: 'https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail' },
 ]
 
+/** Klar English progress — same frame as Klar Deutsch (big readiness card first), with bands instead of %. */
 export default function EnProgress() {
-  const data = useProgress(() => ({ p: getEnProfile() }))
+  const data = useProgress(() => ({ p: getEnProfile(), streak: getStreak('en').count }))
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const p = data.p
   const d = destination(p.destination)
+  const target = overallBand(p.target)
+  const level = EN_LEVELS.find((l) => l.id === levelForBand(target))!
 
   return (
-    <div className="flex flex-col gap-5">
-      <header>
-        <p className="de-label">Progress</p>
-        <h1 className="text-[2rem] font-semibold tracking-tight leading-tight">Band-mu</h1>
-      </header>
+    <div className="flex flex-col gap-4">
+      <Heading label="My progress" title="Progress" />
 
-      <TargetBands target={p.target} />
-      <div className="text-sm text-ink-muted flex flex-col gap-1">
-        <p>
-          Target: <b>{d.label}</b> · {d.detail}
-        </p>
-        {d.overall != null && <p>Syarat resmi: band keseluruhan {String(d.overall).replace('.', ',')}.</p>}
-        {d.source && (
-          <a href={d.source} target="_blank" rel="noreferrer" className="text-xs font-bold text-ink-subtle underline w-fit">
-            Sumber resmi (dicek {CHECKED})
-          </a>
-        )}
-        <Link href="/en/mulai-belajar" className="text-xs font-bold text-ink-subtle underline w-fit">
-          Ubah target
-        </Link>
-      </div>
+      <StatHero
+        label="Perkiraan band"
+        value="–"
+        aside={<span className="text-xs font-extrabold text-ink-muted">Streak {data.streak} hari</span>}
+        pct={0}
+        stats={[
+          { value: fmt(target), label: 'target band keseluruhan' },
+          { value: `${level.label} (${level.bands})`, label: 'level CEFR target' },
+        ]}
+        note="Perkiraan band muncul setelah kamu mengerjakan latihan dan tes simulasi. Band di aplikasi ini perkiraan, bukan nilai resmi."
+      />
 
-      <section className="flex flex-col gap-2">
-        <p className="de-label">Dokumen resmi</p>
-        <div className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint">
-          {DESCRIPTORS.map((x) => (
-            <a key={x.href} href={x.href} target="_blank" rel="noreferrer" className="flex items-center justify-between px-4 py-3 text-sm">
+      <Section label="Target per skill">
+        <TargetBands target={p.target} />
+        <div className="text-sm text-ink-muted flex flex-col gap-1">
+          <p>
+            <b>{d.label}</b> · {d.detail}
+          </p>
+          {d.source && (
+            <a href={d.source} target="_blank" rel="noreferrer" className="text-xs font-bold text-ink-subtle underline w-fit">
+              Sumber resmi (dicek {CHECKED})
+            </a>
+          )}
+          <Link href="/en/mulai-belajar" className="text-xs font-bold text-ink-subtle underline w-fit">
+            Ubah tujuan atau target
+          </Link>
+        </div>
+      </Section>
+
+      <Section label="Dokumen resmi">
+        <ListCard>
+          {DOCS.map((x) => (
+            <a key={x.href} href={x.href} target="_blank" rel="noreferrer" className="flex items-center justify-between px-4 py-3 text-sm active:bg-bg-soft">
               <span>{x.label}</span>
               <span className="text-ink-subtle">↗</span>
             </a>
           ))}
-        </div>
-      </section>
+        </ListCard>
+      </Section>
 
       <Disclaimer />
     </div>
