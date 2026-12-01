@@ -222,6 +222,10 @@ Materi singkat berbahasa Indonesia + ±20 latihan per topik. Urutan sesuai data 
 
 **Tes:** setiap soal punya jawaban benar dan alternatif yang sah; audit bahasa seperti Klar sebelum rilis.
 
+### Fase 3b — Struktur band 7 ✅ (1 Des 2026)
+Riset ulang (descriptor GRA Mei 2023, daftar kesalahan umum IDP, contoh *range* British Council, studi kesalahan mahasiswa Indonesia) → 4 topik B2 baru: **passive voice**, **modal verbs**, **gerund vs to-infinitive**, **comparatives & superlatives**. Urutan B2: complex → passive → modals → verbpatterns → comparatives → formal. Label B1 → "Fondasi · akurasi dasar". Perbaikan kecil: catatan nama tanpa nama keluarga (formal), contoh gaya Task 2 (complex). Total 11 topik, 307 soal. Spesifikasi: `03-spec-grammar.md` §Fase 3b.
+Sengaja tidak: *word form* (masuk kosakata, Fase 6), struktur band 8+ (inversion, cleft).
+
 ### Fase 4 — Latihan format ujian, urutan sesuai kelemahan (5 sesi)
 Dua set per modul. Konten: audit bahasa sebelum rilis.
 
@@ -240,6 +244,7 @@ Dua set per modul. Konten: audit bahasa sebelum rilis.
      - penghitung kata
    - Task 2 esai.
    - Contoh jawaban band 6 & band 8 + catatan bedanya.
+   - **Checklist grammar range** (conditional, passive, relative clause, konsesi, modal) dengan tautan ke topik Materi.
    - Nilai sendiri dengan **rubrik kata-kata sendiri** per kriteria; tautan ke descriptor resmi.
    - Peringatan: menghafal esai dipenalti.
 4. **Speaking (1 sesi)**

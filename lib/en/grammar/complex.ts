@@ -104,6 +104,13 @@ The trains were cancelled. As a result, many staff arrived late. | Keretanya dib
 ### Untuk IELTS
 - **Writing Task 1 (surat):** dua atau tiga kalimat kompleks yang rapi sudah terlihat, misalnya *The heater, which I reported last week, still does not work.* atau *If you could repair it this week, I would be very grateful.*
 - **Writing Task 2:** *whereas / although* untuk membandingkan dua pendapat, *therefore / as a result* untuk akibat. Variasikan — jangan "Moreover" di setiap paragraf.
+
+~~~contoh
+Although working from home saves time, it can feel lonely. | Walaupun kerja dari rumah menghemat waktu, rasanya bisa sepi.
+People who learn a second language often find better jobs. | Orang yang belajar bahasa kedua sering mendapat pekerjaan lebih baik.
+If cities invested more in public transport, there would be less traffic. | Kalau kota-kota lebih banyak berinvestasi di transportasi umum, kemacetan akan berkurang.
+~~~
+
 - **Akurasi dulu:** kalimat panjang yang salah tidak menaikkan band. Lebih baik kalimat kompleks yang pendek tapi benar.
 - **Speaking:** second conditional cocok untuk pertanyaan khayalan: *If I lived in London, I would cycle to work.*
 `

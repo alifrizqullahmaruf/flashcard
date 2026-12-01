@@ -6,7 +6,7 @@ import { enAudioKey } from '@/lib/en/speech'
 import { foldEn } from '@/lib/en/spelling'
 
 describe('Klar English grammar (Materi)', () => {
-  it('has the 7 planned topics in plan order, each with a lesson and practice', () => {
+  it('has the 11 planned topics in plan order, each with a lesson and practice', () => {
     expect(EN_GRAMMAR.flatMap((l) => l.topics.map((t) => `${l.id}/${t.slug}`))).toEqual([
       'b1/plural',
       'b1/tenses',
@@ -14,6 +14,10 @@ describe('Klar English grammar (Materi)', () => {
       'b1/agreement',
       'b1/prepositions',
       'b2/complex',
+      'b2/passive',
+      'b2/modals',
+      'b2/verbpatterns',
+      'b2/comparatives',
       'b2/formal',
     ])
     for (const l of EN_GRAMMAR) for (const t of l.topics) expect(t.body && getEnPractice(l.id, t.slug), t.slug).toBeTruthy()

@@ -1,6 +1,6 @@
 /**
- * Klar English grammar (Materi): the 7 topics that cost Indonesian learners the most band
- * points (docs/plans/ielts-roadmap/03-spec-grammar.md), in the same shape as Klar Deutsch's
+ * Klar English grammar (Materi): the topics that cost Indonesian learners the most band
+ * points, plus the structures band 7 needs (docs/plans/ielts-roadmap/03-spec-grammar.md), in the same shape as Klar Deutsch's
  * levels/topics, so the shared Materi screens show them unchanged.
  */
 import type { GrammarTopic } from '@/lib/de/content'
@@ -11,6 +11,10 @@ import * as articles from './articles'
 import * as agreement from './agreement'
 import * as prepositions from './prepositions'
 import * as complex from './complex'
+import * as passive from './passive'
+import * as modals from './modals'
+import * as verbpatterns from './verbpatterns'
+import * as comparatives from './comparatives'
 import * as formal from './formal'
 
 export type GrammarLevel = { id: string; label: string; exam: string; vocab: string; topics: GrammarTopic[] }
@@ -19,11 +23,11 @@ type Mod = { TOPIC: { slug: string; title: string; summary: string }; LESSON: st
 const topic = (m: Mod): GrammarTopic => ({ ...m.TOPIC, body: m.LESSON })
 
 const B1: Mod[] = [plural, tenses, articles, agreement, prepositions]
-const B2: Mod[] = [complex, formal]
+const B2: Mod[] = [complex, passive, modals, verbpatterns, comparatives, formal]
 
 export const EN_GRAMMAR: GrammarLevel[] = [
-  { id: 'b1', label: 'B1', exam: 'Fondasi · band 4,0–5,0', vocab: 'kesalahan paling sering', topics: B1.map(topic) },
-  { id: 'b2', label: 'B2', exam: 'Menuju band 6,5–7', vocab: 'kalimat kompleks & surat', topics: B2.map(topic) },
+  { id: 'b1', label: 'B1', exam: 'Fondasi · akurasi dasar', vocab: 'kesalahan paling sering', topics: B1.map(topic) },
+  { id: 'b2', label: 'B2', exam: 'Menuju band 6,5–7', vocab: 'struktur kompleks & surat', topics: B2.map(topic) },
 ]
 
 export const EN_PRACTICE: Record<string, Record<string, TopicPractice>> = {

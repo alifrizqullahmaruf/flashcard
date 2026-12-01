@@ -29,6 +29,7 @@ Tentukan jenisnya dari **penerima**, bukan dari topiknya. Mengeluh kepada teman 
 | Dear Tom, / Hi Tom, | **Best wishes,** / **Love,** / **See you soon,** | teman, keluarga |
 
 - Gelar + **nama belakang**: *Dear Mr Patel*, bukan Mr + nama depan. Kalau tidak tahu status perempuan, pakai **Ms**.
+- Banyak orang Indonesia tidak punya nama keluarga (misalnya hanya *Budi* atau *Sri Wahyuni*). Kalau penerimanya begitu, pakai nama yang biasa ia pakai di dokumen kerja: *Dear Mr Budi* bisa diterima dalam situasi ini. Kalau tidak tahu namanya sama sekali → *Dear Sir or Madam*.
 - British English menulis *Mr, Ms, Mrs, Dr* tanpa titik. US: *Mr.* dan penutup *Sincerely*.
 - *Kind regards* juga umum di email kerja semi-formal, tapi pasangan di tabel di atas paling aman untuk ujian.
 - Setelah penutup tulis namamu: surat formal → nama lengkap; surat ke teman → nama depan.
@@ -112,7 +113,7 @@ A mistake was made on my invoice. | Ada kesalahan pada tagihan saya.
 
 ### Kesalahan umum orang Indonesia
 - ~~Dear Sir or Madam, … Yours sincerely,~~ → Dear Sir or Madam, … Yours faithfully, — tidak tahu nama → *faithfully*.
-- ~~Dear Mr John,~~ → Dear Mr Davies, (atau Dear John, kalau akrab) — *Mr* selalu diikuti nama belakang.
+- ~~Dear Mr John,~~ → Dear Mr Davies, (atau Dear John, kalau akrab) — *Mr* diikuti nama belakang, bukan nama depan (kecuali orangnya memang tidak punya nama belakang).
 - ~~Dear Sir Budi,~~ → Dear Mr Santoso, — *Sir* + nama depan hanya untuk orang yang mendapat gelar kesatria (*knight*) dari kerajaan Inggris.
 - ~~I write this letter to ask about the room.~~ → I am writing to ask about the room. — tujuan surat memakai *I am writing to*.
 - ~~I look forward to hear from you.~~ → I look forward to hearing from you. — setelah *look forward to* pakai -ing.

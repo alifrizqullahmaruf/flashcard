@@ -73,3 +73,31 @@ Tipe dan bentuk data: lihat `lib/de/exercises.ts` (tipe `Exercise`) dan contoh `
 ## Pemeriksaan
 
 `npx tsx scripts/en-grammar/validate.ts` (bentuk data, kunci jawaban ada di opsi, jumlah soal, blok contoh) dan `tests/unit/en-grammar.test.ts`. Setelah itu audit bahasa terpisah sebelum rilis (seperti Klar Deutsch).
+
+---
+
+## Fase 3b — 4 topik B2 tambahan (1 Des 2026)
+
+Dasar: riset ulang (descriptor GRA Mei 2023; daftar kesalahan umum IDP; contoh *range* British Council Speaking; studi kesalahan mahasiswa Indonesia — passive peringkat 6). Format, aturan lesson & latihan **sama persis** dengan di atas.
+
+| Grup | Slug | File | Judul |
+|---|---|---|---|
+| b2 | `passive` | `lib/en/grammar/passive.ts` | Passive voice |
+| b2 | `modals` | `lib/en/grammar/modals.ts` | Modal verbs: should, must, might, could |
+| b2 | `verbpatterns` | `lib/en/grammar/verbpatterns.ts` | Gerund vs to-infinitive |
+| b2 | `comparatives` | `lib/en/grammar/comparatives.ts` | Comparatives & superlatives |
+
+Urutan B2: complex → passive → modals → verbpatterns → comparatives → formal (formal terakhir karena memakai passive & modal).
+Label level: B1 = "Fondasi · akurasi dasar".
+
+### Fokus per topik
+
+8. **passive** — be + V3 di present simple, past simple, present perfect, future/modal (*is made, was built, has been closed, will be sent, must be signed*); kapan dipakai (pelaku tidak penting/tidak diketahui; proses; nada netral & objektif di Task 2: *It is widely believed that…*, *It has been argued that…*); *by* + pelaku hanya bila penting; V3 tak beraturan umum (*paid, sent, written, taken, given, built*); kesalahan Indonesia: ~~is make~~, ~~was build~~, lupa *be* (~~The report written~~), passive untuk verba intransitif (~~The accident was happened~~), "di-" ≠ selalu passive. Jangan berlebihan (tiga passive berturut-turut terasa menghindar).
+9. **modals** — kewajiban & saran: *must / have to / should / ought to*, *don't have to* ≠ *mustn't*; kemungkinan & *hedging* untuk Task 2/Speaking P3: *may, might, could* (*This may lead to…*, *It could be argued that…*), *will probably*; permintaan & izin sopan: *Could you…?*, *Would you mind + -ing?*, *May I…?*; kemampuan: *can / could / be able to*; bentuk: modal + verba dasar (~~must to go~~, ~~can goes~~, ~~should went~~). Perfect modal (*should have done*) sekilas saja.
+10. **verbpatterns** — verba + -ing (*enjoy, avoid, finish, suggest, consider, mind, keep, admit, risk*), verba + to (*want, decide, hope, plan, refuse, afford, agree, offer, manage, need*), verba + objek + to (*ask/allow/advise someone to*), preposisi + -ing (*interested in working, good at solving, instead of driving, before starting*), **to sebagai preposisi**: *look forward to hearing*, *be used to working*; *stop/remember/try* + -ing vs to (beda makna); *suggest* tidak pernah + objek + to (~~suggest me to go~~ → *suggest going* / *suggest that I go*); *let/make* + verba dasar.
+11. **comparatives** — -er/-est (1 suku kata; -y → -ier), *more/most* (2+ suku kata), tak beraturan (*good/better/best, bad/worse/worst, far/further*), *than*, *as … as*, *not as … as*, *the + superlatif* (*the most expensive city*), penguat (*much/far/a lot + comparative*, *slightly, a bit*), *the more…, the more…* sekilas; kesalahan Indonesia: ~~more cheaper~~, ~~more better~~, ~~the most cheapest~~, ~~than me~~ boleh (informal), *more … from* (~~bigger from~~ → *bigger than*, terjemahan "lebih … dari"). Untuk IELTS: membandingkan pilihan di Task 2 & Speaking (*Living in the city is more convenient than…*).
+
+### Perbaikan kecil topik lama
+- `plural`: soal *years' experience* — terima juga bentuk tanpa apostrof? **Tidak**; tetap kunci `years'` tapi `explain` menyebut bahwa *five years experience* tanpa apostrof sering terlihat namun tidak baku.
+- `formal`: catatan bahwa *Dear Mr/Ms + nama keluarga*; banyak orang Indonesia tidak punya nama keluarga → pakai nama yang biasa dipakai orang itu, atau *Dear Sir or Madam* bila nama tak diketahui.
+- `complex`: tambah 2–3 contoh bergaya Writing Task 2 (opini/argumen), karena Task 2 berbobot 2× Task 1.

@@ -18561,6 +18561,261 @@
   "key": "The trains were cancelled. As a result, many staff arrived late."
  },
  {
+  "key": "Although working from home saves time, it can feel lonely."
+ },
+ {
+  "key": "People who learn a second language often find better jobs."
+ },
+ {
+  "key": "If cities invested more in public transport, there would be less traffic."
+ },
+ {
+  "key": "The office is cleaned every evening."
+ },
+ {
+  "key": "The warehouse was built in 1998."
+ },
+ {
+  "key": "The main road has been closed for repairs."
+ },
+ {
+  "key": "Your contract will be sent by email."
+ },
+ {
+  "key": "This form must be signed by your manager."
+ },
+ {
+  "key": "The lift is being repaired at the moment."
+ },
+ {
+  "key": "My wages are paid every Friday."
+ },
+ {
+  "key": "The letter was written in German."
+ },
+ {
+  "key": "Two laptops were stolen from the office."
+ },
+ {
+  "key": "My bike was stolen last night."
+ },
+ {
+  "key": "The bins are collected on Tuesdays."
+ },
+ {
+  "key": "The new hospital was designed by a local architect."
+ },
+ {
+  "key": "It is widely believed that technology saves time."
+ },
+ {
+  "key": "It has been argued that working from home reduces stress."
+ },
+ {
+  "key": "More money should be spent on public transport."
+ },
+ {
+  "key": "The accident happened late at night."
+ },
+ {
+  "key": "I have already sent the report."
+ },
+ {
+  "key": "I was born in Surabaya."
+ },
+ {
+  "key": "She can speak three languages."
+ },
+ {
+  "key": "You should bring your passport."
+ },
+ {
+  "key": "He has to start at six tomorrow."
+ },
+ {
+  "key": "All visitors must sign in at reception."
+ },
+ {
+  "key": "I have to work this Saturday."
+ },
+ {
+  "key": "You ought to check your contract first."
+ },
+ {
+  "key": "I had to wait two hours at the hospital."
+ },
+ {
+  "key": "You mustn't smoke in the warehouse."
+ },
+ {
+  "key": "You don't have to wear a suit on Fridays."
+ },
+ {
+  "key": "We don't have to pay a deposit."
+ },
+ {
+  "key": "This policy may lead to higher prices."
+ },
+ {
+  "key": "Working from home might reduce stress."
+ },
+ {
+  "key": "It could be argued that cars are essential."
+ },
+ {
+  "key": "Prices will probably rise next year."
+ },
+ {
+  "key": "Could you send me the rota, please?"
+ },
+ {
+  "key": "Would you mind closing the window?"
+ },
+ {
+  "key": "May I leave early today?"
+ },
+ {
+  "key": "I could swim when I was six."
+ },
+ {
+  "key": "I was able to fix the problem yesterday."
+ },
+ {
+  "key": "I will be able to start in March."
+ },
+ {
+  "key": "I should have checked the address."
+ },
+ {
+  "key": "She might have missed the bus."
+ },
+ {
+  "key": "I enjoy working with patients."
+ },
+ {
+  "key": "Have you finished cleaning the kitchen?"
+ },
+ {
+  "key": "We are considering moving to Bristol."
+ },
+ {
+  "key": "I decided to apply for the job."
+ },
+ {
+  "key": "We can't afford to rent a bigger flat."
+ },
+ {
+  "key": "She refused to work on Sundays."
+ },
+ {
+  "key": "I managed to finish the report on time."
+ },
+ {
+  "key": "My manager asked me to work late."
+ },
+ {
+  "key": "The doctor advised him to rest."
+ },
+ {
+  "key": "Let me help you with that box."
+ },
+ {
+  "key": "The landlord made us pay for the repair."
+ },
+ {
+  "key": "I suggest leaving early to avoid the traffic."
+ },
+ {
+  "key": "She suggested that we take a taxi."
+ },
+ {
+  "key": "I recommend that you contact the agency."
+ },
+ {
+  "key": "I'm interested in working abroad."
+ },
+ {
+  "key": "She left without saying goodbye."
+ },
+ {
+  "key": "I look forward to hearing from you."
+ },
+ {
+  "key": "I'm used to working night shifts."
+ },
+ {
+  "key": "I stopped smoking last year."
+ },
+ {
+  "key": "We stopped to buy some coffee."
+ },
+ {
+  "key": "Please remember to lock the door."
+ },
+ {
+  "key": "I remember meeting her at the interview."
+ },
+ {
+  "key": "Try restarting the computer."
+ },
+ {
+  "key": "I tried to open the window, but it was stuck."
+ },
+ {
+  "key": "Rent in London is higher than in Leeds."
+ },
+ {
+  "key": "My new flat is bigger than my old one."
+ },
+ {
+  "key": "The night shift is busier than the day shift."
+ },
+ {
+  "key": "This course is more useful than I expected."
+ },
+ {
+  "key": "My English is better than it was last year."
+ },
+ {
+  "key": "The traffic is worse in the morning."
+ },
+ {
+  "key": "My new job is further from home."
+ },
+ {
+  "key": "I spend less money on food now."
+ },
+ {
+  "key": "Friday is the busiest day of the week."
+ },
+ {
+  "key": "London is one of the most expensive cities in Europe."
+ },
+ {
+  "key": "It was the worst interview I've ever had."
+ },
+ {
+  "key": "My flat is as big as yours."
+ },
+ {
+  "key": "The bus is not as fast as the train."
+ },
+ {
+  "key": "Manchester isn't as expensive as London."
+ },
+ {
+  "key": "The train is much faster than the bus."
+ },
+ {
+  "key": "This flat is slightly cheaper than the other one."
+ },
+ {
+  "key": "The more you practise, the easier it gets."
+ },
+ {
+  "key": "The sooner, the better."
+ },
+ {
   "key": "Dear Sir or Madam , Yours faithfully"
  },
  {
@@ -18583,9 +18838,6 @@
  },
  {
   "key": "I apologise for the late payment."
- },
- {
-  "key": "I look forward to hearing from you."
  },
  {
   "key": "I can't come on Monday. , I am unable to attend on Monday."
@@ -19087,6 +19339,351 @@
  },
  {
   "key": "The heating is broken. Therefore, I would like it repaired as soon as possible."
+ },
+ {
+  "key": "English is spoken in many offices in the Netherlands."
+ },
+ {
+  "key": "In my new job, my wages are paid every Friday."
+ },
+ {
+  "key": "Two laptops were stolen from the office last night."
+ },
+ {
+  "key": "write"
+ },
+ {
+  "key": "give"
+ },
+ {
+  "key": "send"
+ },
+ {
+  "key": "The station has been closed since Monday."
+ },
+ {
+  "key": "Your new contract will be sent to you by email tomorrow."
+ },
+ {
+  "key": "All the forms must be signed by Friday."
+ },
+ {
+  "key": "The windows haven't been cleaned yet."
+ },
+ {
+  "key": "The heating is being repaired at the moment."
+ },
+ {
+  "key": "Your salary will be paid on Friday."
+ },
+ {
+  "key": "The lift is checked every week."
+ },
+ {
+  "key": "The lift was checked yesterday."
+ },
+ {
+  "key": "The lift has been checked."
+ },
+ {
+  "key": "The lift will be checked tomorrow."
+ },
+ {
+  "key": "It is often said that money cannot buy happiness."
+ },
+ {
+  "key": "It is widely believed that remote work saves time."
+ },
+ {
+  "key": "The new hospital was designed by a Danish architect."
+ },
+ {
+  "key": "It is believed that technology saves time."
+ },
+ {
+  "key": "My bike was stolen."
+ },
+ {
+  "key": "It is widely believed that prices will rise."
+ },
+ {
+  "key": "The bridge was designed by Brunel."
+ },
+ {
+  "key": "The accident happened at 6pm."
+ },
+ {
+  "key": "I was born in Medan, but I grew up in Jakarta."
+ },
+ {
+  "key": "The report was written by the night manager yesterday."
+ },
+ {
+  "key": "The letters were sent yesterday."
+ },
+ {
+  "key": "You must wear a hard hat on the building site. It's the law."
+ },
+ {
+  "key": "Last week I had to work three night shifts."
+ },
+ {
+  "key": "She has to start at 6am every day."
+ },
+ {
+  "key": "You look tired. You should go home and rest."
+ },
+ {
+  "key": "You don't have to pay a deposit."
+ },
+ {
+  "key": "must"
+ },
+ {
+  "key": "mustn't"
+ },
+ {
+  "key": "don't have to"
+ },
+ {
+  "key": "should"
+ },
+ {
+  "key": "Take an umbrella. It might rain later."
+ },
+ {
+  "key": "Social media may harm young people's sleep."
+ },
+ {
+  "key": "It could be argued that cars are essential in rural areas."
+ },
+ {
+  "key": "I'm not sure yet, but I might be late tonight."
+ },
+ {
+  "key": "This may lead to higher prices."
+ },
+ {
+  "key": "It will rain."
+ },
+ {
+  "key": "It will probably rain."
+ },
+ {
+  "key": "It might rain."
+ },
+ {
+  "key": "It won't rain."
+ },
+ {
+  "key": "Would you mind closing the door?"
+ },
+ {
+  "key": "After an hour, I was able to fix the printer."
+ },
+ {
+  "key": "I hope I will be able to start in March."
+ },
+ {
+  "key": "Could you help me?"
+ },
+ {
+  "key": "May I come in?"
+ },
+ {
+  "key": "I can speak Dutch."
+ },
+ {
+  "key": "I could swim at five."
+ },
+ {
+  "key": "You must wear gloves."
+ },
+ {
+  "key": "He should see a doctor about his back."
+ },
+ {
+  "key": "I should have checked the address before I left."
+ },
+ {
+  "key": "She had to work late yesterday."
+ },
+ {
+  "key": "I really enjoy working with the night team."
+ },
+ {
+  "key": "Would you mind closing the door, please?"
+ },
+ {
+  "key": "We are considering moving to a cheaper flat."
+ },
+ {
+  "key": "Have you finished checking the reports yet?"
+ },
+ {
+  "key": "He admitted making a mistake."
+ },
+ {
+  "key": "enjoy cooking"
+ },
+ {
+  "key": "avoid cooking"
+ },
+ {
+  "key": "finish cooking"
+ },
+ {
+  "key": "keep cooking"
+ },
+ {
+  "key": "We can't afford to buy a car right now."
+ },
+ {
+  "key": "My manager asked me to cover the late shift."
+ },
+ {
+  "key": "She refused to sign the new contract."
+ },
+ {
+  "key": "Our landlord let us paint the living room."
+ },
+ {
+  "key": "The doctor advised me to rest for a week."
+ },
+ {
+  "key": "She is very good at solving problems."
+ },
+ {
+  "key": "Instead of driving to work, I cycle."
+ },
+ {
+  "key": "Please wash your hands before touching the patient."
+ },
+ {
+  "key": "I used to work nights."
+ },
+ {
+  "key": "I am used to working nights."
+ },
+ {
+  "key": "I am getting used to working nights."
+ },
+ {
+  "key": "I am interested in working nights."
+ },
+ {
+  "key": "stop smoking"
+ },
+ {
+  "key": "stop to smoke"
+ },
+ {
+  "key": "remember to call"
+ },
+ {
+  "key": "remember calling"
+ },
+ {
+  "key": "Please remember to lock the door when you leave."
+ },
+ {
+  "key": "I suggest that you contact the agency."
+ },
+ {
+  "key": "I remember meeting her at the job fair last year."
+ },
+ {
+  "key": "On the way home, we stopped to buy some bread."
+ },
+ {
+  "key": "Try restarting the laptop."
+ },
+ {
+  "key": "She suggested taking the train."
+ },
+ {
+  "key": "This flat is cheaper than the one we saw yesterday."
+ },
+ {
+  "key": "The new software is more complicated than the old system."
+ },
+ {
+  "key": "The night shift is usually busier than the day shift."
+ },
+ {
+  "key": "My sister is taller than me."
+ },
+ {
+  "key": "big"
+ },
+ {
+  "key": "easy"
+ },
+ {
+  "key": "Friday is the busiest day of the week at the warehouse."
+ },
+ {
+  "key": "It was the worst interview I have ever had."
+ },
+ {
+  "key": "This is one of the most modern hospitals in the country."
+ },
+ {
+  "key": "This is the best job I have ever had."
+ },
+ {
+  "key": "bad"
+ },
+ {
+  "key": "far"
+ },
+ {
+  "key": "little"
+ },
+ {
+  "key": "The bus isn't as fast as the train."
+ },
+ {
+  "key": "Manchester is not as expensive as London."
+ },
+ {
+  "key": "This job isn't as well paid as my last one."
+ },
+ {
+  "key": "My commute is as long as yours."
+ },
+ {
+  "key": "as cheap as"
+ },
+ {
+  "key": "not as cheap as"
+ },
+ {
+  "key": "cheaper than"
+ },
+ {
+  "key": "the cheapest"
+ },
+ {
+  "key": "This flat is slightly cheaper than the other one: £20 a month less."
+ },
+ {
+  "key": "London is by far the most expensive city in the UK."
+ },
+ {
+  "key": "The train is much more comfortable than the bus."
+ },
+ {
+  "key": "much cheaper"
+ },
+ {
+  "key": "slightly cheaper"
+ },
+ {
+  "key": "by far the cheapest"
+ },
+ {
+  "key": "the cheaper, the better"
  },
  {
   "key": "Yours faithfully,"
