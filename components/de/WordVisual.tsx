@@ -10,16 +10,18 @@ import { useEffect, useState } from 'react'
 import type { Word } from '@/lib/de/content'
 import { useCourse } from '@/components/learn/course'
 
-let iconsPromise: Promise<Record<string, string>> | null = null
-const loadIcons = () => (iconsPromise ??= import('@/lib/de/visual-icons.json').then((m) => m.default as Record<string, string>))
+// one lazy load per course
+const iconsPromise = new Map<string, Promise<Record<string, string>>>()
 
 export default function WordVisual({ w, size = 64 }: { w: Word; size?: number }) {
-  const v = useCourse().visual(w)
+  const course = useCourse()
+  const v = course.visual(w)
   const [body, setBody] = useState<string | null>(null)
   useEffect(() => {
     if (!v?.icon) return
     let alive = true
-    loadIcons().then((icons) => alive && setBody(icons[v.icon!] ?? null))
+    if (!iconsPromise.has(course.course)) iconsPromise.set(course.course, course.loadIcons())
+    iconsPromise.get(course.course)!.then((icons) => alive && setBody(icons[v.icon!] ?? null))
     return () => {
       alive = false
     }

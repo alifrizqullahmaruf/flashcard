@@ -1,0 +1,31 @@
+/**
+ * Same spelling, different meaning in different decks — both cards stay
+ * (progress is stored per deck, so they never collide). Checked by hand on 2026-11-30.
+ */
+export const HOMOGRAPHS = new Set([
+  'safe', // aman (community) · brankas (travel)
+  'fair', // adil (describing) · pameran (events)
+  'mild', // sejuk, cuaca (environment) · tidak pedas (food)
+  'yet', // belum (describing) · namun (linking)
+  'interest', // minat (interview) · bunga bank (money)
+  'match', // cocok dengan (interview) · pertandingan (leisure)
+  'referee', // pemberi rekomendasi (jobs) · wasit (leisure)
+  'court', // lapangan (leisure) · pengadilan (society)
+  'tablet', // tablet obat (health) · perangkat (technology)
+  'freeze', // membekukan keanggotaan (leisure) · macet/hang (technology)
+  'fit', // bugar (leisure) · pas ukurannya (shopping)
+  'hire', // merekrut (jobs) · menyewa (leisure, travel)
+  'withdraw', // menarik lamaran (jobs) · menarik uang (money)
+  'sign', // menandatangani (personal) · rambu (transport)
+  'tap', // keran (repairs) · mengetuk layar (technology)
+  'save', // menabung (money) · menyimpan file (technology)
+  'charge', // biaya (money/shopping) · mengisi daya (technology)
+  'storage', // ruang penyimpanan (housing) · memori (technology)
+  'connection', // koneksi internet (technology) · sambungan kereta (transport)
+  'upgrade', // versi baru (technology) · naik kelas kursi/kamar (travel)
+  'card', // kartu ucapan (events) · kartu bank (money)
+  'reception', // resepsi (events) · meja resepsionis (travel)
+  'once', // begitu/setelah (linking) · sekali (time-numbers)
+  'initiative', // inisiatif pribadi (interview) · program pemerintah (society)
+  'patient', // pasien (health) · sabar (describing)
+])

@@ -2,11 +2,10 @@
 import { useRef, useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, CircleCheck, CircleX, Headphones, PencilLine, Snail, Trophy, Volume2 } from 'lucide-react'
-import { CATEGORIES, type LevelId } from '@/lib/de/content'
-import { bumpStreak, review, studiedWords } from '@/lib/de/progress'
-import { buildPool, diffSentence, fold, makeSession, todaysKind, type ClozeItem, type CtxItem, type CtxKind, type DikteItem, type DiffToken } from '@/lib/de/context'
+import { diffSentence, makeSession, todaysKind, type ClozeItem, type CtxItem, type CtxKind, type DikteItem, type DiffToken } from '@/lib/de/context'
+import { useCourse } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
-import Speak, { speakDe } from '@/components/de/Speak'
+import Speak from '@/components/de/Speak'
 import { BottomSheet, Confetti, IconBadge, haptic } from '@/components/de/WordFaces'
 
 const MIN_WORDS = 5
@@ -15,12 +14,11 @@ const KINDS: { id: CtxKind; label: string; hint: string; Icon: typeof PencilLine
   { id: 'dikte', label: 'Dikte', hint: 'Dengar kalimat, lalu ketik', Icon: Headphones },
 ]
 
-const studiedPool = () => buildPool((level, cat) => studiedWords(level, cat))
-const totalWords = () => Object.values(CATEGORIES).reduce((n, cats) => n + cats.reduce((m, c) => m + c.words.length, 0), 0)
 
 /* ── start screen + session ──────────────────────────── */
 
 export default function ContextPractice() {
+  const { contextPool: studiedPool, totalWords, base } = useCourse()
   const info = useProgress(() => ({ studied: studiedPool().length, total: totalWords(), today: todaysKind() }))
   const [picked, setPicked] = useState<CtxKind | null>(null)
   const [items, setItems] = useState<CtxItem[] | null>(null)
@@ -72,7 +70,7 @@ export default function ContextPractice() {
       ) : (
         <div className="bg-bg-soft rounded-card-lg p-4 text-sm text-ink-muted flex flex-col gap-3">
           Pelajari minimal {MIN_WORDS} kata dulu supaya soalnya memakai kata yang kamu kenal.
-          <Link href="/de/hari-ini" className="h-11 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center">Belajar di Hari ini</Link>
+          <Link href={`${base}/hari-ini`} className="h-11 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center">Belajar di Hari ini</Link>
         </div>
       )}
     </div>
@@ -80,6 +78,7 @@ export default function ContextPractice() {
 }
 
 function Session({ items, onAgain, onExit }: { items: CtxItem[]; onAgain: () => void; onExit: () => void }) {
+  const { speaker, bumpStreak } = useCourse()
   const [pos, setPos] = useState(0)
   const [scores, setScores] = useState<number[]>([])
   const [fb, setFb] = useState<{ score: number; msg?: string; tokens?: DiffToken[] } | null>(null)
@@ -105,7 +104,7 @@ function Session({ items, onAgain, onExit }: { items: CtxItem[]; onAgain: () => 
     setFb({ score, ...extra })
     setScores((s) => [...s, score])
     haptic(score >= 1 ? 15 : score >= 0.7 ? 10 : [30, 40, 30])
-    speakDe(cur.w.example)
+    speaker.speak(cur.w.example)
   }
 
   function next() {
@@ -213,12 +212,13 @@ function TypeBox({ value, onChange, onSubmit, locked, multiline, placeholder }: 
 }
 
 function Cloze({ item, locked, onDone }: { item: ClozeItem; locked: boolean; onDone: (score: number, extra: { msg?: string }) => void }) {
+  const { normalize: fold, review } = useCourse()
   const [value, setValue] = useState('')
   function check() {
     const typed = value.trim()
     const exact = typed === item.answer
     const folded = fold(typed) === fold(item.answer)
-    if (!folded) review(item.level as LevelId, item.cat, item.w.de, 'lupa') // wrong → back into "Hari ini"
+    if (!folded) review(item.level, item.cat, item.w.de, 'lupa') // wrong → back into "Hari ini"
     onDone(exact ? 1 : folded ? 0.8 : 0, { msg: exact ? undefined : `Jawaban: ${item.answer}${folded ? ' (perhatikan ejaan / huruf besar)' : ''}` })
   }
   return (
@@ -241,14 +241,15 @@ function Cloze({ item, locked, onDone }: { item: ClozeItem; locked: boolean; onD
 }
 
 function Dikte({ item, locked, onDone }: { item: DikteItem; locked: boolean; onDone: (score: number, extra: { tokens: DiffToken[] }) => void }) {
+  const { speaker, normalize } = useCourse()
   const [value, setValue] = useState('')
   const [plays, setPlays] = useState(0)
   function play(slow: boolean) {
-    speakDe(item.sentence, slow ? 0.55 : 0.9)
+    speaker.speak(item.sentence, slow ? 0.55 : 0.9)
     setPlays((p) => p + 1)
   }
   function check() {
-    const { tokens, score } = diffSentence(item.sentence, value)
+    const { tokens, score } = diffSentence(item.sentence, value, normalize)
     onDone(score, { tokens })
   }
   return (

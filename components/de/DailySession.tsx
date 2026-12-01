@@ -2,24 +2,13 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, BookOpen, CalendarCheck, Check, CircleCheck, CircleX, Eye, Layers, Repeat, Sprout, Trophy, X } from 'lucide-react'
-import { getCategory, getLevel, type Word } from '@/lib/de/content'
+import { getLevel, type Word } from '@/lib/de/content'
 import { getPractice, type Exercise } from '@/lib/de/exercises'
-import {
-  dailyNewTarget,
-  bumpStreak,
-  getDueAll,
-  getDueGrammar,
-  getNewWords,
-  newLeftToday,
-  review,
-  reviewGrammar,
-  type CardRef,
-  type GrammarRef,
-  type Grade,
-} from '@/lib/de/progress'
+import { reviewGrammar, type Grade } from '@/lib/de/progress'
+import { useCourse, type CardRef, type CourseApi, type GrammarRef } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
 import { solution } from '@/lib/de/speech-texts'
-import Speak, { speakDe } from '@/components/de/Speak'
+import Speak from '@/components/de/Speak'
 import { ExerciseBody } from '@/components/de/TopicPractice'
 import { BottomSheet, Confetti, Details, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
 
@@ -41,8 +30,8 @@ type Item =
 
 let uid = 0
 
-function buildQueue(due: CardRef[], fresh: CardRef[], gram: GrammarRef[]): Item[] {
-  const word = (r: CardRef) => getCategory(r.level, r.cat)?.words.find((w) => w.de === r.word)
+function buildQueue(c: CourseApi, due: CardRef[], fresh: CardRef[], gram: GrammarRef[]): Item[] {
+  const word = (r: CardRef) => c.findWord(r.level, r.cat, r.word)
   const base: Item[] = []
   for (const r of due) {
     const w = word(r)
@@ -68,16 +57,18 @@ function buildQueue(due: CardRef[], fresh: CardRef[], gram: GrammarRef[]): Item[
 }
 
 export default function DailySession() {
+  const c = useCourse()
+  const { bumpStreak, review } = c
   const snap = useProgress(() => ({
-    due: getDueAll().slice(0, MAX_DUE),
-    fresh: getNewWords(newLeftToday()),
-    gram: getDueGrammar(MAX_GRAMMAR),
+    due: c.getDueAll().slice(0, MAX_DUE),
+    fresh: c.getNewWords(c.newLeftToday()),
+    gram: c.getDueGrammar(MAX_GRAMMAR),
   }))
   // build the queue once, when storage is readable
   const [queue, setQueue] = useState<Item[] | null>(null)
   const [total, setTotal] = useState(0)
   if (snap && !queue) {
-    const q = buildQueue(snap.due, snap.fresh, snap.gram)
+    const q = buildQueue(c, snap.due, snap.fresh, snap.gram)
     setQueue(q)
     setTotal(q.length)
   }
@@ -177,6 +168,7 @@ function NewWord({ w, onNext }: { w: Word; onNext: () => void }) {
 }
 
 function RecallCard({ item, onRate }: { item: Extract<Item, { kind: 'card' }>; onRate: (grade: Grade) => void }) {
+  const { speaker } = useCourse()
   const [shown, setShown] = useState(false)
   const { w } = item
   return (
@@ -210,7 +202,7 @@ function RecallCard({ item, onRate }: { item: Extract<Item, { kind: 'card' }>; o
         <button
           onClick={() => {
             setShown(true)
-            speakDe(spoken(w))
+            speaker.speak(spoken(w))
           }}
           className="py-3.5 rounded-btn bg-ink text-white font-extrabold btn-press flex items-center justify-center gap-1.5"
         >
@@ -222,6 +214,7 @@ function RecallCard({ item, onRate }: { item: Extract<Item, { kind: 'card' }>; o
 }
 
 function GrammarTask({ item, onDone }: { item: Extract<Item, { kind: 'grammar' }>; onDone: (ok: boolean) => void }) {
+  const { speaker } = useCourse()
   const [fb, setFb] = useState<{ ok: boolean; msg: string } | null>(null)
   const sol = solution(item.ex)
   return (
@@ -236,7 +229,7 @@ function GrammarTask({ item, onDone }: { item: Extract<Item, { kind: 'grammar' }
           setFb({ ok, msg })
           reviewGrammar(item.ref.level, item.ref.topic, item.ref.idx, ok)
           haptic(ok ? 15 : [30, 40, 30])
-          if (sol) speakDe(sol)
+          if (sol) speaker.speak(sol)
         }}
       />
       {fb && (
@@ -274,6 +267,7 @@ function Stat({ label, value }: { label: string; value: string | number }) {
 }
 
 function Finished({ stats }: { stats: { hafal: number; belum: number; baru: number; grammarOk: number; grammar: number } }) {
+  const { base } = useCourse()
   return (
     <div className="paper-card border-2 border-ink-faint rounded-card-lg p-6 text-center flex flex-col gap-3 items-center bounce-in">
       <Confetti />
@@ -286,12 +280,13 @@ function Finished({ stats }: { stats: { hafal: number; belum: number; baru: numb
         <Stat label="Grammar benar" value={`${stats.grammarOk}/${stats.grammar}`} />
       </div>
       <p className="text-sm text-ink-muted">Kata yang <b>lupa</b> muncul lagi besok. Yang <b>sulit</b> diulang lebih cepat, yang <b>hafal</b> istirahat beberapa hari.</p>
-      <Link href="/de" className="w-full h-12 rounded-btn bg-ink text-white font-medium btn-press">Kembali ke Beranda</Link>
+      <Link href={base} className="w-full h-12 rounded-btn bg-ink text-white font-medium btn-press">Kembali ke Beranda</Link>
     </div>
   )
 }
 
 function AllDone() {
+  const { base, dailyNewTarget } = useCourse()
   return (
     <div className="paper-card border-2 border-ink-faint rounded-card-lg p-6 text-center flex flex-col gap-3 items-center">
       <IconBadge><CalendarCheck size={30} /></IconBadge>
@@ -300,8 +295,8 @@ function AllDone() {
         Tidak ada kartu yang perlu diulang dan target {dailyNewTarget()} kata baru sudah tercapai. Mau lanjut? Baca materi baru atau latih kartu per kategori.
       </p>
       <div className="grid grid-cols-2 gap-2 w-full">
-        <Link href="/de/materi" className="h-12 rounded-btn bg-surface border border-ink-faint font-medium flex items-center justify-center gap-1.5"><BookOpen size={17} strokeWidth={2.4} />Materi</Link>
-        <Link href="/de/kartu" className="h-12 rounded-btn bg-surface border border-ink-faint font-medium flex items-center justify-center gap-1.5"><Layers size={17} strokeWidth={2.4} />Kartu</Link>
+        <Link href={`${base}/materi`} className="h-12 rounded-btn bg-surface border border-ink-faint font-medium flex items-center justify-center gap-1.5"><BookOpen size={17} strokeWidth={2.4} />Materi</Link>
+        <Link href={`${base}/kartu`} className="h-12 rounded-btn bg-surface border border-ink-faint font-medium flex items-center justify-center gap-1.5"><Layers size={17} strokeWidth={2.4} />Kartu</Link>
       </div>
     </div>
   )

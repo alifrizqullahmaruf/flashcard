@@ -5,7 +5,7 @@
  *  - dikte  (dictation): hear the sentence, type it, word-by-word correction
  * Only words the learner has already studied are used.
  */
-import { CATEGORIES, type LevelId, type Word } from './content'
+import { CATEGORIES, type Category, type LevelId, type Word } from './content'
 
 export type CtxRef = { level: LevelId; cat: string; w: Word }
 export type ClozeItem = CtxRef & { kind: 'cloze'; before: string; answer: string; after: string }
@@ -41,9 +41,9 @@ export function cloze(w: Word): { before: string; answer: string; after: string 
 }
 
 /** Studied words (have an FSRS card) across all levels. `studied(level, cat)` returns the word keys. */
-export function buildPool(studied: (level: LevelId, cat: string) => Set<string>): CtxRef[] {
+export function buildPool(studied: (level: LevelId, cat: string) => Set<string>, categories: Record<string, Category[]> = CATEGORIES): CtxRef[] {
   const out: CtxRef[] = []
-  for (const [level, cats] of Object.entries(CATEGORIES) as [LevelId, (typeof CATEGORIES)['a1']][]) {
+  for (const [level, cats] of Object.entries(categories) as [LevelId, Category[]][]) {
     for (const c of cats) {
       const known = studied(level, c.slug)
       for (const w of c.words) if (known.has(w.de)) out.push({ level, cat: c.slug, w })
@@ -79,12 +79,12 @@ export type DiffToken = { text: string; status: 'ok' | 'missing' | 'wrong'; type
 
 const words = (s: string) => s.split(/\s+/).map(strip).filter(Boolean)
 
-/** Compare typed text with the target sentence; case/umlaut-insensitive, punctuation ignored. */
-export function diffSentence(target: string, typed: string): { tokens: DiffToken[]; score: number } {
+/** Compare typed text with the target sentence; case/umlaut-insensitive, punctuation ignored. `norm` folds a word (English: UK = US spelling). */
+export function diffSentence(target: string, typed: string, norm: (s: string) => string = fold): { tokens: DiffToken[]; score: number } {
   const a = words(target)
   const b = words(typed)
-  const fa = a.map(fold)
-  const fb = b.map(fold)
+  const fa = a.map(norm)
+  const fb = b.map(norm)
   const n = a.length
   const m = b.length
   const dp = Array.from({ length: n + 1 }, () => new Array<number>(m + 1).fill(0))

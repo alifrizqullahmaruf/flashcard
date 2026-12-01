@@ -12,7 +12,7 @@ const links: NavLink[] = [
 ]
 
 /** Onboarding (and later study sessions) are full-screen: no tab bar. */
-const isFocusRoute = (p: string) => /^\/en\/mulai-belajar(\/|$)/.test(p) || /^\/en\/kartu\/[^/]+\/[^/]+/.test(p)
+const isFocusRoute = (p: string) => /^\/en\/(mulai-belajar|hari-ini|konteks)(\/|$)/.test(p) || /^\/en\/kartu\/[^/]+\/[^/]+/.test(p)
 
 export default function EnNav() {
   return <BottomNav links={links} isFocusRoute={isFocusRoute} />

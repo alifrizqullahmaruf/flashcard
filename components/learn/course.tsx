@@ -15,6 +15,8 @@ import type { CourseId } from '@/lib/learn/keys'
 import type { Speaker } from './audio'
 import * as de from '@/lib/de/progress'
 import DE_VISUALS from '@/lib/de/visuals-a1.json'
+import { CATEGORIES, getCategory } from '@/lib/de/content'
+import { buildPool, fold, type CtxRef } from '@/lib/de/context'
 import { deSpeaker } from '@/components/de/speaker'
 
 export type Visual = { icon?: string; color?: string; number?: string }
@@ -25,6 +27,8 @@ export type CourseApi = {
   base: string
   speaker: Speaker
   visual: (w: Word) => Visual | undefined
+  /** SVG bodies of the course's card pictures, loaded lazily (kept out of the main bundle). */
+  loadIcons: () => Promise<Record<string, string>>
   /** Whether the course has grammatical gender (der/die/das): enables the article drill. */
   hasGender: boolean
   /** Language name in Indonesian, e.g. 'Jerman' ("Indonesia → Jerman"). */
@@ -40,7 +44,19 @@ export type CourseApi = {
   newLeftToday: () => number
   dailyNewTarget: () => number
   bumpStreak: () => void
+  /** "Hari ini": due cards across every deck, the next new words, word lookup, due grammar exercises. */
+  getDueAll: () => CardRef[]
+  getNewWords: (limit: number) => CardRef[]
+  findWord: (level: string, cat: string, word: string) => Word | undefined
+  getDueGrammar: (limit: number) => GrammarRef[]
+  /** Latihan konteks: studied words, total words, and how typed answers are folded before comparing. */
+  contextPool: () => CtxRef[]
+  totalWords: () => number
+  normalize: (s: string) => string
 }
+
+export type CardRef = { level: string; cat: string; word: string }
+export type GrammarRef = { level: string; topic: string; idx: number }
 
 const deVisuals = DE_VISUALS as Record<string, Visual>
 
@@ -49,6 +65,7 @@ export const DE_COURSE: CourseApi = {
   base: '/de',
   speaker: deSpeaker,
   visual: (w) => deVisuals[w.de],
+  loadIcons: () => import('@/lib/de/visual-icons.json').then((m) => m.default as Record<string, string>),
   hasGender: true,
   langName: 'Jerman',
   kindLabels: { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', num: 'Zahl', other: 'Wort' },
@@ -61,6 +78,13 @@ export const DE_COURSE: CourseApi = {
   newLeftToday: de.newLeftToday,
   dailyNewTarget: de.dailyNewTarget,
   bumpStreak: de.bumpStreak,
+  getDueAll: de.getDueAll,
+  getNewWords: de.getNewWords,
+  findWord: (level, cat, word) => getCategory(level, cat)?.words.find((w) => w.de === word),
+  getDueGrammar: de.getDueGrammar,
+  contextPool: () => buildPool((level, cat) => de.studiedWords(level, cat)),
+  totalWords: () => Object.values(CATEGORIES).reduce((n, cats) => n + cats.reduce((m, c) => m + c.words.length, 0), 0),
+  normalize: fold,
 }
 
 const Ctx = createContext<CourseApi>(DE_COURSE)

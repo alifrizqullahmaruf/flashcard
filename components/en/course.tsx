@@ -1,24 +1,32 @@
 'use client'
 /**
  * Klar English for the shared study screens: English progress (course 'en'),
- * English audio (Piper files from Fase 2d, device voice en-GB until then), no gender drill.
+ * English audio, no gender drill.
  */
 import type { ReactNode } from 'react'
 import { CourseProvider, type CourseApi } from '@/components/learn/course'
 import { makeSpeaker, type AudioEntry } from '@/components/learn/audio'
 import * as en from '@/lib/en/progress'
+import EN_AUDIO from '@/lib/en/audio-manifest.json'
+import { enAudioKey } from '@/lib/en/speech'
+import { foldEn } from '@/lib/en/spelling'
+import { buildPool } from '@/lib/de/context'
+import { EN_CATEGORIES } from '@/lib/en/content'
+import EN_VISUALS_RAW from '@/lib/en/visuals.json'
+import type { Visual } from '@/components/learn/course'
 
-/** English audio manifest — filled by the audio build in Fase 2d. */
-const EN_AUDIO: Record<string, AudioEntry> = {}
-const enKey = (text: string) => text.trim().replace(/\s+/g, ' ')
+/** Card pictures, keyed "word|meaning" (scripts/en-visual/build.ts). */
+const EN_VISUALS = EN_VISUALS_RAW as Record<string, Visual>
 
-export const enSpeaker = makeSpeaker(EN_AUDIO, enKey, 'en-GB')
+/** English audio: Piper "cori" files (en_GB, public-domain dataset) → device voice en-GB. */
+export const enSpeaker = makeSpeaker(EN_AUDIO as Record<string, AudioEntry>, enAudioKey, 'en-GB')
 
 export const EN_COURSE: CourseApi = {
   course: 'en',
   base: '/en',
   speaker: enSpeaker,
-  visual: () => undefined, // card pictures: Fase 2d
+  visual: (w) => EN_VISUALS[`${w.de}|${w.id}`],
+  loadIcons: () => import('@/lib/en/visual-icons.json').then((m) => m.default as Record<string, string>),
   hasGender: false,
   langName: 'Inggris',
   kindLabels: { noun: 'Noun', verb: 'Verb', adj: 'Adjective', num: 'Number', other: 'Word' },
@@ -31,6 +39,13 @@ export const EN_COURSE: CourseApi = {
   newLeftToday: en.newLeftToday,
   dailyNewTarget: en.dailyNewTarget,
   bumpStreak: en.bumpStreak,
+  getDueAll: en.getDueAll,
+  getNewWords: en.getNewWords,
+  findWord: en.findWord,
+  getDueGrammar: en.getDueGrammar,
+  contextPool: () => buildPool((level, cat) => en.studiedWords(level, cat), EN_CATEGORIES),
+  totalWords: en.totalWords,
+  normalize: foldEn, // IELTS: UK and US spelling both accepted
 }
 
 /** Wraps every /en page (mounted in app/en/layout.tsx). */

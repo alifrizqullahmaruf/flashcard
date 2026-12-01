@@ -116,11 +116,11 @@ Setiap tugas: tsc, lint, tes, uji browser lebar HP. Setiap fase: build, commit, 
 |---|---|---|
 | 2a | Daftar kata resmi: `scripts/en-vocab/import.ts` → `lib/en/wordlist.ts` (NGSL 2.809 · BSL 1.744 · NGSL-Spoken 720 = **4.577 headword unik** + peringkat frekuensi, kredit CC BY-SA di header) | ✅ 30 Nov |
 | 2b | Layar kartu dibuat **per kursus** lewat `components/learn/course.tsx` (Klar Deutsch = default) + mesin audio `components/learn/audio.ts`. Klar Deutsch identik (3 mode kartu dibandingkan dengan kode lama: struktur sama). English: `lib/en/progress.ts` (kunci `en:`), `components/en/course.tsx` (suara en-GB, label "Noun/Verb", "Indonesia → Inggris", tanpa mode Artikel), rute `/en/kartu/[level]/[cat]`. Diuji ujung-ke-ujung dengan dek uji sementara | ✅ 30 Nov |
-| 2b-sisa | "Hari ini" (DailySession) & Latihan konteks untuk English — dikerjakan bersama 2c, saat kartu English pertama ada | |
-| 2c | Isi kartu per topik GT (arti Indonesia, contoh + terjemahan, kolokasi, UK/US, level CEFR); ±300 kata per batch, mulai dari topik Listening P1–2; audit bahasa tiap batch | |
-| 2d | Audio (suara Piper "Boleh") + gambar kartu (emoji dicari dari label bahasa Inggris) | |
-| 2e | Mode ejaan/dikte (UK & US diterima) + kartu kolokasi | |
-| 2f | Halaman Kredit Klar English (NGSL/BSL CC BY-SA, CEFR-J, suara, Fluent Emoji) | |
+| 2b-sisa | "Hari ini" (`/en/hari-ini`) & Latihan konteks (`/en/konteks`) memakai layar Klar Deutsch lewat konteks kursus; Klar Deutsch identik (Latihan konteks dibandingkan dengan kode lama) | ✅ 30 Nov |
+| 2c | **31 dek, 3.047 kata** (`lib/en/vocab/*`, spesifikasi `02-spec-kosakata.md`). Ditulis 11 penulis paralel → validator (`scripts/en-vocab/validate.ts`) → duplikat antar-dek diselesaikan (`dedupe.ts`; 25 homograf beda arti sengaja dipertahankan, `homographs.ts`) → kata penting yang hilang ditambah → **audit bahasa 8 pemeriksa: 108 koreksi** (terjemahan, kolokasi, ejaan UK, fakta UK dicek ke gov.uk/acas/hse: upah minimum 2026, visa care worker, fit note, UK GDPR, dll.). Urutan belajar Listening-first: angka & tanggal → data diri → tempat tinggal → … → dek kerja B2 | ✅ 30 Nov |
+| 2d | Audio suara Piper **Cori** (en_GB, dataset LibriVox domain publik) untuk 6.066 teks (`build.py --course en`); gambar kartu Fluent Flat dipilih per kata (`scripts/en-visual`), kunci kata+arti agar homograf punya gambar sendiri | selesai (6.066 audio · 433 gambar) |
+| 2e | Dikte/kalimat rumpang menerima **ejaan UK & US** (`lib/en/spelling.ts`, aturan resmi IELTS); kolokasi & jebakan terjemahan langsung ada di hint setiap kartu | ✅ 30 Nov |
+| 2f | Halaman `/en/kredit`: NGSL/BSL/NGSL-Spoken CC BY-SA 4.0 (data turunan ikut CC BY-SA), suara Cori, Fluent Emoji | ✅ 30 Nov |
 
 ### UI bersama (30 Nov 2026) — Klar English = tampilan Klar Deutsch
 Komponen di `components/learn/` dipakai **kedua** kursus. Ubah satu tempat → keduanya ikut berubah.

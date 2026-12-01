@@ -71,6 +71,9 @@ export default function EnProgress() {
         </ListCard>
       </Section>
 
+      <Link href="/en/kredit" className="text-xs font-bold text-ink-subtle underline self-center">
+        Kredit & lisensi
+      </Link>
       <Disclaimer />
     </div>
   )

@@ -1,7 +1,9 @@
 'use client'
-import { BookOpen, Layers } from 'lucide-react'
+import Link from 'next/link'
+import { BookOpen, ChevronRight, Layers } from 'lucide-react'
 import { Logo } from '@/components/learn/Logo'
-import { CountsCard, CourseSwitcher, Heading, ProgressRow, RowLink, Section, StreakChip } from '@/components/learn/ui'
+import { CourseSwitcher, Heading, ProgressRow, RowLink, Section, StreakChip } from '@/components/learn/ui'
+import { EnContextCard, EnTodayCard } from '@/components/en/EnToday'
 import { AccountChip } from '@/components/de/Account'
 import { Disclaimer } from '@/components/en/Disclaimer'
 import { useProgress } from '@/lib/de/useProgress'
@@ -9,6 +11,7 @@ import { levelForBand, EN_LEVELS } from '@/lib/en/levels'
 import { daysUntil, getEnProfile } from '@/lib/en/profile'
 import { overallBand } from '@/lib/en/score'
 import { destination } from '@/lib/en/targets'
+import { EN_CATEGORIES } from '@/lib/en/content'
 
 const fmt = (b: number) => b.toFixed(1).replace('.', ',')
 
@@ -36,16 +39,8 @@ export default function EnHome() {
 
       <section className="flex flex-col gap-3">
         <Heading as="div" label="Today" title="Hari ini" />
-        <CountsCard
-          counts={[
-            { n: 0, label: 'Ulang' },
-            { n: 0, label: 'Kata baru' },
-            { n: 0, label: 'Grammar' },
-          ]}
-          cta={null}
-          emptyText="Kosakata & latihan sedang disiapkan. Targetmu sudah tersimpan."
-          footnote={`Kata baru hari ini 0/${p.dailyNew}`}
-        />
+        <EnTodayCard />
+        <EnContextCard />
       </section>
 
       <Section label="Target tes">
@@ -68,13 +63,19 @@ export default function EnHome() {
         />
       </Section>
 
-      <Section label={`Kosakata ${level.label}`} action={{ href: '/en/kartu', text: 'Semua' }}>
-        <RowLink
-          href="/en/kartu"
-          icon={<Layers size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
-          title="Kosakata kerja & sehari-hari"
-          subtitle="±3.000 kata inti · segera hadir"
-        />
+      <Section label="Kosakata B1" action={{ href: '/en/kartu', text: `Semua (${EN_CATEGORIES.b1.length + EN_CATEGORIES.b2.length})` }}>
+        <ul className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint overflow-hidden">
+          {EN_CATEGORIES.b1.slice(0, 5).map((c) => (
+            <li key={c.slug}>
+              <Link href={`/en/kartu/b1/${c.slug}`} className="flex items-center gap-3 px-4 py-3 active:bg-bg-soft transition-colors">
+                <Layers size={16} className="text-ink-muted" />
+                <span className="flex-1 font-medium">{c.title}</span>
+                <span className="text-sm text-ink-subtle">{c.words.length}</span>
+                <ChevronRight size={16} strokeWidth={1.75} className="text-ink-subtle" />
+              </Link>
+            </li>
+          ))}
+        </ul>
       </Section>
 
       <Disclaimer />

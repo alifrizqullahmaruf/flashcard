@@ -1,0 +1,1363 @@
+{
+ "date|tanggal": {
+  "icon": "calendar"
+ },
+ "weight|berat": {
+  "icon": "balance-scale"
+ },
+ "measure|mengukur": {
+  "icon": "straight-ruler"
+ },
+ "male|laki-laki, pria": {
+  "icon": "male-sign"
+ },
+ "female|perempuan, wanita": {
+  "icon": "female-sign"
+ },
+ "engaged|bertunangan": {
+  "icon": "ring"
+ },
+ "married|menikah, sudah kawin": {
+  "icon": "wedding",
+  "doubt": true
+ },
+ "sign|menandatangani": {
+  "icon": "writing-hand"
+ },
+ "tick|mencentang; tanda centang": {
+  "icon": "check-box-with-check"
+ },
+ "proof of identity|bukti identitas": {
+  "icon": "identification-card"
+ },
+ "child|anak": {
+  "icon": "child"
+ },
+ "baby|bayi": {
+  "icon": "baby"
+ },
+ "adult|orang dewasa": {
+  "icon": "person"
+ },
+ "elderly|lanjut usia": {
+  "icon": "older-person"
+ },
+ "bald|botak": {
+  "icon": "person-bald"
+ },
+ "curly|keriting": {
+  "icon": "person-curly-hair"
+ },
+ "beard|janggut, jenggot": {
+  "icon": "person-beard"
+ },
+ "cheerful|ceria": {
+  "icon": "grinning-face-with-smiling-eyes"
+ },
+ "block of flats|gedung apartemen": {
+  "icon": "office-building"
+ },
+ "detached house|rumah tunggal (berdiri sendiri)": {
+  "icon": "house-with-garden"
+ },
+ "terraced house|rumah deret": {
+  "icon": "houses"
+ },
+ "bungalow|rumah satu lantai": {
+  "icon": "house",
+  "doubt": true
+ },
+ "lift|lift, elevator": {
+  "icon": "elevator"
+ },
+ "parking space|tempat parkir": {
+  "icon": "p-button"
+ },
+ "sofa|sofa": {
+  "icon": "couch-and-lamp"
+ },
+ "furniture|perabot, mebel": {
+  "icon": "chair",
+  "doubt": true
+ },
+ "key|kunci (anak kunci)": {
+  "icon": "key"
+ },
+ "pet|hewan peliharaan": {
+  "icon": "paw-prints"
+ },
+ "move house|pindah rumah": {
+  "icon": "package",
+  "doubt": true
+ },
+ "location|lokasi": {
+  "icon": "round-pushpin"
+ },
+ "ticket|tiket, karcis": {
+  "icon": "ticket"
+ },
+ "turn left|belok kiri": {
+  "icon": "left-arrow"
+ },
+ "straight on|lurus terus": {
+  "icon": "up-arrow"
+ },
+ "traffic lights|lampu lalu lintas": {
+  "icon": "vertical-traffic-light"
+ },
+ "pedestrian|pejalan kaki": {
+  "icon": "person-walking"
+ },
+ "motorway|jalan tol, jalan bebas hambatan": {
+  "icon": "motorway"
+ },
+ "underground|kereta bawah tanah": {
+  "icon": "metro"
+ },
+ "tram|trem": {
+  "icon": "tram"
+ },
+ "coach|bus antarkota, bus pariwisata": {
+  "icon": "oncoming-bus"
+ },
+ "bus stop|halte bus": {
+  "icon": "bus-stop"
+ },
+ "station|stasiun": {
+  "icon": "station"
+ },
+ "taxi rank|pangkalan taksi": {
+  "icon": "taxi",
+  "doubt": true
+ },
+ "carriage|gerbong (kereta)": {
+  "icon": "railway-car"
+ },
+ "seat|kursi, tempat duduk": {
+  "icon": "seat"
+ },
+ "car park|tempat parkir": {
+  "icon": "p-button"
+ },
+ "petrol|bensin": {
+  "icon": "fuel-pump"
+ },
+ "driving licence|SIM (surat izin mengemudi)": {
+  "icon": "identification-card"
+ },
+ "vehicle|kendaraan": {
+  "icon": "automobile"
+ },
+ "cyclist|pesepeda": {
+  "icon": "person-biking"
+ },
+ "tyre|ban": {
+  "icon": "wheel"
+ },
+ "map|peta": {
+  "icon": "world-map"
+ },
+ "sign|rambu, papan petunjuk": {
+  "icon": "placard"
+ },
+ "ferry|kapal feri": {
+  "icon": "ferry"
+ },
+ "bridge|jembatan": {
+  "icon": "bridge-at-night"
+ },
+ "announcement|pengumuman": {
+  "icon": "loudspeaker"
+ },
+ "roadworks|perbaikan jalan": {
+  "icon": "construction"
+ },
+ "luggage|bagasi, barang bawaan": {
+  "icon": "luggage"
+ },
+ "suitcase|koper": {
+  "icon": "luggage"
+ },
+ "backpack|ransel": {
+  "icon": "backpack"
+ },
+ "hotel|hotel": {
+  "icon": "hotel"
+ },
+ "reception|resepsionis, meja depan": {
+  "icon": "bellhop-bell"
+ },
+ "passport control|pemeriksaan paspor, imigrasi": {
+  "icon": "passport-control"
+ },
+ "customs|bea cukai": {
+  "icon": "customs"
+ },
+ "flight|penerbangan": {
+  "icon": "airplane"
+ },
+ "take off|lepas landas": {
+  "icon": "airplane-departure"
+ },
+ "land|mendarat": {
+  "icon": "airplane-arrival"
+ },
+ "holiday|liburan": {
+  "icon": "beach-with-umbrella"
+ },
+ "campsite|lokasi perkemahan": {
+  "icon": "tent"
+ },
+ "resort|tempat peristirahatan, resor": {
+  "icon": "desert-island"
+ },
+ "cruise|pesiar, pelayaran wisata": {
+  "icon": "passenger-ship"
+ },
+ "safe|brankas": {
+  "icon": "locked-with-key",
+  "doubt": true
+ },
+ "valuables|barang berharga": {
+  "icon": "gem-stone",
+  "doubt": true
+ },
+ "wake-up call|panggilan bangun pagi": {
+  "icon": "alarm-clock"
+ },
+ "boarding pass|pas naik pesawat, boarding pass": {
+  "icon": "ticket",
+  "doubt": true
+ },
+ "window seat|kursi dekat jendela": {
+  "icon": "seat",
+  "doubt": true
+ },
+ "shuttle|bus antar-jemput": {
+  "icon": "minibus",
+  "doubt": true
+ },
+ "receipt|struk, kuitansi": {
+  "icon": "receipt"
+ },
+ "price tag|label harga": {
+  "icon": "label"
+ },
+ "delivery|pengiriman, pengantaran": {
+  "icon": "delivery-truck"
+ },
+ "parcel|paket": {
+  "icon": "package"
+ },
+ "trolley|troli (belanja)": {
+  "icon": "shopping-cart"
+ },
+ "basket|keranjang": {
+  "icon": "basket"
+ },
+ "carrier bag|kantong belanja (plastik)": {
+  "icon": "shopping-bags"
+ },
+ "department store|toserba (toko serba ada)": {
+  "icon": "department-store"
+ },
+ "shopping centre|pusat perbelanjaan, mal": {
+  "icon": "department-store"
+ },
+ "shop|toko; berbelanja": {
+  "icon": "convenience-store"
+ },
+ "gift-wrap|membungkus kado": {
+  "icon": "wrapped-gift"
+ },
+ "change|uang kembalian; uang receh": {
+  "icon": "coin",
+  "doubt": true
+ },
+ "cash|uang tunai": {
+  "icon": "pound-banknote"
+ },
+ "note|uang kertas": {
+  "icon": "pound-banknote"
+ },
+ "cash machine|ATM; mesin uang": {
+  "icon": "atm-sign"
+ },
+ "card|kartu": {
+  "icon": "credit-card"
+ },
+ "credit card|kartu kredit": {
+  "icon": "credit-card"
+ },
+ "PIN|PIN": {
+  "icon": "input-numbers"
+ },
+ "coin|koin; uang logam": {
+  "icon": "coin"
+ },
+ "wallet|dompet": {
+  "icon": "purse",
+  "doubt": true
+ },
+ "branch|cabang (bank)": {
+  "icon": "bank"
+ },
+ "exchange rate|kurs; nilai tukar": {
+  "icon": "currency-exchange"
+ },
+ "GP|dokter umum": {
+  "icon": "health-worker"
+ },
+ "medicine|obat": {
+  "icon": "pill"
+ },
+ "tablet|tablet (obat)": {
+  "icon": "pill"
+ },
+ "injection|suntikan": {
+  "icon": "syringe"
+ },
+ "vaccination|vaksinasi": {
+  "icon": "syringe"
+ },
+ "cream|krim; salep": {
+  "icon": "lotion-bottle",
+  "doubt": true
+ },
+ "injury|cedera; luka": {
+  "icon": "face-with-head-bandage"
+ },
+ "sneeze|bersin": {
+  "icon": "sneezing-face"
+ },
+ "ill|sakit": {
+  "icon": "face-with-thermometer"
+ },
+ "have a temperature|demam": {
+  "icon": "thermometer"
+ },
+ "vomit|muntah": {
+  "icon": "face-vomiting"
+ },
+ "feel sick|mual": {
+  "icon": "nauseated-face"
+ },
+ "dizzy|pusing (berputar)": {
+  "icon": "face-with-spiral-eyes"
+ },
+ "virus|virus": {
+  "icon": "microbe"
+ },
+ "X-ray|rontgen": {
+  "icon": "x-ray"
+ },
+ "bleed|berdarah": {
+  "icon": "drop-of-blood"
+ },
+ "check-up|pemeriksaan rutin": {
+  "icon": "stethoscope",
+  "doubt": true
+ },
+ "ambulance|ambulans": {
+  "icon": "ambulance"
+ },
+ "hospital|rumah sakit": {
+  "icon": "hospital"
+ },
+ "plaster|plester (luka)": {
+  "icon": "adhesive-bandage"
+ },
+ "dentist|dokter gigi": {
+  "icon": "tooth"
+ },
+ "optician|ahli optik": {
+  "icon": "glasses"
+ },
+ "pregnant|hamil": {
+  "icon": "pregnant-woman"
+ },
+ "emergency|darurat; keadaan gawat": {
+  "icon": "police-car-light"
+ },
+ "weights|beban (angkat beban)": {
+  "icon": "person-lifting-weights"
+ },
+ "locker|loker": {
+  "icon": "left-luggage",
+  "doubt": true
+ },
+ "swim|berenang": {
+  "icon": "person-swimming"
+ },
+ "swimming costume|baju renang (perempuan)": {
+  "icon": "one-piece-swimsuit"
+ },
+ "lifeguard|penjaga kolam; penjaga pantai": {
+  "icon": "ring-buoy",
+  "doubt": true
+ },
+ "sauna|sauna": {
+  "icon": "person-in-steamy-room"
+ },
+ "yoga|yoga": {
+  "icon": "person-in-lotus-position"
+ },
+ "cycling|bersepeda": {
+  "icon": "person-biking"
+ },
+ "hiking|mendaki; jalan jauh di alam": {
+  "icon": "hiking-boot"
+ },
+ "jogging|joging": {
+  "icon": "person-running"
+ },
+ "win|menang": {
+  "icon": "trophy"
+ },
+ "trainers|sepatu olahraga": {
+  "icon": "running-shoe"
+ },
+ "racket|raket": {
+  "icon": "badminton",
+  "doubt": true
+ },
+ "goggles|kacamata renang": {
+  "icon": "goggles"
+ },
+ "museum|museum": {
+  "icon": "classical-building"
+ },
+ "gallery|galeri": {
+  "icon": "framed-picture"
+ },
+ "theatre|teater; gedung pertunjukan": {
+  "icon": "performing-arts"
+ },
+ "cinema|bioskop": {
+  "icon": "cinema"
+ },
+ "instrument|alat musik": {
+  "icon": "violin",
+  "doubt": true
+ },
+ "board game|permainan papan": {
+  "icon": "game-die"
+ },
+ "gardening|berkebun": {
+  "icon": "seedling",
+  "doubt": true
+ },
+ "photography|fotografi": {
+  "icon": "camera"
+ },
+ "camping|berkemah": {
+  "icon": "camping"
+ },
+ "dancing|menari; dansa": {
+  "icon": "woman-dancing"
+ },
+ "muscle|otot": {
+  "icon": "flexed-biceps"
+ },
+ "craft|kerajinan tangan": {
+  "icon": "yarn",
+  "doubt": true
+ },
+ "graduate|lulus (kuliah); lulusan": {
+  "icon": "student"
+ },
+ "lecturer|dosen": {
+  "icon": "teacher"
+ },
+ "textbook|buku pelajaran; buku teks": {
+  "icon": "blue-book"
+ },
+ "take notes|mencatat": {
+  "icon": "writing-hand"
+ },
+ "exam|ujian": {
+  "icon": "memo"
+ },
+ "certificate|sertifikat; ijazah": {
+  "icon": "scroll"
+ },
+ "diploma|diploma": {
+  "icon": "scroll"
+ },
+ "degree|gelar sarjana": {
+  "icon": "graduation-cap"
+ },
+ "vote|memilih (dalam pemilu); suara": {
+  "icon": "ballot-box-with-ballot"
+ },
+ "library|perpustakaan": {
+  "icon": "books"
+ },
+ "audiobook|buku audio": {
+  "icon": "headphone"
+ },
+ "post office|kantor pos": {
+  "icon": "post-office"
+ },
+ "police station|kantor polisi": {
+  "icon": "police-car"
+ },
+ "fire station|kantor pemadam kebakaran": {
+  "icon": "fire-engine"
+ },
+ "noise|kebisingan; suara bising": {
+  "icon": "speaker-high-volume"
+ },
+ "quiet|tenang; sepi": {
+  "icon": "shushing-face"
+ },
+ "playground|taman bermain anak": {
+  "icon": "playground-slide"
+ },
+ "public toilets|toilet umum": {
+  "icon": "restroom"
+ },
+ "bin|tempat sampah": {
+  "icon": "wastebasket"
+ },
+ "recycling|daur ulang; barang daur ulang": {
+  "icon": "recycling-symbol"
+ },
+ "post box|kotak pos (untuk mengirim surat)": {
+  "icon": "postbox"
+ },
+ "chef|koki; juru masak": {
+  "icon": "cook"
+ },
+ "fry|menggoreng": {
+  "icon": "cooking"
+ },
+ "dessert|hidangan penutup": {
+  "icon": "shortcake"
+ },
+ "bill|tagihan; bon": {
+  "icon": "receipt"
+ },
+ "takeaway|makanan bawa pulang; restoran take-away": {
+  "icon": "takeout-box"
+ },
+ "pub|pub; kedai minum": {
+  "icon": "beer-mug",
+  "doubt": true
+ },
+ "nut|kacang (keras, mis. almond)": {
+  "icon": "peanuts",
+  "doubt": true
+ },
+ "dairy|produk susu": {
+  "icon": "glass-of-milk",
+  "doubt": true
+ },
+ "breakfast|sarapan": {
+  "icon": "croissant",
+  "doubt": true
+ },
+ "packed lunch|bekal makan siang": {
+  "icon": "bento-box"
+ },
+ "tea|teh; (UK informal) makan malam": {
+  "icon": "teapot"
+ },
+ "delicious|lezat; enak sekali": {
+  "icon": "face-savoring-food"
+ },
+ "tasty|enak; gurih": {
+  "icon": "face-savoring-food"
+ },
+ "spicy|pedas": {
+  "icon": "hot-pepper"
+ },
+ "sour|asam": {
+  "icon": "lemon"
+ },
+ "salty|asin": {
+  "icon": "salt"
+ },
+ "sweet|manis; permen": {
+  "icon": "candy"
+ },
+ "cutlery|alat makan (sendok, garpu, pisau)": {
+  "icon": "fork-and-knife"
+ },
+ "knife|pisau": {
+  "icon": "kitchen-knife"
+ },
+ "spoon|sendok": {
+  "icon": "spoon"
+ },
+ "bowl|mangkuk": {
+  "icon": "bowl-with-spoon"
+ },
+ "chips|kentang goreng": {
+  "icon": "french-fries"
+ },
+ "biscuit|biskuit; kue kering": {
+  "icon": "cookie"
+ },
+ "jacket potato|kentang panggang utuh (dengan isian)": {
+  "icon": "potato"
+ },
+ "seafood|makanan laut": {
+  "icon": "shrimp"
+ },
+ "beef|daging sapi": {
+  "icon": "cut-of-meat",
+  "doubt": true
+ },
+ "vegetable|sayur; sayuran": {
+  "icon": "broccoli"
+ },
+ "tap water|air keran": {
+  "icon": "potable-water"
+ },
+ "soft drink|minuman ringan (tanpa alkohol)": {
+  "icon": "cup-with-straw"
+ },
+ "meal|makanan; waktu makan": {
+  "icon": "fork-and-knife-with-plate"
+ },
+ "celebrate|merayakan": {
+  "icon": "partying-face"
+ },
+ "celebration|perayaan": {
+  "icon": "confetti-ball"
+ },
+ "party|pesta": {
+  "icon": "party-popper"
+ },
+ "wedding|pernikahan; resepsi nikah": {
+  "icon": "wedding"
+ },
+ "bride|pengantin perempuan": {
+  "icon": "person-with-veil"
+ },
+ "groom|pengantin laki-laki": {
+  "icon": "person-in-tuxedo"
+ },
+ "engagement|pertunangan": {
+  "icon": "ring"
+ },
+ "birthday|ulang tahun": {
+  "icon": "birthday-cake"
+ },
+ "graduation|wisuda; kelulusan": {
+  "icon": "graduation-cap"
+ },
+ "fireworks|kembang api": {
+  "icon": "fireworks"
+ },
+ "present|hadiah; kado": {
+  "icon": "wrapped-gift"
+ },
+ "gift|hadiah; pemberian": {
+  "icon": "wrapped-gift"
+ },
+ "applause|tepuk tangan": {
+  "icon": "clapping-hands"
+ },
+ "toast|bersulang": {
+  "icon": "clinking-glasses"
+ },
+ "balloon|balon": {
+  "icon": "balloon"
+ },
+ "prize|hadiah (lomba/undian)": {
+  "icon": "trophy"
+ },
+ "award|penghargaan": {
+  "icon": "sports-medal"
+ },
+ "Christmas|Natal": {
+  "icon": "christmas-tree"
+ },
+ "barbecue|barbekyu; pesta panggang": {
+  "icon": "meat-on-bone",
+  "doubt": true
+ },
+ "funeral|pemakaman (upacara)": {
+  "icon": "coffin"
+ },
+ "invitation|undangan": {
+  "icon": "love-letter"
+ },
+ "live music|musik langsung (live)": {
+  "icon": "musical-notes"
+ },
+ "repair|memperbaiki; perbaikan": {
+  "icon": "wrench"
+ },
+ "fix|membetulkan": {
+  "icon": "wrench"
+ },
+ "drip|menetes": {
+  "icon": "droplet"
+ },
+ "pest|hama (tikus, kecoak, dsb.)": {
+  "icon": "cockroach",
+  "doubt": true
+ },
+ "mouse|tikus kecil": {
+  "icon": "mouse"
+ },
+ "smell|bau; mencium bau": {
+  "icon": "nose"
+ },
+ "electricity|listrik": {
+  "icon": "high-voltage"
+ },
+ "plug|steker; sumbat (bak)": {
+  "icon": "electric-plug"
+ },
+ "battery|baterai": {
+  "icon": "battery"
+ },
+ "light bulb|bohlam, bola lampu": {
+  "icon": "light-bulb"
+ },
+ "tap|keran": {
+  "icon": "potable-water",
+  "doubt": true
+ },
+ "toilet|toilet, kloset": {
+  "icon": "toilet"
+ },
+ "shower|pancuran, shower": {
+  "icon": "shower"
+ },
+ "wall|dinding, tembok": {
+  "icon": "brick"
+ },
+ "lock|kunci (pada pintu); mengunci": {
+  "icon": "locked"
+ },
+ "doorbell|bel pintu": {
+  "icon": "bell",
+  "doubt": true
+ },
+ "plumber|tukang ledeng, tukang pipa": {
+  "icon": "plunger",
+  "doubt": true
+ },
+ "tradesperson|tukang (ahli bangunan)": {
+  "icon": "mechanic"
+ },
+ "handyman|tukang serba bisa": {
+  "icon": "mechanic"
+ },
+ "tool|alat, perkakas": {
+  "icon": "toolbox"
+ },
+ "ladder|tangga (lipat/sandar)": {
+  "icon": "ladder"
+ },
+ "screwdriver|obeng": {
+  "icon": "screwdriver"
+ },
+ "hammer|palu": {
+  "icon": "hammer"
+ },
+ "paint|mengecat; cat": {
+  "icon": "paintbrush"
+ },
+ "screw|sekrup": {
+  "icon": "nut-and-bolt",
+  "doubt": true
+ },
+ "DIY|kerjakan sendiri (pertukangan)": {
+  "icon": "hammer-and-wrench"
+ },
+ "weather|cuaca": {
+  "icon": "sun-behind-rain-cloud"
+ },
+ "temperature|suhu": {
+  "icon": "thermometer"
+ },
+ "sunny|cerah (bermatahari)": {
+  "icon": "sun"
+ },
+ "sunshine|sinar matahari": {
+  "icon": "sun-with-face"
+ },
+ "cloudy|berawan": {
+  "icon": "sun-behind-cloud"
+ },
+ "overcast|mendung (langit tertutup awan)": {
+  "icon": "cloud"
+ },
+ "rain|hujan": {
+  "icon": "cloud-with-rain"
+ },
+ "snow|salju; turun salju": {
+  "icon": "cloud-with-snow"
+ },
+ "ice|es": {
+  "icon": "ice"
+ },
+ "fog|kabut": {
+  "icon": "fog"
+ },
+ "wind|angin": {
+  "icon": "wind-face"
+ },
+ "windy|berangin": {
+  "icon": "wind-face"
+ },
+ "storm|badai": {
+  "icon": "cloud-with-lightning-and-rain"
+ },
+ "thunderstorm|badai petir": {
+  "icon": "cloud-with-lightning-and-rain"
+ },
+ "lightning|kilat; petir (cahaya)": {
+  "icon": "cloud-with-lightning"
+ },
+ "heatwave|gelombang panas": {
+  "icon": "hot-face"
+ },
+ "freezing|sangat dingin; membeku": {
+  "icon": "cold-face"
+ },
+ "spring|musim semi": {
+  "icon": "cherry-blossom"
+ },
+ "summer|musim panas": {
+  "icon": "sunflower"
+ },
+ "autumn|musim gugur": {
+  "icon": "fallen-leaf"
+ },
+ "winter|musim dingin": {
+  "icon": "snowman-without-snow"
+ },
+ "pollution|polusi; pencemaran": {
+  "icon": "factory",
+  "doubt": true
+ },
+ "recycle|mendaur ulang": {
+  "icon": "recycling-symbol"
+ },
+ "forest|hutan": {
+  "icon": "evergreen-tree"
+ },
+ "countryside|pedesaan": {
+  "icon": "national-park",
+  "doubt": true
+ },
+ "coast|pantai; pesisir": {
+  "icon": "beach-with-umbrella",
+  "doubt": true
+ },
+ "plant|menanam": {
+  "icon": "seedling"
+ },
+ "fuel|bahan bakar": {
+  "icon": "fuel-pump"
+ },
+ "chemical|bahan kimia": {
+  "icon": "test-tube"
+ },
+ "toxic|beracun": {
+  "icon": "skull-and-crossbones"
+ },
+ "weather warning|peringatan cuaca": {
+  "icon": "warning"
+ },
+ "email|email, surel": {
+  "icon": "e-mail"
+ },
+ "password|kata sandi": {
+  "icon": "key"
+ },
+ "signal|sinyal": {
+  "icon": "antenna-bars"
+ },
+ "computer|komputer": {
+  "icon": "desktop-computer"
+ },
+ "laptop|laptop": {
+  "icon": "laptop"
+ },
+ "mobile phone|ponsel, HP": {
+  "icon": "mobile-phone"
+ },
+ "keyboard|papan ketik, keyboard": {
+  "icon": "keyboard"
+ },
+ "charge|mengisi daya": {
+  "icon": "battery"
+ },
+ "Wi-Fi|Wi-Fi": {
+  "icon": "wireless"
+ },
+ "internet|internet": {
+  "icon": "globe-with-meridians"
+ },
+ "folder|folder, map": {
+  "icon": "file-folder"
+ },
+ "document|dokumen": {
+  "icon": "page-facing-up"
+ },
+ "printer|printer, mesin cetak": {
+  "icon": "printer"
+ },
+ "link|tautan": {
+  "icon": "link"
+ },
+ "search|mencari": {
+  "icon": "magnifying-glass-tilted-left"
+ },
+ "attach|melampirkan": {
+  "icon": "paperclip"
+ },
+ "attachment|lampiran": {
+  "icon": "paperclip"
+ },
+ "delete|menghapus": {
+  "icon": "wastebasket"
+ },
+ "save|menyimpan": {
+  "icon": "floppy-disk"
+ },
+ "camera|kamera": {
+  "icon": "camera"
+ },
+ "microphone|mikrofon": {
+  "icon": "microphone"
+ },
+ "headphones|headphone": {
+  "icon": "headphone"
+ },
+ "volume|volume, keras suara": {
+  "icon": "speaker-high-volume"
+ },
+ "message|pesan": {
+  "icon": "speech-balloon"
+ },
+ "inbox|kotak masuk": {
+  "icon": "inbox-tray"
+ },
+ "ring|menelepon": {
+  "icon": "telephone-receiver"
+ },
+ "click|mengeklik": {
+  "icon": "computer-mouse",
+  "doubt": true
+ },
+ "settings|pengaturan": {
+  "icon": "gear"
+ },
+ "notification|notifikasi, pemberitahuan": {
+  "icon": "bell"
+ },
+ "secure|aman (terlindungi)": {
+  "icon": "locked",
+  "doubt": true
+ },
+ "disappointed|kecewa": {
+  "icon": "disappointed-face",
+  "doubt": true
+ },
+ "embarrassed|malu": {
+  "icon": "flushed-face",
+  "doubt": true
+ },
+ "cleaner|petugas kebersihan": {
+  "icon": "broom",
+  "doubt": true
+ },
+ "labourer|buruh, kuli": {
+  "icon": "construction-worker",
+  "doubt": true
+ },
+ "handshake|jabat tangan": {
+  "icon": "handshake"
+ },
+ "nervous|gugup": {
+  "icon": "anxious-face-with-sweat"
+ },
+ "multitask|mengerjakan beberapa hal sekaligus": {
+  "icon": "person-juggling",
+  "doubt": true
+ },
+ "night shift|sif malam": {
+  "icon": "crescent-moon",
+  "doubt": true
+ },
+ "manager|manajer": {
+  "icon": "office-worker"
+ },
+ "ID badge|kartu identitas karyawan": {
+  "icon": "identification-card"
+ },
+ "swipe card|kartu akses (gesek)": {
+  "icon": "credit-card",
+  "doubt": true
+ },
+ "stationery|alat tulis kantor": {
+  "icon": "pencil",
+  "doubt": true
+ },
+ "filing cabinet|lemari arsip": {
+  "icon": "file-cabinet"
+ },
+ "memo|memo": {
+  "icon": "memo"
+ },
+ "warning|peringatan": {
+  "icon": "warning"
+ },
+ "noticeboard|papan pengumuman": {
+  "icon": "pushpin",
+  "doubt": true
+ },
+ "prayer room|ruang ibadah; musala": {
+  "icon": "place-of-worship"
+ },
+ "work from home|bekerja dari rumah": {
+  "icon": "house",
+  "doubt": true
+ },
+ "front desk|meja depan; resepsionis": {
+  "icon": "bellhop-bell",
+  "doubt": true
+ },
+ "disability|disabilitas": {
+  "icon": "wheelchair-symbol"
+ },
+ "first aid|pertolongan pertama": {
+  "icon": "rescue-workers-helmet"
+ },
+ "fire alarm|alarm kebakaran": {
+  "icon": "police-car-light"
+ },
+ "fire extinguisher|alat pemadam api": {
+  "icon": "fire-extinguisher"
+ },
+ "smoke|asap": {
+  "icon": "dashing-away"
+ },
+ "hard hat|helm proyek": {
+  "icon": "construction-worker",
+  "doubt": true
+ },
+ "glove|sarung tangan": {
+  "icon": "gloves"
+ },
+ "mask|masker": {
+  "icon": "face-with-medical-mask"
+ },
+ "safety glasses|kacamata keselamatan": {
+  "icon": "goggles"
+ },
+ "high-visibility|mencolok (mudah terlihat)": {
+  "icon": "safety-vest"
+ },
+ "spill|tumpahan": {
+  "icon": "pouring-liquid",
+  "doubt": true
+ },
+ "caution|kehati-hatian; awas": {
+  "icon": "warning"
+ },
+ "warning sign|rambu peringatan": {
+  "icon": "warning"
+ },
+ "prohibited|dilarang": {
+  "icon": "prohibited"
+ },
+ "flammable|mudah terbakar": {
+  "icon": "fire"
+ },
+ "electric shock|sengatan listrik": {
+  "icon": "high-voltage"
+ },
+ "hygiene|kebersihan (kesehatan)": {
+  "icon": "soap"
+ },
+ "disinfectant|disinfektan": {
+  "icon": "lotion-bottle",
+  "doubt": true
+ },
+ "goal|tujuan, sasaran": {
+  "icon": "bullseye"
+ },
+ "praise|pujian; memuji": {
+  "icon": "clapping-hands",
+  "doubt": true
+ },
+ "calendar|kalender": {
+  "icon": "calendar"
+ },
+ "diary|agenda (buku jadwal); buku harian": {
+  "icon": "notebook-with-decorative-cover",
+  "doubt": true
+ },
+ "mute|mematikan suara (mikrofon)": {
+  "icon": "muted-speaker"
+ },
+ "video call|panggilan video": {
+  "icon": "video-camera",
+  "doubt": true
+ },
+ "show of hands|pemungutan suara dengan angkat tangan": {
+  "icon": "person-raising-hand"
+ },
+ "calm|tenang": {
+  "icon": "relieved-face"
+ },
+ "frustrated|frustrasi, kesal": {
+  "icon": "face-with-steam-from-nose",
+  "doubt": true
+ },
+ "upset|kecewa, sedih, kesal": {
+  "icon": "crying-face",
+  "doubt": true
+ },
+ "greet|menyambut, menyapa": {
+  "icon": "waving-hand"
+ },
+ "accessible|mudah diakses; ramah difabel": {
+  "icon": "wheelchair-symbol"
+ },
+ "factory|pabrik": {
+  "icon": "factory"
+ },
+ "growth|pertumbuhan": {
+  "icon": "chart-increasing"
+ },
+ "loss|kerugian": {
+  "icon": "chart-decreasing",
+  "doubt": true
+ },
+ "launch|meluncurkan": {
+  "icon": "rocket",
+  "doubt": true
+ },
+ "invoice|faktur, tagihan": {
+  "icon": "receipt"
+ },
+ "headquarters|kantor pusat": {
+  "icon": "office-building",
+  "doubt": true
+ },
+ "figures|angka, data (keuangan)": {
+  "icon": "bar-chart"
+ },
+ "Hi|Hai": {
+  "icon": "waving-hand"
+ },
+ "signature|tanda tangan": {
+  "icon": "writing-hand"
+ },
+ "police|polisi; kepolisian": {
+  "icon": "police-officer"
+ },
+ "law|hukum; undang-undang": {
+  "icon": "balance-scale"
+ },
+ "court|pengadilan": {
+  "icon": "judge",
+  "doubt": true
+ },
+ "urban|perkotaan": {
+  "icon": "cityscape"
+ },
+ "rural|pedesaan": {
+  "icon": "national-park",
+  "doubt": true
+ },
+ "public transport|transportasi umum": {
+  "icon": "bus"
+ },
+ "artificial intelligence|kecerdasan buatan": {
+  "icon": "robot"
+ },
+ "statistics|statistik; data angka": {
+  "icon": "bar-chart"
+ },
+ "trend|tren; kecenderungan": {
+  "icon": "chart-increasing"
+ },
+ "surveillance|pengawasan (dengan kamera dsb.)": {
+  "icon": "video-camera",
+  "doubt": true
+ },
+ "state school|sekolah negeri": {
+  "icon": "school",
+  "doubt": true
+ },
+ "zero|nol": {
+  "number": "0"
+ },
+ "oh|nol (saat menyebut nomor)": {
+  "number": "0"
+ },
+ "nought|nol": {
+  "number": "0"
+ },
+ "hundred|ratus": {
+  "number": "100"
+ },
+ "thousand|ribu": {
+  "number": "1,000"
+ },
+ "million|juta": {
+  "number": "1,000,000"
+ },
+ "half|setengah; separuh": {
+  "number": "½"
+ },
+ "dozen|lusin": {
+  "number": "12"
+ },
+ "per cent|persen": {
+  "number": "%"
+ },
+ "point|koma (desimal)": {
+  "number": "2.5"
+ },
+ "double|dobel (dua angka/huruf sama)": {
+  "number": "77"
+ },
+ "first|pertama; ke-1": {
+  "number": "1st"
+ },
+ "second|kedua; ke-2": {
+  "number": "2nd"
+ },
+ "third|ketiga; ke-3; sepertiga": {
+  "number": "3rd"
+ },
+ "fourth|keempat; ke-4": {
+  "number": "4th"
+ },
+ "fifth|kelima; ke-5": {
+  "number": "5th"
+ },
+ "ninth|kesembilan; ke-9": {
+  "number": "9th"
+ },
+ "twelfth|kedua belas; ke-12": {
+  "number": "12th"
+ },
+ "twenty-first|kedua puluh satu; ke-21": {
+  "number": "21st"
+ },
+ "thirteen|tiga belas": {
+  "number": "13"
+ },
+ "fifteen|lima belas": {
+  "number": "15"
+ },
+ "thirty|tiga puluh": {
+  "number": "30"
+ },
+ "fifty|lima puluh": {
+  "number": "50"
+ },
+ "once|sekali": {
+  "number": "1×"
+ },
+ "twice|dua kali": {
+  "number": "2×"
+ },
+ "o'clock|pukul (tepat)": {
+  "number": "3:00"
+ },
+ "half past|lewat setengah jam (setengah ...)": {
+  "number": "3:30"
+ },
+ "quarter past|lewat seperempat": {
+  "number": "3:15"
+ },
+ "quarter to|kurang seperempat": {
+  "number": "2:45"
+ },
+ "midday|tengah hari; pukul 12 siang": {
+  "number": "12:00"
+ },
+ "midnight|tengah malam; pukul 12 malam": {
+  "number": "00:00"
+ },
+ "24-hour clock|format 24 jam": {
+  "number": "18:00"
+ },
+ "fortnight|dua minggu": {
+  "number": "14 days"
+ },
+ "decade|dekade; sepuluh tahun": {
+  "number": "10 years"
+ },
+ "century|abad": {
+  "number": "100 years"
+ },
+ "weekday|hari kerja (Senin–Jumat)": {
+  "number": "Mon–Fri"
+ },
+ "weekend|akhir pekan": {
+  "number": "Sat–Sun"
+ },
+ "kilogram|kilogram": {
+  "number": "kg"
+ },
+ "metre|meter": {
+  "number": "m"
+ },
+ "centimetre|sentimeter": {
+  "number": "cm"
+ },
+ "kilometre|kilometer": {
+  "number": "km"
+ },
+ "mile|mil": {
+  "number": "mi"
+ },
+ "litre|liter": {
+  "number": "l"
+ },
+ "inch|inci": {
+  "number": "in"
+ },
+ "foot|kaki (ukuran ±30 cm)": {
+  "number": "ft"
+ },
+ "pound|pon (berat ±0,45 kg); pound sterling": {
+  "number": "lb / £"
+ },
+ "stone|stone (satuan berat badan ±6,35 kg)": {
+  "number": "st"
+ },
+ "pint|pint (±0,57 liter)": {
+  "number": "pt"
+ },
+ "square metre|meter persegi": {
+  "number": "m²"
+ },
+ "minimum|minimum; paling sedikit": {
+  "number": "min"
+ },
+ "maximum|maksimum; paling banyak": {
+  "number": "max"
+ },
+ "capital letter|huruf kapital": {
+  "number": "A"
+ },
+ "lower case|huruf kecil": {
+  "number": "a"
+ },
+ "hyphen|tanda hubung (-)": {
+  "number": "-"
+ },
+ "slash|garis miring (/)": {
+  "number": "/"
+ },
+ "Celsius|Celsius": {
+  "number": "°C"
+ }
+}

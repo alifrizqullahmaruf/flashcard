@@ -43,10 +43,14 @@ AF = (
 )
 
 
+# MP3 settings; Klar English uses speech-size files (Piper voices are 22.05 kHz anyway)
+MP3 = {"ar": "44100", "b": "64k"}
+
+
 def to_mp3(src: Path, dst: Path):
     dst.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
-        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af", AF, "-ac", "1", "-ar", "44100", "-b:a", "64k", str(dst)],
+        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af", AF, "-ac", "1", "-ar", MP3["ar"], "-b:a", MP3["b"], str(dst)],
         check=True,
     )
 
@@ -140,7 +144,17 @@ def main():
     ap.add_argument("--voice", required=True)
     ap.add_argument("--length-scale", type=float, default=1.08, help=">1 = a bit slower, clearer for learners")
     ap.add_argument("--no-native", action="store_true")
+    ap.add_argument("--course", choices=["de", "en"], default="de", help="en = Klar English (texts from scripts/en-audio, no native recordings)")
+    ap.add_argument("--shard", default="0/1", help="k/n: only synthesise every n-th text starting at k (run n processes in parallel, then once without --shard to write the manifest)")
     args = ap.parse_args()
+
+    global TEXTS, OUT, MANIFEST
+    if args.course == "en":
+        TEXTS = ROOT / "scripts" / "en-audio" / "texts.json"
+        OUT = ROOT / "public" / "audio" / "en"
+        MANIFEST = ROOT / "lib" / "en" / "audio-manifest.json"
+        args.no_native = True
+        MP3.update(ar="22050", b="32k")  # speech quality, half the size
 
     from piper import PiperVoice, SynthesisConfig
 
@@ -164,21 +178,24 @@ def main():
                 raw.write_bytes(fetch(info["url"]))
                 to_mp3(raw, dst)
                 time.sleep(1.5)
-            info["src"] = f"/audio/de/native/{dst.name}"
+            info["src"] = f"/audio/{args.course}/native/{dst.name}"
 
         # 2) Piper TTS for every text
         voice = PiperVoice.load(args.voice)
         cfg = SynthesisConfig(length_scale=args.length_scale, noise_scale=0.6, noise_w_scale=0.8)
+        shard_k, shard_n = (int(x) for x in args.shard.split("/"))
         for n, it in enumerate(items, 1):
             key = it["key"]
             h = hashlib.sha1(f"{key}|{args.length_scale}".encode()).hexdigest()[:12]
             dst = OUT / "tts" / f"{h}.mp3"
+            if shard_n > 1 and (n - 1) % shard_n != shard_k:
+                continue
             if not dst.exists():
                 wav = tmp / "t.wav"
                 with wave.open(str(wav), "wb") as wf:
                     voice.synthesize_wav(key, wf, syn_config=cfg)
                 to_mp3(wav, dst)
-            entry = {"tts": f"/audio/de/tts/{dst.name}"}
+            entry = {"tts": f"/audio/{args.course}/tts/{dst.name}"}
             lemma = it.get("lemma")
             if lemma and lemma in native:
                 nv = native[lemma]
@@ -190,6 +207,9 @@ def main():
             if n % 25 == 0:
                 print(f"  tts {n}/{len(items)}")
 
+    if shard_n > 1:
+        print(f"shard {args.shard} done")
+        return
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"manifest: {len(manifest)} entries, {sum(1 for v in manifest.values() if 'native' in v)} with native audio")
 
