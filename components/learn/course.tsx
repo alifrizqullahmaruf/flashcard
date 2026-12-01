@@ -15,9 +15,11 @@ import type { CourseId } from '@/lib/learn/keys'
 import type { Speaker } from './audio'
 import * as de from '@/lib/de/progress'
 import DE_VISUALS from '@/lib/de/visuals-a1.json'
-import { CATEGORIES, getCategory } from '@/lib/de/content'
+import { CATEGORIES, getCategory, getLevel } from '@/lib/de/content'
 import { buildPool, fold, type CtxRef } from '@/lib/de/context'
 import { deSpeaker } from '@/components/de/speaker'
+import { getPractice, type TopicPractice } from '@/lib/de/exercises'
+import type { TopicStatus } from '@/lib/learn/topics'
 
 export type Visual = { icon?: string; color?: string; number?: string }
 
@@ -53,6 +55,19 @@ export type CourseApi = {
   contextPool: () => CtxRef[]
   totalWords: () => number
   normalize: (s: string) => string
+  /** Materi: practice per topic, topic progress, grammar reviews, extra keys for typed answers. */
+  grammar: GrammarApi
+}
+
+export type GrammarApi = {
+  getPractice: (level: string, topic: string) => TopicPractice | undefined
+  topicTitle: (level: string, topic: string) => string | undefined
+  getTopicStatus: (level: string, topic: string) => TopicStatus
+  markRead: (level: string, topic: string) => void
+  recordPracticeScore: (level: string, topic: string, pct: number) => void
+  reviewGrammar: (level: string, topic: string, idx: number, good: boolean) => void
+  /** Letters the phone keyboard may lack, shown under typed answers (ä ö ü ß for German). */
+  typingKeys: string[]
 }
 
 export type CardRef = { level: string; cat: string; word: string }
@@ -85,6 +100,15 @@ export const DE_COURSE: CourseApi = {
   contextPool: () => buildPool((level, cat) => de.studiedWords(level, cat)),
   totalWords: () => Object.values(CATEGORIES).reduce((n, cats) => n + cats.reduce((m, c) => m + c.words.length, 0), 0),
   normalize: fold,
+  grammar: {
+    getPractice,
+    topicTitle: (level, topic) => getLevel(level)?.topics.find((t) => t.slug === topic)?.title,
+    getTopicStatus: de.getTopicStatus,
+    markRead: de.markRead,
+    recordPracticeScore: de.recordPracticeScore,
+    reviewGrammar: de.reviewGrammar,
+    typingKeys: ['ä', 'ö', 'ü', 'ß'],
+  },
 }
 
 const Ctx = createContext<CourseApi>(DE_COURSE)

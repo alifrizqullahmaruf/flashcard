@@ -1,7 +1,8 @@
 'use client'
 import Link from 'next/link'
 import { ArrowRight, Check, Circle, CircleCheck, CircleDashed, Target, Trophy } from 'lucide-react'
-import { MASTERY_PCT, getTopicStatus, markRead, topicStage, type TopicStage } from '@/lib/de/progress'
+import { MASTERY_PCT, topicStage, type TopicStage } from '@/lib/learn/topics'
+import { useCourse } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
 import { haptic } from '@/components/de/WordFaces'
 
@@ -9,6 +10,7 @@ const STAGE_LABEL: Record<TopicStage, string> = { belum: 'Belum mulai', dibaca: 
 
 /** Small status icon for the Materi list. */
 export function TopicStageIcon({ level, topic }: { level: string; topic: string }) {
+  const { getTopicStatus } = useCourse().grammar
   const s = useProgress(() => topicStage(getTopicStatus(level, topic)))
   if (s === 'dikuasai') return <CircleCheck size={20} className="text-[#15803D] shrink-0" aria-label="Dikuasai" />
   if (s === 'dibaca') return <CircleDashed size={20} className="text-ink shrink-0" aria-label="Sudah dibaca" />
@@ -17,6 +19,7 @@ export function TopicStageIcon({ level, topic }: { level: string; topic: string 
 
 /** "x/y dikuasai" bar for a level in the Materi list. */
 export function LevelTopicBar({ level, topics }: { level: string; topics: string[] }) {
+  const { getTopicStatus } = useCourse().grammar
   const n = useProgress(() => topics.filter((t) => topicStage(getTopicStatus(level, t)) === 'dikuasai').length) ?? 0
   if (!topics.length) return null
   return (
@@ -43,6 +46,7 @@ export function TopicProgress({
   nextHref?: string
   vocabDrillHref?: string
 }) {
+  const { getTopicStatus, markRead } = useCourse().grammar
   const st = useProgress(() => getTopicStatus(level, topic))
   if (!st) return <div className="skeleton h-28 rounded-card-lg" />
   const stage = topicStage(st)

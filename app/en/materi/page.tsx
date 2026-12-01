@@ -1,22 +1,17 @@
-import { ComingSoon } from '@/components/en/ComingSoon'
+import { MateriList } from '@/components/learn/Materi'
+import { EN_GRAMMAR, getEnPractice } from '@/lib/en/grammar'
 
 export const metadata = { title: 'Materi' }
 
+/** Klar English grammar — same Materi screen as Klar Deutsch. */
 export default function EnMateri() {
   return (
-    <ComingSoon
+    <MateriList
       label="Grammar"
-      title="Materi"
-      subtitle="Grammar yang paling sering menurunkan band pelajar Indonesia"
-      items={[
-        'Jamak -s & countable/uncountable',
-        'Tenses: present perfect vs past simple, bentuk masa depan',
-        'Articles a / an / the',
-        'Subject–verb agreement',
-        'Preposisi & kolokasi (jebakan terjemahan langsung)',
-        'Kalimat kompleks & kata penghubung (pembeda band 6 → 7)',
-        'Bahasa formal vs informal untuk surat',
-      ]}
+      subtitle="Grammar yang paling sering menurunkan band pelajar Indonesia."
+      levels={EN_GRAMMAR}
+      base="/en"
+      getPractice={getEnPractice}
     />
   )
 }

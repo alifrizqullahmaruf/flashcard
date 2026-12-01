@@ -209,7 +209,8 @@ Pola halaman Klar English mengikuti Klar Deutsch:
 
 **Selesai jika:** ±3.000 kata dengan audio & arti; validator 0 kesalahan.
 
-### Fase 3 — Tata bahasa yang paling menurunkan band pelajar Indonesia (2 sesi)
+### Fase 3 — Tata bahasa yang paling menurunkan band pelajar Indonesia ✅ (1 Des 2026)
+**Hasil:** 7 topik (`lib/en/grammar`, spesifikasi `03-spec-grammar.md`), 195 soal, audit bahasa 2 reviewer, 325 audio baru (Piper Cori). Layar Materi dipakai bersama Klar Deutsch (`components/learn/Materi.tsx`, HTML Jerman identik), progres topik di `lib/learn/topics.ts`, soal grammar masuk Hari ini. Cek: `npx tsx scripts/en-grammar/validate.ts` + `tests/unit/en-grammar.test.ts`.
 Materi singkat berbahasa Indonesia + ±20 latihan per topik. Urutan sesuai data kesalahan (riset §7):
 1. Jamak **-s** & countable/uncountable
 2. **Tenses** (present simple/continuous, past, present perfect vs past simple, future)

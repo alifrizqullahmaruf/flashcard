@@ -8,8 +8,9 @@ import { CATEGORIES, LEVELS, type LevelId } from './content'
 import { PRACTICE } from './exercises'
 import { isOfficial } from './official'
 import { key } from '@/lib/learn/keys'
-import { readKey, today, writeKey } from '@/lib/learn/storage'
+import { readKey, writeKey } from '@/lib/learn/storage'
 import * as srs from '@/lib/learn/srs'
+import * as topics from '@/lib/learn/topics'
 import type { CardState, Grade } from '@/lib/learn/srs'
 
 export { clearDirty, dirtyKeys, isSyncKey, markDirty, PROGRESS_EVENT, readKey, today, writeKey } from '@/lib/learn/storage'
@@ -18,7 +19,7 @@ export { dueLabel, type CardState, type Grade } from '@/lib/learn/srs'
 const C = 'de' as const
 
 export const DAILY_NEW = 10 // default new words per day (profile can override: 5/10/20)
-export const MASTERY_PCT = 80 // practice score for "Dikuasai"
+export { MASTERY_PCT } from '@/lib/learn/topics' // practice score for "Dikuasai"
 
 /* ── learner profile (from onboarding) ─────────────── */
 
@@ -126,32 +127,14 @@ export function nextDueLabel(level: string, cat: string): string | null {
   return srs.dueLabel(Math.min(...dues))
 }
 
-/* ── grammar topics ────────────────────────────────── */
+/* ── grammar topics (shared core: lib/learn/topics) ── */
 
-export type TopicStatus = { read?: string; mastered?: string; best?: number }
-const topicKey = (level: string, topic: string) => key(C, 'topic', level, topic)
-
-export function getTopicStatus(level: string, topic: string): TopicStatus {
-  return readKey<TopicStatus>(topicKey(level, topic), {})
-}
-
-export type TopicStage = 'belum' | 'dibaca' | 'dikuasai'
-export function topicStage(s: TopicStatus): TopicStage {
-  return s.mastered ? 'dikuasai' : s.read ? 'dibaca' : 'belum'
-}
-
-export function markRead(level: string, topic: string) {
-  const s = getTopicStatus(level, topic)
-  writeKey(topicKey(level, topic), { ...s, read: s.read ?? today() })
-}
-
+export type { TopicStatus, TopicStage } from '@/lib/learn/topics'
+export const getTopicStatus = (level: string, topic: string) => topics.getTopicStatus(C, level, topic)
+export const topicStage = topics.topicStage
+export const markRead = (level: string, topic: string) => topics.markRead(C, level, topic)
 /** Full-practice score. ≥ 80% → Dikuasai (also counts as read). */
-export function recordPracticeScore(level: string, topic: string, pct: number) {
-  const s = getTopicStatus(level, topic)
-  const next: TopicStatus = { ...s, best: Math.max(s.best ?? 0, pct), read: s.read ?? today() }
-  if (pct >= MASTERY_PCT && !s.mastered) next.mastered = today()
-  writeKey(topicKey(level, topic), next)
-}
+export const recordPracticeScore = (level: string, topic: string, pct: number) => topics.recordPracticeScore(C, level, topic, pct)
 
 /* ── grammar review (FSRS per exercise) ────────────── */
 
@@ -160,22 +143,7 @@ export const reviewGrammar = (level: string, topic: string, idx: number, good: b
 export type GrammarRef = { level: LevelId; topic: string; idx: number }
 
 /** Due grammar exercises from topics the learner has read or mastered. */
-export function getDueGrammar(limit: number): GrammarRef[] {
-  const now = Date.now()
-  const out: (GrammarRef & { due: number })[] = []
-  for (const [level, topics] of Object.entries(PRACTICE) as [LevelId, Record<string, unknown>][]) {
-    for (const topic of Object.keys(topics)) {
-      if (topicStage(getTopicStatus(level, topic)) === 'belum') continue
-      for (const [i, c] of Object.entries(srs.getGsrs(C, level, topic))) {
-        if (c.due.getTime() <= now) out.push({ level, topic, idx: Number(i), due: c.due.getTime() })
-      }
-    }
-  }
-  return out
-    .sort((a, b) => a.due - b.due)
-    .slice(0, limit)
-    .map(({ level, topic, idx }) => ({ level, topic, idx }))
-}
+export const getDueGrammar = (limit: number) => topics.getDueGrammar(C, PRACTICE, limit) as GrammarRef[]
 
 /* ── streak ────────────────────────────────────────── */
 

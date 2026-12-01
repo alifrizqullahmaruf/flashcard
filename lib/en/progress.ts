@@ -4,6 +4,8 @@
  * shared study screens work unchanged.
  */
 import * as srs from '@/lib/learn/srs'
+import * as topics from '@/lib/learn/topics'
+import { EN_GRAMMAR, EN_PRACTICE } from './grammar'
 import type { CardState, Grade } from '@/lib/learn/srs'
 import { EN_CATEGORIES } from './content'
 import type { EnLevelId } from './levels'
@@ -85,8 +87,21 @@ export function getNewWords(limit: number): EnCardRef[] {
 export const findWord = (level: string, cat: string, word: string) =>
   EN_CATEGORIES[level as EnLevelId]?.find((c) => c.slug === cat)?.words.find((w) => w.de === word)
 
-/** No English grammar exercises yet (Fase 3). */
-export const getDueGrammar = (): { level: string; topic: string; idx: number }[] => []
+/* ── grammar (Materi) ───────────────────────────────── */
+
+export const getTopicStatus = (level: string, topic: string) => topics.getTopicStatus(C, level, topic)
+export const markRead = (level: string, topic: string) => topics.markRead(C, level, topic)
+export const recordPracticeScore = (level: string, topic: string, pct: number) => topics.recordPracticeScore(C, level, topic, pct)
+export const reviewGrammar = (level: string, topic: string, idx: number, good: boolean) => srs.reviewGrammar(C, level, topic, idx, good)
+/** Due grammar exercises from topics read or mastered (for "Hari ini"). */
+export const getDueGrammar = (limit: number) => topics.getDueGrammar(C, EN_PRACTICE, limit)
+
+/** First grammar topic not yet mastered (home "Lanjut grammar"), or null when all are. */
+export function nextGrammarTopic() {
+  for (const lv of EN_GRAMMAR)
+    for (const t of lv.topics) if (topics.topicStage(getTopicStatus(lv.id, t.slug)) !== 'dikuasai') return { level: lv.id, topic: t }
+  return null
+}
 
 /* ── Latihan konteks (fill-in & dictation) ─────────── */
 

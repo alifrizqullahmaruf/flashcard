@@ -2,9 +2,9 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, BookOpen, CalendarCheck, Check, CircleCheck, CircleX, Eye, Layers, Repeat, Sprout, Trophy, X } from 'lucide-react'
-import { getLevel, type Word } from '@/lib/de/content'
-import { getPractice, type Exercise } from '@/lib/de/exercises'
-import { reviewGrammar, type Grade } from '@/lib/de/progress'
+import type { Word } from '@/lib/de/content'
+import type { Exercise } from '@/lib/de/exercises'
+import type { Grade } from '@/lib/de/progress'
 import { useCourse, type CardRef, type CourseApi, type GrammarRef } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
 import { solution } from '@/lib/de/speech-texts'
@@ -43,8 +43,8 @@ function buildQueue(c: CourseApi, due: CardRef[], fresh: CardRef[], gram: Gramma
   }
   const g: Item[] = []
   for (const r of gram) {
-    const ex = getPractice(r.level, r.topic)?.items[r.idx]
-    const title = getLevel(r.level)?.topics.find((t) => t.slug === r.topic)?.title ?? r.topic
+    const ex = c.grammar.getPractice(r.level, r.topic)?.items[r.idx]
+    const title = c.grammar.topicTitle(r.level, r.topic) ?? r.topic
     if (ex) g.push({ kind: 'grammar', id: uid++, ref: r, ex, title })
   }
   // spread grammar between the cards (every 4th slot)
@@ -168,14 +168,14 @@ function NewWord({ w, onNext }: { w: Word; onNext: () => void }) {
 }
 
 function RecallCard({ item, onRate }: { item: Extract<Item, { kind: 'card' }>; onRate: (grade: Grade) => void }) {
-  const { speaker } = useCourse()
+  const { speaker, langName } = useCourse()
   const [shown, setShown] = useState(false)
   const { w } = item
   return (
     <div className="flex flex-col gap-4">
       <Label Icon={item.tries ? Repeat : item.fresh ? Sprout : Layers} text={item.tries ? 'Coba lagi' : item.fresh ? 'Masih ingat kata baru tadi?' : 'Ulang kartu'} />
       <div className="paper-card border-2 border-ink-faint rounded-card-lg p-5 min-h-[12rem] flex flex-col items-center justify-center text-center gap-2">
-        <p className="text-xs font-bold text-ink-subtle uppercase tracking-wider">Apa bahasa Jermannya?</p>
+        <p className="text-xs font-bold text-ink-subtle uppercase tracking-wider">Apa bahasa {langName}nya?</p>
         <p className="font-display font-extrabold text-3xl">{w.id}</p>
         {w.gender && <p className="text-xs text-ink-muted">Ingat juga artikelnya: der, die, atau das</p>}
       </div>
@@ -214,7 +214,7 @@ function RecallCard({ item, onRate }: { item: Extract<Item, { kind: 'card' }>; o
 }
 
 function GrammarTask({ item, onDone }: { item: Extract<Item, { kind: 'grammar' }>; onDone: (ok: boolean) => void }) {
-  const { speaker } = useCourse()
+  const { speaker, grammar } = useCourse()
   const [fb, setFb] = useState<{ ok: boolean; msg: string } | null>(null)
   const sol = solution(item.ex)
   return (
@@ -227,7 +227,7 @@ function GrammarTask({ item, onDone }: { item: Extract<Item, { kind: 'grammar' }
         onAnswer={(ok, msg = '') => {
           if (fb) return
           setFb({ ok, msg })
-          reviewGrammar(item.ref.level, item.ref.topic, item.ref.idx, ok)
+          grammar.reviewGrammar(item.ref.level, item.ref.topic, item.ref.idx, ok)
           haptic(ok ? 15 : [30, 40, 30])
           if (sol) speaker.speak(sol)
         }}

@@ -1,7 +1,7 @@
 'use client'
 /**
  * Klar English for the shared study screens: English progress (course 'en'),
- * English audio, no gender drill.
+ * English audio, English grammar topics, no gender drill.
  */
 import type { ReactNode } from 'react'
 import { CourseProvider, type CourseApi } from '@/components/learn/course'
@@ -12,6 +12,7 @@ import { enAudioKey } from '@/lib/en/speech'
 import { foldEn } from '@/lib/en/spelling'
 import { buildPool } from '@/lib/de/context'
 import { EN_CATEGORIES } from '@/lib/en/content'
+import { getEnGrammarLevel, getEnPractice } from '@/lib/en/grammar'
 import EN_VISUALS_RAW from '@/lib/en/visuals.json'
 import type { Visual } from '@/components/learn/course'
 
@@ -46,6 +47,15 @@ export const EN_COURSE: CourseApi = {
   contextPool: () => buildPool((level, cat) => en.studiedWords(level, cat), EN_CATEGORIES),
   totalWords: en.totalWords,
   normalize: foldEn, // IELTS: UK and US spelling both accepted
+  grammar: {
+    getPractice: getEnPractice,
+    topicTitle: (level, topic) => getEnGrammarLevel(level)?.topics.find((t) => t.slug === topic)?.title,
+    getTopicStatus: en.getTopicStatus,
+    markRead: en.markRead,
+    recordPracticeScore: en.recordPracticeScore,
+    reviewGrammar: en.reviewGrammar,
+    typingKeys: [],
+  },
 }
 
 /** Wraps every /en page (mounted in app/en/layout.tsx). */

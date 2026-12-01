@@ -18,9 +18,10 @@ import {
 } from 'lucide-react'
 import { GENDER_STYLE, type Gender } from '@/lib/de/content'
 import { EX_TYPE_LABEL, type Exercise, type ExType, type TopicPractice as Practice } from '@/lib/de/exercises'
-import Speak, { speakDe } from '@/components/de/Speak'
+import Speak from '@/components/de/Speak'
 import { cap, matchSpeakable, orderText, pairSpeech, solution } from '@/lib/de/speech-texts'
-import { MASTERY_PCT, bumpStreak, recordPracticeScore, reviewGrammar } from '@/lib/de/progress'
+import { MASTERY_PCT } from '@/lib/learn/topics'
+import { useCourse } from '@/components/learn/course'
 import { BottomSheet, Confetti, IconBadge, haptic } from '@/components/de/WordFaces'
 
 const TYPE_ICON: Record<ExType, LucideIcon> = {
@@ -47,18 +48,21 @@ function shuffle<T>(arr: T[], seed: number): T[] {
   return a
 }
 
-const norm = (s: string) =>
-  s
-    .trim()
-    .toLowerCase()
-    .replace(/[.?!,]/g, '')
-    .replace(/\s+/g, ' ')
-    .replace(/ä/g, 'ae')
-    .replace(/ö/g, 'oe')
-    .replace(/ü/g, 'ue')
-    .replace(/ß/g, 'ss')
+/** Typed answers compare loosely (case, punctuation, spacing, curly apostrophes), then the course's folding (ä → ae, colour = color). */
+function useNorm() {
+  const { normalize } = useCourse()
+  return (s: string) =>
+    normalize(
+      s
+        .trim()
+        .toLowerCase()
+        .replace(/[’‘]/g, "'")
+        .replace(/[.?!,]/g, '')
+        .replace(/\s+/g, ' '),
+    )
+}
 
-const bestKey = (level: string, topic: string, section: string) => `de:latihan:${level}:${topic}:${section}`
+const bestKey = (course: string, level: string, topic: string, section: string) => `${course}:latihan:${level}:${topic}:${section}`
 
 /* ── session ─────────────────────────────────────────── */
 
@@ -107,6 +111,8 @@ function Session({
   backHref: string
   onRestart: () => void
 }) {
+  const course = useCourse()
+  const { recordPracticeScore, reviewGrammar } = course.grammar
   const pool = useMemo(() => {
     const items = practice.items.map((ex, idx) => ({ ex, idx })).filter((x) => !section || x.ex.section === section)
     return shuffle(items, seed)
@@ -127,7 +133,7 @@ function Session({
 
   function saveBest() {
     try {
-      const key = bestKey(level, topic, section ?? 'semua')
+      const key = bestKey(course.course, level, topic, section ?? 'semua')
       const prev = Number(localStorage.getItem(key) ?? '0')
       if (pct > prev) localStorage.setItem(key, String(pct))
       setBest(Math.max(prev, pct))
@@ -136,7 +142,7 @@ function Session({
     }
     // Only the full practice ("Semua") can make a topic "Dikuasai"
     if (!section) recordPracticeScore(level, topic, pct)
-    bumpStreak()
+    course.bumpStreak()
   }
 
   function answer(ok: boolean, msg = '') {
@@ -145,7 +151,7 @@ function Session({
     setAnim(ok ? 'pop-good' : 'shake')
     haptic(ok ? 15 : [30, 40, 30])
     const sol = solution(cur.ex)
-    if (sol) speakDe(sol)
+    if (sol) course.speaker.speak(sol)
     if (!(cur.idx in firstTry)) {
       setFirstTry((f) => ({ ...f, [cur.idx]: ok }))
       // schedule this exercise for spaced review ("Hari ini")
@@ -382,9 +388,11 @@ function Mcq({ ex, seed, locked, onAnswer }: BodyProps<'mcq'>) {
 }
 
 function UmlautKeys({ disabled, onKey }: { disabled: boolean; onKey: (ch: string) => void }) {
+  const keys = useCourse().grammar.typingKeys
+  if (!keys.length) return null
   return (
     <div className="flex gap-2">
-      {['ä', 'ö', 'ü', 'ß'].map((ch) => (
+      {keys.map((ch) => (
         <button type="button" key={ch} disabled={disabled} onClick={() => onKey(ch)} className="flex-1 py-2 rounded-btn bg-bg-soft font-extrabold text-lg btn-press">
           {ch}
         </button>
@@ -394,6 +402,7 @@ function UmlautKeys({ disabled, onKey }: { disabled: boolean; onKey: (ch: string
 }
 
 function Gap({ ex, locked, onAnswer }: BodyProps<'gap'>) {
+  const norm = useNorm()
   const [value, setValue] = useState('')
   const [result, setResult] = useState<boolean | null>(null)
   const ref = useRef<HTMLInputElement>(null)
@@ -453,6 +462,7 @@ function Gap({ ex, locked, onAnswer }: BodyProps<'gap'>) {
 }
 
 function Order({ ex, seed, locked, onAnswer }: BodyProps<'order'>) {
+  const norm = useNorm()
   const bank = useMemo(() => {
     const items = ex.tokens.map((t, i) => ({ t, i }))
     let s = shuffle(items, seed)
@@ -574,6 +584,7 @@ function TrueFalse({ ex, locked, onAnswer }: BodyProps<'tf'>) {
 }
 
 function Match({ ex, seed, locked, onAnswer }: BodyProps<'match'>) {
+  const { speaker } = useCourse()
   const rights = useMemo(() => shuffle(ex.pairs.map(([, r], i) => ({ r, i })), seed), [ex.pairs, seed])
   const [selL, setSelL] = useState<number | null>(null)
   const [selR, setSelR] = useState<number | null>(null)
@@ -591,7 +602,7 @@ function Match({ ex, seed, locked, onAnswer }: BodyProps<'match'>) {
       setDoneL(nl)
       setDoneR((d) => [...d, rIdx])
       haptic(10)
-      if (matchSpeakable(ex.pairs[l][0])) speakDe(pairSpeech(ex.pairs[l][0]))
+      if (matchSpeakable(ex.pairs[l][0])) speaker.speak(pairSpeech(ex.pairs[l][0]))
       if (nl.length === ex.pairs.length) {
         onAnswer(mistakes === 0, mistakes ? `${mistakes}× salah pasang. Coba lagi nanti supaya sempurna.` : '')
       }

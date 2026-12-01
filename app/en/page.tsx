@@ -12,12 +12,13 @@ import { daysUntil, getEnProfile } from '@/lib/en/profile'
 import { overallBand } from '@/lib/en/score'
 import { destination } from '@/lib/en/targets'
 import { EN_CATEGORIES } from '@/lib/en/content'
+import { nextGrammarTopic } from '@/lib/en/progress'
 
 const fmt = (b: number) => b.toFixed(1).replace('.', ',')
 
 /** Klar English home — same sections as Klar Deutsch: Hari ini · Target · Lanjut grammar · Kosakata. */
 export default function EnHome() {
-  const data = useProgress(() => ({ p: getEnProfile() }))
+  const data = useProgress(() => ({ p: getEnProfile(), next: nextGrammarTopic() }))
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const p = data.p
   const d = destination(p.destination)
@@ -56,10 +57,10 @@ export default function EnHome() {
 
       <Section label="Lanjut grammar">
         <RowLink
-          href="/en/materi"
+          href={data.next ? `/en/materi/${data.next.level}/${data.next.topic.slug}` : '/en/materi'}
           icon={<BookOpen size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
-          title="Jamak -s & countable/uncountable"
-          subtitle="Segera hadir · kesalahan paling sering pelajar Indonesia"
+          title={data.next ? data.next.topic.title : 'Semua materi dikuasai'}
+          subtitle={data.next ? data.next.topic.summary : 'Ulangi soal grammar di Hari ini supaya tidak lupa'}
         />
       </Section>
 
