@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { Heading, ListCard, Section, StatHero } from '@/components/learn/ui'
 import { TargetBands } from '@/components/en/TargetBands'
 import { Disclaimer } from '@/components/en/Disclaimer'
+import { InstallCard, OfflineDownload } from '@/components/de/Pwa'
+import { enOfflineUrls } from '@/components/en/offline-urls'
 import { useProgress } from '@/lib/de/useProgress'
 import { getStreak } from '@/lib/learn/srs'
 import { EN_LEVELS, levelForBand } from '@/lib/en/levels'
@@ -69,6 +71,11 @@ export default function EnProgress() {
             </a>
           ))}
         </ListCard>
+      </Section>
+
+      <Section label="Aplikasi">
+        <InstallCard variant="progress" />
+        <OfflineDownload urls={enOfflineUrls} doneKey="en:offline-downloaded" what="semua kartu kosakata dan suaranya (±65 MB)" />
       </Section>
 
       <Link href="/en/kredit" className="text-xs font-bold text-ink-subtle underline self-center">

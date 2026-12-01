@@ -119,7 +119,7 @@ function localSyncKeys(): string[] {
 /** Remove all Klar learning data from this device (keeps app settings). */
 export function clearLocalProgress() {
   for (const k of localSyncKeys()) localStorage.removeItem(k)
-  for (const k of ['de:dirty', 'de:offline-downloaded']) localStorage.removeItem(k)
+  for (const k of ['de:dirty', 'de:offline-downloaded', 'en:offline-downloaded']) localStorage.removeItem(k)
   window.dispatchEvent(new Event(PROGRESS_EVENT))
 }
 

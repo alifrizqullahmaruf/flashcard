@@ -2,17 +2,13 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import Image from 'next/image'
 import { CircleCheck, CloudDownload, Download, Share, SquarePlus, X } from 'lucide-react'
-import { CATEGORIES, LEVELS } from '@/lib/de/content'
-import { PRACTICE } from '@/lib/de/exercises'
-import MANIFEST from '@/lib/de/audio-manifest.json'
-import EXAM_AUDIO from '@/lib/de/exam-audio.json'
-import { SETS, TEILE } from '@/lib/de/pruefung'
+import { UpdateBanner } from '@/components/learn/UpdateBanner'
 import { downloadForOffline, initPwa, promptInstall, useInstallState } from '@/lib/de/pwa'
 
-/** Registers the service worker + captures the install prompt. Render once per layout. */
+/** Registers the service worker, captures the install prompt and shows the update notice. Render once per layout. */
 export function PwaRegister() {
   useEffect(() => initPwa(), [])
-  return null
+  return <UpdateBanner />
 }
 
 /* ── "Pasang Klar" ─────────────────────────────────── */
@@ -93,36 +89,16 @@ export function InstallCard({ variant }: { variant: 'home' | 'progress' }) {
 
 /* ── "Unduh untuk offline" ─────────────────────────── */
 
-function offlineUrls(): string[] {
-  const pages = ['/de', '/mulai', '/de/offline', '/de/materi', '/de/kartu', '/de/progress', '/de/hari-ini', '/de/latihan-artikel', '/de/kredit']
-  for (const lv of LEVELS) {
-    for (const t of lv.topics) {
-      if (!t.body) continue
-      pages.push(`/de/materi/${lv.id}/${t.slug}`)
-      if (PRACTICE[lv.id]?.[t.slug]) pages.push(`/de/materi/${lv.id}/${t.slug}/latihan`)
-    }
-    for (const c of CATEGORIES[lv.id]) pages.push(`/de/kartu/${lv.id}/${c.slug}`)
-  }
-  const audio = Object.values(MANIFEST as Record<string, { tts: string; native?: { src: string } }>).flatMap((e) =>
-    e.native ? [e.tts, e.native.src] : [e.tts],
-  )
-  // exam practice (each set has its own URL) + its listening audio
-  pages.push('/de/ujian', '/de/ujian/simulasi')
-  for (const [m, parts] of Object.entries(TEILE)) {
-    pages.push(`/de/ujian/${m}`)
-    for (const t of parts) for (const s of SETS) pages.push(`/de/ujian/${m}/${t.n}?set=${s}`)
-  }
-  return [...pages, ...audio, ...Object.values(EXAM_AUDIO as Record<string, string>)]
-}
-
-const DONE_KEY = 'de:offline-downloaded'
-
-export function OfflineDownload() {
+/**
+ * "Unduh untuk offline" for one course. `urls` lists its pages + audio (components/de/offline-urls.ts,
+ * components/en/offline-urls.ts); `doneKey` remembers the last download on this device.
+ */
+export function OfflineDownload({ urls, doneKey, what }: { urls: () => string[]; doneKey: string; what: string }) {
   const [progress, setProgress] = useState<{ done: number; total: number } | null>(null)
   const [finished, setFinished] = useState(false)
   const already = useSyncExternalStore(dismissSubscribe, () => {
     try {
-      return localStorage.getItem(DONE_KEY)
+      return localStorage.getItem(doneKey)
     } catch {
       return null
     }
@@ -135,9 +111,9 @@ export function OfflineDownload() {
   async function start() {
     setFinished(false)
     setProgress({ done: 0, total: 1 })
-    await downloadForOffline(offlineUrls(), (done, total) => setProgress({ done, total }))
+    await downloadForOffline(urls(), (done, total) => setProgress({ done, total }))
     try {
-      localStorage.setItem(DONE_KEY, new Date().toLocaleDateString('id-ID'))
+      localStorage.setItem(doneKey, new Date().toLocaleDateString('id-ID'))
     } catch {
       /* ignore */
     }
@@ -153,7 +129,7 @@ export function OfflineDownload() {
         <div className="flex-1">
           <p className="font-medium leading-snug">Unduh untuk offline</p>
           <p className="text-[13px] text-ink-muted leading-snug">
-            Simpan semua materi, kartu, dan suara A1 (±20 MB) di HP supaya bisa belajar tanpa internet.
+            Simpan {what} di HP supaya bisa belajar tanpa internet.
             {already && !running && <> Terakhir diunduh: {already}.</>}
           </p>
         </div>

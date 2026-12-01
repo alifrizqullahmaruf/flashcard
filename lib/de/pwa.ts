@@ -1,22 +1,34 @@
 'use client'
 /**
- * PWA helpers: service-worker registration, install prompt (Android/Chrome),
- * iOS detection, and "download everything for offline" into the SW cache.
+ * PWA helpers: service-worker registration, update notice, install prompt (Android/Chrome),
+ * iOS detection, and "download everything for offline" into the SW caches.
  */
 import { useSyncExternalStore } from 'react'
 
-export const SW_CACHE = 'klar-v1' // must match public/sw.js
+/** Cache names — must match lib/pwa/sw.js. */
+export const PAGE_CACHE = 'klar-pages'
+export const STATIC_CACHE = 'klar-static'
+export const AUDIO_CACHE = 'klar-audio'
 
-/* ── install prompt store ─────────────────────────── */
+/* ── small store (install prompt + update) ───────── */
 
 type BIPEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }> }
 
 let deferred: BIPEvent | null = null
 let installed = false
+let waiting: ServiceWorker | null = null
 const listeners = new Set<() => void>()
 const emit = () => listeners.forEach((l) => l())
+const subscribe = (cb: () => void) => {
+  listeners.add(cb)
+  return () => {
+    listeners.delete(cb)
+  }
+}
 
-/** Call once on the client (PwaRegister). Captures the install prompt early. */
+const CHECK_EVERY = 30 * 60 * 1000 // look for a new deploy every 30 min while the app is open
+
+/** Call once on the client (PwaRegister). Captures the install prompt early and watches for updates. */
 export function initPwa() {
   if (typeof window === 'undefined' || (window as unknown as { __klarPwa?: boolean }).__klarPwa) return
   ;(window as unknown as { __klarPwa?: boolean }).__klarPwa = true
@@ -32,10 +44,58 @@ export function initPwa() {
     emit()
   })
 
-  if ('serviceWorker' in navigator && process.env.NODE_ENV === 'production') {
-    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => undefined)
-  }
+  if ('serviceWorker' in navigator && process.env.NODE_ENV === 'production') registerSw()
 }
+
+function registerSw() {
+  const sw = navigator.serviceWorker
+  // A page that already had a worker reloads when a new one takes over (after "Muat ulang",
+  // in this tab or another), so no tab keeps running the old version. The very first worker
+  // taking control of a page (first visit) is not an update and doesn't reload.
+  let controlled = !!sw.controller
+  let reloading = false
+  sw.addEventListener('controllerchange', () => {
+    if (!controlled) {
+      controlled = true
+      return
+    }
+    if (reloading) return
+    reloading = true
+    window.location.reload()
+  })
+
+  sw.register('/sw.js', { scope: '/', updateViaCache: 'none' })
+    .then((reg) => {
+      const markWaiting = (w: ServiceWorker | null) => {
+        if (w && sw.controller) {
+          waiting = w
+          emit()
+        }
+      }
+      markWaiting(reg.waiting)
+      reg.addEventListener('updatefound', () => {
+        const w = reg.installing
+        w?.addEventListener('statechange', () => w.state === 'installed' && markWaiting(w))
+      })
+      const check = () => reg.update().catch(() => undefined)
+      document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check())
+      setInterval(check, CHECK_EVERY)
+    })
+    .catch(() => undefined)
+}
+
+/** True when a new version is downloaded and waiting for "Muat ulang". */
+export function useUpdateReady(): boolean {
+  return useSyncExternalStore(subscribe, () => waiting !== null, () => false)
+}
+
+/** Switch to the waiting version; every open Klar tab reloads (controllerchange above). */
+export function applyUpdate() {
+  if (waiting) waiting.postMessage({ type: 'SKIP_WAITING' })
+  else window.location.reload()
+}
+
+/* ── install prompt ───────────────────────────────── */
 
 export type InstallState = 'installed' | 'prompt' | 'ios' | 'unsupported'
 
@@ -49,14 +109,7 @@ function snapshot(): InstallState {
 }
 
 export function useInstallState(): InstallState | null {
-  return useSyncExternalStore(
-    (cb) => {
-      listeners.add(cb)
-      return () => listeners.delete(cb)
-    },
-    snapshot,
-    () => null,
-  )
+  return useSyncExternalStore(subscribe, snapshot, () => null)
 }
 
 export async function promptInstall(): Promise<boolean> {
@@ -70,35 +123,47 @@ export async function promptInstall(): Promise<boolean> {
 
 /* ── offline download ─────────────────────────────── */
 
-/** Fetch every URL into the SW cache (plus the JS/CSS each page needs). */
+const isAudio = (url: string) => url.startsWith('/audio/')
+const isStatic = (url: string) => url.startsWith('/_next/static/') || url.startsWith('/icons/')
+
+/**
+ * Save every URL for offline use. Pages are always fetched fresh (so "Perbarui unduhan" really
+ * updates them) together with the hashed JS/CSS they reference; audio and hashed files are
+ * fetched only when missing, since they never change under the same name.
+ */
 export async function downloadForOffline(urls: string[], onProgress: (done: number, total: number) => void) {
-  const cache = await caches.open(SW_CACHE)
+  const [pages, statics, audio] = await Promise.all([caches.open(PAGE_CACHE), caches.open(STATIC_CACHE), caches.open(AUDIO_CACHE)])
   const queue = [...new Set(urls)]
   const seen = new Set(queue)
   let done = 0
   let total = queue.length
 
+  async function save(url: string) {
+    if (isAudio(url) || isStatic(url)) {
+      const cache = isAudio(url) ? audio : statics
+      if (await cache.match(url)) return
+      const res = await fetch(url, { credentials: 'same-origin' })
+      if (res.status === 200) await cache.put(url, res)
+      return
+    }
+    const res = await fetch(url, { credentials: 'same-origin', cache: 'no-cache' })
+    if (!res.ok || res.redirected) return
+    const html = await res.clone().text()
+    for (const m of html.matchAll(/(?:src|href)="(\/_next\/static\/[^"]+)"/g)) {
+      if (!seen.has(m[1])) {
+        seen.add(m[1])
+        queue.push(m[1])
+        total++
+      }
+    }
+    await pages.put(url, res)
+  }
+
   async function worker() {
     while (queue.length) {
       const url = queue.shift()!
       try {
-        if (!(await cache.match(url))) {
-          const res = await fetch(url, { credentials: 'same-origin' })
-          if (res.status === 200) {
-            if (url.startsWith('/de') || url === '/mulai') {
-              // pages: also grab the hashed JS/CSS chunks they reference
-              const html = await res.clone().text()
-              for (const m of html.matchAll(/(?:src|href)="(\/_next\/static\/[^"]+)"/g)) {
-                if (!seen.has(m[1])) {
-                  seen.add(m[1])
-                  queue.push(m[1])
-                  total++
-                }
-              }
-            }
-            await cache.put(url, res)
-          }
-        }
+        await save(url)
       } catch {
         /* offline or failed — skip */
       }

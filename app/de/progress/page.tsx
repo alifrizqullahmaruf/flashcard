@@ -7,6 +7,7 @@ import { CategoryIcon } from '@/components/de/icons'
 import { STATE_STYLE, StateBar } from '@/components/de/CardStats'
 import { TopicStageIcon } from '@/components/de/TopicStatus'
 import { InstallCard, OfflineDownload } from '@/components/de/Pwa'
+import { deOfflineUrls } from '@/components/de/offline-urls'
 import { Heading, StatHero } from '@/components/learn/ui'
 
 export default function ProgressPage() {
@@ -95,7 +96,7 @@ export default function ProgressPage() {
           <span className="text-ink-subtle">›</span>
         </Link>
         <InstallCard variant="progress" />
-        <OfflineDownload />
+        <OfflineDownload urls={deOfflineUrls} doneKey="de:offline-downloaded" what="semua materi, kartu, dan suara A1 (±20 MB)" />
       </section>
 
       <Link href="/de/kredit" className="text-xs font-bold text-ink-subtle underline self-center">Kredit audio &amp; suara</Link>

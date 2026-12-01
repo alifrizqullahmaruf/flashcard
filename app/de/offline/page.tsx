@@ -17,7 +17,7 @@ export default function OfflinePage() {
           <b className="text-ink font-medium"> Unduh untuk offline</b> di Progress saat online.
         </p>
       </div>
-      <Link href="/de" className="h-11 px-5 rounded-btn bg-ink text-white font-medium btn-press inline-flex items-center">
+      <Link href="/mulai" className="h-11 px-5 rounded-btn bg-ink text-white font-medium btn-press inline-flex items-center">
         Ke Beranda
       </Link>
     </div>
