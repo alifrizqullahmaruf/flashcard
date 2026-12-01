@@ -229,7 +229,9 @@ Sengaja tidak: *word form* (masuk kosakata, Fase 6), struktur band 8+ (inversion
 ### Fase 4 — Latihan format ujian, urutan sesuai kelemahan (5 sesi)
 Dua set per modul. Konten: audit bahasa sebelum rilis.
 
-1. **Listening (2 sesi)**
+1. **Listening (2 sesi)** ✅ (1 Des 2026)
+   - **Hasil:** 2 set × 4 part × 10 soal (`lib/en/tes/listening`, spesifikasi `04-spec-listening.md`), naskah & soal ditulis sendiri, diaudit 2 reviewer. Audio multi-suara Piper (Cori + VCTK p228/p250/p243/p274, CC BY 4.0) dengan jeda baca seperti tes asli; manifest menyimpan waktu mulai tiap baris (`lib/en/listening-audio.json`).
+   - Mode latihan per part (bisa jeda/ulang atau "seperti ujian"), simulasi penuh (diputar sekali, part otomatis berlanjut, 2 menit cek), pemeriksa jawaban sesuai aturan IELTS (`lib/en/tes/check.ts`: ejaan, batas kata, UK/US), rapor band + per part + per jenis soal, pembahasan dengan "dengar bagian ini" & transkrip. Hasil di `en:exam:listening` (tersinkron), tampil di Tes, Progress, Beranda. Cek: `npx tsx scripts/en-listening/validate.ts` + `tests/unit/en-listening.test.ts`.
    - 4 bagian sesuai format; dialog 2–3 suara.
    - Isian dengan batas kata, peta/denah, menjodohkan.
    - Mode ujian: putar 1×. Mode latihan: ulang + transkrip.

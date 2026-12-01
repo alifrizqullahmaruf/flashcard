@@ -1,8 +1,10 @@
 import { EN_CATEGORIES } from '@/lib/en/content'
 import { EN_GRAMMAR, getEnPractice } from '@/lib/en/grammar'
 import MANIFEST from '@/lib/en/audio-manifest.json'
+import LISTENING_AUDIO from '@/lib/en/listening-audio.json'
+import { LISTENING } from '@/lib/en/tes/listening'
 
-/** Everything Klar English needs offline: pages (cards, grammar lessons + practice) and all audio. */
+/** Everything Klar English needs offline: pages (cards, grammar lessons + practice, Listening tests) and all audio. */
 export function enOfflineUrls(): string[] {
   const pages = ['/en', '/mulai', '/de/offline', '/en/hari-ini', '/en/konteks', '/en/kartu', '/en/progress', '/en/materi', '/en/tes', '/en/kredit']
   for (const [level, cats] of Object.entries(EN_CATEGORIES)) for (const c of cats) pages.push(`/en/kartu/${level}/${c.slug}`)
@@ -11,6 +13,12 @@ export function enOfflineUrls(): string[] {
       pages.push(`/en/materi/${lv.id}/${t.slug}`)
       if (getEnPractice(lv.id, t.slug)) pages.push(`/en/materi/${lv.id}/${t.slug}/latihan`)
     }
+  pages.push('/en/tes/listening')
+  for (const t of LISTENING) {
+    pages.push(`/en/tes/listening/${t.id}`)
+    for (const p of t.parts) pages.push(`/en/tes/listening/${t.id}/${p.n}`)
+  }
   const audio = Object.values(MANIFEST as Record<string, { tts: string }>).map((e) => e.tts)
+  audio.push(...Object.values(LISTENING_AUDIO as Record<string, { src: string }>).map((e) => e.src))
   return [...pages, ...audio]
 }

@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link'
-import { BookOpen, ChevronRight, Layers } from 'lucide-react'
+import { BookOpen, ChevronRight, Headphones, Layers } from 'lucide-react'
 import { Logo } from '@/components/learn/Logo'
 import { CourseSwitcher, Heading, ProgressRow, RowLink, Section, StreakChip } from '@/components/learn/ui'
 import { EnContextCard, EnTodayCard } from '@/components/en/EnToday'
@@ -13,12 +13,13 @@ import { overallBand } from '@/lib/en/score'
 import { destination } from '@/lib/en/targets'
 import { EN_CATEGORIES } from '@/lib/en/content'
 import { nextGrammarTopic } from '@/lib/en/progress'
+import { nextListening } from '@/lib/en/tes/store'
 
 const fmt = (b: number) => b.toFixed(1).replace('.', ',')
 
 /** Klar English home — same sections as Klar Deutsch: Hari ini · Target · Lanjut grammar · Kosakata. */
 export default function EnHome() {
-  const data = useProgress(() => ({ p: getEnProfile(), next: nextGrammarTopic() }))
+  const data = useProgress(() => ({ p: getEnProfile(), next: nextGrammarTopic(), listening: nextListening() }))
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const p = data.p
   const d = destination(p.destination)
@@ -61,6 +62,15 @@ export default function EnHome() {
           icon={<BookOpen size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
           title={data.next ? data.next.topic.title : 'Semua materi dikuasai'}
           subtitle={data.next ? data.next.topic.summary : 'Ulangi soal grammar di Hari ini supaya tidak lupa'}
+        />
+      </Section>
+
+      <Section label="Latihan tes">
+        <RowLink
+          href={data.listening.href}
+          icon={<Headphones size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
+          title={data.listening.title}
+          subtitle={data.listening.subtitle}
         />
       </Section>
 

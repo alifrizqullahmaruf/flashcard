@@ -13,7 +13,7 @@ const links: NavLink[] = [
 
 /** Study sessions and onboarding are full-screen (like Klar Deutsch): no tab bar. */
 const isFocusRoute = (p: string) =>
-  /^\/en\/(mulai-belajar|hari-ini|konteks)(\/|$)/.test(p) || /^\/en\/kartu\/[^/]+\/[^/]+/.test(p) || /\/latihan(\/|$)/.test(p)
+  /^\/en\/(mulai-belajar|hari-ini|konteks)(\/|$)/.test(p) || /^\/en\/kartu\/[^/]+\/[^/]+/.test(p) || /\/latihan(\/|$)/.test(p) || /^\/en\/tes\/listening\/[^/]+/.test(p)
 
 export default function EnNav() {
   return <BottomNav links={links} isFocusRoute={isFocusRoute} />

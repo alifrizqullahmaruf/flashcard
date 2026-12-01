@@ -43,6 +43,14 @@ export default function EnKreditPage() {
           Kata dan kalimat dibacakan dengan suara <b>Cori</b> (bahasa Inggris British) dari Piper TTS, dilatih dari rekaman LibriVox yang berstatus domain publik. Jika file suara belum ada,
           aplikasi memakai suara bawaan perangkat.
         </p>
+        <p>
+          Rekaman tes Listening memakai Cori dan beberapa pembicara dari model Piper <b>VCTK</b>, yang dilatih dari <i>CSTR VCTK Corpus</i> (Yamagishi, Veaux &amp; MacDonald, University of
+          Edinburgh, 2019), lisensi{' '}
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer" className="underline">
+            CC BY 4.0
+          </a>
+          . Perubahan: suara sintetis dari naskah yang kami tulis sendiri. Naskah dan soal Listening ditulis sendiri, tidak diambil dari materi IELTS resmi.
+        </p>
       </section>
 
       <section className={box}>

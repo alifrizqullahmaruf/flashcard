@@ -11,6 +11,7 @@ import { EN_LEVELS, levelForBand } from '@/lib/en/levels'
 import { getEnProfile } from '@/lib/en/profile'
 import { overallBand } from '@/lib/en/score'
 import { CHECKED, destination } from '@/lib/en/targets'
+import { listeningSummary } from '@/lib/en/tes/store'
 
 const fmt = (b: number) => b.toFixed(1).replace('.', ',')
 
@@ -22,7 +23,7 @@ const DOCS = [
 
 /** Klar English progress — same frame as Klar Deutsch (big readiness card first), with bands instead of %. */
 export default function EnProgress() {
-  const data = useProgress(() => ({ p: getEnProfile(), streak: getStreak('en').count }))
+  const data = useProgress(() => ({ p: getEnProfile(), streak: getStreak('en').count, listening: listeningSummary().latest?.band ?? null }))
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const p = data.p
   const d = destination(p.destination)
@@ -46,7 +47,7 @@ export default function EnProgress() {
       />
 
       <Section label="Target per skill">
-        <TargetBands target={p.target} />
+        <TargetBands target={p.target} current={data.listening == null ? {} : { listening: data.listening }} />
         <div className="text-sm text-ink-muted flex flex-col gap-1">
           <p>
             <b>{d.label}</b> · {d.detail}
