@@ -2,9 +2,10 @@ import { CATEGORIES, LEVELS } from '@/lib/de/content'
 import { PRACTICE } from '@/lib/de/exercises'
 import MANIFEST from '@/lib/de/audio-manifest.json'
 import EXAM_AUDIO from '@/lib/de/exam-audio.json'
+import DIALOG_AUDIO from '@/lib/de/dialog-audio.json'
 import { SETS, TEILE } from '@/lib/de/pruefung'
 
-/** Everything Klar Deutsch needs offline: pages, card audio, exam listening audio. */
+/** Everything Klar Deutsch needs offline: pages, card audio, dialog audio, exam listening audio. */
 export function deOfflineUrls(): string[] {
   const pages = ['/de', '/mulai', '/de/offline', '/de/materi', '/de/kartu', '/de/progress', '/de/hari-ini', '/de/latihan-artikel', '/de/kredit']
   for (const lv of LEVELS) {
@@ -24,5 +25,5 @@ export function deOfflineUrls(): string[] {
     pages.push(`/de/ujian/${m}`)
     for (const t of parts) for (const s of SETS) pages.push(`/de/ujian/${m}/${t.n}?set=${s}`)
   }
-  return [...pages, ...audio, ...Object.values(EXAM_AUDIO as Record<string, string>)]
+  return [...pages, ...audio, ...Object.values(EXAM_AUDIO as Record<string, string>), ...Object.values(DIALOG_AUDIO as Record<string, string>)]
 }

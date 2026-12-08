@@ -14,6 +14,7 @@ import type { CardState, Grade } from '@/lib/learn/srs'
 import type { CourseId } from '@/lib/learn/keys'
 import type { Speaker } from './audio'
 import type { PronEntry } from '@/lib/learn/pron'
+import type { DialogSet } from '@/lib/learn/dialog'
 import * as de from '@/lib/de/progress'
 import DE_VISUALS from '@/lib/de/visuals-a1.json'
 import { CATEGORIES, getCategory, getLevel } from '@/lib/de/content'
@@ -34,6 +35,8 @@ export type CourseApi = {
   loadIcons: () => Promise<Record<string, string>>
   /** Pronunciation of each headword (respelling + IPA, scripts/pron), loaded lazily like the icons. */
   loadPron: () => Promise<Record<string, PronEntry>>
+  /** Short conversations per deck + their audio ("Dialog" tab), loaded lazily. Absent = no tab. */
+  loadDialogs?: () => Promise<DialogSet>
   /** Whether the course has grammatical gender (der/die/das): enables the article drill. */
   hasGender: boolean
   /** Language name in Indonesian, e.g. 'Jerman' ("Indonesia → Jerman"). */
@@ -85,6 +88,8 @@ export const DE_COURSE: CourseApi = {
   visual: (w) => deVisuals[w.de],
   loadIcons: () => import('@/lib/de/visual-icons.json').then((m) => m.default as Record<string, string>),
   loadPron: () => import('@/lib/de/pron.json').then((m) => m.default as unknown as Record<string, PronEntry>),
+  loadDialogs: () =>
+    Promise.all([import('@/lib/de/dialogs'), import('@/lib/de/dialog-audio.json')]).then(([d, a]) => ({ dialogs: d.DIALOGS, audio: a.default as Record<string, string> })),
   hasGender: true,
   langName: 'Jerman',
   kindLabels: { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', num: 'Zahl', other: 'Wort' },

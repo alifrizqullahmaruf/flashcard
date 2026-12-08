@@ -55,6 +55,49 @@ function speakSynth(text: string, rate: number, lang: string) {
   return true
 }
 
+/**
+ * Play one clip (or the device voice when there is no file) and resolve when it has
+ * finished or was stopped, so a caller can play lines one after another.
+ */
+export function playToEnd(src: string | undefined, text: string, lang: string, slow = false): Promise<void> {
+  return new Promise((resolve) => {
+    if (typeof window === 'undefined') return resolve()
+    const viaSynth = () => {
+      if (!('speechSynthesis' in window)) return resolve()
+      const synth = window.speechSynthesis
+      synth.cancel()
+      const u = new SpeechSynthesisUtterance(text)
+      u.lang = lang
+      u.rate = slow ? 0.6 : 0.9
+      const voice = pickVoice(lang)
+      if (voice) u.voice = voice
+      u.onend = u.onerror = () => resolve()
+      synth.speak(u)
+    }
+    if (!src) return viaSynth()
+    if (!player) player = new Audio()
+    const p = player
+    const done = () => {
+      p.removeEventListener('ended', done)
+      p.removeEventListener('pause', done)
+      resolve()
+    }
+    playFile(src, slow)
+      .then(() => {
+        p.addEventListener('ended', done)
+        p.addEventListener('pause', done)
+      })
+      .catch(viaSynth)
+  })
+}
+
+/** Stop whatever is playing (clip or device voice). */
+export function stopAudio() {
+  if (typeof window === 'undefined') return
+  player?.pause()
+  window.speechSynthesis?.cancel()
+}
+
 /** A speaker for one language: `manifest` maps audio keys to files, `key` turns text into a manifest key. */
 export function makeSpeaker(manifest: Record<string, AudioEntry>, key: (text: string) => string, lang: string): Speaker {
   const audioFor = (text: string) => manifest[key(text)]

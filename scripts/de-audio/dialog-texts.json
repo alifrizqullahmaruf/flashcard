@@ -1,0 +1,2442 @@
+[
+ {
+  "key": "m|Hallo! Ich bin Tom. Wie heißt du?",
+  "who": "m",
+  "text": "Hallo! Ich bin Tom. Wie heißt du?"
+ },
+ {
+  "key": "f|Hallo, Tom! Ich heiße Dewi.",
+  "who": "f",
+  "text": "Hallo, Tom! Ich heiße Dewi."
+ },
+ {
+  "key": "m|Woher kommst du, Dewi?",
+  "who": "m",
+  "text": "Woher kommst du, Dewi?"
+ },
+ {
+  "key": "f|Ich komme aus Indonesien, aus Surabaya. Und du?",
+  "who": "f",
+  "text": "Ich komme aus Indonesien, aus Surabaya. Und du?"
+ },
+ {
+  "key": "m|Ich komme aus Irland. Aber ich wohne jetzt in Deutschland.",
+  "who": "m",
+  "text": "Ich komme aus Irland. Aber ich wohne jetzt in Deutschland."
+ },
+ {
+  "key": "f|Welche Sprachen sprichst du?",
+  "who": "f",
+  "text": "Welche Sprachen sprichst du?"
+ },
+ {
+  "key": "m|Englisch und ein bisschen Deutsch. Bist du Studentin?",
+  "who": "m",
+  "text": "Englisch und ein bisschen Deutsch. Bist du Studentin?"
+ },
+ {
+  "key": "f|Ja, ich bin Studentin. Ich bin zweiundzwanzig Jahre alt.",
+  "who": "f",
+  "text": "Ja, ich bin Studentin. Ich bin zweiundzwanzig Jahre alt."
+ },
+ {
+  "key": "m|Guten Morgen! Haben Sie einen Ausweis?",
+  "who": "m",
+  "text": "Guten Morgen! Haben Sie einen Ausweis?"
+ },
+ {
+  "key": "f|Guten Morgen. Ja, hier, bitte.",
+  "who": "f",
+  "text": "Guten Morgen. Ja, hier, bitte."
+ },
+ {
+  "key": "m|Danke. Wie ist Ihr Familienname?",
+  "who": "m",
+  "text": "Danke. Wie ist Ihr Familienname?"
+ },
+ {
+  "key": "f|Wijaya. Ich buchstabiere: W, I, J, A, Y, A.",
+  "who": "f",
+  "text": "Wijaya. Ich buchstabiere: W, I, J, A, Y, A."
+ },
+ {
+  "key": "m|Und Ihr Vorname?",
+  "who": "m",
+  "text": "Und Ihr Vorname?"
+ },
+ {
+  "key": "f|Rina. Ich wohne in der Goethestraße, Hausnummer 12.",
+  "who": "f",
+  "text": "Rina. Ich wohne in der Goethestraße, Hausnummer 12."
+ },
+ {
+  "key": "m|Und wie ist Ihre Telefonnummer?",
+  "who": "m",
+  "text": "Und wie ist Ihre Telefonnummer?"
+ },
+ {
+  "key": "f|Null eins sieben sechs, zwei drei vier fünf.",
+  "who": "f",
+  "text": "Null eins sieben sechs, zwei drei vier fünf."
+ },
+ {
+  "key": "m|Gut. Bitte unterschreiben Sie das Formular hier.",
+  "who": "m",
+  "text": "Gut. Bitte unterschreiben Sie das Formular hier."
+ },
+ {
+  "key": "f|Gern. Vielen Dank! Auf Wiedersehen.",
+  "who": "f",
+  "text": "Gern. Vielen Dank! Auf Wiedersehen."
+ },
+ {
+  "key": "f|Guten Tag! Kann ich Ihnen helfen?",
+  "who": "f",
+  "text": "Guten Tag! Kann ich Ihnen helfen?"
+ },
+ {
+  "key": "m|Guten Tag. Ich möchte mich für den Deutschkurs anmelden.",
+  "who": "m",
+  "text": "Guten Tag. Ich möchte mich für den Deutschkurs anmelden."
+ },
+ {
+  "key": "f|Gern. Hier ist die Anmeldung. Wo sind Sie geboren?",
+  "who": "f",
+  "text": "Gern. Hier ist die Anmeldung. Wo sind Sie geboren?"
+ },
+ {
+  "key": "m|In Indonesien. Mein Geburtsort ist Bandung.",
+  "who": "m",
+  "text": "In Indonesien. Mein Geburtsort ist Bandung."
+ },
+ {
+  "key": "f|Und Ihr Geburtsjahr?",
+  "who": "f",
+  "text": "Und Ihr Geburtsjahr?"
+ },
+ {
+  "key": "m|Neunzehnhundertachtundneunzig.",
+  "who": "m",
+  "text": "Neunzehnhundertachtundneunzig."
+ },
+ {
+  "key": "f|Danke. Bitte hier männlich ankreuzen. Und Ihr Familienstand?",
+  "who": "f",
+  "text": "Danke. Bitte hier männlich ankreuzen. Und Ihr Familienstand?"
+ },
+ {
+  "key": "m|Ich bin ledig.",
+  "who": "m",
+  "text": "Ich bin ledig."
+ },
+ {
+  "key": "f|Der Kurs kostet zweihundert Euro. Möchten Sie bar zahlen?",
+  "who": "f",
+  "text": "Der Kurs kostet zweihundert Euro. Möchten Sie bar zahlen?"
+ },
+ {
+  "key": "m|Nein, ich überweise das Geld von meinem Konto.",
+  "who": "m",
+  "text": "Nein, ich überweise das Geld von meinem Konto."
+ },
+ {
+  "key": "m|Sari, vermisst du deine Heimat?",
+  "who": "m",
+  "text": "Sari, vermisst du deine Heimat?"
+ },
+ {
+  "key": "f|Ja, manchmal. Meine Verwandten wohnen alle in Indonesien.",
+  "who": "f",
+  "text": "Ja, manchmal. Meine Verwandten wohnen alle in Indonesien."
+ },
+ {
+  "key": "m|Und dein Partner? Ist er auch Ausländer?",
+  "who": "m",
+  "text": "Und dein Partner? Ist er auch Ausländer?"
+ },
+ {
+  "key": "f|Nein, er ist Deutscher. Er ist Hausmann und kocht für uns.",
+  "who": "f",
+  "text": "Nein, er ist Deutscher. Er ist Hausmann und kocht für uns."
+ },
+ {
+  "key": "m|Toll! Und was macht dein Studium?",
+  "who": "m",
+  "text": "Toll! Und was macht dein Studium?"
+ },
+ {
+  "key": "f|Mein Studium ist fertig. Jetzt bin ich selbstständig.",
+  "who": "f",
+  "text": "Mein Studium ist fertig. Jetzt bin ich selbstständig."
+ },
+ {
+  "key": "m|Super! Und euer Sohn?",
+  "who": "m",
+  "text": "Super! Und euer Sohn?"
+ },
+ {
+  "key": "f|Er geht in den Kindergarten hier im Ort.",
+  "who": "f",
+  "text": "Er geht in den Kindergarten hier im Ort."
+ },
+ {
+  "key": "m|Gibt es dort viele ausländische Kinder?",
+  "who": "m",
+  "text": "Gibt es dort viele ausländische Kinder?"
+ },
+ {
+  "key": "f|Ja, sehr viele. Herzliche Grüße an deine Familie!",
+  "who": "f",
+  "text": "Ja, sehr viele. Herzliche Grüße an deine Familie!"
+ },
+ {
+  "key": "m|Anna, ist das deine Familie auf dem Foto?",
+  "who": "m",
+  "text": "Anna, ist das deine Familie auf dem Foto?"
+ },
+ {
+  "key": "f|Ja! Das sind meine Eltern, meine Mutter und mein Vater.",
+  "who": "f",
+  "text": "Ja! Das sind meine Eltern, meine Mutter und mein Vater."
+ },
+ {
+  "key": "m|Und wer ist das Mädchen hier?",
+  "who": "m",
+  "text": "Und wer ist das Mädchen hier?"
+ },
+ {
+  "key": "f|Das ist meine Schwester Lena. Der Junge ist mein Bruder.",
+  "who": "f",
+  "text": "Das ist meine Schwester Lena. Der Junge ist mein Bruder."
+ },
+ {
+  "key": "m|Du hast zwei Geschwister? Ich habe nur einen Bruder.",
+  "who": "m",
+  "text": "Du hast zwei Geschwister? Ich habe nur einen Bruder."
+ },
+ {
+  "key": "f|Und hier sind meine Großeltern, Oma und Opa.",
+  "who": "f",
+  "text": "Und hier sind meine Großeltern, Oma und Opa."
+ },
+ {
+  "key": "m|Sie sehen sehr nett aus. Und wer ist das Baby?",
+  "who": "m",
+  "text": "Sie sehen sehr nett aus. Und wer ist das Baby?"
+ },
+ {
+  "key": "f|Das Baby ist der Sohn von meiner Tante.",
+  "who": "f",
+  "text": "Das Baby ist der Sohn von meiner Tante."
+ },
+ {
+  "key": "m|Süß! Ist dein Bruder verheiratet?",
+  "who": "m",
+  "text": "Süß! Ist dein Bruder verheiratet?"
+ },
+ {
+  "key": "f|Nein, er ist ledig. Aber er hat eine Freundin.",
+  "who": "f",
+  "text": "Nein, er ist ledig. Aber er hat eine Freundin."
+ },
+ {
+  "key": "f|Guten Tag, Herr Pratama! Wie geht es Ihrer Frau?",
+  "who": "f",
+  "text": "Guten Tag, Herr Pratama! Wie geht es Ihrer Frau?"
+ },
+ {
+  "key": "m|Danke, gut. Meine Frau und meine Tochter sind heute bei Freunden.",
+  "who": "m",
+  "text": "Danke, gut. Meine Frau und meine Tochter sind heute bei Freunden."
+ },
+ {
+  "key": "f|Wie alt ist Ihre Tochter jetzt?",
+  "who": "f",
+  "text": "Wie alt ist Ihre Tochter jetzt?"
+ },
+ {
+  "key": "m|Sie ist sieben, und unser Sohn ist zwölf. Haben Sie auch Kinder?",
+  "who": "m",
+  "text": "Sie ist sieben, und unser Sohn ist zwölf. Haben Sie auch Kinder?"
+ },
+ {
+  "key": "f|Ja, zwei Kinder. Aber sie wohnen nicht mehr hier.",
+  "who": "f",
+  "text": "Ja, zwei Kinder. Aber sie wohnen nicht mehr hier."
+ },
+ {
+  "key": "m|Wo wohnt Ihre Familie denn?",
+  "who": "m",
+  "text": "Wo wohnt Ihre Familie denn?"
+ },
+ {
+  "key": "f|Mein Sohn wohnt in Hamburg. Meine Tochter ist geschieden und wohnt in Köln.",
+  "who": "f",
+  "text": "Mein Sohn wohnt in Hamburg. Meine Tochter ist geschieden und wohnt in Köln."
+ },
+ {
+  "key": "m|Mein Onkel wohnt auch in Hamburg. Die Leute dort sind sehr nett.",
+  "who": "m",
+  "text": "Mein Onkel wohnt auch in Hamburg. Die Leute dort sind sehr nett."
+ },
+ {
+  "key": "f|Ja, das stimmt. Mein Mann kommt aus Hamburg.",
+  "who": "f",
+  "text": "Ja, das stimmt. Mein Mann kommt aus Hamburg."
+ },
+ {
+  "key": "m|Die Welt ist klein! Bis bald, Frau Weber.",
+  "who": "m",
+  "text": "Die Welt ist klein! Bis bald, Frau Weber."
+ },
+ {
+  "key": "m|Dewi, ich habe am Samstag Geburtstag. Hier ist meine Einladung.",
+  "who": "m",
+  "text": "Dewi, ich habe am Samstag Geburtstag. Hier ist meine Einladung."
+ },
+ {
+  "key": "f|Oh, danke! Wo ist die Feier?",
+  "who": "f",
+  "text": "Oh, danke! Wo ist die Feier?"
+ },
+ {
+  "key": "m|Bei mir im Garten. Wir grillen und feiern bis spät.",
+  "who": "m",
+  "text": "Bei mir im Garten. Wir grillen und feiern bis spät."
+ },
+ {
+  "key": "f|Toll! Soll ich etwas mitbringen?",
+  "who": "f",
+  "text": "Toll! Soll ich etwas mitbringen?"
+ },
+ {
+  "key": "m|Vielleicht ein Getränk, zum Beispiel Saft.",
+  "who": "m",
+  "text": "Vielleicht ein Getränk, zum Beispiel Saft."
+ },
+ {
+  "key": "f|Gern. Kommen viele Gäste?",
+  "who": "f",
+  "text": "Gern. Kommen viele Gäste?"
+ },
+ {
+  "key": "m|Ja, ungefähr zwanzig. Du kannst meine Bekannten kennenlernen.",
+  "who": "m",
+  "text": "Ja, ungefähr zwanzig. Du kannst meine Bekannten kennenlernen."
+ },
+ {
+  "key": "f|Super! Ich kaufe auch ein kleines Geschenk.",
+  "who": "f",
+  "text": "Super! Ich kaufe auch ein kleines Geschenk."
+ },
+ {
+  "key": "m|Das ist lieb von dir! Ich freue mich.",
+  "who": "m",
+  "text": "Das ist lieb von dir! Ich freue mich."
+ },
+ {
+  "key": "f|Ich auch. Bis Samstag! Dann sage ich: Herzlichen Glückwunsch!",
+  "who": "f",
+  "text": "Ich auch. Bis Samstag! Dann sage ich: Herzlichen Glückwunsch!"
+ },
+ {
+  "key": "m|Herzlich willkommen, meine Damen und Herren!",
+  "who": "m",
+  "text": "Herzlich willkommen, meine Damen und Herren!"
+ },
+ {
+  "key": "f|Guten Tag! Ist das hier die Führung durch die Altstadt?",
+  "who": "f",
+  "text": "Guten Tag! Ist das hier die Führung durch die Altstadt?"
+ },
+ {
+  "key": "m|Ja, genau. Sind Sie auch in der Gruppe?",
+  "who": "m",
+  "text": "Ja, genau. Sind Sie auch in der Gruppe?"
+ },
+ {
+  "key": "f|Ja. Welche Sehenswürdigkeiten besichtigen wir heute?",
+  "who": "f",
+  "text": "Ja. Welche Sehenswürdigkeiten besichtigen wir heute?"
+ },
+ {
+  "key": "m|Zuerst den Dom, dann das Museum. Hier ist ein Prospekt für Sie.",
+  "who": "m",
+  "text": "Zuerst den Dom, dann das Museum. Hier ist ein Prospekt für Sie."
+ },
+ {
+  "key": "f|Danke. Ich bin fremd hier. Was kann man noch machen?",
+  "who": "f",
+  "text": "Danke. Ich bin fremd hier. Was kann man noch machen?"
+ },
+ {
+  "key": "m|Am Sonntag kann man wandern oder Rad fahren.",
+  "who": "m",
+  "text": "Am Sonntag kann man wandern oder Rad fahren."
+ },
+ {
+  "key": "f|Das klingt schön. Die Stadt ist sehr international.",
+  "who": "f",
+  "text": "Das klingt schön. Die Stadt ist sehr international."
+ },
+ {
+  "key": "m|Ja, hier leben Menschen aus vielen Ländern. Sind Sie zufrieden?",
+  "who": "m",
+  "text": "Ja, hier leben Menschen aus vielen Ländern. Sind Sie zufrieden?"
+ },
+ {
+  "key": "f|Ja, sehr! Am Sonntag gehe ich dann wandern.",
+  "who": "f",
+  "text": "Ja, sehr! Am Sonntag gehe ich dann wandern."
+ },
+ {
+  "key": "m|Anna, wie viel kostet das Buch hier?",
+  "who": "m",
+  "text": "Anna, wie viel kostet das Buch hier?"
+ },
+ {
+  "key": "f|Vier Euro fünfzig. Drei Bücher kosten zwölf Euro.",
+  "who": "f",
+  "text": "Vier Euro fünfzig. Drei Bücher kosten zwölf Euro."
+ },
+ {
+  "key": "m|Hm, das ist ein bisschen teuer.",
+  "who": "m",
+  "text": "Hm, das ist ein bisschen teuer."
+ },
+ {
+  "key": "f|Okay, für dich drei Bücher für zehn Euro.",
+  "who": "f",
+  "text": "Okay, für dich drei Bücher für zehn Euro."
+ },
+ {
+  "key": "m|Gut. Und was kostet die Tasse hier?",
+  "who": "m",
+  "text": "Gut. Und was kostet die Tasse hier?"
+ },
+ {
+  "key": "f|Nur achtzig Cent. Das ist die Hälfte vom alten Preis.",
+  "who": "f",
+  "text": "Nur achtzig Cent. Das ist die Hälfte vom alten Preis."
+ },
+ {
+  "key": "m|Super, die nehme ich auch. Wie viel ist das zusammen?",
+  "who": "m",
+  "text": "Super, die nehme ich auch. Wie viel ist das zusammen?"
+ },
+ {
+  "key": "f|Zehn Euro achtzig, bitte.",
+  "who": "f",
+  "text": "Zehn Euro achtzig, bitte."
+ },
+ {
+  "key": "m|Moment, ich zähle mein Geld. Hier sind elf Euro.",
+  "who": "m",
+  "text": "Moment, ich zähle mein Geld. Hier sind elf Euro."
+ },
+ {
+  "key": "f|Danke, und zwanzig Cent zurück.",
+  "who": "f",
+  "text": "Danke, und zwanzig Cent zurück."
+ },
+ {
+  "key": "f|Guten Abend! Ich habe ein Zimmer reserviert. Mein Name ist Lestari.",
+  "who": "f",
+  "text": "Guten Abend! Ich habe ein Zimmer reserviert. Mein Name ist Lestari."
+ },
+ {
+  "key": "m|Guten Abend. Sie haben Zimmer Nummer vierzehn, im ersten Stock.",
+  "who": "m",
+  "text": "Guten Abend. Sie haben Zimmer Nummer vierzehn, im ersten Stock."
+ },
+ {
+  "key": "f|Danke. Wie hoch ist der Preis pro Nacht?",
+  "who": "f",
+  "text": "Danke. Wie hoch ist der Preis pro Nacht?"
+ },
+ {
+  "key": "m|Neunzig Euro mit Frühstück.",
+  "who": "m",
+  "text": "Neunzig Euro mit Frühstück."
+ },
+ {
+  "key": "f|Ich bleibe sieben Nächte. Gibt es einen Rabatt?",
+  "who": "f",
+  "text": "Ich bleibe sieben Nächte. Gibt es einen Rabatt?"
+ },
+ {
+  "key": "m|Ja, ab der dritten Nacht zehn Prozent.",
+  "who": "m",
+  "text": "Ja, ab der dritten Nacht zehn Prozent."
+ },
+ {
+  "key": "f|Sehr gut. Und wann gibt es Frühstück?",
+  "who": "f",
+  "text": "Sehr gut. Und wann gibt es Frühstück?"
+ },
+ {
+  "key": "m|Von halb sieben bis neun Uhr.",
+  "who": "m",
+  "text": "Von halb sieben bis neun Uhr."
+ },
+ {
+  "key": "f|Und wie rufe ich die Rezeption an?",
+  "who": "f",
+  "text": "Und wie rufe ich die Rezeption an?"
+ },
+ {
+  "key": "m|Ganz einfach, Sie wählen die Null.",
+  "who": "m",
+  "text": "Ganz einfach, Sie wählen die Null."
+ },
+ {
+  "key": "m|Sari, was machst du am Wochenende?",
+  "who": "m",
+  "text": "Sari, was machst du am Wochenende?"
+ },
+ {
+  "key": "f|Am Samstag arbeite ich, aber am Sonntag bin ich frei.",
+  "who": "f",
+  "text": "Am Samstag arbeite ich, aber am Sonntag bin ich frei."
+ },
+ {
+  "key": "m|Super! Gehen wir am Sonntag am Nachmittag ins Kino?",
+  "who": "m",
+  "text": "Super! Gehen wir am Sonntag am Nachmittag ins Kino?"
+ },
+ {
+  "key": "f|Gern. Um wie viel Uhr?",
+  "who": "f",
+  "text": "Gern. Um wie viel Uhr?"
+ },
+ {
+  "key": "m|Der Film beginnt um drei Uhr. Er dauert zwei Stunden.",
+  "who": "m",
+  "text": "Der Film beginnt um drei Uhr. Er dauert zwei Stunden."
+ },
+ {
+  "key": "f|Okay. Am Sonntag stehe ich immer spät auf.",
+  "who": "f",
+  "text": "Okay. Am Sonntag stehe ich immer spät auf."
+ },
+ {
+  "key": "m|Ich auch! Am Wochenende stehe ich nie früh auf.",
+  "who": "m",
+  "text": "Ich auch! Am Wochenende stehe ich nie früh auf."
+ },
+ {
+  "key": "f|Und am Abend? Wollen wir danach essen gehen?",
+  "who": "f",
+  "text": "Und am Abend? Wollen wir danach essen gehen?"
+ },
+ {
+  "key": "m|Gute Idee. Ich rufe dich morgen an.",
+  "who": "m",
+  "text": "Gute Idee. Ich rufe dich morgen an."
+ },
+ {
+  "key": "f|Prima, bis morgen!",
+  "who": "f",
+  "text": "Prima, bis morgen!"
+ },
+ {
+  "key": "f|Praxis Doktor Braun, guten Morgen!",
+  "who": "f",
+  "text": "Praxis Doktor Braun, guten Morgen!"
+ },
+ {
+  "key": "m|Guten Morgen. Ich brauche bitte einen Termin.",
+  "who": "m",
+  "text": "Guten Morgen. Ich brauche bitte einen Termin."
+ },
+ {
+  "key": "f|Gern. Geht es am Montag um zehn Uhr?",
+  "who": "f",
+  "text": "Gern. Geht es am Montag um zehn Uhr?"
+ },
+ {
+  "key": "m|Am Montag arbeite ich leider. Geht es auch am Dienstag?",
+  "who": "m",
+  "text": "Am Montag arbeite ich leider. Geht es auch am Dienstag?"
+ },
+ {
+  "key": "f|Am Dienstag leider nicht. Aber am Mittwoch, am Vormittag?",
+  "who": "f",
+  "text": "Am Dienstag leider nicht. Aber am Mittwoch, am Vormittag?"
+ },
+ {
+  "key": "m|Ja, das passt. Welches Datum ist das?",
+  "who": "m",
+  "text": "Ja, das passt. Welches Datum ist das?"
+ },
+ {
+  "key": "f|Das ist der zwölfte Mai, um neun Uhr.",
+  "who": "f",
+  "text": "Das ist der zwölfte Mai, um neun Uhr."
+ },
+ {
+  "key": "m|Gut. Ich war noch nie bei Ihnen.",
+  "who": "m",
+  "text": "Gut. Ich war noch nie bei Ihnen."
+ },
+ {
+  "key": "f|Dann kommen Sie bitte zehn Minuten früher.",
+  "who": "f",
+  "text": "Dann kommen Sie bitte zehn Minuten früher."
+ },
+ {
+  "key": "m|Mache ich. Vielen Dank, bis Mittwoch!",
+  "who": "m",
+  "text": "Mache ich. Vielen Dank, bis Mittwoch!"
+ },
+ {
+  "key": "m|Guten Morgen, Dewi! Möchtest du Frühstück?",
+  "who": "m",
+  "text": "Guten Morgen, Dewi! Möchtest du Frühstück?"
+ },
+ {
+  "key": "f|Ja, gern! Ich habe großen Hunger.",
+  "who": "f",
+  "text": "Ja, gern! Ich habe großen Hunger."
+ },
+ {
+  "key": "m|Es gibt Brötchen, Käse, Butter und Eier.",
+  "who": "m",
+  "text": "Es gibt Brötchen, Käse, Butter und Eier."
+ },
+ {
+  "key": "f|Lecker! Hast du auch Kaffee?",
+  "who": "f",
+  "text": "Lecker! Hast du auch Kaffee?"
+ },
+ {
+  "key": "m|Nein, leider nicht. Aber ich habe Tee oder Saft.",
+  "who": "m",
+  "text": "Nein, leider nicht. Aber ich habe Tee oder Saft."
+ },
+ {
+  "key": "f|Einen Tee, bitte. Mit Zucker und Milch.",
+  "who": "f",
+  "text": "Einen Tee, bitte. Mit Zucker und Milch."
+ },
+ {
+  "key": "m|Was isst du in Indonesien zum Frühstück?",
+  "who": "m",
+  "text": "Was isst du in Indonesien zum Frühstück?"
+ },
+ {
+  "key": "f|Oft Reis mit Ei. Manchmal auch Nudeln.",
+  "who": "f",
+  "text": "Oft Reis mit Ei. Manchmal auch Nudeln."
+ },
+ {
+  "key": "m|Reis am Morgen? Das möchte ich mal probieren!",
+  "who": "m",
+  "text": "Reis am Morgen? Das möchte ich mal probieren!"
+ },
+ {
+  "key": "f|Dann koche ich morgen für dich.",
+  "who": "f",
+  "text": "Dann koche ich morgen für dich."
+ },
+ {
+  "key": "f|Guten Abend! Hier ist die Speisekarte.",
+  "who": "f",
+  "text": "Guten Abend! Hier ist die Speisekarte."
+ },
+ {
+  "key": "m|Danke. Ich möchte gern bestellen. Was empfehlen Sie?",
+  "who": "m",
+  "text": "Danke. Ich möchte gern bestellen. Was empfehlen Sie?"
+ },
+ {
+  "key": "f|Heute haben wir Fisch mit Kartoffeln und Salat.",
+  "who": "f",
+  "text": "Heute haben wir Fisch mit Kartoffeln und Salat."
+ },
+ {
+  "key": "m|Gut, das nehme ich. Und eine Suppe, bitte.",
+  "who": "m",
+  "text": "Gut, das nehme ich. Und eine Suppe, bitte."
+ },
+ {
+  "key": "f|Und was möchten Sie trinken?",
+  "who": "f",
+  "text": "Und was möchten Sie trinken?"
+ },
+ {
+  "key": "m|Ein Glas Wasser, bitte. Ich habe Durst.",
+  "who": "m",
+  "text": "Ein Glas Wasser, bitte. Ich habe Durst."
+ },
+ {
+  "key": "f|Hat es Ihnen geschmeckt?",
+  "who": "f",
+  "text": "Hat es Ihnen geschmeckt?"
+ },
+ {
+  "key": "m|Ja, sehr lecker! Ich möchte bitte bezahlen.",
+  "who": "m",
+  "text": "Ja, sehr lecker! Ich möchte bitte bezahlen."
+ },
+ {
+  "key": "f|Gern. Hier ist die Rechnung. Das macht achtzehn Euro fünfzig.",
+  "who": "f",
+  "text": "Gern. Hier ist die Rechnung. Das macht achtzehn Euro fünfzig."
+ },
+ {
+  "key": "m|Zwanzig, bitte. Stimmt so.",
+  "who": "m",
+  "text": "Zwanzig, bitte. Stimmt so."
+ },
+ {
+  "key": "m|Lena, ich brauche eine Jacke für den Winter.",
+  "who": "m",
+  "text": "Lena, ich brauche eine Jacke für den Winter."
+ },
+ {
+  "key": "f|Hier im Geschäft gibt es heute ein Angebot.",
+  "who": "f",
+  "text": "Hier im Geschäft gibt es heute ein Angebot."
+ },
+ {
+  "key": "m|Die blaue Jacke gefällt mir. Ich möchte sie anprobieren.",
+  "who": "m",
+  "text": "Die blaue Jacke gefällt mir. Ich möchte sie anprobieren."
+ },
+ {
+  "key": "f|Welche Größe brauchst du?",
+  "who": "f",
+  "text": "Welche Größe brauchst du?"
+ },
+ {
+  "key": "m|Ich glaube, Größe fünfzig.",
+  "who": "m",
+  "text": "Ich glaube, Größe fünfzig."
+ },
+ {
+  "key": "f|Und wie findest du die Hose hier? Sie ist sehr billig.",
+  "who": "f",
+  "text": "Und wie findest du die Hose hier? Sie ist sehr billig."
+ },
+ {
+  "key": "m|Nicht schlecht. Aber ich suche auch ein Hemd.",
+  "who": "m",
+  "text": "Nicht schlecht. Aber ich suche auch ein Hemd."
+ },
+ {
+  "key": "f|Die Hemden sind dort, neben den T-Shirts.",
+  "who": "f",
+  "text": "Die Hemden sind dort, neben den T-Shirts."
+ },
+ {
+  "key": "m|Super. Ist die Jacke teuer?",
+  "who": "m",
+  "text": "Super. Ist die Jacke teuer?"
+ },
+ {
+  "key": "f|Nein, nur fünfzig Euro. Nimm sie!",
+  "who": "f",
+  "text": "Nein, nur fünfzig Euro. Nimm sie!"
+ },
+ {
+  "key": "f|Guten Morgen! Was darf es sein?",
+  "who": "f",
+  "text": "Guten Morgen! Was darf es sein?"
+ },
+ {
+  "key": "m|Guten Morgen. Ein Kilo Tomaten und ein Pfund Käse, bitte.",
+  "who": "m",
+  "text": "Guten Morgen. Ein Kilo Tomaten und ein Pfund Käse, bitte."
+ },
+ {
+  "key": "f|Gern. Brauchen Sie noch etwas?",
+  "who": "f",
+  "text": "Gern. Brauchen Sie noch etwas?"
+ },
+ {
+  "key": "m|Ja, ein Stück Butter und eine Packung Reis.",
+  "who": "m",
+  "text": "Ja, ein Stück Butter und eine Packung Reis."
+ },
+ {
+  "key": "f|Hier, bitte. Möchten Sie eine Tasche?",
+  "who": "f",
+  "text": "Hier, bitte. Möchten Sie eine Tasche?"
+ },
+ {
+  "key": "m|Nein, danke. Was kostet das zusammen?",
+  "who": "m",
+  "text": "Nein, danke. Was kostet das zusammen?"
+ },
+ {
+  "key": "f|Das macht zwölf Euro dreißig.",
+  "who": "f",
+  "text": "Das macht zwölf Euro dreißig."
+ },
+ {
+  "key": "m|Kann ich mit Karte zahlen? Ich habe nicht genug Geld dabei.",
+  "who": "m",
+  "text": "Kann ich mit Karte zahlen? Ich habe nicht genug Geld dabei."
+ },
+ {
+  "key": "f|Ja, natürlich. Das Geschäft ist auch am Samstag offen.",
+  "who": "f",
+  "text": "Ja, natürlich. Das Geschäft ist auch am Samstag offen."
+ },
+ {
+  "key": "m|Sehr gut. Dann komme ich am Samstag wieder.",
+  "who": "m",
+  "text": "Sehr gut. Dann komme ich am Samstag wieder."
+ },
+ {
+  "key": "f|Budi, deine neue Wohnung ist wirklich schön!",
+  "who": "f",
+  "text": "Budi, deine neue Wohnung ist wirklich schön!"
+ },
+ {
+  "key": "m|Danke! Komm rein. Hier ist das Wohnzimmer mit Balkon.",
+  "who": "m",
+  "text": "Danke! Komm rein. Hier ist das Wohnzimmer mit Balkon."
+ },
+ {
+  "key": "f|Es ist so hell! Wie viele Zimmer hast du?",
+  "who": "f",
+  "text": "Es ist so hell! Wie viele Zimmer hast du?"
+ },
+ {
+  "key": "m|Zwei Zimmer, eine Küche und ein Bad.",
+  "who": "m",
+  "text": "Zwei Zimmer, eine Küche und ein Bad."
+ },
+ {
+  "key": "f|Und das Schlafzimmer? Hast du schon ein Bett?",
+  "who": "f",
+  "text": "Und das Schlafzimmer? Hast du schon ein Bett?"
+ },
+ {
+  "key": "m|Ja, aber noch keinen Schrank. Meine Möbel kommen am Freitag.",
+  "who": "m",
+  "text": "Ja, aber noch keinen Schrank. Meine Möbel kommen am Freitag."
+ },
+ {
+  "key": "f|Ist die Wohnung ruhig?",
+  "who": "f",
+  "text": "Ist die Wohnung ruhig?"
+ },
+ {
+  "key": "m|Ja, sehr. Nur der Hund von der Nachbarin ist manchmal laut.",
+  "who": "m",
+  "text": "Ja, sehr. Nur der Hund von der Nachbarin ist manchmal laut."
+ },
+ {
+  "key": "f|Und die Miete? Ist sie teuer?",
+  "who": "f",
+  "text": "Und die Miete? Ist sie teuer?"
+ },
+ {
+  "key": "m|Es geht. Siebenhundert Euro für sechzig Quadratmeter.",
+  "who": "m",
+  "text": "Es geht. Siebenhundert Euro für sechzig Quadratmeter."
+ },
+ {
+  "key": "f|Guten Tag, Herr Fischer. Hier ist Dewi Santoso aus Wohnung drei.",
+  "who": "f",
+  "text": "Guten Tag, Herr Fischer. Hier ist Dewi Santoso aus Wohnung drei."
+ },
+ {
+  "key": "m|Guten Tag, Frau Santoso. Was kann ich für Sie tun?",
+  "who": "m",
+  "text": "Guten Tag, Frau Santoso. Was kann ich für Sie tun?"
+ },
+ {
+  "key": "f|Die Heizung ist kaputt. Es ist sehr kalt im Zimmer.",
+  "who": "f",
+  "text": "Die Heizung ist kaputt. Es ist sehr kalt im Zimmer."
+ },
+ {
+  "key": "m|Oh, das tut mir leid. Morgen kommt ein Techniker.",
+  "who": "m",
+  "text": "Oh, das tut mir leid. Morgen kommt ein Techniker."
+ },
+ {
+  "key": "f|Danke. Der Kühlschrank in der Küche ist auch sehr laut.",
+  "who": "f",
+  "text": "Danke. Der Kühlschrank in der Küche ist auch sehr laut."
+ },
+ {
+  "key": "m|Gut, der Techniker kontrolliert auch den Kühlschrank.",
+  "who": "m",
+  "text": "Gut, der Techniker kontrolliert auch den Kühlschrank."
+ },
+ {
+  "key": "f|Ich bin morgen nicht zu Hause. Meine Nachbarin hat einen Schlüssel.",
+  "who": "f",
+  "text": "Ich bin morgen nicht zu Hause. Meine Nachbarin hat einen Schlüssel."
+ },
+ {
+  "key": "m|Kein Problem. Dann holt er den Schlüssel bei ihr.",
+  "who": "m",
+  "text": "Kein Problem. Dann holt er den Schlüssel bei ihr."
+ },
+ {
+  "key": "f|Und der Aufzug ist auch kaputt. Ich nehme immer die Treppe.",
+  "who": "f",
+  "text": "Und der Aufzug ist auch kaputt. Ich nehme immer die Treppe."
+ },
+ {
+  "key": "m|Danke für die Information. Ich rufe heute noch den Service an.",
+  "who": "m",
+  "text": "Danke für die Information. Ich rufe heute noch den Service an."
+ },
+ {
+  "key": "m|Guten Morgen, Sari! Kann ich jetzt duschen?",
+  "who": "m",
+  "text": "Guten Morgen, Sari! Kann ich jetzt duschen?"
+ },
+ {
+  "key": "f|Ja, die Dusche ist frei. Ich muss mich noch anziehen.",
+  "who": "f",
+  "text": "Ja, die Dusche ist frei. Ich muss mich noch anziehen."
+ },
+ {
+  "key": "m|Danke! Möchtest du dann mit mir frühstücken?",
+  "who": "m",
+  "text": "Danke! Möchtest du dann mit mir frühstücken?"
+ },
+ {
+  "key": "f|Gern. Aber hier riecht es komisch. Rauchst du?",
+  "who": "f",
+  "text": "Gern. Aber hier riecht es komisch. Rauchst du?"
+ },
+ {
+  "key": "m|Nein, ich rauche keine Zigaretten mehr. Das ist der Toaster.",
+  "who": "m",
+  "text": "Nein, ich rauche keine Zigaretten mehr. Das ist der Toaster."
+ },
+ {
+  "key": "f|Oh nein, der Toaster ist kaputt! Kannst du ihn reparieren?",
+  "who": "f",
+  "text": "Oh nein, der Toaster ist kaputt! Kannst du ihn reparieren?"
+ },
+ {
+  "key": "m|Ich versuche es. Leg das Brot bitte auf den Tisch.",
+  "who": "m",
+  "text": "Ich versuche es. Leg das Brot bitte auf den Tisch."
+ },
+ {
+  "key": "f|Okay. Ich muss um acht Uhr ein Paket abholen.",
+  "who": "f",
+  "text": "Okay. Ich muss um acht Uhr ein Paket abholen."
+ },
+ {
+  "key": "m|Kannst du dann auch meine Briefe mitnehmen?",
+  "who": "m",
+  "text": "Kannst du dann auch meine Briefe mitnehmen?"
+ },
+ {
+  "key": "f|Klar, kein Problem!",
+  "who": "f",
+  "text": "Klar, kein Problem!"
+ },
+ {
+  "key": "f|Guten Tag! Entschuldigen Sie, können Sie meinen Laptop reparieren?",
+  "who": "f",
+  "text": "Guten Tag! Entschuldigen Sie, können Sie meinen Laptop reparieren?"
+ },
+ {
+  "key": "m|Guten Tag. Was ist das Problem?",
+  "who": "m",
+  "text": "Guten Tag. Was ist das Problem?"
+ },
+ {
+  "key": "f|Eine Taste fehlt. Und ich kann nichts mehr drucken.",
+  "who": "f",
+  "text": "Eine Taste fehlt. Und ich kann nichts mehr drucken."
+ },
+ {
+  "key": "m|Ich erkläre es Ihnen. Sie müssen dieses Symbol anklicken.",
+  "who": "m",
+  "text": "Ich erkläre es Ihnen. Sie müssen dieses Symbol anklicken."
+ },
+ {
+  "key": "f|Ah, jetzt verstehe ich. Und die Taste?",
+  "who": "f",
+  "text": "Ah, jetzt verstehe ich. Und die Taste?"
+ },
+ {
+  "key": "m|Die Reparatur dauert zwei Tage. Ich empfehle eine neue Tastatur.",
+  "who": "m",
+  "text": "Die Reparatur dauert zwei Tage. Ich empfehle eine neue Tastatur."
+ },
+ {
+  "key": "f|Gut. Kann ich den Laptop heute hier abgeben?",
+  "who": "f",
+  "text": "Gut. Kann ich den Laptop heute hier abgeben?"
+ },
+ {
+  "key": "m|Ja, natürlich. Sie können ihn am Freitag abholen.",
+  "who": "m",
+  "text": "Ja, natürlich. Sie können ihn am Freitag abholen."
+ },
+ {
+  "key": "f|Vielen Dank für Ihre Hilfe!",
+  "who": "f",
+  "text": "Vielen Dank für Ihre Hilfe!"
+ },
+ {
+  "key": "m|Gern geschehen. Auf Wiedersehen!",
+  "who": "m",
+  "text": "Gern geschehen. Auf Wiedersehen!"
+ },
+ {
+  "key": "f|Budi, hast du kurz Zeit? Ich habe ein Problem.",
+  "who": "f",
+  "text": "Budi, hast du kurz Zeit? Ich habe ein Problem."
+ },
+ {
+  "key": "m|Klar, Anna. Brauchst du Hilfe?",
+  "who": "m",
+  "text": "Klar, Anna. Brauchst du Hilfe?"
+ },
+ {
+  "key": "f|Ja. Ich suche ein Apartment. Hier ist eine Anzeige.",
+  "who": "f",
+  "text": "Ja. Ich suche ein Apartment. Hier ist eine Anzeige."
+ },
+ {
+  "key": "m|Zwei Räume im dritten Stock. Das klingt gut!",
+  "who": "m",
+  "text": "Zwei Räume im dritten Stock. Das klingt gut!"
+ },
+ {
+  "key": "f|Ja, und es gibt einen Laden und ein Lokal in der Nähe.",
+  "who": "f",
+  "text": "Ja, und es gibt einen Laden und ein Lokal in der Nähe."
+ },
+ {
+  "key": "m|Und der Blick? Siehst du Bäume?",
+  "who": "m",
+  "text": "Und der Blick? Siehst du Bäume?"
+ },
+ {
+  "key": "f|Ja, einen großen Baum und viele Blumen.",
+  "who": "f",
+  "text": "Ja, einen großen Baum und viele Blumen."
+ },
+ {
+  "key": "m|Super! Und was ist dein Plan?",
+  "who": "m",
+  "text": "Super! Und was ist dein Plan?"
+ },
+ {
+  "key": "f|Ich rufe am Anfang der Woche an. Brauche ich Papiere?",
+  "who": "f",
+  "text": "Ich rufe am Anfang der Woche an. Brauche ich Papiere?"
+ },
+ {
+  "key": "m|Ja, bring deinen Pass und alle Papiere. Viel Glück!",
+  "who": "m",
+  "text": "Ja, bring deinen Pass und alle Papiere. Viel Glück!"
+ },
+ {
+  "key": "m|Guten Tag! Kann ich Ihnen helfen?",
+  "who": "m",
+  "text": "Guten Tag! Kann ich Ihnen helfen?"
+ },
+ {
+  "key": "f|Ja, bitte. Ich brauche Lebensmittel für das Wochenende.",
+  "who": "f",
+  "text": "Ja, bitte. Ich brauche Lebensmittel für das Wochenende."
+ },
+ {
+  "key": "m|Gern. Unser Schinken ist heute sehr gut.",
+  "who": "m",
+  "text": "Gern. Unser Schinken ist heute sehr gut."
+ },
+ {
+  "key": "f|Dann nehme ich zweihundert Gramm Schinken. Und ein Kilo Birnen, bitte.",
+  "who": "f",
+  "text": "Dann nehme ich zweihundert Gramm Schinken. Und ein Kilo Birnen, bitte."
+ },
+ {
+  "key": "m|Moment, ich lege die Birnen auf die Waage. Das Gewicht ist genau ein Kilo.",
+  "who": "m",
+  "text": "Moment, ich lege die Birnen auf die Waage. Das Gewicht ist genau ein Kilo."
+ },
+ {
+  "key": "f|Prima. Haben Sie auch Öl?",
+  "who": "f",
+  "text": "Prima. Haben Sie auch Öl?"
+ },
+ {
+  "key": "m|Ja, hier, bitte. Oh, die Maschine an der Kasse geht nicht!",
+  "who": "m",
+  "text": "Ja, hier, bitte. Oh, die Maschine an der Kasse geht nicht!"
+ },
+ {
+  "key": "f|Kein Problem, ich habe Zeit.",
+  "who": "f",
+  "text": "Kein Problem, ich habe Zeit."
+ },
+ {
+  "key": "m|Danke. So, jetzt ist alles wieder in Ordnung. Das macht zwölf Euro.",
+  "who": "m",
+  "text": "Danke. So, jetzt ist alles wieder in Ordnung. Das macht zwölf Euro."
+ },
+ {
+  "key": "f|Hier, bitte. Jetzt habe ich Appetit auf ein Brot!",
+  "who": "f",
+  "text": "Hier, bitte. Jetzt habe ich Appetit auf ein Brot!"
+ },
+ {
+  "key": "f|Entschuldigung, wie komme ich zum Museum?",
+  "who": "f",
+  "text": "Entschuldigung, wie komme ich zum Museum?"
+ },
+ {
+  "key": "f|Das Museum ist nicht weit. Sie können zu Fuß gehen.",
+  "who": "f",
+  "text": "Das Museum ist nicht weit. Sie können zu Fuß gehen."
+ },
+ {
+  "key": "f|Prima! Und wo genau ist es?",
+  "who": "f",
+  "text": "Prima! Und wo genau ist es?"
+ },
+ {
+  "key": "f|Gehen Sie hier geradeaus bis zur Ampel.",
+  "who": "f",
+  "text": "Gehen Sie hier geradeaus bis zur Ampel."
+ },
+ {
+  "key": "f|Und dann?",
+  "who": "f",
+  "text": "Und dann?"
+ },
+ {
+  "key": "f|An der Kreuzung gehen Sie links. Dann kommt eine Brücke.",
+  "who": "f",
+  "text": "An der Kreuzung gehen Sie links. Dann kommt eine Brücke."
+ },
+ {
+  "key": "f|Ist das Museum direkt nach der Brücke?",
+  "who": "f",
+  "text": "Ist das Museum direkt nach der Brücke?"
+ },
+ {
+  "key": "f|Ja, rechts an der Ecke, neben der Kirche.",
+  "who": "f",
+  "text": "Ja, rechts an der Ecke, neben der Kirche."
+ },
+ {
+  "key": "f|Und wo ist der Eingang?",
+  "who": "f",
+  "text": "Und wo ist der Eingang?"
+ },
+ {
+  "key": "f|Der Eingang ist am Platz vor dem Museum. Viel Spaß!",
+  "who": "f",
+  "text": "Der Eingang ist am Platz vor dem Museum. Viel Spaß!"
+ },
+ {
+  "key": "f|Lukas, fährt der Bus zum Bahnhof?",
+  "who": "f",
+  "text": "Lukas, fährt der Bus zum Bahnhof?"
+ },
+ {
+  "key": "m|Nein, du musst die Straßenbahn nehmen. Die Haltestelle ist dort.",
+  "who": "m",
+  "text": "Nein, du musst die Straßenbahn nehmen. Die Haltestelle ist dort."
+ },
+ {
+  "key": "f|Und wo kaufe ich eine Fahrkarte?",
+  "who": "f",
+  "text": "Und wo kaufe ich eine Fahrkarte?"
+ },
+ {
+  "key": "m|Am Automaten an der Haltestelle. Ein Ticket kostet drei Euro.",
+  "who": "m",
+  "text": "Am Automaten an der Haltestelle. Ein Ticket kostet drei Euro."
+ },
+ {
+  "key": "f|Muss ich umsteigen?",
+  "who": "f",
+  "text": "Muss ich umsteigen?"
+ },
+ {
+  "key": "m|Ja, am Rathaus steigst du in die U-Bahn um.",
+  "who": "m",
+  "text": "Ja, am Rathaus steigst du in die U-Bahn um."
+ },
+ {
+  "key": "f|Und wo muss ich aussteigen?",
+  "who": "f",
+  "text": "Und wo muss ich aussteigen?"
+ },
+ {
+  "key": "m|Am Hauptbahnhof. Dein Zug fährt von Gleis vier ab.",
+  "who": "m",
+  "text": "Am Hauptbahnhof. Dein Zug fährt von Gleis vier ab."
+ },
+ {
+  "key": "f|Danke! Hoffentlich ist der Weg nicht so weit.",
+  "who": "f",
+  "text": "Danke! Hoffentlich ist der Weg nicht so weit."
+ },
+ {
+  "key": "m|Nein, es dauert nur zwanzig Minuten. Gute Fahrt!",
+  "who": "m",
+  "text": "Nein, es dauert nur zwanzig Minuten. Gute Fahrt!"
+ },
+ {
+  "key": "f|Budi, wohin reist du in den Ferien?",
+  "who": "f",
+  "text": "Budi, wohin reist du in den Ferien?"
+ },
+ {
+  "key": "m|Ich fliege nach Indonesien. Ich besuche meine Familie.",
+  "who": "m",
+  "text": "Ich fliege nach Indonesien. Ich besuche meine Familie."
+ },
+ {
+  "key": "f|Toll! Hast du den Flug schon gebucht?",
+  "who": "f",
+  "text": "Toll! Hast du den Flug schon gebucht?"
+ },
+ {
+  "key": "m|Ja. Und ich brauche kein Visum, ich habe einen indonesischen Pass.",
+  "who": "m",
+  "text": "Ja. Und ich brauche kein Visum, ich habe einen indonesischen Pass."
+ },
+ {
+  "key": "f|Wie lange bleibst du dort?",
+  "who": "f",
+  "text": "Wie lange bleibst du dort?"
+ },
+ {
+  "key": "m|Drei Wochen. Ich möchte ans Meer und an den Strand.",
+  "who": "m",
+  "text": "Drei Wochen. Ich möchte ans Meer und an den Strand."
+ },
+ {
+  "key": "f|Schön! Ich mache Urlaub in den Bergen im Süden.",
+  "who": "f",
+  "text": "Schön! Ich mache Urlaub in den Bergen im Süden."
+ },
+ {
+  "key": "m|Machst du viele Fotos für mich?",
+  "who": "m",
+  "text": "Machst du viele Fotos für mich?"
+ },
+ {
+  "key": "f|Natürlich! Hast du deinen Koffer schon gepackt?",
+  "who": "f",
+  "text": "Natürlich! Hast du deinen Koffer schon gepackt?"
+ },
+ {
+  "key": "m|Nein, ich packe morgen. Gute Reise!",
+  "who": "m",
+  "text": "Nein, ich packe morgen. Gute Reise!"
+ },
+ {
+  "key": "f|Guten Abend! Ich habe eine Reservierung. Mein Name ist Dewi Lestari.",
+  "who": "f",
+  "text": "Guten Abend! Ich habe eine Reservierung. Mein Name ist Dewi Lestari."
+ },
+ {
+  "key": "m|Guten Abend, Frau Lestari. Willkommen in unserem Hotel!",
+  "who": "m",
+  "text": "Guten Abend, Frau Lestari. Willkommen in unserem Hotel!"
+ },
+ {
+  "key": "f|Danke. Ich habe ein Einzelzimmer gebucht, richtig?",
+  "who": "f",
+  "text": "Danke. Ich habe ein Einzelzimmer gebucht, richtig?"
+ },
+ {
+  "key": "m|Ja, für drei Nächte. Darf ich bitte Ihren Pass sehen?",
+  "who": "m",
+  "text": "Ja, für drei Nächte. Darf ich bitte Ihren Pass sehen?"
+ },
+ {
+  "key": "f|Hier, bitte. Kann ich mein Gepäck hier lassen?",
+  "who": "f",
+  "text": "Hier, bitte. Kann ich mein Gepäck hier lassen?"
+ },
+ {
+  "key": "m|Natürlich. Ihr Koffer kommt gleich in Ihr Zimmer.",
+  "who": "m",
+  "text": "Natürlich. Ihr Koffer kommt gleich in Ihr Zimmer."
+ },
+ {
+  "key": "f|Danke. Haben Sie einen Stadtplan? Ich möchte das Museum besuchen.",
+  "who": "f",
+  "text": "Danke. Haben Sie einen Stadtplan? Ich möchte das Museum besuchen."
+ },
+ {
+  "key": "m|Ja, hier. Der See im Norden ist auch sehr schön.",
+  "who": "m",
+  "text": "Ja, hier. Der See im Norden ist auch sehr schön."
+ },
+ {
+  "key": "f|Super. Kann ich hier auch ein Taxi zum Flughafen reservieren?",
+  "who": "f",
+  "text": "Super. Kann ich hier auch ein Taxi zum Flughafen reservieren?"
+ },
+ {
+  "key": "m|Ja, gern. Wann fliegt Ihr Flugzeug?",
+  "who": "m",
+  "text": "Ja, gern. Wann fliegt Ihr Flugzeug?"
+ },
+ {
+  "key": "m|Guten Tag! Ist hier die Auskunft?",
+  "who": "m",
+  "text": "Guten Tag! Ist hier die Auskunft?"
+ },
+ {
+  "key": "f|Ja, an diesem Schalter bekommen Sie Auskunft. Was kann ich für Sie tun?",
+  "who": "f",
+  "text": "Ja, an diesem Schalter bekommen Sie Auskunft. Was kann ich für Sie tun?"
+ },
+ {
+  "key": "m|Mein Zug hat Verspätung. Bekomme ich meinen Anschluss nach Köln?",
+  "who": "m",
+  "text": "Mein Zug hat Verspätung. Bekomme ich meinen Anschluss nach Köln?"
+ },
+ {
+  "key": "f|Moment. Nein, leider nicht. Die Abfahrt ist schon um zehn Uhr.",
+  "who": "f",
+  "text": "Moment. Nein, leider nicht. Die Abfahrt ist schon um zehn Uhr."
+ },
+ {
+  "key": "m|Oh nein! Gibt es eine andere Bahn?",
+  "who": "m",
+  "text": "Oh nein! Gibt es eine andere Bahn?"
+ },
+ {
+  "key": "f|Ja, um elf Uhr. Die Ankunft in Köln ist um vierzehn Uhr.",
+  "who": "f",
+  "text": "Ja, um elf Uhr. Die Ankunft in Köln ist um vierzehn Uhr."
+ },
+ {
+  "key": "m|Ist mein Ticket dann noch gültig?",
+  "who": "m",
+  "text": "Ist mein Ticket dann noch gültig?"
+ },
+ {
+  "key": "f|Ja, es ist gültig. Gehen Sie zu Bahnsteig drei.",
+  "who": "f",
+  "text": "Ja, es ist gültig. Gehen Sie zu Bahnsteig drei."
+ },
+ {
+  "key": "m|Danke! Kann ich dort noch etwas zu essen kaufen?",
+  "who": "m",
+  "text": "Danke! Kann ich dort noch etwas zu essen kaufen?"
+ },
+ {
+  "key": "f|Ja, in der Halle gibt es einen Kiosk und einen Automaten.",
+  "who": "f",
+  "text": "Ja, in der Halle gibt es einen Kiosk und einen Automaten."
+ },
+ {
+  "key": "f|Lukas, ich war heute im Reisebüro.",
+  "who": "f",
+  "text": "Lukas, ich war heute im Reisebüro."
+ },
+ {
+  "key": "m|Und? Wo übernachten wir in Salzburg?",
+  "who": "m",
+  "text": "Und? Wo übernachten wir in Salzburg?"
+ },
+ {
+  "key": "f|In einem kleinen Hotel mit Halbpension. Frühstück und Abendessen sind dabei.",
+  "who": "f",
+  "text": "In einem kleinen Hotel mit Halbpension. Frühstück und Abendessen sind dabei."
+ },
+ {
+  "key": "m|Super! Wie weit ist Salzburg von München entfernt?",
+  "who": "m",
+  "text": "Super! Wie weit ist Salzburg von München entfernt?"
+ },
+ {
+  "key": "f|Etwa hundertfünfzig Kilometer. Wir nehmen die Autobahn.",
+  "who": "f",
+  "text": "Etwa hundertfünfzig Kilometer. Wir nehmen die Autobahn."
+ },
+ {
+  "key": "m|Gut. Ich kaufe einen Reiseführer. Ist das Museum am Sonntag geöffnet?",
+  "who": "m",
+  "text": "Gut. Ich kaufe einen Reiseführer. Ist das Museum am Sonntag geöffnet?"
+ },
+ {
+  "key": "f|Ja, und der Eintritt kostet nur fünf Euro.",
+  "who": "f",
+  "text": "Ja, und der Eintritt kostet nur fünf Euro."
+ },
+ {
+  "key": "m|Prima. Ich rufe das Hotel an. Wie ist die Vorwahl von Österreich?",
+  "who": "m",
+  "text": "Prima. Ich rufe das Hotel an. Wie ist die Vorwahl von Österreich?"
+ },
+ {
+  "key": "f|Null null vier drei. Aber es ist schon spät, da kommt nur der Anrufbeantworter.",
+  "who": "f",
+  "text": "Null null vier drei. Aber es ist schon spät, da kommt nur der Anrufbeantworter."
+ },
+ {
+  "key": "m|Stimmt. Dann rufe ich morgen an. Kannst du bitte das Licht ausmachen?",
+  "who": "m",
+  "text": "Stimmt. Dann rufe ich morgen an. Kannst du bitte das Licht ausmachen?"
+ },
+ {
+  "key": "f|Hallo Budi! Du siehst müde aus. Bist du krank?",
+  "who": "f",
+  "text": "Hallo Budi! Du siehst müde aus. Bist du krank?"
+ },
+ {
+  "key": "m|Ja, ich habe eine Erkältung. Mein Kopf tut weh.",
+  "who": "m",
+  "text": "Ja, ich habe eine Erkältung. Mein Kopf tut weh."
+ },
+ {
+  "key": "f|Oh nein! Hast du auch Fieber?",
+  "who": "f",
+  "text": "Oh nein! Hast du auch Fieber?"
+ },
+ {
+  "key": "m|Ein bisschen. Mein Hals tut weh und meine Nase ist zu.",
+  "who": "m",
+  "text": "Ein bisschen. Mein Hals tut weh und meine Nase ist zu."
+ },
+ {
+  "key": "f|Dann geh doch zum Arzt! Die Praxis ist hier um die Ecke.",
+  "who": "f",
+  "text": "Dann geh doch zum Arzt! Die Praxis ist hier um die Ecke."
+ },
+ {
+  "key": "m|Gute Idee. Danach gehe ich zur Apotheke.",
+  "who": "m",
+  "text": "Gute Idee. Danach gehe ich zur Apotheke."
+ },
+ {
+  "key": "f|Soll ich dir helfen? Ich kann Tabletten für dich holen.",
+  "who": "f",
+  "text": "Soll ich dir helfen? Ich kann Tabletten für dich holen."
+ },
+ {
+  "key": "m|Danke, das ist sehr nett. Ich möchte nur schlafen.",
+  "who": "m",
+  "text": "Danke, das ist sehr nett. Ich möchte nur schlafen."
+ },
+ {
+  "key": "f|Ja, schlaf viel und trink Tee. Gute Besserung!",
+  "who": "f",
+  "text": "Ja, schlaf viel und trink Tee. Gute Besserung!"
+ },
+ {
+  "key": "m|Danke, Anna! Bis bald.",
+  "who": "m",
+  "text": "Danke, Anna! Bis bald."
+ },
+ {
+  "key": "f|Guten Tag. Was fehlt Ihnen?",
+  "who": "f",
+  "text": "Guten Tag. Was fehlt Ihnen?"
+ },
+ {
+  "key": "m|Guten Tag. Ich habe starke Schmerzen im Bauch.",
+  "who": "m",
+  "text": "Guten Tag. Ich habe starke Schmerzen im Bauch."
+ },
+ {
+  "key": "f|Seit wann haben Sie die Schmerzen?",
+  "who": "f",
+  "text": "Seit wann haben Sie die Schmerzen?"
+ },
+ {
+  "key": "m|Seit gestern. Ich kann auch nicht gut schlafen.",
+  "who": "m",
+  "text": "Seit gestern. Ich kann auch nicht gut schlafen."
+ },
+ {
+  "key": "f|Zeigen Sie mir bitte, wo genau es wehtut.",
+  "who": "f",
+  "text": "Zeigen Sie mir bitte, wo genau es wehtut."
+ },
+ {
+  "key": "m|Hier, rechts unten. Und manchmal tut mir auch der Rücken weh.",
+  "who": "m",
+  "text": "Hier, rechts unten. Und manchmal tut mir auch der Rücken weh."
+ },
+ {
+  "key": "f|Ihr Herz ist in Ordnung, und Sie haben kein Fieber.",
+  "who": "f",
+  "text": "Ihr Herz ist in Ordnung, und Sie haben kein Fieber."
+ },
+ {
+  "key": "m|Muss ich ins Krankenhaus?",
+  "who": "m",
+  "text": "Muss ich ins Krankenhaus?"
+ },
+ {
+  "key": "f|Nein. Ich gebe Ihnen ein Medikament. Nehmen Sie morgens eine Tablette.",
+  "who": "f",
+  "text": "Nein. Ich gebe Ihnen ein Medikament. Nehmen Sie morgens eine Tablette."
+ },
+ {
+  "key": "m|Vielen Dank, Frau Doktor. Hoffentlich bin ich bald wieder gesund.",
+  "who": "m",
+  "text": "Vielen Dank, Frau Doktor. Hoffentlich bin ich bald wieder gesund."
+ },
+ {
+  "key": "m|Hallo Sari! Arbeitest du jetzt?",
+  "who": "m",
+  "text": "Hallo Sari! Arbeitest du jetzt?"
+ },
+ {
+  "key": "f|Ja, ich habe einen neuen Job. Ich bin Krankenschwester.",
+  "who": "f",
+  "text": "Ja, ich habe einen neuen Job. Ich bin Krankenschwester."
+ },
+ {
+  "key": "m|Toll! Arbeitest du Vollzeit?",
+  "who": "m",
+  "text": "Toll! Arbeitest du Vollzeit?"
+ },
+ {
+  "key": "f|Nein, nur Teilzeit. Ich studiere auch noch.",
+  "who": "f",
+  "text": "Nein, nur Teilzeit. Ich studiere auch noch."
+ },
+ {
+  "key": "m|Ist die Arbeit schwer?",
+  "who": "m",
+  "text": "Ist die Arbeit schwer?"
+ },
+ {
+  "key": "f|Manchmal. Aber meine Kolleginnen sind sehr nett. Und du?",
+  "who": "f",
+  "text": "Manchmal. Aber meine Kolleginnen sind sehr nett. Und du?"
+ },
+ {
+  "key": "m|Ich mache ein Praktikum in einer Fabrik. Ich will Ingenieur werden.",
+  "who": "m",
+  "text": "Ich mache ein Praktikum in einer Fabrik. Ich will Ingenieur werden."
+ },
+ {
+  "key": "f|Super! Verdienst du dort Geld?",
+  "who": "f",
+  "text": "Super! Verdienst du dort Geld?"
+ },
+ {
+  "key": "m|Ja, aber nicht viel. Wann hast du heute Feierabend?",
+  "who": "m",
+  "text": "Ja, aber nicht viel. Wann hast du heute Feierabend?"
+ },
+ {
+  "key": "f|Um fünf. Dann bin ich frei. Gehen wir ins Café?",
+  "who": "f",
+  "text": "Um fünf. Dann bin ich frei. Gehen wir ins Café?"
+ },
+ {
+  "key": "f|Guten Morgen! Ich bin Frau Schneider, Ihre Chefin. Willkommen in unserer Firma!",
+  "who": "f",
+  "text": "Guten Morgen! Ich bin Frau Schneider, Ihre Chefin. Willkommen in unserer Firma!"
+ },
+ {
+  "key": "m|Guten Morgen, Frau Schneider. Danke! Wo ist mein Büro?",
+  "who": "m",
+  "text": "Guten Morgen, Frau Schneider. Danke! Wo ist mein Büro?"
+ },
+ {
+  "key": "f|Hier, bitte. Das ist Ihr Arbeitsplatz und Ihr Computer.",
+  "who": "f",
+  "text": "Hier, bitte. Das ist Ihr Arbeitsplatz und Ihr Computer."
+ },
+ {
+  "key": "m|Sehr schön. Um wie viel Uhr muss ich anfangen?",
+  "who": "m",
+  "text": "Sehr schön. Um wie viel Uhr muss ich anfangen?"
+ },
+ {
+  "key": "f|Um acht Uhr. Um zwölf Uhr machen wir eine Pause.",
+  "who": "f",
+  "text": "Um acht Uhr. Um zwölf Uhr machen wir eine Pause."
+ },
+ {
+  "key": "m|Und wann ist Feierabend?",
+  "who": "m",
+  "text": "Und wann ist Feierabend?"
+ },
+ {
+  "key": "f|Um halb fünf. Um zehn Uhr haben wir heute eine Besprechung.",
+  "who": "f",
+  "text": "Um halb fünf. Um zehn Uhr haben wir heute eine Besprechung."
+ },
+ {
+  "key": "m|Gut. Lerne ich dort auch meine Kollegen kennen?",
+  "who": "m",
+  "text": "Gut. Lerne ich dort auch meine Kollegen kennen?"
+ },
+ {
+  "key": "f|Ja, natürlich. Keine Sorge, die Arbeit ist nicht schwer.",
+  "who": "f",
+  "text": "Ja, natürlich. Keine Sorge, die Arbeit ist nicht schwer."
+ },
+ {
+  "key": "m|Vielen Dank. Dann fange ich gleich an!",
+  "who": "m",
+  "text": "Vielen Dank. Dann fange ich gleich an!"
+ },
+ {
+  "key": "f|Guten Morgen! Bitte öffnen Sie Ihr Buch auf Seite zwanzig.",
+  "who": "f",
+  "text": "Guten Morgen! Bitte öffnen Sie Ihr Buch auf Seite zwanzig."
+ },
+ {
+  "key": "m|Entschuldigung, ich habe mein Buch vergessen.",
+  "who": "m",
+  "text": "Entschuldigung, ich habe mein Buch vergessen."
+ },
+ {
+  "key": "f|Kein Problem. Lesen Sie mit Ihrem Nachbarn.",
+  "who": "f",
+  "text": "Kein Problem. Lesen Sie mit Ihrem Nachbarn."
+ },
+ {
+  "key": "m|Danke. Was bedeutet das Wort Hausaufgabe?",
+  "who": "m",
+  "text": "Danke. Was bedeutet das Wort Hausaufgabe?"
+ },
+ {
+  "key": "f|Gute Frage! Das ist eine Aufgabe für zu Hause.",
+  "who": "f",
+  "text": "Gute Frage! Das ist eine Aufgabe für zu Hause."
+ },
+ {
+  "key": "m|Ah, ich verstehe. Darf ich das Wörterbuch benutzen?",
+  "who": "m",
+  "text": "Ah, ich verstehe. Darf ich das Wörterbuch benutzen?"
+ },
+ {
+  "key": "f|Ja. Bitte schreiben Sie jetzt fünf Sätze in Ihr Heft.",
+  "who": "f",
+  "text": "Ja. Bitte schreiben Sie jetzt fünf Sätze in Ihr Heft."
+ },
+ {
+  "key": "m|Ist dieser Satz richtig?",
+  "who": "m",
+  "text": "Ist dieser Satz richtig?"
+ },
+ {
+  "key": "f|Fast. Hier ist ein kleiner Fehler. Wiederholen Sie das bitte.",
+  "who": "f",
+  "text": "Fast. Hier ist ein kleiner Fehler. Wiederholen Sie das bitte."
+ },
+ {
+  "key": "m|Danke! Gibt es am Freitag einen Test?",
+  "who": "m",
+  "text": "Danke! Gibt es am Freitag einen Test?"
+ },
+ {
+  "key": "m|Anna, morgen haben wir die Prüfung. Lernst du heute?",
+  "who": "m",
+  "text": "Anna, morgen haben wir die Prüfung. Lernst du heute?"
+ },
+ {
+  "key": "f|Ja, ich lerne nach dem Unterricht in der Schule.",
+  "who": "f",
+  "text": "Ja, ich lerne nach dem Unterricht in der Schule."
+ },
+ {
+  "key": "m|Können wir zusammen lernen? Ich verstehe das dritte Thema nicht.",
+  "who": "m",
+  "text": "Können wir zusammen lernen? Ich verstehe das dritte Thema nicht."
+ },
+ {
+  "key": "f|Klar! Ich habe ein gutes Beispiel in meinem Heft.",
+  "who": "f",
+  "text": "Klar! Ich habe ein gutes Beispiel in meinem Heft."
+ },
+ {
+  "key": "m|Super. Hast du auch die Lösungen zur Hausaufgabe?",
+  "who": "m",
+  "text": "Super. Hast du auch die Lösungen zur Hausaufgabe?"
+ },
+ {
+  "key": "f|Ja. Aber meine Antwort bei Aufgabe vier ist falsch.",
+  "who": "f",
+  "text": "Ja. Aber meine Antwort bei Aufgabe vier ist falsch."
+ },
+ {
+  "key": "m|Dann fragen wir morgen den Lehrer.",
+  "who": "m",
+  "text": "Dann fragen wir morgen den Lehrer."
+ },
+ {
+  "key": "f|Gute Idee. Hast du einen Kugelschreiber für mich? Mein Stift ist leer.",
+  "who": "f",
+  "text": "Gute Idee. Hast du einen Kugelschreiber für mich? Mein Stift ist leer."
+ },
+ {
+  "key": "m|Hier, nimm meinen Bleistift. Und vergiss dein Wörterbuch nicht!",
+  "who": "m",
+  "text": "Hier, nimm meinen Bleistift. Und vergiss dein Wörterbuch nicht!"
+ },
+ {
+  "key": "f|Danke! Bis später in der Klasse.",
+  "who": "f",
+  "text": "Danke! Bis später in der Klasse."
+ },
+ {
+  "key": "m|Hallo Sari! Was machst du gern in deiner Freizeit?",
+  "who": "m",
+  "text": "Hallo Sari! Was machst du gern in deiner Freizeit?"
+ },
+ {
+  "key": "f|Ich spiele Klavier und ich singe in einem Verein. Und du?",
+  "who": "f",
+  "text": "Ich spiele Klavier und ich singe in einem Verein. Und du?"
+ },
+ {
+  "key": "m|Ich male gern Bilder. Und ich sehe oft Filme.",
+  "who": "m",
+  "text": "Ich male gern Bilder. Und ich sehe oft Filme."
+ },
+ {
+  "key": "f|Am Samstag gibt es ein Konzert im Park. Hast du Lust?",
+  "who": "f",
+  "text": "Am Samstag gibt es ein Konzert im Park. Hast du Lust?"
+ },
+ {
+  "key": "m|Ja, gern! Danach können wir auf eine Party gehen und tanzen.",
+  "who": "m",
+  "text": "Ja, gern! Danach können wir auf eine Party gehen und tanzen."
+ },
+ {
+  "key": "f|Gute Idee. Am Sonntag möchte ich mit meinem Hund spazieren gehen.",
+  "who": "f",
+  "text": "Gute Idee. Am Sonntag möchte ich mit meinem Hund spazieren gehen."
+ },
+ {
+  "key": "m|Darf ich mitkommen? Ich mag Hunde sehr.",
+  "who": "m",
+  "text": "Darf ich mitkommen? Ich mag Hunde sehr."
+ },
+ {
+  "key": "f|Natürlich! Wir treffen uns um zehn Uhr am Schwimmbad.",
+  "who": "f",
+  "text": "Natürlich! Wir treffen uns um zehn Uhr am Schwimmbad."
+ },
+ {
+  "key": "m|Super, dann können wir danach schwimmen!",
+  "who": "m",
+  "text": "Super, dann können wir danach schwimmen!"
+ },
+ {
+  "key": "m|Guten Tag. Ich möchte in Ihrem Verein Fußball spielen.",
+  "who": "m",
+  "text": "Guten Tag. Ich möchte in Ihrem Verein Fußball spielen."
+ },
+ {
+  "key": "m|Sehr gern. Spielen Sie schon lange Fußball?",
+  "who": "m",
+  "text": "Sehr gern. Spielen Sie schon lange Fußball?"
+ },
+ {
+  "key": "m|Ja, seit zehn Jahren. Sport ist mein Hobby.",
+  "who": "m",
+  "text": "Ja, seit zehn Jahren. Sport ist mein Hobby."
+ },
+ {
+  "key": "m|Wir trainieren am Dienstag und am Donnerstag. Wir laufen auch viel.",
+  "who": "m",
+  "text": "Wir trainieren am Dienstag und am Donnerstag. Wir laufen auch viel."
+ },
+ {
+  "key": "m|Gut. Gibt es im Verein auch andere Spiele?",
+  "who": "m",
+  "text": "Gut. Gibt es im Verein auch andere Spiele?"
+ },
+ {
+  "key": "m|Ja, am Freitag spielen wir Tischtennis. Im Sommer machen wir einen Ausflug.",
+  "who": "m",
+  "text": "Ja, am Freitag spielen wir Tischtennis. Im Sommer machen wir einen Ausflug."
+ },
+ {
+  "key": "m|Das klingt lustig! Gibt es auch eine Party?",
+  "who": "m",
+  "text": "Das klingt lustig! Gibt es auch eine Party?"
+ },
+ {
+  "key": "m|Ja, im Dezember. Sie sind herzlich eingeladen.",
+  "who": "m",
+  "text": "Ja, im Dezember. Sie sind herzlich eingeladen."
+ },
+ {
+  "key": "f|Guten Tag! Was kann ich für Sie tun?",
+  "who": "f",
+  "text": "Guten Tag! Was kann ich für Sie tun?"
+ },
+ {
+  "key": "f|Guten Tag. Ich möchte dieses Paket nach Indonesien schicken.",
+  "who": "f",
+  "text": "Guten Tag. Ich möchte dieses Paket nach Indonesien schicken."
+ },
+ {
+  "key": "f|Gern. Sie müssen bitte dieses Formular ausfüllen.",
+  "who": "f",
+  "text": "Gern. Sie müssen bitte dieses Formular ausfüllen."
+ },
+ {
+  "key": "f|Muss ich hier den Absender und den Empfänger schreiben?",
+  "who": "f",
+  "text": "Muss ich hier den Absender und den Empfänger schreiben?"
+ },
+ {
+  "key": "f|Ja, genau. Und unten brauche ich Ihre Unterschrift.",
+  "who": "f",
+  "text": "Ja, genau. Und unten brauche ich Ihre Unterschrift."
+ },
+ {
+  "key": "f|Moment, bitte. So, ich unterschreibe hier.",
+  "who": "f",
+  "text": "Moment, bitte. So, ich unterschreibe hier."
+ },
+ {
+  "key": "f|Danke. Brauchen Sie auch Briefmarken?",
+  "who": "f",
+  "text": "Danke. Brauchen Sie auch Briefmarken?"
+ },
+ {
+  "key": "f|Ja, zehn Briefmarken für Postkarten, bitte.",
+  "who": "f",
+  "text": "Ja, zehn Briefmarken für Postkarten, bitte."
+ },
+ {
+  "key": "f|Gern. Die Informationen zum Paket bekommen Sie per E-Mail.",
+  "who": "f",
+  "text": "Gern. Die Informationen zum Paket bekommen Sie per E-Mail."
+ },
+ {
+  "key": "f|Wunderbar. Vielen Dank! Auf Wiedersehen.",
+  "who": "f",
+  "text": "Wunderbar. Vielen Dank! Auf Wiedersehen."
+ },
+ {
+  "key": "m|Hallo Anna! Ich habe dich gestern angerufen, aber es war immer besetzt.",
+  "who": "m",
+  "text": "Hallo Anna! Ich habe dich gestern angerufen, aber es war immer besetzt."
+ },
+ {
+  "key": "f|Ja, ich habe lange mit meiner Mutter telefoniert.",
+  "who": "f",
+  "text": "Ja, ich habe lange mit meiner Mutter telefoniert."
+ },
+ {
+  "key": "m|Und heute Morgen habe ich dir eine Nachricht geschickt.",
+  "who": "m",
+  "text": "Und heute Morgen habe ich dir eine Nachricht geschickt."
+ },
+ {
+  "key": "f|Mein Handy ist leider kaputt. Ich habe nichts bekommen.",
+  "who": "f",
+  "text": "Mein Handy ist leider kaputt. Ich habe nichts bekommen."
+ },
+ {
+  "key": "m|Schade! Ich möchte dir etwas erzählen. Ich habe einen neuen Job!",
+  "who": "m",
+  "text": "Schade! Ich möchte dir etwas erzählen. Ich habe einen neuen Job!"
+ },
+ {
+  "key": "f|Toll! Weißt du schon, wann du beginnst?",
+  "who": "f",
+  "text": "Toll! Weißt du schon, wann du beginnst?"
+ },
+ {
+  "key": "m|Ja, am Montag. Kennst du die Firma Müller?",
+  "who": "m",
+  "text": "Ja, am Montag. Kennst du die Firma Müller?"
+ },
+ {
+  "key": "f|Ja, die kenne ich. Schick mir bitte die Informationen per E-Mail.",
+  "who": "f",
+  "text": "Ja, die kenne ich. Schick mir bitte die Informationen per E-Mail."
+ },
+ {
+  "key": "m|Mache ich. Und ich warte auf deinen Anruf!",
+  "who": "m",
+  "text": "Mache ich. Und ich warte auf deinen Anruf!"
+ },
+ {
+  "key": "m|Wie ist das Wetter heute?",
+  "who": "m",
+  "text": "Wie ist das Wetter heute?"
+ },
+ {
+  "key": "f|Schön! Die Sonne scheint und der Himmel ist blau.",
+  "who": "f",
+  "text": "Schön! Die Sonne scheint und der Himmel ist blau."
+ },
+ {
+  "key": "m|Wie viel Grad sind es?",
+  "who": "m",
+  "text": "Wie viel Grad sind es?"
+ },
+ {
+  "key": "f|Es sind fünfundzwanzig Grad. Es ist richtig warm.",
+  "who": "f",
+  "text": "Es sind fünfundzwanzig Grad. Es ist richtig warm."
+ },
+ {
+  "key": "m|Super! Gehen wir an den See?",
+  "who": "m",
+  "text": "Super! Gehen wir an den See?"
+ },
+ {
+  "key": "f|Ja, aber am Nachmittag kommt vielleicht ein Gewitter.",
+  "who": "f",
+  "text": "Ja, aber am Nachmittag kommt vielleicht ein Gewitter."
+ },
+ {
+  "key": "m|Wirklich? Ich sehe keine Wolke.",
+  "who": "m",
+  "text": "Wirklich? Ich sehe keine Wolke."
+ },
+ {
+  "key": "f|Die App sagt: viel Wind und Regen ab drei Uhr.",
+  "who": "f",
+  "text": "Die App sagt: viel Wind und Regen ab drei Uhr."
+ },
+ {
+  "key": "m|Dann gehen wir jetzt sofort los!",
+  "who": "m",
+  "text": "Dann gehen wir jetzt sofort los!"
+ },
+ {
+  "key": "f|Guten Morgen, Herr Pratama! Heute ist es aber kalt.",
+  "who": "f",
+  "text": "Guten Morgen, Herr Pratama! Heute ist es aber kalt."
+ },
+ {
+  "key": "m|Guten Morgen, Frau Weber. Ja, es sind nur zwei Grad.",
+  "who": "m",
+  "text": "Guten Morgen, Frau Weber. Ja, es sind nur zwei Grad."
+ },
+ {
+  "key": "f|Morgen soll es sogar schneien.",
+  "who": "f",
+  "text": "Morgen soll es sogar schneien."
+ },
+ {
+  "key": "m|Schnee! Den kenne ich nur aus Filmen.",
+  "who": "m",
+  "text": "Schnee! Den kenne ich nur aus Filmen."
+ },
+ {
+  "key": "f|Wirklich? Wie ist das Wetter in Indonesien?",
+  "who": "f",
+  "text": "Wirklich? Wie ist das Wetter in Indonesien?"
+ },
+ {
+  "key": "m|Es ist immer heiß und meistens sonnig. Die Temperatur ist oft über dreißig Grad.",
+  "who": "m",
+  "text": "Es ist immer heiß und meistens sonnig. Die Temperatur ist oft über dreißig Grad."
+ },
+ {
+  "key": "f|Und regnet es auch viel?",
+  "who": "f",
+  "text": "Und regnet es auch viel?"
+ },
+ {
+  "key": "m|Ja, in der Regenzeit regnet es fast jeden Tag.",
+  "who": "m",
+  "text": "Ja, in der Regenzeit regnet es fast jeden Tag."
+ },
+ {
+  "key": "f|Hier ist es im Herbst oft kühl und windig.",
+  "who": "f",
+  "text": "Hier ist es im Herbst oft kühl und windig."
+ },
+ {
+  "key": "m|Ich finde den Herbst trotzdem schön.",
+  "who": "m",
+  "text": "Ich finde den Herbst trotzdem schön."
+ },
+ {
+  "key": "f|Schau mal, die Jacke hier! Wie findest du die Farbe?",
+  "who": "f",
+  "text": "Schau mal, die Jacke hier! Wie findest du die Farbe?"
+ },
+ {
+  "key": "f|Rot? Hm, ich finde Rot nicht so toll.",
+  "who": "f",
+  "text": "Rot? Hm, ich finde Rot nicht so toll."
+ },
+ {
+  "key": "f|Und die blaue Jacke? Die ist neu und sehr schön.",
+  "who": "f",
+  "text": "Und die blaue Jacke? Die ist neu und sehr schön."
+ },
+ {
+  "key": "f|Die ist toll! Aber ist sie nicht zu groß für dich?",
+  "who": "f",
+  "text": "Die ist toll! Aber ist sie nicht zu groß für dich?"
+ },
+ {
+  "key": "f|Ja, ein bisschen. Da ist die kleine Jacke, aber nur in Schwarz.",
+  "who": "f",
+  "text": "Ja, ein bisschen. Da ist die kleine Jacke, aber nur in Schwarz."
+ },
+ {
+  "key": "f|Schwarz ist gut, aber ein bisschen langweilig.",
+  "who": "f",
+  "text": "Schwarz ist gut, aber ein bisschen langweilig."
+ },
+ {
+  "key": "f|Dann nehme ich eine bunte Mütze dazu. Gelb, grün und orange!",
+  "who": "f",
+  "text": "Dann nehme ich eine bunte Mütze dazu. Gelb, grün und orange!"
+ },
+ {
+  "key": "f|Das ist lustig! Ist die Mütze nicht teuer?",
+  "who": "f",
+  "text": "Das ist lustig! Ist die Mütze nicht teuer?"
+ },
+ {
+  "key": "f|Nein, sie kostet nicht viel. Nur fünf Euro!",
+  "who": "f",
+  "text": "Nein, sie kostet nicht viel. Nur fünf Euro!"
+ },
+ {
+  "key": "f|Guten Tag. Wie kann ich Ihnen helfen?",
+  "who": "f",
+  "text": "Guten Tag. Wie kann ich Ihnen helfen?"
+ },
+ {
+  "key": "m|Guten Tag. Ich habe meinen Koffer im Zug vergessen.",
+  "who": "m",
+  "text": "Guten Tag. Ich habe meinen Koffer im Zug vergessen."
+ },
+ {
+  "key": "f|Welche Farbe hat der Koffer?",
+  "who": "f",
+  "text": "Welche Farbe hat der Koffer?"
+ },
+ {
+  "key": "m|Er ist grau und ziemlich groß.",
+  "who": "m",
+  "text": "Er ist grau und ziemlich groß."
+ },
+ {
+  "key": "f|Ist er neu oder alt?",
+  "who": "f",
+  "text": "Ist er neu oder alt?"
+ },
+ {
+  "key": "m|Er ist neu. Und er hat ein kleines rosa Schild mit meinem Namen.",
+  "who": "m",
+  "text": "Er ist neu. Und er hat ein kleines rosa Schild mit meinem Namen."
+ },
+ {
+  "key": "f|Moment, bitte. Ist das Ihr Koffer?",
+  "who": "f",
+  "text": "Moment, bitte. Ist das Ihr Koffer?"
+ },
+ {
+  "key": "m|Nein, der ist braun und sehr schmutzig.",
+  "who": "m",
+  "text": "Nein, der ist braun und sehr schmutzig."
+ },
+ {
+  "key": "f|Und dieser hier? Er ist grau und sauber.",
+  "who": "f",
+  "text": "Und dieser hier? Er ist grau und sauber."
+ },
+ {
+  "key": "m|Ja, das ist er! Vielen Dank, Sie sind sehr freundlich!",
+  "who": "m",
+  "text": "Ja, das ist er! Vielen Dank, Sie sind sehr freundlich!"
+ },
+ {
+  "key": "m|Sari, ich muss heute noch einkaufen. Möchtest du mitkommen?",
+  "who": "m",
+  "text": "Sari, ich muss heute noch einkaufen. Möchtest du mitkommen?"
+ },
+ {
+  "key": "f|Gern, aber ich kann erst um vier Uhr.",
+  "who": "f",
+  "text": "Gern, aber ich kann erst um vier Uhr."
+ },
+ {
+  "key": "m|Kein Problem, ich warte auf dich.",
+  "who": "m",
+  "text": "Kein Problem, ich warte auf dich."
+ },
+ {
+  "key": "f|Wann schließt der Supermarkt heute?",
+  "who": "f",
+  "text": "Wann schließt der Supermarkt heute?"
+ },
+ {
+  "key": "m|Um acht Uhr. Wir haben also genug Zeit.",
+  "who": "m",
+  "text": "Um acht Uhr. Wir haben also genug Zeit."
+ },
+ {
+  "key": "f|Gut. Ich glaube, ich vergesse immer etwas.",
+  "who": "f",
+  "text": "Gut. Ich glaube, ich vergesse immer etwas."
+ },
+ {
+  "key": "m|Dann schreiben wir eine Liste. Ich bringe einen Zettel mit.",
+  "who": "m",
+  "text": "Dann schreiben wir eine Liste. Ich bringe einen Zettel mit."
+ },
+ {
+  "key": "f|Super! Und danach holen wir Kuchen beim Bäcker.",
+  "who": "f",
+  "text": "Super! Und danach holen wir Kuchen beim Bäcker."
+ },
+ {
+  "key": "m|Gute Idee. Dann können wir bei mir sitzen und Kaffee trinken.",
+  "who": "m",
+  "text": "Gute Idee. Dann können wir bei mir sitzen und Kaffee trinken."
+ },
+ {
+  "key": "m|Guten Abend. Die Dusche in meinem Zimmer funktioniert nicht.",
+  "who": "m",
+  "text": "Guten Abend. Die Dusche in meinem Zimmer funktioniert nicht."
+ },
+ {
+  "key": "f|Das tut mir leid. Ich kann Ihnen ein anderes Zimmer geben.",
+  "who": "f",
+  "text": "Das tut mir leid. Ich kann Ihnen ein anderes Zimmer geben."
+ },
+ {
+  "key": "m|Danke. Wie lange dauert das?",
+  "who": "m",
+  "text": "Danke. Wie lange dauert das?"
+ },
+ {
+  "key": "f|Nur fünf Minuten. Sie dürfen gern hier warten.",
+  "who": "f",
+  "text": "Nur fünf Minuten. Sie dürfen gern hier warten."
+ },
+ {
+  "key": "m|Gut. Wann beginnt morgen das Frühstück?",
+  "who": "m",
+  "text": "Gut. Wann beginnt morgen das Frühstück?"
+ },
+ {
+  "key": "f|Um sieben Uhr. Das Restaurant liegt im ersten Stock.",
+  "who": "f",
+  "text": "Um sieben Uhr. Das Restaurant liegt im ersten Stock."
+ },
+ {
+  "key": "m|Ich muss morgen sehr früh aufstehen. Können Sie mich wecken?",
+  "who": "m",
+  "text": "Ich muss morgen sehr früh aufstehen. Können Sie mich wecken?"
+ },
+ {
+  "key": "f|Natürlich. Jetzt zeige ich Ihnen Ihr neues Zimmer.",
+  "who": "f",
+  "text": "Natürlich. Jetzt zeige ich Ihnen Ihr neues Zimmer."
+ },
+ {
+  "key": "m|Vielen Dank. Ich finde das Hotel wirklich sehr gut.",
+  "who": "m",
+  "text": "Vielen Dank. Ich finde das Hotel wirklich sehr gut."
+ },
+ {
+  "key": "m|Hallo Lena! Was machst du zurzeit?",
+  "who": "m",
+  "text": "Hallo Lena! Was machst du zurzeit?"
+ },
+ {
+  "key": "f|Ich arbeite gerade sehr viel. Und du?",
+  "who": "f",
+  "text": "Ich arbeite gerade sehr viel. Und du?"
+ },
+ {
+  "key": "m|Ich lerne meistens allein für meine Prüfung.",
+  "who": "m",
+  "text": "Ich lerne meistens allein für meine Prüfung."
+ },
+ {
+  "key": "f|Und wann ist die Prüfung?",
+  "who": "f",
+  "text": "Und wann ist die Prüfung?"
+ },
+ {
+  "key": "m|Schon nächste Woche. Dann habe ich endlich mehr Zeit.",
+  "who": "m",
+  "text": "Schon nächste Woche. Dann habe ich endlich mehr Zeit."
+ },
+ {
+  "key": "f|Wunderbar! Dann gehen wir bald zusammen ins Kino.",
+  "who": "f",
+  "text": "Wunderbar! Dann gehen wir bald zusammen ins Kino."
+ },
+ {
+  "key": "m|Gern! Was sind deine Lieblingsfilme?",
+  "who": "m",
+  "text": "Gern! Was sind deine Lieblingsfilme?"
+ },
+ {
+  "key": "f|Komödien finde ich am besten. Und du?",
+  "who": "f",
+  "text": "Komödien finde ich am besten. Und du?"
+ },
+ {
+  "key": "m|Ich auch. Im Sommer gibt es draußen im Park ein Kino.",
+  "who": "m",
+  "text": "Ich auch. Im Sommer gibt es draußen im Park ein Kino."
+ },
+ {
+  "key": "f|Toll, das ist bestimmt günstig. Also, bis bald!",
+  "who": "f",
+  "text": "Toll, das ist bestimmt günstig. Also, bis bald!"
+ },
+ {
+  "key": "f|Entschuldigung, wo ist das Büro von Frau Klein?",
+  "who": "f",
+  "text": "Entschuldigung, wo ist das Büro von Frau Klein?"
+ },
+ {
+  "key": "m|Das ist oben, im dritten Stock.",
+  "who": "m",
+  "text": "Das ist oben, im dritten Stock."
+ },
+ {
+  "key": "f|Gibt es hier einen Aufzug? Ich habe es eilig.",
+  "who": "f",
+  "text": "Gibt es hier einen Aufzug? Ich habe es eilig."
+ },
+ {
+  "key": "m|Ja, da hinten. Die Treppe ist gleich daneben.",
+  "who": "m",
+  "text": "Ja, da hinten. Die Treppe ist gleich daneben."
+ },
+ {
+  "key": "f|Und dann? Ist das weit?",
+  "who": "f",
+  "text": "Und dann? Ist das weit?"
+ },
+ {
+  "key": "m|Nein, das ist ganz einfach. Oben gehen Sie dann rechts weiter.",
+  "who": "m",
+  "text": "Nein, das ist ganz einfach. Oben gehen Sie dann rechts weiter."
+ },
+ {
+  "key": "f|Ist Frau Klein jetzt im Büro?",
+  "who": "f",
+  "text": "Ist Frau Klein jetzt im Büro?"
+ },
+ {
+  "key": "m|Ich glaube schon. Sie ist meistens pünktlich da.",
+  "who": "m",
+  "text": "Ich glaube schon. Sie ist meistens pünktlich da."
+ },
+ {
+  "key": "f|Gut, dann gehe ich sofort hoch. Vielen Dank!",
+  "who": "f",
+  "text": "Gut, dann gehe ich sofort hoch. Vielen Dank!"
+ },
+ {
+  "key": "m|Gern. Bitte seien Sie oben leise. Dort ist gerade eine Prüfung.",
+  "who": "m",
+  "text": "Gern. Bitte seien Sie oben leise. Dort ist gerade eine Prüfung."
+ },
+ {
+  "key": "m|Hallo Anna! Wohin gehst du?",
+  "who": "m",
+  "text": "Hallo Anna! Wohin gehst du?"
+ },
+ {
+  "key": "f|Ich fahre mit dem Bus in die Stadt. Und du?",
+  "who": "f",
+  "text": "Ich fahre mit dem Bus in die Stadt. Und du?"
+ },
+ {
+  "key": "m|Ich gehe zum Sport. Warum fährst du in die Stadt?",
+  "who": "m",
+  "text": "Ich gehe zum Sport. Warum fährst du in die Stadt?"
+ },
+ {
+  "key": "f|Ich brauche noch etwas für die Party von Lisa.",
+  "who": "f",
+  "text": "Ich brauche noch etwas für die Party von Lisa."
+ },
+ {
+  "key": "m|Ach ja! Wann beginnt die Party denn?",
+  "who": "m",
+  "text": "Ach ja! Wann beginnt die Party denn?"
+ },
+ {
+  "key": "f|Schon um sieben Uhr, bei Lisa zu Hause.",
+  "who": "f",
+  "text": "Schon um sieben Uhr, bei Lisa zu Hause."
+ },
+ {
+  "key": "m|Wer kommt noch?",
+  "who": "m",
+  "text": "Wer kommt noch?"
+ },
+ {
+  "key": "f|Nur Freunde aus dem Kurs. Vielleicht auch Tom.",
+  "who": "f",
+  "text": "Nur Freunde aus dem Kurs. Vielleicht auch Tom."
+ },
+ {
+  "key": "m|Leider habe ich bis acht Uhr Training. Aber dann komme ich natürlich!",
+  "who": "m",
+  "text": "Leider habe ich bis acht Uhr Training. Aber dann komme ich natürlich!"
+ },
+ {
+  "key": "f|Entschuldigung, wo ist der Bahnhof?",
+  "who": "f",
+  "text": "Entschuldigung, wo ist der Bahnhof?"
+ },
+ {
+  "key": "m|Der Bahnhof? Gehen Sie hier geradeaus bis zur Ampel.",
+  "who": "m",
+  "text": "Der Bahnhof? Gehen Sie hier geradeaus bis zur Ampel."
+ },
+ {
+  "key": "f|Und dann? Links oder rechts?",
+  "who": "f",
+  "text": "Und dann? Links oder rechts?"
+ },
+ {
+  "key": "m|Nicht links, sondern rechts. Der Bahnhof ist neben der Post.",
+  "who": "m",
+  "text": "Nicht links, sondern rechts. Der Bahnhof ist neben der Post."
+ },
+ {
+  "key": "f|Wie weit ist das? Kann ich zu Fuß gehen?",
+  "who": "f",
+  "text": "Wie weit ist das? Kann ich zu Fuß gehen?"
+ },
+ {
+  "key": "m|Ja, nur zehn Minuten. Woher kommen Sie?",
+  "who": "m",
+  "text": "Ja, nur zehn Minuten. Woher kommen Sie?"
+ },
+ {
+  "key": "f|Ich komme aus Indonesien. Ich wohne seit einem Monat in Köln.",
+  "who": "f",
+  "text": "Ich komme aus Indonesien. Ich wohne seit einem Monat in Köln."
+ },
+ {
+  "key": "m|Schön! Und wohin fahren Sie heute?",
+  "who": "m",
+  "text": "Schön! Und wohin fahren Sie heute?"
+ },
+ {
+  "key": "f|Nach Bonn, zu meiner Freundin. Ich fahre sehr gern mit dem Zug.",
+  "who": "f",
+  "text": "Nach Bonn, zu meiner Freundin. Ich fahre sehr gern mit dem Zug."
+ },
+ {
+  "key": "m|Gute Reise! Vor dem Bahnhof gibt es auch ein Café.",
+  "who": "m",
+  "text": "Gute Reise! Vor dem Bahnhof gibt es auch ein Café."
+ },
+ {
+  "key": "m|Sari, unsere Mutter hat am Sonntag Geburtstag.",
+  "who": "m",
+  "text": "Sari, unsere Mutter hat am Sonntag Geburtstag."
+ },
+ {
+  "key": "f|Ich weiß. Was schenken wir ihr?",
+  "who": "f",
+  "text": "Ich weiß. Was schenken wir ihr?"
+ },
+ {
+  "key": "m|Vielleicht ein Buch? Sie liest doch gern.",
+  "who": "m",
+  "text": "Vielleicht ein Buch? Sie liest doch gern."
+ },
+ {
+  "key": "f|Nein, sie hat schon alle Bücher von ihrer Lieblingsautorin.",
+  "who": "f",
+  "text": "Nein, sie hat schon alle Bücher von ihrer Lieblingsautorin."
+ },
+ {
+  "key": "m|Und dieser Schal hier? Er ist schön und nicht teuer.",
+  "who": "m",
+  "text": "Und dieser Schal hier? Er ist schön und nicht teuer."
+ },
+ {
+  "key": "f|Gut, den kaufen wir. Ich bezahle ihn, und du kaufst Blumen.",
+  "who": "f",
+  "text": "Gut, den kaufen wir. Ich bezahle ihn, und du kaufst Blumen."
+ },
+ {
+  "key": "m|Einverstanden. Wann treffen wir uns am Sonntag?",
+  "who": "m",
+  "text": "Einverstanden. Wann treffen wir uns am Sonntag?"
+ },
+ {
+  "key": "f|Um zehn Uhr. Ich hole dich ab.",
+  "who": "f",
+  "text": "Um zehn Uhr. Ich hole dich ab."
+ },
+ {
+  "key": "m|Super, dann gehen wir beide zusammen zu ihr.",
+  "who": "m",
+  "text": "Super, dann gehen wir beide zusammen zu ihr."
+ },
+ {
+  "key": "f|Praxis Doktor Weber, guten Tag. Hier spricht Frau Schneider.",
+  "who": "f",
+  "text": "Praxis Doktor Weber, guten Tag. Hier spricht Frau Schneider."
+ },
+ {
+  "key": "m|Guten Tag. Mein Name ist Budi Santoso. Ich brauche einen Termin.",
+  "who": "m",
+  "text": "Guten Tag. Mein Name ist Budi Santoso. Ich brauche einen Termin."
+ },
+ {
+  "key": "f|Was für ein Problem haben Sie?",
+  "who": "f",
+  "text": "Was für ein Problem haben Sie?"
+ },
+ {
+  "key": "m|Mein Rücken tut weh, schon seit einer Woche.",
+  "who": "m",
+  "text": "Mein Rücken tut weh, schon seit einer Woche."
+ },
+ {
+  "key": "f|Können Sie am Montag zwischen neun und elf Uhr kommen?",
+  "who": "f",
+  "text": "Können Sie am Montag zwischen neun und elf Uhr kommen?"
+ },
+ {
+  "key": "m|Ja, das geht. Kann man mit dem Bus zu Ihnen kommen?",
+  "who": "m",
+  "text": "Ja, das geht. Kann man mit dem Bus zu Ihnen kommen?"
+ },
+ {
+  "key": "f|Ja, der Bus fährt durch die Altstadt. Die Haltestelle ist vor der Praxis.",
+  "who": "f",
+  "text": "Ja, der Bus fährt durch die Altstadt. Die Haltestelle ist vor der Praxis."
+ },
+ {
+  "key": "m|Gut. Muss ich etwas mitbringen?",
+  "who": "m",
+  "text": "Gut. Muss ich etwas mitbringen?"
+ },
+ {
+  "key": "f|Ja, bitte bringen Sie Ihre Versicherungskarte mit.",
+  "who": "f",
+  "text": "Ja, bitte bringen Sie Ihre Versicherungskarte mit."
+ },
+ {
+  "key": "m|Mache ich. Vielen Dank. Auf Wiederhören!",
+  "who": "m",
+  "text": "Mache ich. Vielen Dank. Auf Wiederhören!"
+ }
+]

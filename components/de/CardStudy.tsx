@@ -1,31 +1,35 @@
 'use client'
 import { useMemo, useState } from 'react'
-import { ArrowRight, Brain, Layers, Target, type LucideIcon } from 'lucide-react'
+import { ArrowRight, Brain, Layers, MessagesSquare, Target, type LucideIcon } from 'lucide-react'
 import { GENDER_STYLE, type Category, type Gender } from '@/lib/de/content'
 import { useCourse } from '@/components/learn/course'
 import SmartSession from '@/components/de/SmartSession'
 import SwipeDeck from '@/components/de/SwipeDeck'
+import Dialogs from '@/components/learn/Dialogs'
 import { Hint, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
 
-type Mode = 'pintar' | 'kartu' | 'artikel'
+type Mode = 'pintar' | 'kartu' | 'artikel' | 'dialog'
 
 const MODES: { id: Mode; label: string; Icon: LucideIcon }[] = [
   { id: 'pintar', label: 'Sesi Pintar', Icon: Brain },
   { id: 'kartu', label: 'Flashcard', Icon: Layers },
   { id: 'artikel', label: 'Artikel', Icon: Target },
+  { id: 'dialog', label: 'Dialog', Icon: MessagesSquare },
 ]
 
+const COLS: Record<number, string> = { 2: 'grid-cols-2', 3: 'grid-cols-3', 4: 'grid-cols-4' }
+
 export default function CardStudy({ level, cat }: { level: string; cat: Category }) {
-  const { hasGender } = useCourse()
-  // the article drill only exists for languages with der/die/das
-  const modes = hasGender ? MODES : MODES.filter((m) => m.id !== 'artikel')
+  const { hasGender, loadDialogs } = useCourse()
+  // the article drill only exists for languages with der/die/das; dialogs only where the course has them
+  const modes = MODES.filter((m) => (m.id !== 'artikel' || hasGender) && (m.id !== 'dialog' || loadDialogs))
   const [mode, setMode] = useState<Mode>('pintar')
   const [run, setRun] = useState(0) // bump to restart the current mode
   const restart = () => setRun((r) => r + 1)
 
   return (
     <div className="flex flex-col gap-4">
-      <div className={`grid ${modes.length === 3 ? 'grid-cols-3' : 'grid-cols-2'} gap-1 p-1 rounded-pill bg-bg-soft`}>
+      <div className={`grid ${COLS[modes.length]} gap-1 p-1 rounded-pill bg-bg-soft`}>
         {modes.map((m) => (
           <button
             key={m.id}
@@ -33,11 +37,11 @@ export default function CardStudy({ level, cat }: { level: string; cat: Category
               setMode(m.id)
               restart()
             }}
-            className={`py-2 rounded-pill text-[13px] font-extrabold transition-all flex items-center justify-center gap-1.5 ${
+            className={`py-2 rounded-pill ${modes.length > 3 ? 'text-[12px] gap-1' : 'text-[13px] gap-1.5'} font-extrabold transition-all flex items-center justify-center whitespace-nowrap ${
               mode === m.id ? 'bg-surface text-ink shadow scale-[1.03]' : 'text-ink-muted'
             }`}
           >
-            <m.Icon size={15} strokeWidth={2.4} />
+            <m.Icon size={modes.length > 3 ? 14 : 15} strokeWidth={2.4} className="shrink-0" />
             {m.label}
           </button>
         ))}
@@ -47,6 +51,7 @@ export default function CardStudy({ level, cat }: { level: string; cat: Category
         {mode === 'pintar' && <SmartSession level={level} cat={cat} onRestart={restart} />}
         {mode === 'kartu' && <SwipeDeck level={level} cat={cat} onRestart={restart} />}
         {mode === 'artikel' && <ArticleQuiz cat={cat} onRestart={restart} />}
+        {mode === 'dialog' && <Dialogs cat={cat} />}
       </div>
     </div>
   )
