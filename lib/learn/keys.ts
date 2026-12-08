@@ -1,5 +1,5 @@
 /**
- * Storage keys shared by every course (Klar Deutsch = 'de', Klar English = 'en').
+ * Storage keys shared by every course (Klar Deutsch = 'de', Klar English = 'en', Klar Japanese = 'ja').
  *
  * One rule for the client (what gets marked for sync) and the server
  * (lib/actions/klar-sync.actions.ts validates every pushed key with it), so the
@@ -8,7 +8,7 @@
  * Keys stay exactly as they were for Klar (`de:srs:a1:familie` …): existing
  * progress on devices and in accounts keeps working.
  */
-export const COURSES = ['de', 'en'] as const
+export const COURSES = ['de', 'en', 'ja'] as const
 export type CourseId = (typeof COURSES)[number]
 
 const C = COURSES.join('|')

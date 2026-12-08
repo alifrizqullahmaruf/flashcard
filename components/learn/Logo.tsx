@@ -6,10 +6,11 @@
 const BARS: Record<string, string[]> = {
   de: ['#2563EB', '#DC2626', '#059669'],
   en: ['#0A0A0A', '#0A0A0A', '#0A0A0A'],
+  ja: ['#0A0A0A', '#0A0A0A', '#0A0A0A'],
 }
-const NAME: Record<string, string | null> = { de: null, en: 'English' }
+const NAME: Record<string, string | null> = { de: null, en: 'English', ja: '日本語' }
 
-export function Logo({ size = 'md', course = 'de' }: { size?: 'md' | 'lg'; course?: 'de' | 'en' }) {
+export function Logo({ size = 'md', course = 'de' }: { size?: 'md' | 'lg'; course?: 'de' | 'en' | 'ja' }) {
   const big = size === 'lg'
   const name = NAME[course]
   return (

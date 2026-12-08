@@ -6,6 +6,7 @@ import Speak from '@/components/de/Speak'
 import { useCourse } from '@/components/learn/course'
 import WordVisual from '@/components/de/WordVisual'
 import { PronLine, PronRow } from '@/components/learn/Pron'
+import { Ruby } from '@/components/learn/Ruby'
 
 export { spoken } from '@/lib/de/speech-texts'
 import { spoken } from '@/lib/de/speech-texts'
@@ -34,7 +35,7 @@ export function WordTitle({ w, size = 'text-5xl' }: { w: Word; size?: string }) 
   return (
     <p className={`de-word ${size} break-words`}>
       {g && <span style={{ color: g.color }}>{w.plural === 'Pl.' ? 'die' : w.gender} </span>}
-      {w.de}
+      {w.ruby ? <Ruby text={w.ruby} /> : w.de}
     </p>
   )
 }
@@ -109,13 +110,15 @@ export function Details({ w }: { w: Word }) {
         <Row k="Jamak">{w.plural === 'Pl.' ? 'hanya bentuk jamak' : w.plural === '–' ? 'jarang dipakai (tak terhitung)' : w.plural}</Row>
       )}
       {w.forms && <Row k="Bentuk">{w.forms}</Row>}
-      <div className="py-2.5 border-t border-ink-faint flex items-start gap-2">
-        <div className="flex-1">
-          <p className="text-[15px] font-medium">{w.example}</p>
-          <p className="text-sm text-ink-muted">{w.exampleId}</p>
+      {w.example && (
+        <div className="py-2.5 border-t border-ink-faint flex items-start gap-2">
+          <div className="flex-1">
+            <p className="text-[15px] font-medium">{w.example}</p>
+            <p className="text-sm text-ink-muted">{w.exampleId}</p>
+          </div>
+          <Speak text={w.example} size="sm" />
         </div>
-        <Speak text={w.example} size="sm" />
-      </div>
+      )}
       {w.hint && <Hint text={w.hint} />}
       {native && (
         <p className="de-label flex items-center gap-1 mt-1">

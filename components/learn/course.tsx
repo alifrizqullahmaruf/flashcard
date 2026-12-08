@@ -22,6 +22,7 @@ import { buildPool, fold, type CtxRef } from '@/lib/de/context'
 import { deSpeaker } from '@/components/de/speaker'
 import { getPractice, type TopicPractice } from '@/lib/de/exercises'
 import type { TopicStatus } from '@/lib/learn/topics'
+import type { TypedResult } from '@/lib/de/answer'
 
 export type Visual = { icon?: string; color?: string; number?: string }
 
@@ -63,6 +64,15 @@ export type CourseApi = {
   normalize: (s: string) => string
   /** Materi: practice per topic, topic progress, grammar reviews, extra keys for typed answers. */
   grammar: GrammarApi
+  /** Typed card answers (Indonesian → target language). Absent = spelling rules of lib/de/answer (German, English). */
+  typed?: TypedApi
+}
+
+export type TypedApi = {
+  grade: (input: string, w: Word) => TypedResult
+  /** Rewrites the input while typing, e.g. romaji → kana. */
+  live?: (s: string) => string
+  placeholder: string
 }
 
 export type GrammarApi = {

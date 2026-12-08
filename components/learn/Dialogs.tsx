@@ -8,7 +8,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Eye, EyeOff, MessagesSquare, Pause, Play, Volume2 } from 'lucide-react'
 import type { Category, Word } from '@/lib/de/content'
-import { lineKey, markWords, wordsUsed, type Dialog, type DialogSet } from '@/lib/learn/dialog'
+import { lineKey, markWords, wordsUsed, type Dialog, type DialogLang, type DialogSet } from '@/lib/learn/dialog'
 import { playToEnd, stopAudio } from '@/components/learn/audio'
 import { useCourse } from '@/components/learn/course'
 import { IconBadge, spoken } from '@/components/de/WordFaces'
@@ -78,8 +78,10 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
   const [current, setCurrent] = useState<number | null>(null)
   const [open, setOpen] = useState<{ line: number; w: Word } | null>(null)
   const run = useRef(0) // bumped to cancel "play all"
-  const lines = useMemo(() => d.lines.map((l) => ({ ...l, pieces: markWords(l.text, words, course) })), [d, words, course])
-  const used = useMemo(() => wordsUsed(d, words, course), [d, words, course])
+  // dialogs exist only for de and en (a course without loadDialogs never shows this tab)
+  const lang: DialogLang = course === 'en' ? 'en' : 'de'
+  const lines = useMemo(() => d.lines.map((l) => ({ ...l, pieces: markWords(l.text, words, lang) })), [d, words, lang])
+  const used = useMemo(() => wordsUsed(d, words, lang), [d, words, lang])
 
   useEffect(
     () => () => {

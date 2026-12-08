@@ -41,6 +41,8 @@ export interface Word {
   example: string
   exampleId: string
   hint?: string
+  /** Klar Japanese: the headword with furigana markup, 日本[にほん]. `de` stays the plain text. */
+  ruby?: string
 }
 
 export interface Category {

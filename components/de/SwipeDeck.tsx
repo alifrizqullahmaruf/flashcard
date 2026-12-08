@@ -114,7 +114,7 @@ const GRADE_UI: Record<Grade, { label: string; cls: string }> = {
 }
 
 function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Category; words: Word[]; mode: Mode; onRestart: () => void }) {
-  const { bumpStreak, review, speaker, langName } = useCourse()
+  const { bumpStreak, review, speaker, langName, typed: typedApi, grammar } = useCourse()
   const [order, setOrder] = useState<Word[]>(words)
   const [idx, setIdx] = useState(0)
   const [flipped, setFlipped] = useState(false)
@@ -169,7 +169,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
 
   function check() {
     if (!w || result) return
-    const r = gradeTyped(typed, w)
+    const r = (typedApi?.grade ?? gradeTyped)(typed, w)
     setResult(r)
     haptic(r.grade === 'hafal' ? 15 : r.grade === 'sulit' ? 10 : [25, 30, 25])
     setFlipped(true)
@@ -318,15 +318,15 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
           <input
             ref={inputRef}
             value={typed}
-            onChange={(e) => setTyped(e.target.value)}
+            onChange={(e) => setTyped(typedApi?.live ? typedApi.live(e.target.value) : e.target.value)}
             autoCapitalize="none"
             autoCorrect="off"
             spellCheck={false}
-            placeholder={w.gender ? 'contoh: der Tisch' : `ketik kata ${langName}nya…`}
+            placeholder={typedApi?.placeholder ?? (w.gender ? 'contoh: der Tisch' : `ketik kata ${langName}nya…`)}
             className="w-full px-4 h-12 rounded-btn border border-ink-faint text-lg font-medium bg-surface outline-none focus:border-ink"
           />
           <div className="flex gap-2">
-            {['ä', 'ö', 'ü', 'ß'].map((ch) => (
+            {grammar.typingKeys.map((ch) => (
               <button
                 type="button"
                 key={ch}

@@ -363,12 +363,18 @@ function TaskBody({
 }
 
 function TypeTask({ w, feedback, onAnswer }: { w: Word; feedback: Feedback; onAnswer: (ok: boolean, msg: string) => void }) {
+  const { typed: typedApi, grammar } = useCourse()
   const [value, setValue] = useState('')
   const inputRef = useRef<HTMLInputElement>(null)
   const target = spoken(w)
 
   function check() {
     if (!value.trim() || feedback) return
+    if (typedApi) {
+      const r = typedApi.grade(value, w)
+      onAnswer(r.grade !== 'lupa', r.grade === 'hafal' ? '' : r.msg)
+      return
+    }
     const typed = norm(value)
     const ok = typed === norm(target)
     if (ok) {
@@ -402,18 +408,19 @@ function TypeTask({ w, feedback, onAnswer }: { w: Word; feedback: Feedback; onAn
         <input
           ref={inputRef}
           value={value}
-          onChange={(e) => setValue(e.target.value)}
+          onChange={(e) => setValue(typedApi?.live ? typedApi.live(e.target.value) : e.target.value)}
           disabled={!!feedback}
           autoCapitalize="none"
           autoCorrect="off"
           spellCheck={false}
-          placeholder={w.gender ? 'contoh: der Tisch' : 'ketik jawabanmu…'}
+          placeholder={typedApi?.placeholder ?? (w.gender ? 'contoh: der Tisch' : 'ketik jawabanmu…')}
           className={`w-full px-4 py-3.5 rounded-btn border text-lg font-medium bg-surface outline-none focus:border-ink ${
             feedback ? (feedback.ok ? 'border-[#15803D]' : 'border-[#B91C1C]') : 'border-ink-faint'
           }`}
         />
+        {grammar.typingKeys.length > 0 && (
         <div className="flex gap-2">
-          {['ä', 'ö', 'ü', 'ß'].map((ch) => (
+          {grammar.typingKeys.map((ch) => (
             <button
               type="button"
               key={ch}
@@ -425,6 +432,7 @@ function TypeTask({ w, feedback, onAnswer }: { w: Word; feedback: Feedback; onAn
             </button>
           ))}
         </div>
+        )}
         {!feedback && (
           <button type="submit" className="py-3.5 rounded-btn bg-ink text-white font-extrabold btn-press disabled:opacity-40" disabled={!value.trim()}>
             Cek jawaban

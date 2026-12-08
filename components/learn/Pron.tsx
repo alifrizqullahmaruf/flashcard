@@ -40,13 +40,14 @@ export function PronLine({ w, className = '' }: { w: Word; className?: string })
 
 /** Back of a card: respelling, IPA and a "?" that opens the key to the respelling. */
 export function PronRow({ w }: { w: Word }) {
+  const { course } = useCourse()
   const p = usePron(w)
   const [open, setOpen] = useState(false)
   if (!p) return null
   return (
     <div className="py-2 border-t border-ink-faint">
       <div className="grid grid-cols-[4.5rem_1fr_auto] gap-3 items-baseline">
-        <span className="de-label">Ucapan</span>
+        <span className="de-label">{course === 'ja' ? 'Romaji' : 'Ucapan'}</span>
         <span className="text-[15px] min-w-0">
           <span className="block font-semibold tracking-wide break-words">{p[0]}</span>
           <span className="block text-ink-subtle text-sm break-words">{p[1]}</span>
@@ -100,6 +101,16 @@ const KEY: Record<string, [string, string][]> = {
     ['zy', 'seperti s pada "television"'],
     ['r', 'r tidak digetarkan; di akhir kata (aksen British) tidak diucapkan'],
   ],
+  ja: [
+    ['romaji', 'huruf Latin (sistem Hepburn), dibaca hampir seperti bahasa Indonesia'],
+    ['aa, ii, uu, ee, ou', 'vokal panjang: tahan dua ketukan (okaasan, kuukou)'],
+    ['shi, chi, tsu', 'si, ci, tsu (ts rapat), bukan "syi" yang tebal'],
+    ['fu', 'antara f dan h, bibir tidak menyentuh gigi'],
+    ['r', 'r ringan, setengah jalan ke l; tidak digetarkan'],
+    ['huruf ganda', 'jeda sebentar sebelum konsonan: kitte, zasshi'],
+    ['n', 'ん berdiri sendiri, satu ketukan penuh'],
+    ['u, i lemah', 'sering hampir hilang: desu ≈ "des", shita ≈ "shta"'],
+  ],
 }
 
 export function PronKey() {
@@ -115,7 +126,11 @@ export function PronKey() {
           </div>
         ))}
       </dl>
-      <p className="text-ink-subtle mt-2">Ejaan ini hanya bantuan, jadi tetap dengarkan audionya. IPA (di dalam /…/) adalah standar kamus.</p>
+      <p className="text-ink-subtle mt-2">
+        {course === 'ja'
+          ? 'Romaji hanya bantuan, jadi tetap dengarkan audionya. Baris kedua adalah cara baca dalam hiragana. Di simulasi JFT romaji disembunyikan, seperti di tes asli.'
+          : 'Ejaan ini hanya bantuan, jadi tetap dengarkan audionya. IPA (di dalam /…/) adalah standar kamus.'}
+      </p>
     </div>
   )
 }
