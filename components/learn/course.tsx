@@ -13,6 +13,7 @@ import type { Word } from '@/lib/de/content'
 import type { CardState, Grade } from '@/lib/learn/srs'
 import type { CourseId } from '@/lib/learn/keys'
 import type { Speaker } from './audio'
+import type { PronEntry } from '@/lib/learn/pron'
 import * as de from '@/lib/de/progress'
 import DE_VISUALS from '@/lib/de/visuals-a1.json'
 import { CATEGORIES, getCategory, getLevel } from '@/lib/de/content'
@@ -31,6 +32,8 @@ export type CourseApi = {
   visual: (w: Word) => Visual | undefined
   /** SVG bodies of the course's card pictures, loaded lazily (kept out of the main bundle). */
   loadIcons: () => Promise<Record<string, string>>
+  /** Pronunciation of each headword (respelling + IPA, scripts/pron), loaded lazily like the icons. */
+  loadPron: () => Promise<Record<string, PronEntry>>
   /** Whether the course has grammatical gender (der/die/das): enables the article drill. */
   hasGender: boolean
   /** Language name in Indonesian, e.g. 'Jerman' ("Indonesia → Jerman"). */
@@ -81,6 +84,7 @@ export const DE_COURSE: CourseApi = {
   speaker: deSpeaker,
   visual: (w) => deVisuals[w.de],
   loadIcons: () => import('@/lib/de/visual-icons.json').then((m) => m.default as Record<string, string>),
+  loadPron: () => import('@/lib/de/pron.json').then((m) => m.default as unknown as Record<string, PronEntry>),
   hasGender: true,
   langName: 'Jerman',
   kindLabels: { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', num: 'Zahl', other: 'Wort' },

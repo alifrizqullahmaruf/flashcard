@@ -5,6 +5,7 @@ import { GENDER_STYLE, type Word } from '@/lib/de/content'
 import Speak from '@/components/de/Speak'
 import { useCourse } from '@/components/learn/course'
 import WordVisual from '@/components/de/WordVisual'
+import { PronLine, PronRow } from '@/components/learn/Pron'
 
 export { spoken } from '@/lib/de/speech-texts'
 import { spoken } from '@/lib/de/speech-texts'
@@ -48,7 +49,10 @@ export function Front({ w, hint = true }: { w: Word; hint?: boolean }) {
         <span className="de-label">{wordMeta(w, kindLabels)}</span>
         <Speak text={spoken(w)} withSlow size="sm" />
       </div>
-      <WordTitle w={w} />
+      <div>
+        <WordTitle w={w} />
+        <PronLine w={w} className="mt-1" />
+      </div>
       <span className="text-xs text-ink-subtle">{hint ? 'Ketuk untuk melihat arti' : ' '}</span>
     </div>
   )
@@ -100,6 +104,7 @@ export function Details({ w }: { w: Word }) {
       <Row k="Arti">
         <span className="font-semibold">{w.id}</span>
       </Row>
+      <PronRow w={w} />
       {w.plural && (
         <Row k="Jamak">{w.plural === 'Pl.' ? 'hanya bentuk jamak' : w.plural === '–' ? 'jarang dipakai (tak terhitung)' : w.plural}</Row>
       )}

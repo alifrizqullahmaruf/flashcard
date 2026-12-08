@@ -15,6 +15,7 @@ import { EN_CATEGORIES } from '@/lib/en/content'
 import { getEnGrammarLevel, getEnPractice } from '@/lib/en/grammar'
 import EN_VISUALS_RAW from '@/lib/en/visuals.json'
 import type { Visual } from '@/components/learn/course'
+import type { PronEntry } from '@/lib/learn/pron'
 
 /** Card pictures, keyed "word|meaning" (scripts/en-visual/build.ts). */
 const EN_VISUALS = EN_VISUALS_RAW as Record<string, Visual>
@@ -28,6 +29,7 @@ export const EN_COURSE: CourseApi = {
   speaker: enSpeaker,
   visual: (w) => EN_VISUALS[`${w.de}|${w.id}`],
   loadIcons: () => import('@/lib/en/visual-icons.json').then((m) => m.default as Record<string, string>),
+  loadPron: () => import('@/lib/en/pron.json').then((m) => m.default as unknown as Record<string, PronEntry>),
   hasGender: false,
   langName: 'Inggris',
   kindLabels: { noun: 'Noun', verb: 'Verb', adj: 'Adjective', num: 'Number', other: 'Word' },
