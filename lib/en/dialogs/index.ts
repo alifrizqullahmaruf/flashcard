@@ -1,0 +1,38 @@
+/**
+ * Klar English dialogs per deck slug (Dialog tab on a deck page). One file per deck.
+ * Audio: npx tsx scripts/en-audio/collect-dialogs.ts, then scripts/en-audio/dialog.py.
+ */
+import type { Dialog } from '@/lib/learn/dialog'
+import timeNumbers from './time-numbers'
+import personal from './personal'
+import housing from './housing'
+import transport from './transport'
+import travel from './travel'
+import shopping from './shopping'
+import money from './money'
+import health from './health'
+import leisure from './leisure'
+import courses from './courses'
+import community from './community'
+import food from './food'
+import events from './events'
+import repairs from './repairs'
+import environment from './environment'
+import technology from './technology'
+import verbs from './verbs'
+import describing from './describing'
+import jobs from './jobs'
+import interview from './interview'
+import contracts from './contracts'
+import workplace from './workplace'
+import safety from './safety'
+import training from './training'
+import meetings from './meetings'
+import customers from './customers'
+import business from './business'
+import letters from './letters'
+import opinions from './opinions'
+import society from './society'
+import linking from './linking'
+
+export const DIALOGS: Record<string, Dialog[]> = { 'time-numbers': timeNumbers, personal, housing, transport, travel, shopping, money, health, leisure, courses, community, food, events, repairs, environment, technology, verbs, describing, jobs, interview, contracts, workplace, safety, training, meetings, customers, business, letters, opinions, society, linking }

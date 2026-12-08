@@ -1,0 +1,3337 @@
+[
+ {
+  "key": "m|Good morning, Riverside Sports Centre. How can I help?",
+  "who": "m",
+  "text": "Good morning, Riverside Sports Centre. How can I help?"
+ },
+ {
+  "key": "f|Hi, I’d like to join the adult swimming course that starts in September.",
+  "who": "f",
+  "text": "Hi, I’d like to join the adult swimming course that starts in September."
+ },
+ {
+  "key": "m|Of course. The first lesson is on Tuesday the fifth, at half past six in the evening.",
+  "who": "m",
+  "text": "Of course. The first lesson is on Tuesday the fifth, at half past six in the evening."
+ },
+ {
+  "key": "f|Great. How long is the course, and what’s the duration of each lesson?",
+  "who": "f",
+  "text": "Great. How long is the course, and what’s the duration of each lesson?"
+ },
+ {
+  "key": "m|It runs weekly for ten weeks, and each lesson lasts forty-five minutes.",
+  "who": "m",
+  "text": "It runs weekly for ten weeks, and each lesson lasts forty-five minutes."
+ },
+ {
+  "key": "f|Could I come twice a week instead? I’m free on Thursday as well.",
+  "who": "f",
+  "text": "Could I come twice a week instead? I’m free on Thursday as well."
+ },
+ {
+  "key": "m|Yes, there’s a second group on Thursday at a quarter past seven.",
+  "who": "m",
+  "text": "Yes, there’s a second group on Thursday at a quarter past seven."
+ },
+ {
+  "key": "f|Perfect. What’s the price?",
+  "who": "f",
+  "text": "Perfect. What’s the price?"
+ },
+ {
+  "key": "m|Fifty pounds for one group, or a hundred for both. Members get fifteen per cent off.",
+  "who": "m",
+  "text": "Fifty pounds for one group, or a hundred for both. Members get fifteen per cent off."
+ },
+ {
+  "key": "f|And what’s my reference number for the booking?",
+  "who": "f",
+  "text": "And what’s my reference number for the booking?"
+ },
+ {
+  "key": "m|It’s S W, double seven, oh four. The S and the W are capital letters.",
+  "who": "m",
+  "text": "It’s S W, double seven, oh four. The S and the W are capital letters."
+ },
+ {
+  "key": "f|Have you got the tape measure? We need to measure this wall before we order the wardrobe.",
+  "who": "f",
+  "text": "Have you got the tape measure? We need to measure this wall before we order the wardrobe."
+ },
+ {
+  "key": "m|Here it is. The length of the wall is three metres and twenty centimetres.",
+  "who": "m",
+  "text": "Here it is. The length of the wall is three metres and twenty centimetres."
+ },
+ {
+  "key": "f|And the height of the ceiling?",
+  "who": "f",
+  "text": "And the height of the ceiling?"
+ },
+ {
+  "key": "m|Two point four metres. The wardrobe in the shop was two metres high, so it fits.",
+  "who": "m",
+  "text": "Two point four metres. The wardrobe in the shop was two metres high, so it fits."
+ },
+ {
+  "key": "f|What about the width? The website says a minimum of ninety centimetres.",
+  "who": "f",
+  "text": "What about the width? The website says a minimum of ninety centimetres."
+ },
+ {
+  "key": "m|No problem. The total area of the room is about twelve square metres.",
+  "who": "m",
+  "text": "No problem. The total area of the room is about twelve square metres."
+ },
+ {
+  "key": "f|My dad still talks in feet and inches. He won’t understand any of this.",
+  "who": "f",
+  "text": "My dad still talks in feet and inches. He won’t understand any of this."
+ },
+ {
+  "key": "m|Mine measures his weight in stone and drinks his milk by the pint.",
+  "who": "m",
+  "text": "Mine measures his weight in stone and drinks his milk by the pint."
+ },
+ {
+  "key": "f|When can they deliver it?",
+  "who": "f",
+  "text": "When can they deliver it?"
+ },
+ {
+  "key": "m|Not this weekend. The day after tomorrow, between midday and four in the afternoon.",
+  "who": "m",
+  "text": "Not this weekend. The day after tomorrow, between midday and four in the afternoon."
+ },
+ {
+  "key": "f|Good. That gives us time to paint the walls first.",
+  "who": "f",
+  "text": "Good. That gives us time to paint the walls first."
+ },
+ {
+  "key": "f|I just need to fill in a few details. Could I have your full name, please?",
+  "who": "f",
+  "text": "I just need to fill in a few details. Could I have your full name, please?"
+ },
+ {
+  "key": "m|Yes, it’s Andi Pratama. My first name is Andi, and my surname is Pratama.",
+  "who": "m",
+  "text": "Yes, it’s Andi Pratama. My first name is Andi, and my surname is Pratama."
+ },
+ {
+  "key": "f|Could you spell your surname for me?",
+  "who": "f",
+  "text": "Could you spell your surname for me?"
+ },
+ {
+  "key": "m|P, R, A, T, A, M, A. I don’t have a middle name.",
+  "who": "m",
+  "text": "P, R, A, T, A, M, A. I don’t have a middle name."
+ },
+ {
+  "key": "f|Thank you. And your date of birth?",
+  "who": "f",
+  "text": "Thank you. And your date of birth?"
+ },
+ {
+  "key": "m|The fourteenth of March, nineteen ninety-six. I was born in Bandung.",
+  "who": "m",
+  "text": "The fourteenth of March, nineteen ninety-six. I was born in Bandung."
+ },
+ {
+  "key": "f|So your nationality is Indonesian. What’s your occupation?",
+  "who": "f",
+  "text": "So your nationality is Indonesian. What’s your occupation?"
+ },
+ {
+  "key": "m|I’m an engineer, but at the moment I’m a student here.",
+  "who": "m",
+  "text": "I’m an engineer, but at the moment I’m a student here."
+ },
+ {
+  "key": "f|And your marital status? Single or married?",
+  "who": "f",
+  "text": "And your marital status? Single or married?"
+ },
+ {
+  "key": "m|Married. My wife is coming to the UK next month.",
+  "who": "m",
+  "text": "Married. My wife is coming to the UK next month."
+ },
+ {
+  "key": "f|Lastly, who is your emergency contact?",
+  "who": "f",
+  "text": "Lastly, who is your emergency contact?"
+ },
+ {
+  "key": "m|My cousin Rudi. He lives in London. I’ll give you his contact details.",
+  "who": "m",
+  "text": "My cousin Rudi. He lives in London. I’ll give you his contact details."
+ },
+ {
+  "key": "m|Is this your family? There are so many people!",
+  "who": "m",
+  "text": "Is this your family? There are so many people!"
+ },
+ {
+  "key": "f|Yes, it was my grandparents’ anniversary. Almost every relative came.",
+  "who": "f",
+  "text": "Yes, it was my grandparents’ anniversary. Almost every relative came."
+ },
+ {
+  "key": "m|Who’s the tall man with the beard?",
+  "who": "m",
+  "text": "Who’s the tall man with the beard?"
+ },
+ {
+  "key": "f|That’s my uncle. He’s really outgoing and talkative, the opposite of my dad.",
+  "who": "f",
+  "text": "That’s my uncle. He’s really outgoing and talkative, the opposite of my dad."
+ },
+ {
+  "key": "m|And the girl with curly hair next to you?",
+  "who": "m",
+  "text": "And the girl with curly hair next to you?"
+ },
+ {
+  "key": "f|My niece. She’s a teenager now and a bit moody, but she’s very generous.",
+  "who": "f",
+  "text": "My niece. She’s a teenager now and a bit moody, but she’s very generous."
+ },
+ {
+  "key": "m|You look like your mum, you know. Same smile.",
+  "who": "m",
+  "text": "You look like your mum, you know. Same smile."
+ },
+ {
+  "key": "f|Everyone says that, but I take after my dad. We’re both quite shy.",
+  "who": "f",
+  "text": "Everyone says that, but I take after my dad. We’re both quite shy."
+ },
+ {
+  "key": "m|I’m an only child, so big families always seem so cheerful to me.",
+  "who": "m",
+  "text": "I’m an only child, so big families always seem so cheerful to me."
+ },
+ {
+  "key": "f|They are, but it’s also loud! My grandmother brought up seven children.",
+  "who": "f",
+  "text": "They are, but it’s also loud! My grandmother brought up seven children."
+ },
+ {
+  "key": "m|Seven? She must be very hard-working.",
+  "who": "m",
+  "text": "Seven? She must be very hard-working."
+ },
+ {
+  "key": "m|Hello, Northgate Lettings. How can I help?",
+  "who": "m",
+  "text": "Hello, Northgate Lettings. How can I help?"
+ },
+ {
+  "key": "f|Hi, I’m calling about the studio flat on Park Road. Is it still available?",
+  "who": "f",
+  "text": "Hi, I’m calling about the studio flat on Park Road. Is it still available?"
+ },
+ {
+  "key": "m|Yes, it is. It’s on the first floor of a small block of flats, and it’s fully furnished.",
+  "who": "m",
+  "text": "Yes, it is. It’s on the first floor of a small block of flats, and it’s fully furnished."
+ },
+ {
+  "key": "f|Great. The advert says the rent is seven hundred pounds per calendar month. Are bills included?",
+  "who": "f",
+  "text": "Great. The advert says the rent is seven hundred pounds per calendar month. Are bills included?"
+ },
+ {
+  "key": "m|Water and internet are, but you pay for electricity yourself.",
+  "who": "m",
+  "text": "Water and internet are, but you pay for electricity yourself."
+ },
+ {
+  "key": "f|And how much is the deposit?",
+  "who": "f",
+  "text": "And how much is the deposit?"
+ },
+ {
+  "key": "m|Five weeks’ rent, plus the first month in advance. We also do a credit check.",
+  "who": "m",
+  "text": "Five weeks’ rent, plus the first month in advance. We also do a credit check."
+ },
+ {
+  "key": "f|I’m a student, so I don’t have a credit history here. Do I need a guarantor?",
+  "who": "f",
+  "text": "I’m a student, so I don’t have a credit history here. Do I need a guarantor?"
+ },
+ {
+  "key": "m|Yes, or you can pay six months upfront. Would you like to book a viewing?",
+  "who": "m",
+  "text": "Yes, or you can pay six months upfront. Would you like to book a viewing?"
+ },
+ {
+  "key": "f|Yes, please. Is it within walking distance of the university?",
+  "who": "f",
+  "text": "Yes, please. Is it within walking distance of the university?"
+ },
+ {
+  "key": "m|About ten minutes on foot. And the move-in date can be the first of October.",
+  "who": "m",
+  "text": "About ten minutes on foot. And the move-in date can be the first of October."
+ },
+ {
+  "key": "f|Did you get your deposit back from your old landlord?",
+  "who": "f",
+  "text": "Did you get your deposit back from your old landlord?"
+ },
+ {
+  "key": "m|Only half. He wants to deduct two hundred pounds for the carpet.",
+  "who": "m",
+  "text": "Only half. He wants to deduct two hundred pounds for the carpet."
+ },
+ {
+  "key": "f|Was it damaged?",
+  "who": "f",
+  "text": "Was it damaged?"
+ },
+ {
+  "key": "m|Not really. It was just old. That’s normal wear and tear after three years.",
+  "who": "m",
+  "text": "Not really. It was just old. That’s normal wear and tear after three years."
+ },
+ {
+  "key": "f|Did you do an inventory when you moved in?",
+  "who": "f",
+  "text": "Did you do an inventory when you moved in?"
+ },
+ {
+  "key": "m|Yes, and I took photos of every room, the sofa and the mattress too.",
+  "who": "m",
+  "text": "Yes, and I took photos of every room, the sofa and the mattress too."
+ },
+ {
+  "key": "f|Then check your tenancy agreement and start a dispute with the deposit scheme.",
+  "who": "f",
+  "text": "Then check your tenancy agreement and start a dispute with the deposit scheme."
+ },
+ {
+  "key": "m|Good idea. He also wanted a rent increase before I gave notice.",
+  "who": "m",
+  "text": "Good idea. He also wanted a rent increase before I gave notice."
+ },
+ {
+  "key": "f|Typical. Anyway, I’m glad you moved here. The house is so much more spacious than your old flat.",
+  "who": "f",
+  "text": "Typical. Anyway, I’m glad you moved here. The house is so much more spacious than your old flat."
+ },
+ {
+  "key": "m|Definitely. My old room was so cramped, and it didn’t even have a wardrobe.",
+  "who": "m",
+  "text": "Definitely. My old room was so cramped, and it didn’t even have a wardrobe."
+ },
+ {
+  "key": "m|Hello, could I have a ticket to Edinburgh, please?",
+  "who": "m",
+  "text": "Hello, could I have a ticket to Edinburgh, please?"
+ },
+ {
+  "key": "f|Single or return?",
+  "who": "f",
+  "text": "Single or return?"
+ },
+ {
+  "key": "m|A return ticket, please. I’m coming back on Sunday.",
+  "who": "m",
+  "text": "A return ticket, please. I’m coming back on Sunday."
+ },
+ {
+  "key": "f|If you travel after half past nine, it’s off-peak, so it’s much cheaper. Have you got a railcard?",
+  "who": "f",
+  "text": "If you travel after half past nine, it’s off-peak, so it’s much cheaper. Have you got a railcard?"
+ },
+ {
+  "key": "m|Yes, a student one. Is there a direct train, or do I need to change trains?",
+  "who": "m",
+  "text": "Yes, a student one. Is there a direct train, or do I need to change trains?"
+ },
+ {
+  "key": "f|It’s direct. The next one departs at nine forty from platform three.",
+  "who": "f",
+  "text": "It’s direct. The next one departs at nine forty from platform three."
+ },
+ {
+  "key": "m|Is it on time? I heard there’s a strike this week.",
+  "who": "m",
+  "text": "Is it on time? I heard there’s a strike this week."
+ },
+ {
+  "key": "f|The strike is on Thursday. Today there’s just a small delay of about ten minutes.",
+  "who": "f",
+  "text": "The strike is on Thursday. Today there’s just a small delay of about ten minutes."
+ },
+ {
+  "key": "m|That’s fine. How long is the journey?",
+  "who": "m",
+  "text": "That’s fine. How long is the journey?"
+ },
+ {
+  "key": "f|About two and a half hours. Keep your ticket, because the ticket inspector will check it.",
+  "who": "f",
+  "text": "About two and a half hours. Keep your ticket, because the ticket inspector will check it."
+ },
+ {
+  "key": "m|Thanks. And which carriage is the quiet one?",
+  "who": "m",
+  "text": "Thanks. And which carriage is the quiet one?"
+ },
+ {
+  "key": "f|Carriage A, at the front of the train.",
+  "who": "f",
+  "text": "Carriage A, at the front of the train."
+ },
+ {
+  "key": "f|Excuse me, I think I’m lost. How do I get to the Fitzwilliam Museum?",
+  "who": "f",
+  "text": "Excuse me, I think I’m lost. How do I get to the Fitzwilliam Museum?"
+ },
+ {
+  "key": "m|It’s not far. Go straight on along this road until you reach the traffic lights.",
+  "who": "m",
+  "text": "It’s not far. Go straight on along this road until you reach the traffic lights."
+ },
+ {
+  "key": "f|Straight on to the traffic lights. Then what?",
+  "who": "f",
+  "text": "Straight on to the traffic lights. Then what?"
+ },
+ {
+  "key": "m|Turn left there, and use the pedestrian crossing to get across the road.",
+  "who": "m",
+  "text": "Turn left there, and use the pedestrian crossing to get across the road."
+ },
+ {
+  "key": "f|How far is it on foot?",
+  "who": "f",
+  "text": "How far is it on foot?"
+ },
+ {
+  "key": "m|About ten minutes. You’ll go past a church, and the museum is opposite a small park.",
+  "who": "m",
+  "text": "About ten minutes. You’ll go past a church, and the museum is opposite a small park."
+ },
+ {
+  "key": "f|Is there a bus stop nearby? My feet hurt.",
+  "who": "f",
+  "text": "Is there a bus stop nearby? My feet hurt."
+ },
+ {
+  "key": "m|There’s one on the corner, but at rush hour the traffic is terrible. Walking is faster.",
+  "who": "m",
+  "text": "There’s one on the corner, but at rush hour the traffic is terrible. Walking is faster."
+ },
+ {
+  "key": "f|And be careful of the cyclists here, right?",
+  "who": "f",
+  "text": "And be careful of the cyclists here, right?"
+ },
+ {
+  "key": "m|Yes! Stay on the pavement, not in the cycle lane.",
+  "who": "m",
+  "text": "Yes! Stay on the pavement, not in the cycle lane."
+ },
+ {
+  "key": "f|Thank you so much for the directions.",
+  "who": "f",
+  "text": "Thank you so much for the directions."
+ },
+ {
+  "key": "m|Good afternoon, Castle View Hotel, reception speaking.",
+  "who": "m",
+  "text": "Good afternoon, Castle View Hotel, reception speaking."
+ },
+ {
+  "key": "f|Hello, I’d like to make a reservation for three nights from the twelfth of August.",
+  "who": "f",
+  "text": "Hello, I’d like to make a reservation for three nights from the twelfth of August."
+ },
+ {
+  "key": "m|Let me check our availability. It’s high season, so we’re almost fully booked.",
+  "who": "m",
+  "text": "Let me check our availability. It’s high season, so we’re almost fully booked."
+ },
+ {
+  "key": "f|We need a twin room, if possible, for me and my sister.",
+  "who": "f",
+  "text": "We need a twin room, if possible, for me and my sister."
+ },
+ {
+  "key": "m|We have one twin room left. The rate is ninety pounds per night, including breakfast.",
+  "who": "m",
+  "text": "We have one twin room left. The rate is ninety pounds per night, including breakfast."
+ },
+ {
+  "key": "f|That’s fine. Is it en suite?",
+  "who": "f",
+  "text": "That’s fine. Is it en suite?"
+ },
+ {
+  "key": "m|Yes, and it has a safe for your valuables. Please note the booking is non-refundable.",
+  "who": "m",
+  "text": "Yes, and it has a safe for your valuables. Please note the booking is non-refundable."
+ },
+ {
+  "key": "f|So if we cancel, we don’t get any money back?",
+  "who": "f",
+  "text": "So if we cancel, we don’t get any money back?"
+ },
+ {
+  "key": "m|That’s right, but you can amend the dates up to a week before.",
+  "who": "m",
+  "text": "That’s right, but you can amend the dates up to a week before."
+ },
+ {
+  "key": "f|OK. What time can we check in?",
+  "who": "f",
+  "text": "OK. What time can we check in?"
+ },
+ {
+  "key": "m|From three o’clock. I’ll send the confirmation to your email now.",
+  "who": "m",
+  "text": "From three o’clock. I’ll send the confirmation to your email now."
+ },
+ {
+  "key": "f|Have you got your boarding pass and passport?",
+  "who": "f",
+  "text": "Have you got your boarding pass and passport?"
+ },
+ {
+  "key": "m|Yes. I nearly forgot that my passport expires next year. I need to renew it soon.",
+  "who": "m",
+  "text": "Yes. I nearly forgot that my passport expires next year. I need to renew it soon."
+ },
+ {
+  "key": "f|Is this a direct flight to Jakarta?",
+  "who": "f",
+  "text": "Is this a direct flight to Jakarta?"
+ },
+ {
+  "key": "m|No, there’s a stopover in Doha. It’s a long-haul flight, so I always get jet lag.",
+  "who": "m",
+  "text": "No, there’s a stopover in Doha. It’s a long-haul flight, so I always get jet lag."
+ },
+ {
+  "key": "f|Did you pay for excess baggage? Your suitcase looks really heavy.",
+  "who": "f",
+  "text": "Did you pay for excess baggage? Your suitcase looks really heavy."
+ },
+ {
+  "key": "m|It’s full of souvenirs for my family. I also have a lot of hand luggage.",
+  "who": "m",
+  "text": "It’s full of souvenirs for my family. I also have a lot of hand luggage."
+ },
+ {
+  "key": "f|Let’s get through security first. Then we can look at the duty-free shops.",
+  "who": "f",
+  "text": "Let’s get through security first. Then we can look at the duty-free shops."
+ },
+ {
+  "key": "m|Good idea. Which gate is it?",
+  "who": "m",
+  "text": "Good idea. Which gate is it?"
+ },
+ {
+  "key": "f|Gate twenty-two in Terminal Five. Boarding starts in forty minutes.",
+  "who": "f",
+  "text": "Gate twenty-two in Terminal Five. Boarding starts in forty minutes."
+ },
+ {
+  "key": "m|Perfect. I asked for a window seat, so I can see the view when we take off.",
+  "who": "m",
+  "text": "Perfect. I asked for a window seat, so I can see the view when we take off."
+ },
+ {
+  "key": "f|Hi, I bought this jacket last week, but the zip is faulty. I’d like a refund, please.",
+  "who": "f",
+  "text": "Hi, I bought this jacket last week, but the zip is faulty. I’d like a refund, please."
+ },
+ {
+  "key": "m|I’m sorry about that. Have you got the receipt?",
+  "who": "m",
+  "text": "I’m sorry about that. Have you got the receipt?"
+ },
+ {
+  "key": "f|Yes, here it is. I paid by card.",
+  "who": "f",
+  "text": "Yes, here it is. I paid by card."
+ },
+ {
+  "key": "m|Thank you. We can give you a refund, or you can exchange it for the same item.",
+  "who": "m",
+  "text": "Thank you. We can give you a refund, or you can exchange it for the same item."
+ },
+ {
+  "key": "f|I’d prefer to exchange it, if you have it in a medium size.",
+  "who": "f",
+  "text": "I’d prefer to exchange it, if you have it in a medium size."
+ },
+ {
+  "key": "m|Let me check. I’m afraid that size is out of stock in this colour.",
+  "who": "m",
+  "text": "Let me check. I’m afraid that size is out of stock in this colour."
+ },
+ {
+  "key": "f|Is it in stock online?",
+  "who": "f",
+  "text": "Is it in stock online?"
+ },
+ {
+  "key": "m|Yes, and delivery is free of charge. Or you could try on the black one in the changing room.",
+  "who": "m",
+  "text": "Yes, and delivery is free of charge. Or you could try on the black one in the changing room."
+ },
+ {
+  "key": "f|Black is fine, actually. It’s the same brand and the same price.",
+  "who": "f",
+  "text": "Black is fine, actually. It’s the same brand and the same price."
+ },
+ {
+  "key": "m|Great. And remember, it has a one-year guarantee if anything else goes wrong.",
+  "who": "m",
+  "text": "Great. And remember, it has a one-year guarantee if anything else goes wrong."
+ },
+ {
+  "key": "m|Hello, I placed an order ten days ago, but my parcel still hasn’t arrived.",
+  "who": "m",
+  "text": "Hello, I placed an order ten days ago, but my parcel still hasn’t arrived."
+ },
+ {
+  "key": "f|I’m sorry to hear that. Do you have the tracking number?",
+  "who": "f",
+  "text": "I’m sorry to hear that. Do you have the tracking number?"
+ },
+ {
+  "key": "m|Yes, it’s T K four five nine eight. The website says it was dispatched last Monday.",
+  "who": "m",
+  "text": "Yes, it’s T K four five nine eight. The website says it was dispatched last Monday."
+ },
+ {
+  "key": "f|I can see that the courier tried to deliver it on Friday, but somebody had to sign for it.",
+  "who": "f",
+  "text": "I can see that the courier tried to deliver it on Friday, but somebody had to sign for it."
+ },
+ {
+  "key": "m|I was at work. Can I collect it somewhere?",
+  "who": "m",
+  "text": "I was at work. Can I collect it somewhere?"
+ },
+ {
+  "key": "f|Yes, from the post office on the High Street, or we can choose a new delivery slot.",
+  "who": "f",
+  "text": "Yes, from the post office on the High Street, or we can choose a new delivery slot."
+ },
+ {
+  "key": "m|Saturday morning, please. Also, I think you overcharged me for postage.",
+  "who": "m",
+  "text": "Saturday morning, please. Also, I think you overcharged me for postage."
+ },
+ {
+  "key": "f|Let me look. You’re right, that was our mistake. I’ll give you a voucher for ten pounds.",
+  "who": "f",
+  "text": "Let me look. You’re right, that was our mistake. I’ll give you a voucher for ten pounds."
+ },
+ {
+  "key": "m|Thanks. And if the shoes don’t fit, what’s your returns policy?",
+  "who": "m",
+  "text": "Thanks. And if the shoes don’t fit, what’s your returns policy?"
+ },
+ {
+  "key": "f|You can return unwanted items within thirty days, in the original packaging.",
+  "who": "f",
+  "text": "You can return unwanted items within thirty days, in the original packaging."
+ },
+ {
+  "key": "m|Good morning. Welcome to the Park Road branch. How can I help?",
+  "who": "m",
+  "text": "Good morning. Welcome to the Park Road branch. How can I help?"
+ },
+ {
+  "key": "f|Hi. I’d like to open a current account. I’ve just started a job here.",
+  "who": "f",
+  "text": "Hi. I’d like to open a current account. I’ve just started a job here."
+ },
+ {
+  "key": "m|Of course. Would you like a savings account as well? The interest rate is quite good at the moment.",
+  "who": "m",
+  "text": "Of course. Would you like a savings account as well? The interest rate is quite good at the moment."
+ },
+ {
+  "key": "f|Maybe later. First I need somewhere for my salary to be paid in.",
+  "who": "f",
+  "text": "Maybe later. First I need somewhere for my salary to be paid in."
+ },
+ {
+  "key": "m|No problem. You’ll get a debit card in about a week, and your PIN will come in a separate letter.",
+  "who": "m",
+  "text": "No problem. You’ll get a debit card in about a week, and your PIN will come in a separate letter."
+ },
+ {
+  "key": "f|Can I use the card for contactless payments in shops?",
+  "who": "f",
+  "text": "Can I use the card for contactless payments in shops?"
+ },
+ {
+  "key": "m|Yes, and you can withdraw cash from any cash machine without a fee.",
+  "who": "m",
+  "text": "Yes, and you can withdraw cash from any cash machine without a fee."
+ },
+ {
+  "key": "f|Great. Is there a monthly charge for the account?",
+  "who": "f",
+  "text": "Great. Is there a monthly charge for the account?"
+ },
+ {
+  "key": "m|No, it’s free. Just try not to go overdrawn, because the overdraft isn’t interest-free.",
+  "who": "m",
+  "text": "No, it’s free. Just try not to go overdrawn, because the overdraft isn’t interest-free."
+ },
+ {
+  "key": "f|Understood. And can I check my balance and statements online?",
+  "who": "f",
+  "text": "Understood. And can I check my balance and statements online?"
+ },
+ {
+  "key": "m|Yes, I’ll set up online banking for you now. You’ll also need your sort code and account number.",
+  "who": "m",
+  "text": "Yes, I’ll set up online banking for you now. You’ll also need your sort code and account number."
+ },
+ {
+  "key": "f|I’ve just looked at my bank statement. I spent far too much this month.",
+  "who": "f",
+  "text": "I’ve just looked at my bank statement. I spent far too much this month."
+ },
+ {
+  "key": "m|Me too. The cost of living here is so high. I’m almost broke.",
+  "who": "m",
+  "text": "Me too. The cost of living here is so high. I’m almost broke."
+ },
+ {
+  "key": "f|Maybe we should both make a budget and cut back on takeaways.",
+  "who": "f",
+  "text": "Maybe we should both make a budget and cut back on takeaways."
+ },
+ {
+  "key": "m|Good idea. My biggest expense is rent, and the gas bill is a direct debit.",
+  "who": "m",
+  "text": "Good idea. My biggest expense is rent, and the gas bill is a direct debit."
+ },
+ {
+  "key": "f|By the way, you still owe me twenty pounds for the electricity.",
+  "who": "f",
+  "text": "By the way, you still owe me twenty pounds for the electricity."
+ },
+ {
+  "key": "m|Sorry, I forgot! I’ll transfer it now. What payment reference should I use?",
+  "who": "m",
+  "text": "Sorry, I forgot! I’ll transfer it now. What payment reference should I use?"
+ },
+ {
+  "key": "f|Just write electricity. And I need to pay off my credit card before it’s overdue.",
+  "who": "f",
+  "text": "Just write electricity. And I need to pay off my credit card before it’s overdue."
+ },
+ {
+  "key": "m|Do you always pay the total, or just the minimum payment?",
+  "who": "m",
+  "text": "Do you always pay the total, or just the minimum payment?"
+ },
+ {
+  "key": "f|Always the total. The interest is terrible, and I don’t want any debt.",
+  "who": "f",
+  "text": "Always the total. The interest is terrible, and I don’t want any debt."
+ },
+ {
+  "key": "m|Sensible. I’m going to save fifty pounds a month from now on.",
+  "who": "m",
+  "text": "Sensible. I’m going to save fifty pounds a month from now on."
+ },
+ {
+  "key": "f|Good morning, Riverside Surgery. How can I help you?",
+  "who": "f",
+  "text": "Good morning, Riverside Surgery. How can I help you?"
+ },
+ {
+  "key": "m|Hello. I’d like to make an appointment with a GP, please.",
+  "who": "m",
+  "text": "Hello. I’d like to make an appointment with a GP, please."
+ },
+ {
+  "key": "f|Are you already a patient here?",
+  "who": "f",
+  "text": "Are you already a patient here?"
+ },
+ {
+  "key": "m|Yes, I registered last month. My name’s Budi Santoso.",
+  "who": "m",
+  "text": "Yes, I registered last month. My name’s Budi Santoso."
+ },
+ {
+  "key": "f|Thank you. And what are your symptoms?",
+  "who": "f",
+  "text": "Thank you. And what are your symptoms?"
+ },
+ {
+  "key": "m|I’ve had a sore throat and a bad cough for five days, and last night I had a temperature.",
+  "who": "m",
+  "text": "I’ve had a sore throat and a bad cough for five days, and last night I had a temperature."
+ },
+ {
+  "key": "f|Do you feel dizzy, or is it difficult to breathe?",
+  "who": "f",
+  "text": "Do you feel dizzy, or is it difficult to breathe?"
+ },
+ {
+  "key": "m|No, but I’ve got a headache and I feel really unwell.",
+  "who": "m",
+  "text": "No, but I’ve got a headache and I feel really unwell."
+ },
+ {
+  "key": "f|The doctor can see you at ten past four today. It might be an infection.",
+  "who": "f",
+  "text": "The doctor can see you at ten past four today. It might be an infection."
+ },
+ {
+  "key": "m|Thank you. Should I take a painkiller before I come?",
+  "who": "m",
+  "text": "Thank you. Should I take a painkiller before I come?"
+ },
+ {
+  "key": "f|You can, but ask the pharmacist first if you take any other medication.",
+  "who": "f",
+  "text": "You can, but ask the pharmacist first if you take any other medication."
+ },
+ {
+  "key": "m|How’s your ankle now? It looks really swollen.",
+  "who": "m",
+  "text": "How’s your ankle now? It looks really swollen."
+ },
+ {
+  "key": "f|It hurts a lot. I can’t put any weight on it.",
+  "who": "f",
+  "text": "It hurts a lot. I can’t put any weight on it."
+ },
+ {
+  "key": "m|The nurse said you need an X-ray. The waiting time in A&E is about two hours.",
+  "who": "m",
+  "text": "The nurse said you need an X-ray. The waiting time in A&E is about two hours."
+ },
+ {
+  "key": "f|Two hours! Maybe I should have gone to the walk-in centre instead.",
+  "who": "f",
+  "text": "Two hours! Maybe I should have gone to the walk-in centre instead."
+ },
+ {
+  "key": "m|No, it might be broken. It’s better to see a doctor here.",
+  "who": "m",
+  "text": "No, it might be broken. It’s better to see a doctor here."
+ },
+ {
+  "key": "f|You’re right. Also, my wrist has a bad bruise and a small cut.",
+  "who": "f",
+  "text": "You’re right. Also, my wrist has a bad bruise and a small cut."
+ },
+ {
+  "key": "m|Is it still bleeding? I can ask for a plaster.",
+  "who": "m",
+  "text": "Is it still bleeding? I can ask for a plaster."
+ },
+ {
+  "key": "f|No, it’s fine. Oh, they’re calling my name.",
+  "who": "f",
+  "text": "No, it’s fine. Oh, they’re calling my name."
+ },
+ {
+  "key": "m|Good luck. If it’s just a sprain, the treatment is rest and a bandage.",
+  "who": "m",
+  "text": "Good luck. If it’s just a sprain, the treatment is rest and a bandage."
+ },
+ {
+  "key": "f|I hope so. I want to recover quickly, because we have a match next month.",
+  "who": "f",
+  "text": "I hope so. I want to recover quickly, because we have a match next month."
+ },
+ {
+  "key": "m|Hello, Northfield Leisure Centre. Gary speaking.",
+  "who": "m",
+  "text": "Hello, Northfield Leisure Centre. Gary speaking."
+ },
+ {
+  "key": "f|Hi. I’m thinking of joining the gym. How much is a membership?",
+  "who": "f",
+  "text": "Hi. I’m thinking of joining the gym. How much is a membership?"
+ },
+ {
+  "key": "m|It’s thirty pounds a month, and there’s a joining fee of twenty pounds.",
+  "who": "m",
+  "text": "It’s thirty pounds a month, and there’s a joining fee of twenty pounds."
+ },
+ {
+  "key": "f|Does that include the swimming pool and the sauna?",
+  "who": "f",
+  "text": "Does that include the swimming pool and the sauna?"
+ },
+ {
+  "key": "m|Yes, members can use all our facilities. Off-peak membership is cheaper, though.",
+  "who": "m",
+  "text": "Yes, members can use all our facilities. Off-peak membership is cheaper, though."
+ },
+ {
+  "key": "f|I work in the day, so I’d come in the evening. Are there any yoga classes then?",
+  "who": "f",
+  "text": "I work in the day, so I’d come in the evening. Are there any yoga classes then?"
+ },
+ {
+  "key": "m|Yes, there’s a session every Tuesday at seven with a great instructor.",
+  "who": "m",
+  "text": "Yes, there’s a session every Tuesday at seven with a great instructor."
+ },
+ {
+  "key": "f|Lovely. I haven’t done much exercise lately, so I want to get fit again.",
+  "who": "f",
+  "text": "Lovely. I haven’t done much exercise lately, so I want to get fit again."
+ },
+ {
+  "key": "m|Why not try our free trial first? You get one week and a session with a personal trainer.",
+  "who": "m",
+  "text": "Why not try our free trial first? You get one week and a session with a personal trainer."
+ },
+ {
+  "key": "f|Perfect. Do I need to bring my own towel and a lock for the locker?",
+  "who": "f",
+  "text": "Perfect. Do I need to bring my own towel and a lock for the locker?"
+ },
+ {
+  "key": "m|Just a towel. The lockers take a one pound coin, and you get it back.",
+  "who": "m",
+  "text": "Just a towel. The lockers take a one pound coin, and you get it back."
+ },
+ {
+  "key": "f|What do you usually do in your spare time, Dimas?",
+  "who": "f",
+  "text": "What do you usually do in your spare time, Dimas?"
+ },
+ {
+  "key": "m|I’m really into cycling. I go out with a club every Sunday morning.",
+  "who": "m",
+  "text": "I’m really into cycling. I go out with a club every Sunday morning."
+ },
+ {
+  "key": "f|That sounds great for your stamina. I’ve just taken up hiking.",
+  "who": "f",
+  "text": "That sounds great for your stamina. I’ve just taken up hiking."
+ },
+ {
+  "key": "m|Nice! Where do you go?",
+  "who": "m",
+  "text": "Nice! Where do you go?"
+ },
+ {
+  "key": "f|The Peak District, mostly. It’s the best way to relax and unwind after a busy week.",
+  "who": "f",
+  "text": "The Peak District, mostly. It’s the best way to relax and unwind after a busy week."
+ },
+ {
+  "key": "m|I used to play football in a team, but I gave up when I moved here.",
+  "who": "m",
+  "text": "I used to play football in a team, but I gave up when I moved here."
+ },
+ {
+  "key": "f|There’s an amateur league at the sports hall. My brother plays every Thursday.",
+  "who": "f",
+  "text": "There’s an amateur league at the sports hall. My brother plays every Thursday."
+ },
+ {
+  "key": "m|Really? Did his team win last week?",
+  "who": "m",
+  "text": "Really? Did his team win last week?"
+ },
+ {
+  "key": "f|No, it was a draw. But he said it was a really good match.",
+  "who": "f",
+  "text": "No, it was a draw. But he said it was a really good match."
+ },
+ {
+  "key": "m|I’d enjoy that. Could you ask him if they need another player?",
+  "who": "m",
+  "text": "I’d enjoy that. Could you ask him if they need another player?"
+ },
+ {
+  "key": "m|Good afternoon, Westgate College, adult education. How can I help?",
+  "who": "m",
+  "text": "Good afternoon, Westgate College, adult education. How can I help?"
+ },
+ {
+  "key": "f|Hello. I’d like to enrol on the photography evening class.",
+  "who": "f",
+  "text": "Hello. I’d like to enrol on the photography evening class."
+ },
+ {
+  "key": "m|Certainly. Is that the beginner course or the intermediate one?",
+  "who": "m",
+  "text": "Certainly. Is that the beginner course or the intermediate one?"
+ },
+ {
+  "key": "f|Beginner, please. I’ve never studied photography before.",
+  "who": "f",
+  "text": "Beginner, please. I’ve never studied photography before."
+ },
+ {
+  "key": "m|There are still two places left. The term starts on the fourteenth of January.",
+  "who": "m",
+  "text": "There are still two places left. The term starts on the fourteenth of January."
+ },
+ {
+  "key": "f|Great. And how much is the tuition fee?",
+  "who": "f",
+  "text": "Great. And how much is the tuition fee?"
+ },
+ {
+  "key": "m|It’s one hundred and twenty pounds, but there’s a concession for students and people on benefits.",
+  "who": "m",
+  "text": "It’s one hundred and twenty pounds, but there’s a concession for students and people on benefits."
+ },
+ {
+  "key": "f|Is the lesson in person, or is it distance learning?",
+  "who": "f",
+  "text": "Is the lesson in person, or is it distance learning?"
+ },
+ {
+  "key": "m|In person, in classroom twelve on the main campus. The tutor is very experienced.",
+  "who": "m",
+  "text": "In person, in classroom twelve on the main campus. The tutor is very experienced."
+ },
+ {
+  "key": "f|Will I get a certificate at the end?",
+  "who": "f",
+  "text": "Will I get a certificate at the end?"
+ },
+ {
+  "key": "m|Yes, if your attendance is good and you hand in the final assignment.",
+  "who": "m",
+  "text": "Yes, if your attendance is good and you hand in the final assignment."
+ },
+ {
+  "key": "f|Have you started your revision for the exam yet?",
+  "who": "f",
+  "text": "Have you started your revision for the exam yet?"
+ },
+ {
+  "key": "m|A bit. I missed two lectures last week, so I need to catch up.",
+  "who": "m",
+  "text": "A bit. I missed two lectures last week, so I need to catch up."
+ },
+ {
+  "key": "f|You can borrow my notes. The lecturer also put the handouts online.",
+  "who": "f",
+  "text": "You can borrow my notes. The lecturer also put the handouts online."
+ },
+ {
+  "key": "m|Thanks. I’m also worried about my essay. I can’t submit it by Friday.",
+  "who": "m",
+  "text": "Thanks. I’m also worried about my essay. I can’t submit it by Friday."
+ },
+ {
+  "key": "f|Why don’t you ask your tutor for an extension?",
+  "who": "f",
+  "text": "Why don’t you ask your tutor for an extension?"
+ },
+ {
+  "key": "m|Good idea. I haven’t finished the reading list either.",
+  "who": "m",
+  "text": "Good idea. I haven’t finished the reading list either."
+ },
+ {
+  "key": "f|Let’s do a mock test together on Saturday. It really helped me last term.",
+  "who": "f",
+  "text": "Let’s do a mock test together on Saturday. It really helped me last term."
+ },
+ {
+  "key": "m|OK. What grade do we need to pass this module?",
+  "who": "m",
+  "text": "OK. What grade do we need to pass this module?"
+ },
+ {
+  "key": "f|Forty per cent. If you fail, you can resit it in the summer.",
+  "who": "f",
+  "text": "Forty per cent. If you fail, you can resit it in the summer."
+ },
+ {
+  "key": "m|I don’t want to resit anything. I’d better practise every day.",
+  "who": "m",
+  "text": "I don’t want to resit anything. I’d better practise every day."
+ },
+ {
+  "key": "f|Good morning, Ashford Borough Council. How can I help?",
+  "who": "f",
+  "text": "Good morning, Ashford Borough Council. How can I help?"
+ },
+ {
+  "key": "m|Hello. I’m a new resident, and I’d like to apply for a parking permit.",
+  "who": "m",
+  "text": "Hello. I’m a new resident, and I’d like to apply for a parking permit."
+ },
+ {
+  "key": "f|Certainly. You’ll need proof of address, such as a council tax bill.",
+  "who": "f",
+  "text": "Certainly. You’ll need proof of address, such as a council tax bill."
+ },
+ {
+  "key": "m|I haven’t got that yet. Is a tenancy agreement all right?",
+  "who": "m",
+  "text": "I haven’t got that yet. Is a tenancy agreement all right?"
+ },
+ {
+  "key": "f|Yes, that’s fine. What’s your postcode, please?",
+  "who": "f",
+  "text": "Yes, that’s fine. What’s your postcode, please?"
+ },
+ {
+  "key": "m|It’s T N twenty-four, eight J Q.",
+  "who": "m",
+  "text": "It’s T N twenty-four, eight J Q."
+ },
+ {
+  "key": "f|Thank you. You’re eligible for a resident permit and ten visitor permits a year.",
+  "who": "f",
+  "text": "Thank you. You’re eligible for a resident permit and ten visitor permits a year."
+ },
+ {
+  "key": "m|Great. Also, which day is the bin collection on my street?",
+  "who": "m",
+  "text": "Great. Also, which day is the bin collection on my street?"
+ },
+ {
+  "key": "f|Monday. Rubbish one week, recycling the next. Food waste goes every week.",
+  "who": "f",
+  "text": "Monday. Rubbish one week, recycling the next. Food waste goes every week."
+ },
+ {
+  "key": "m|And how do I dispose of an old sofa?",
+  "who": "m",
+  "text": "And how do I dispose of an old sofa?"
+ },
+ {
+  "key": "f|Book a bulky waste collection online. Please don’t leave it on the street, as fly-tipping is illegal.",
+  "who": "f",
+  "text": "Book a bulky waste collection online. Please don’t leave it on the street, as fly-tipping is illegal."
+ },
+ {
+  "key": "m|Hello, Maya! How are you settling in to the neighbourhood?",
+  "who": "m",
+  "text": "Hello, Maya! How are you settling in to the neighbourhood?"
+ },
+ {
+  "key": "f|Very well, thanks. Everyone is so friendly. I get on with all my neighbours.",
+  "who": "f",
+  "text": "Very well, thanks. Everyone is so friendly. I get on with all my neighbours."
+ },
+ {
+  "key": "m|Good. I volunteer at the food bank in the community centre on Saturdays.",
+  "who": "m",
+  "text": "Good. I volunteer at the food bank in the community centre on Saturdays."
+ },
+ {
+  "key": "f|Really? I saw a leaflet about it on the notice board in the library.",
+  "who": "f",
+  "text": "Really? I saw a leaflet about it on the notice board in the library."
+ },
+ {
+  "key": "m|We always need more volunteers. It’s a great way to meet the community.",
+  "who": "m",
+  "text": "We always need more volunteers. It’s a great way to meet the community."
+ },
+ {
+  "key": "f|I’d love to help. Can people donate food there too?",
+  "who": "f",
+  "text": "I’d love to help. Can people donate food there too?"
+ },
+ {
+  "key": "m|Yes, and next month we’re having a car boot sale for fundraising.",
+  "who": "m",
+  "text": "Yes, and next month we’re having a car boot sale for fundraising."
+ },
+ {
+  "key": "f|Which charity is the money for?",
+  "who": "f",
+  "text": "Which charity is the money for?"
+ },
+ {
+  "key": "m|For the playground. It’s in a bad state, and there was some vandalism last year.",
+  "who": "m",
+  "text": "For the playground. It’s in a bad state, and there was some vandalism last year."
+ },
+ {
+  "key": "f|That’s a shame. Count me in. Shall I sign up at the reception?",
+  "who": "f",
+  "text": "That’s a shame. Count me in. Shall I sign up at the reception?"
+ },
+ {
+  "key": "m|Good afternoon, The Green Kitchen. How can I help?",
+  "who": "m",
+  "text": "Good afternoon, The Green Kitchen. How can I help?"
+ },
+ {
+  "key": "f|Hi, I’d like to book a table for six on Friday evening, please.",
+  "who": "f",
+  "text": "Hi, I’d like to book a table for six on Friday evening, please."
+ },
+ {
+  "key": "m|Of course. Is half past seven all right?",
+  "who": "m",
+  "text": "Of course. Is half past seven all right?"
+ },
+ {
+  "key": "f|Perfect. Two of us are vegetarian. Do you have many options on the menu?",
+  "who": "f",
+  "text": "Perfect. Two of us are vegetarian. Do you have many options on the menu?"
+ },
+ {
+  "key": "m|Yes, about half of our dishes are vegetarian, and we have a vegan curry as well.",
+  "who": "m",
+  "text": "Yes, about half of our dishes are vegetarian, and we have a vegan curry as well."
+ },
+ {
+  "key": "f|Great. And is your chicken halal? One friend doesn’t eat pork.",
+  "who": "f",
+  "text": "Great. And is your chicken halal? One friend doesn’t eat pork."
+ },
+ {
+  "key": "m|All our chicken and lamb is halal. Are there any other dietary requirements?",
+  "who": "m",
+  "text": "All our chicken and lamb is halal. Are there any other dietary requirements?"
+ },
+ {
+  "key": "f|Yes, my friend is allergic to nuts.",
+  "who": "f",
+  "text": "Yes, my friend is allergic to nuts."
+ },
+ {
+  "key": "m|No problem. I’ll tell the chef, and the waiter can check every ingredient with you.",
+  "who": "m",
+  "text": "No problem. I’ll tell the chef, and the waiter can check every ingredient with you."
+ },
+ {
+  "key": "f|Thank you. It’s her birthday, so we might order a dessert with a candle.",
+  "who": "f",
+  "text": "Thank you. It’s her birthday, so we might order a dessert with a candle."
+ },
+ {
+  "key": "m|Lovely. Could I take a name and a phone number for the booking?",
+  "who": "m",
+  "text": "Lovely. Could I take a name and a phone number for the booking?"
+ },
+ {
+  "key": "f|How was your fish? It looked delicious.",
+  "who": "f",
+  "text": "How was your fish? It looked delicious."
+ },
+ {
+  "key": "m|Really tasty, but the portion was huge. I’m completely full.",
+  "who": "m",
+  "text": "Really tasty, but the portion was huge. I’m completely full."
+ },
+ {
+  "key": "f|Same here. My pie was a bit bland, though. It needed more salt.",
+  "who": "f",
+  "text": "Same here. My pie was a bit bland, though. It needed more salt."
+ },
+ {
+  "key": "m|Should we ask the waitress for the bill?",
+  "who": "m",
+  "text": "Should we ask the waitress for the bill?"
+ },
+ {
+  "key": "f|Yes, I have a meeting at two. Shall we split the bill?",
+  "who": "f",
+  "text": "Yes, I have a meeting at two. Shall we split the bill?"
+ },
+ {
+  "key": "m|Sure. Do we need to leave a tip as well?",
+  "who": "m",
+  "text": "Sure. Do we need to leave a tip as well?"
+ },
+ {
+  "key": "f|Let me check. Oh, a service charge of twelve and a half per cent is already included.",
+  "who": "f",
+  "text": "Let me check. Oh, a service charge of twelve and a half per cent is already included."
+ },
+ {
+  "key": "m|Then that’s fine. In Indonesia we don’t always tip in restaurants.",
+  "who": "m",
+  "text": "Then that’s fine. In Indonesia we don’t always tip in restaurants."
+ },
+ {
+  "key": "f|Are you taking your leftovers home? You could heat them up for dinner.",
+  "who": "f",
+  "text": "Are you taking your leftovers home? You could heat them up for dinner."
+ },
+ {
+  "key": "m|Good idea. Then I don’t have to cook tonight.",
+  "who": "m",
+  "text": "Good idea. Then I don’t have to cook tonight."
+ },
+ {
+  "key": "f|Guess what? I’ve got an invitation to my best friend’s wedding in June.",
+  "who": "f",
+  "text": "Guess what? I’ve got an invitation to my best friend’s wedding in June."
+ },
+ {
+  "key": "m|Congratulations to her! Where will it take place?",
+  "who": "m",
+  "text": "Congratulations to her! Where will it take place?"
+ },
+ {
+  "key": "f|The ceremony is in a small church, and the reception is at a hotel nearby.",
+  "who": "f",
+  "text": "The ceremony is in a small church, and the reception is at a hotel nearby."
+ },
+ {
+  "key": "m|Sounds lovely. Is there a dress code?",
+  "who": "m",
+  "text": "Sounds lovely. Is there a dress code?"
+ },
+ {
+  "key": "f|It’s formal, but not black tie. I’ll need a new dress.",
+  "who": "f",
+  "text": "It’s formal, but not black tie. I’ll need a new dress."
+ },
+ {
+  "key": "m|Can you bring a plus-one?",
+  "who": "m",
+  "text": "Can you bring a plus-one?"
+ },
+ {
+  "key": "f|Yes, so I’ll ask my boyfriend. I have to RSVP by Friday.",
+  "who": "f",
+  "text": "Yes, so I’ll ask my boyfriend. I have to RSVP by Friday."
+ },
+ {
+  "key": "m|Are you giving a speech? You’re one of the bridesmaids, aren’t you?",
+  "who": "m",
+  "text": "Are you giving a speech? You’re one of the bridesmaids, aren’t you?"
+ },
+ {
+  "key": "f|Yes, but the best man gives the main speech. I just have to make a toast.",
+  "who": "f",
+  "text": "Yes, but the best man gives the main speech. I just have to make a toast."
+ },
+ {
+  "key": "m|And what present will you buy for the bride and groom?",
+  "who": "m",
+  "text": "And what present will you buy for the bride and groom?"
+ },
+ {
+  "key": "f|They’ve asked for money for their honeymoon, so I’ll put some in a card.",
+  "who": "f",
+  "text": "They’ve asked for money for their honeymoon, so I’ll put some in a card."
+ },
+ {
+  "key": "m|So, is the summer fair still going ahead on Saturday?",
+  "who": "m",
+  "text": "So, is the summer fair still going ahead on Saturday?"
+ },
+ {
+  "key": "f|Yes, unless it rains. Then we’ll hold it in the school hall.",
+  "who": "f",
+  "text": "Yes, unless it rains. Then we’ll hold it in the school hall."
+ },
+ {
+  "key": "m|What’s the capacity of the hall? We expect a big crowd.",
+  "who": "m",
+  "text": "What’s the capacity of the hall? We expect a big crowd."
+ },
+ {
+  "key": "f|About three hundred guests. The organisers think that’s enough.",
+  "who": "f",
+  "text": "About three hundred guests. The organisers think that’s enough."
+ },
+ {
+  "key": "m|Good. Who’s doing the catering?",
+  "who": "m",
+  "text": "Good. Who’s doing the catering?"
+ },
+ {
+  "key": "f|Parents are bringing cakes, and there’ll be a barbecue and other refreshments.",
+  "who": "f",
+  "text": "Parents are bringing cakes, and there’ll be a barbecue and other refreshments."
+ },
+ {
+  "key": "m|And we’ve got a local band for the live music, haven’t we?",
+  "who": "m",
+  "text": "And we’ve got a local band for the live music, haven’t we?"
+ },
+ {
+  "key": "f|Yes. They’ll play on the stage after the raffle.",
+  "who": "f",
+  "text": "Yes. They’ll play on the stage after the raffle."
+ },
+ {
+  "key": "m|What’s the first prize this year?",
+  "who": "m",
+  "text": "What’s the first prize this year?"
+ },
+ {
+  "key": "f|A weekend in Brighton. We hope to raise money for new books.",
+  "who": "f",
+  "text": "A weekend in Brighton. We hope to raise money for new books."
+ },
+ {
+  "key": "m|Great. I’ll come early to help decorate the entrance with balloons.",
+  "who": "m",
+  "text": "Great. I’ll come early to help decorate the entrance with balloons."
+ },
+ {
+  "key": "m|Hello, Sari. What can I do for you?",
+  "who": "m",
+  "text": "Hello, Sari. What can I do for you?"
+ },
+ {
+  "key": "f|Hi, Mr Clarke. I’m afraid the central heating isn’t working again.",
+  "who": "f",
+  "text": "Hi, Mr Clarke. I’m afraid the central heating isn’t working again."
+ },
+ {
+  "key": "m|Oh dear. Is the boiler showing a fault light?",
+  "who": "m",
+  "text": "Oh dear. Is the boiler showing a fault light?"
+ },
+ {
+  "key": "f|Yes, a red light. And there’s no hot water either.",
+  "who": "f",
+  "text": "Yes, a red light. And there’s no hot water either."
+ },
+ {
+  "key": "m|Have you checked the pressure? Sometimes it drops too low.",
+  "who": "m",
+  "text": "Have you checked the pressure? Sometimes it drops too low."
+ },
+ {
+  "key": "f|I tried, but I don’t really know how. There’s another problem, too. The pipe under the sink has a leak.",
+  "who": "f",
+  "text": "I tried, but I don’t really know how. There’s another problem, too. The pipe under the sink has a leak."
+ },
+ {
+  "key": "m|Is it a slow drip, or is the kitchen flooding?",
+  "who": "m",
+  "text": "Is it a slow drip, or is the kitchen flooding?"
+ },
+ {
+  "key": "f|Just a drip, but the cupboard is getting damp and there’s some mould on the wall.",
+  "who": "f",
+  "text": "Just a drip, but the cupboard is getting damp and there’s some mould on the wall."
+ },
+ {
+  "key": "m|Right. I’ll send a plumber tomorrow morning to repair the pipe, and a gas engineer for the boiler.",
+  "who": "m",
+  "text": "Right. I’ll send a plumber tomorrow morning to repair the pipe, and a gas engineer for the boiler."
+ },
+ {
+  "key": "f|Thank you. Will I have to pay a call-out charge?",
+  "who": "f",
+  "text": "Thank you. Will I have to pay a call-out charge?"
+ },
+ {
+  "key": "m|No, don’t worry. As the landlord, I’m responsible for that kind of maintenance.",
+  "who": "m",
+  "text": "No, don’t worry. As the landlord, I’m responsible for that kind of maintenance."
+ },
+ {
+  "key": "m|Morning! I’m Gary, the handyman from the agency. What needs fixing?",
+  "who": "m",
+  "text": "Morning! I’m Gary, the handyman from the agency. What needs fixing?"
+ },
+ {
+  "key": "f|Come in. First, the washing machine has broken down. It just stopped in the middle of a wash.",
+  "who": "f",
+  "text": "Come in. First, the washing machine has broken down. It just stopped in the middle of a wash."
+ },
+ {
+  "key": "m|Let me have a look. Did you switch it off at the socket?",
+  "who": "m",
+  "text": "Let me have a look. Did you switch it off at the socket?"
+ },
+ {
+  "key": "f|Yes, I did. And the door handle on the bathroom is loose. Sometimes the door gets stuck.",
+  "who": "f",
+  "text": "Yes, I did. And the door handle on the bathroom is loose. Sometimes the door gets stuck."
+ },
+ {
+  "key": "m|That’s easy. I just need to tighten a screw with my screwdriver.",
+  "who": "m",
+  "text": "That’s easy. I just need to tighten a screw with my screwdriver."
+ },
+ {
+  "key": "f|Great. Could you also put up a shelf in the living room?",
+  "who": "f",
+  "text": "Great. Could you also put up a shelf in the living room?"
+ },
+ {
+  "key": "m|Sure, I’ve got my drill and a ladder in the van.",
+  "who": "m",
+  "text": "Sure, I’ve got my drill and a ladder in the van."
+ },
+ {
+  "key": "m|Right, the washing machine. I’m afraid the motor is worn out. I’ll need to replace it.",
+  "who": "m",
+  "text": "Right, the washing machine. I’m afraid the motor is worn out. I’ll need to replace it."
+ },
+ {
+  "key": "f|How much will that cost? Can you give me an estimate?",
+  "who": "f",
+  "text": "How much will that cost? Can you give me an estimate?"
+ },
+ {
+  "key": "m|About eighty pounds for the spare part, plus an hour of work.",
+  "who": "m",
+  "text": "About eighty pounds for the spare part, plus an hour of work."
+ },
+ {
+  "key": "f|That’s fine. It’s cheaper than a new appliance.",
+  "who": "f",
+  "text": "That’s fine. It’s cheaper than a new appliance."
+ },
+ {
+  "key": "f|Morning, Andi! Bit chilly today, isn’t it?",
+  "who": "f",
+  "text": "Morning, Andi! Bit chilly today, isn’t it?"
+ },
+ {
+  "key": "m|Very! In Jakarta the temperature is never below twenty-five degrees Celsius.",
+  "who": "m",
+  "text": "Very! In Jakarta the temperature is never below twenty-five degrees Celsius."
+ },
+ {
+  "key": "f|You’ll have to get used to it. Autumn here is usually wet and windy.",
+  "who": "f",
+  "text": "You’ll have to get used to it. Autumn here is usually wet and windy."
+ },
+ {
+  "key": "m|I’ve noticed. Yesterday it was sunny in the morning, then it poured all afternoon.",
+  "who": "m",
+  "text": "I’ve noticed. Yesterday it was sunny in the morning, then it poured all afternoon."
+ },
+ {
+  "key": "f|That’s British weather for you. Did you see the forecast for the weekend?",
+  "who": "f",
+  "text": "That’s British weather for you. Did you see the forecast for the weekend?"
+ },
+ {
+  "key": "m|Yes, there’s a weather warning. They said there might be a storm with thunder and lightning.",
+  "who": "m",
+  "text": "Yes, there’s a weather warning. They said there might be a storm with thunder and lightning."
+ },
+ {
+  "key": "f|And frost at night, so the roads could be icy. Drive carefully.",
+  "who": "f",
+  "text": "And frost at night, so the roads could be icy. Drive carefully."
+ },
+ {
+  "key": "m|I will. Is the winter very cold here?",
+  "who": "m",
+  "text": "I will. Is the winter very cold here?"
+ },
+ {
+  "key": "f|It can be freezing, and we sometimes get snow in January. But summer is quite mild.",
+  "who": "f",
+  "text": "It can be freezing, and we sometimes get snow in January. But summer is quite mild."
+ },
+ {
+  "key": "m|Mild is good. I don’t miss the humid air at home at all.",
+  "who": "m",
+  "text": "Mild is good. I don’t miss the humid air at home at all."
+ },
+ {
+  "key": "f|So, the company wants to reach net zero by twenty thirty-five. Any ideas?",
+  "who": "f",
+  "text": "So, the company wants to reach net zero by twenty thirty-five. Any ideas?"
+ },
+ {
+  "key": "m|First, we should reduce our energy consumption. The lights are on all night.",
+  "who": "m",
+  "text": "First, we should reduce our energy consumption. The lights are on all night."
+ },
+ {
+  "key": "f|Good point. We could also put solar panels on the roof and switch to renewable energy.",
+  "who": "f",
+  "text": "Good point. We could also put solar panels on the roof and switch to renewable energy."
+ },
+ {
+  "key": "m|That would really cut our carbon footprint. What about all the plastic in the kitchen?",
+  "who": "m",
+  "text": "That would really cut our carbon footprint. What about all the plastic in the kitchen?"
+ },
+ {
+  "key": "f|Yes, we use far too many single-use cups. They all end up in landfill.",
+  "who": "f",
+  "text": "Yes, we use far too many single-use cups. They all end up in landfill."
+ },
+ {
+  "key": "m|Let’s give everyone a reusable bottle and put recycling bins on every floor.",
+  "who": "m",
+  "text": "Let’s give everyone a reusable bottle and put recycling bins on every floor."
+ },
+ {
+  "key": "f|Great. And the cleaning products should be eco-friendly. Some of them contain harmful chemicals.",
+  "who": "f",
+  "text": "Great. And the cleaning products should be eco-friendly. Some of them contain harmful chemicals."
+ },
+ {
+  "key": "m|Agreed. Many staff also drive to work, which adds to air pollution.",
+  "who": "m",
+  "text": "Agreed. Many staff also drive to work, which adds to air pollution."
+ },
+ {
+  "key": "f|Maybe we could offer a cycle scheme. Fewer cars means lower emissions.",
+  "who": "f",
+  "text": "Maybe we could offer a cycle scheme. Fewer cars means lower emissions."
+ },
+ {
+  "key": "m|I’ll write up a plan. Small changes can have a big impact on the environment.",
+  "who": "m",
+  "text": "I’ll write up a plan. Small changes can have a big impact on the environment."
+ },
+ {
+  "key": "m|IT support, this is Jake. How can I help?",
+  "who": "m",
+  "text": "IT support, this is Jake. How can I help?"
+ },
+ {
+  "key": "f|Hi, I’m new in marketing. I can’t log in to my laptop. It says my password is wrong.",
+  "who": "f",
+  "text": "Hi, I’m new in marketing. I can’t log in to my laptop. It says my password is wrong."
+ },
+ {
+  "key": "m|No problem. What’s your username?",
+  "who": "m",
+  "text": "No problem. What’s your username?"
+ },
+ {
+  "key": "f|It’s putri dot santoso.",
+  "who": "f",
+  "text": "It’s putri dot santoso."
+ },
+ {
+  "key": "m|OK, I’ve reset your password. I’ll send a new one to your mobile phone by text.",
+  "who": "m",
+  "text": "OK, I’ve reset your password. I’ll send a new one to your mobile phone by text."
+ },
+ {
+  "key": "f|Got it, thanks. Now I’m in. But the Wi-Fi connection keeps dropping.",
+  "who": "f",
+  "text": "Got it, thanks. Now I’m in. But the Wi-Fi connection keeps dropping."
+ },
+ {
+  "key": "m|Try to connect to the staff network, not the guest one. The signal is much stronger.",
+  "who": "m",
+  "text": "Try to connect to the staff network, not the guest one. The signal is much stronger."
+ },
+ {
+  "key": "f|Done. One more thing. A notification says I need to update the software.",
+  "who": "f",
+  "text": "Done. One more thing. A notification says I need to update the software."
+ },
+ {
+  "key": "m|Yes, please click install and restart the computer when it finishes. Save your files first.",
+  "who": "m",
+  "text": "Yes, please click install and restart the computer when it finishes. Save your files first."
+ },
+ {
+  "key": "f|Will I lose anything if it crashes?",
+  "who": "f",
+  "text": "Will I lose anything if it crashes?"
+ },
+ {
+  "key": "m|No, everything is backed up every night. Ring me again if there’s a problem.",
+  "who": "m",
+  "text": "No, everything is backed up every night. Ring me again if there’s a problem."
+ },
+ {
+  "key": "f|Rizky, could you help me with this new phone? The screen is so small.",
+  "who": "f",
+  "text": "Rizky, could you help me with this new phone? The screen is so small."
+ },
+ {
+  "key": "m|Of course. First, let’s go to settings and make the text bigger.",
+  "who": "m",
+  "text": "Of course. First, let’s go to settings and make the text bigger."
+ },
+ {
+  "key": "f|Oh, that’s much better. Now, my daughter sent me an email with some photos.",
+  "who": "f",
+  "text": "Oh, that’s much better. Now, my daughter sent me an email with some photos."
+ },
+ {
+  "key": "m|Let’s open your inbox. Here it is. Just tap the attachment to download the photos.",
+  "who": "m",
+  "text": "Let’s open your inbox. Here it is. Just tap the attachment to download the photos."
+ },
+ {
+  "key": "f|Lovely! How do I reply to her?",
+  "who": "f",
+  "text": "Lovely! How do I reply to her?"
+ },
+ {
+  "key": "m|Press this icon, then type your message with the keyboard and press send.",
+  "who": "m",
+  "text": "Press this icon, then type your message with the keyboard and press send."
+ },
+ {
+  "key": "f|And what are all these other messages? I don’t know these people.",
+  "who": "f",
+  "text": "And what are all these other messages? I don’t know these people."
+ },
+ {
+  "key": "m|That’s spam. Just delete it, and never click a link from someone you don’t know.",
+  "who": "m",
+  "text": "That’s spam. Just delete it, and never click a link from someone you don’t know."
+ },
+ {
+  "key": "f|I’ll be careful. The battery is low, by the way. Where’s the charger?",
+  "who": "f",
+  "text": "I’ll be careful. The battery is low, by the way. Where’s the charger?"
+ },
+ {
+  "key": "m|Here. Plug in the cable, and it should charge in about an hour.",
+  "who": "m",
+  "text": "Here. Plug in the cable, and it should charge in about an hour."
+ },
+ {
+  "key": "m|So, have you decided on a date for the Indonesian culture night?",
+  "who": "m",
+  "text": "So, have you decided on a date for the Indonesian culture night?"
+ },
+ {
+  "key": "f|I’d suggest the last Friday of March. Most students will have finished their exams by then.",
+  "who": "f",
+  "text": "I’d suggest the last Friday of March. Most students will have finished their exams by then."
+ },
+ {
+  "key": "m|Good idea. How many people do you expect?",
+  "who": "m",
+  "text": "Good idea. How many people do you expect?"
+ },
+ {
+  "key": "f|Around a hundred. The hall can contain about a hundred and fifty, so we’re fine.",
+  "who": "f",
+  "text": "Around a hundred. The hall can contain about a hundred and fifty, so we’re fine."
+ },
+ {
+  "key": "m|Will the university provide the food, or do we need to arrange it ourselves?",
+  "who": "m",
+  "text": "Will the university provide the food, or do we need to arrange it ourselves?"
+ },
+ {
+  "key": "f|We have to organise it. I’d prefer to cook, because it would reduce the cost a lot.",
+  "who": "f",
+  "text": "We have to organise it. I’d prefer to cook, because it would reduce the cost a lot."
+ },
+ {
+  "key": "m|Fair enough. But remember, the kitchen rules require a food safety certificate.",
+  "who": "m",
+  "text": "Fair enough. But remember, the kitchen rules require a food safety certificate."
+ },
+ {
+  "key": "f|Oh, I didn’t realise that. Can you find out how to obtain one?",
+  "who": "f",
+  "text": "Oh, I didn’t realise that. Can you find out how to obtain one?"
+ },
+ {
+  "key": "m|Sure. I’ll also ask the student union to support us with posters.",
+  "who": "m",
+  "text": "Sure. I’ll also ask the student union to support us with posters."
+ },
+ {
+  "key": "f|Perfect. I really hope this will encourage more people to visit Indonesia one day.",
+  "who": "f",
+  "text": "Perfect. I really hope this will encourage more people to visit Indonesia one day."
+ },
+ {
+  "key": "f|Bayu, a customer complained that she didn’t receive her order. Could you sort it out?",
+  "who": "f",
+  "text": "Bayu, a customer complained that she didn’t receive her order. Could you sort it out?"
+ },
+ {
+  "key": "m|Of course. Do you know what happened?",
+  "who": "m",
+  "text": "Of course. Do you know what happened?"
+ },
+ {
+  "key": "f|Not yet. Please identify the problem first, then respond to her by email today.",
+  "who": "f",
+  "text": "Not yet. Please identify the problem first, then respond to her by email today."
+ },
+ {
+  "key": "m|I’ve checked. It seems the courier failed to deliver it because the address was wrong.",
+  "who": "m",
+  "text": "I’ve checked. It seems the courier failed to deliver it because the address was wrong."
+ },
+ {
+  "key": "f|I see. Then explain what happened and offer her a refund or a new delivery.",
+  "who": "f",
+  "text": "I see. Then explain what happened and offer her a refund or a new delivery."
+ },
+ {
+  "key": "m|Should I admit that it was partly our fault?",
+  "who": "m",
+  "text": "Should I admit that it was partly our fault?"
+ },
+ {
+  "key": "f|Yes. Customers tend to stay loyal if we’re honest with them.",
+  "who": "f",
+  "text": "Yes. Customers tend to stay loyal if we’re honest with them."
+ },
+ {
+  "key": "m|How can we prevent this from happening again?",
+  "who": "m",
+  "text": "How can we prevent this from happening again?"
+ },
+ {
+  "key": "f|I’d recommend checking every address before we send anything. That should solve it.",
+  "who": "f",
+  "text": "I’d recommend checking every address before we send anything. That should solve it."
+ },
+ {
+  "key": "m|I’ll mention it at the team meeting and remind everyone.",
+  "who": "m",
+  "text": "I’ll mention it at the team meeting and remind everyone."
+ },
+ {
+  "key": "f|Thank you. I can always rely on you.",
+  "who": "f",
+  "text": "Thank you. I can always rely on you."
+ },
+ {
+  "key": "m|So, how did the viewings go? Did you find anything suitable?",
+  "who": "m",
+  "text": "So, how did the viewings go? Did you find anything suitable?"
+ },
+ {
+  "key": "f|Not really. The first room was affordable, but it was extremely small.",
+  "who": "f",
+  "text": "Not really. The first room was affordable, but it was extremely small."
+ },
+ {
+  "key": "m|And the second one?",
+  "who": "m",
+  "text": "And the second one?"
+ },
+ {
+  "key": "f|It was quite nice and the rent was reasonable. Unfortunately, it’s nearly an hour from campus.",
+  "who": "f",
+  "text": "It was quite nice and the rent was reasonable. Unfortunately, it’s nearly an hour from campus."
+ },
+ {
+  "key": "m|That’s not very convenient. What about the one near the station?",
+  "who": "m",
+  "text": "That’s not very convenient. What about the one near the station?"
+ },
+ {
+  "key": "f|That was the best. It’s recently been painted and it’s fully furnished.",
+  "who": "f",
+  "text": "That was the best. It’s recently been painted and it’s fully furnished."
+ },
+ {
+  "key": "m|Sounds perfect. Is it still available?",
+  "who": "m",
+  "text": "Sounds perfect. Is it still available?"
+ },
+ {
+  "key": "f|Apparently, yes, but the landlord is pretty strict. No guests after ten.",
+  "who": "f",
+  "text": "Apparently, yes, but the landlord is pretty strict. No guests after ten."
+ },
+ {
+  "key": "m|Hmm, that’s a bit unusual, but it’s not a major problem.",
+  "who": "m",
+  "text": "Hmm, that’s a bit unusual, but it’s not a major problem."
+ },
+ {
+  "key": "f|I agree. I’ll probably call him straight away before someone else takes it.",
+  "who": "f",
+  "text": "I agree. I’ll probably call him straight away before someone else takes it."
+ },
+ {
+  "key": "m|Definitely. Good rooms go incredibly fast nowadays.",
+  "who": "m",
+  "text": "Definitely. Good rooms go incredibly fast nowadays."
+ },
+ {
+  "key": "f|Thank you for taking part in our brief survey. Have you visited the clinic recently?",
+  "who": "f",
+  "text": "Thank you for taking part in our brief survey. Have you visited the clinic recently?"
+ },
+ {
+  "key": "m|Yes, about two weeks ago. I had a slight pain in my back.",
+  "who": "m",
+  "text": "Yes, about two weeks ago. I had a slight pain in my back."
+ },
+ {
+  "key": "f|Were you satisfied with the service overall?",
+  "who": "f",
+  "text": "Were you satisfied with the service overall?"
+ },
+ {
+  "key": "m|Mostly, yes. The doctor was very patient and her advice was really useful.",
+  "who": "m",
+  "text": "Mostly, yes. The doctor was very patient and her advice was really useful."
+ },
+ {
+  "key": "f|That’s good to hear. Was there anything you were disappointed with?",
+  "who": "f",
+  "text": "That’s good to hear. Was there anything you were disappointed with?"
+ },
+ {
+  "key": "m|The waiting room was very crowded, and I waited approximately forty minutes.",
+  "who": "m",
+  "text": "The waiting room was very crowded, and I waited approximately forty minutes."
+ },
+ {
+  "key": "f|I’m sorry about that. Is that typical, or was it a rare experience?",
+  "who": "f",
+  "text": "I’m sorry about that. Is that typical, or was it a rare experience?"
+ },
+ {
+  "key": "m|It happens fairly often, especially on Monday mornings.",
+  "who": "m",
+  "text": "It happens fairly often, especially on Monday mornings."
+ },
+ {
+  "key": "f|Thank you. Would you be willing to give further comments in an email?",
+  "who": "f",
+  "text": "Thank you. Would you be willing to give further comments in an email?"
+ },
+ {
+  "key": "m|Certainly. I’m always keen to help if it improves the service.",
+  "who": "m",
+  "text": "Certainly. I’m always keen to help if it improves the service."
+ },
+ {
+  "key": "f|Thanks for coming in, Arif. What kind of role are you looking for?",
+  "who": "f",
+  "text": "Thanks for coming in, Arif. What kind of role are you looking for?"
+ },
+ {
+  "key": "m|Ideally a permanent, full-time position as an engineer. I’ve got eight years of experience.",
+  "who": "m",
+  "text": "Ideally a permanent, full-time position as an engineer. I’ve got eight years of experience."
+ },
+ {
+  "key": "f|Engineers are very much in demand at the moment, so the job market is on your side.",
+  "who": "f",
+  "text": "Engineers are very much in demand at the moment, so the job market is on your side."
+ },
+ {
+  "key": "m|That’s good to hear. Do I need a work permit, or can my employer sponsor me?",
+  "who": "m",
+  "text": "That’s good to hear. Do I need a work permit, or can my employer sponsor me?"
+ },
+ {
+  "key": "f|You already have the right to work through your partner’s visa, so that’s not an issue.",
+  "who": "f",
+  "text": "You already have the right to work through your partner’s visa, so that’s not an issue."
+ },
+ {
+  "key": "f|There’s a vacancy at a firm in Coventry. The salary is competitive and the work is hybrid.",
+  "who": "f",
+  "text": "There’s a vacancy at a firm in Coventry. The salary is competitive and the work is hybrid."
+ },
+ {
+  "key": "m|That sounds ideal. What are the essential requirements?",
+  "who": "m",
+  "text": "That sounds ideal. What are the essential requirements?"
+ },
+ {
+  "key": "f|A degree, proven experience in project management, and a UK driving licence is desirable.",
+  "who": "f",
+  "text": "A degree, proven experience in project management, and a UK driving licence is desirable."
+ },
+ {
+  "key": "m|I’m fully qualified. When is the closing date?",
+  "who": "m",
+  "text": "I’m fully qualified. When is the closing date?"
+ },
+ {
+  "key": "f|Next Friday. Send me your CV and a cover letter, and I’ll submit your application.",
+  "who": "f",
+  "text": "Next Friday. Send me your CV and a cover letter, and I’ll submit your application."
+ },
+ {
+  "key": "m|I’ll do it tonight. Thank you for the opportunity.",
+  "who": "m",
+  "text": "I’ll do it tonight. Thank you for the opportunity."
+ },
+ {
+  "key": "m|Are you still looking for work, Tika?",
+  "who": "m",
+  "text": "Are you still looking for work, Tika?"
+ },
+ {
+  "key": "f|Yes, something part-time. My student visa only allows twenty hours a week during term.",
+  "who": "f",
+  "text": "Yes, something part-time. My student visa only allows twenty hours a week during term."
+ },
+ {
+  "key": "m|My warehouse is going to recruit seasonal staff for Christmas. They need a warehouse operative.",
+  "who": "m",
+  "text": "My warehouse is going to recruit seasonal staff for Christmas. They need a warehouse operative."
+ },
+ {
+  "key": "f|Is it a temporary job?",
+  "who": "f",
+  "text": "Is it a temporary job?"
+ },
+ {
+  "key": "m|Yes, a fixed-term contract until January. The shifts are flexible, so it’s suitable for students.",
+  "who": "m",
+  "text": "Yes, a fixed-term contract until January. The shifts are flexible, so it’s suitable for students."
+ },
+ {
+  "key": "f|Perfect. Do I need any prior experience?",
+  "who": "f",
+  "text": "Perfect. Do I need any prior experience?"
+ },
+ {
+  "key": "m|No, it’s entry-level. They train you on the first day.",
+  "who": "m",
+  "text": "No, it’s entry-level. They train you on the first day."
+ },
+ {
+  "key": "f|And what’s the pay like?",
+  "who": "f",
+  "text": "And what’s the pay like?"
+ },
+ {
+  "key": "m|Twelve pounds an hour, more at weekends. You apply online and fill in an application form.",
+  "who": "m",
+  "text": "Twelve pounds an hour, more at weekends. You apply online and fill in an application form."
+ },
+ {
+  "key": "f|Will they ask for a reference?",
+  "who": "f",
+  "text": "Will they ask for a reference?"
+ },
+ {
+  "key": "m|Yes, but your tutor can be your referee. I’ll send you the job advert now.",
+  "who": "m",
+  "text": "Yes, but your tutor can be your referee. I’ll send you the job advert now."
+ },
+ {
+  "key": "f|Good morning, Arif. Thanks for coming in. Let’s start with the classic one: tell me about yourself.",
+  "who": "f",
+  "text": "Good morning, Arif. Thanks for coming in. Let’s start with the classic one: tell me about yourself."
+ },
+ {
+  "key": "m|Of course. I’m from Bandung, and I’ve got five years’ experience in hotel reception, most recently in Leeds.",
+  "who": "m",
+  "text": "Of course. I’m from Bandung, and I’ve got five years’ experience in hotel reception, most recently in Leeds."
+ },
+ {
+  "key": "f|Your CV shows a gap of about a year. Could you explain that?",
+  "who": "f",
+  "text": "Your CV shows a gap of about a year. Could you explain that?"
+ },
+ {
+  "key": "m|Yes, I took a career break to look after my father. I mention it briefly in my personal statement.",
+  "who": "m",
+  "text": "Yes, I took a career break to look after my father. I mention it briefly in my personal statement."
+ },
+ {
+  "key": "f|That’s fine. What would you say is your greatest strength?",
+  "who": "f",
+  "text": "That’s fine. What would you say is your greatest strength?"
+ },
+ {
+  "key": "m|I’m very organised, and I stay calm under pressure, even when the lobby is full.",
+  "who": "m",
+  "text": "I’m very organised, and I stay calm under pressure, even when the lobby is full."
+ },
+ {
+  "key": "f|And a weakness?",
+  "who": "f",
+  "text": "And a weakness?"
+ },
+ {
+  "key": "m|I used to find it hard to prioritise, so now I plan my day with a simple list.",
+  "who": "m",
+  "text": "I used to find it hard to prioritise, so now I plan my day with a simple list."
+ },
+ {
+  "key": "f|Can you give me an example of a challenging situation you dealt with?",
+  "who": "f",
+  "text": "Can you give me an example of a challenging situation you dealt with?"
+ },
+ {
+  "key": "m|A guest was angry about a double booking. I listened, found him another room, and the outcome was a five-star review.",
+  "who": "m",
+  "text": "A guest was angry about a double booking. I listened, found him another room, and the outcome was a five-star review."
+ },
+ {
+  "key": "f|Here you’d supervise two junior receptionists. How do you feel about that?",
+  "who": "f",
+  "text": "Here you’d supervise two junior receptionists. How do you feel about that?"
+ },
+ {
+  "key": "m|I’d enjoy it. I like teamwork, but I can also work independently.",
+  "who": "m",
+  "text": "I’d enjoy it. I like teamwork, but I can also work independently."
+ },
+ {
+  "key": "m|So how did the interview go? Were you nervous?",
+  "who": "m",
+  "text": "So how did the interview go? Were you nervous?"
+ },
+ {
+  "key": "f|Very! There was a panel of three interviewers, not just one.",
+  "who": "f",
+  "text": "Very! There was a panel of three interviewers, not just one."
+ },
+ {
+  "key": "m|Did you prepare answers to the usual questions?",
+  "who": "m",
+  "text": "Did you prepare answers to the usual questions?"
+ },
+ {
+  "key": "f|Yes, and the preparation really helped. I highlighted my leadership experience at the café.",
+  "who": "f",
+  "text": "Yes, and the preparation really helped. I highlighted my leadership experience at the café."
+ },
+ {
+  "key": "m|Nice. And your body language? Did you keep eye contact?",
+  "who": "m",
+  "text": "Nice. And your body language? Did you keep eye contact?"
+ },
+ {
+  "key": "f|I think so. I gave a firm handshake and smiled, so I hope I made a good impression.",
+  "who": "f",
+  "text": "I think so. I gave a firm handshake and smiled, so I hope I made a good impression."
+ },
+ {
+  "key": "m|Did they ask about your qualifications from Indonesia?",
+  "who": "m",
+  "text": "Did they ask about your qualifications from Indonesia?"
+ },
+ {
+  "key": "f|They asked if my degree is equivalent to a British one. Luckily it’s already certified.",
+  "who": "f",
+  "text": "They asked if my degree is equivalent to a British one. Luckily it’s already certified."
+ },
+ {
+  "key": "m|When will you hear back?",
+  "who": "m",
+  "text": "When will you hear back?"
+ },
+ {
+  "key": "f|By Friday. If I’m successful, they want me to do a trial shift next week.",
+  "who": "f",
+  "text": "By Friday. If I’m successful, they want me to do a trial shift next week."
+ },
+ {
+  "key": "m|Fingers crossed. Maybe send a short email to follow up and thank them.",
+  "who": "m",
+  "text": "Fingers crossed. Maybe send a short email to follow up and thank them."
+ },
+ {
+  "key": "f|Good idea. I’ll proofread it twice this time!",
+  "who": "f",
+  "text": "Good idea. I’ll proofread it twice this time!"
+ },
+ {
+  "key": "f|Hi Rizky. Have you had a chance to read your employment contract?",
+  "who": "f",
+  "text": "Hi Rizky. Have you had a chance to read your employment contract?"
+ },
+ {
+  "key": "m|Yes, most of it. Could you explain the notice period?",
+  "who": "m",
+  "text": "Yes, most of it. Could you explain the notice period?"
+ },
+ {
+  "key": "f|Sure. During your three-month probation it’s one week. After that, it’s one month.",
+  "who": "f",
+  "text": "Sure. During your three-month probation it’s one week. After that, it’s one month."
+ },
+ {
+  "key": "m|And my salary is paid monthly?",
+  "who": "m",
+  "text": "And my salary is paid monthly?"
+ },
+ {
+  "key": "f|Yes, payday is the last Friday of the month. Your payslip shows your gross and net pay.",
+  "who": "f",
+  "text": "Yes, payday is the last Friday of the month. Your payslip shows your gross and net pay."
+ },
+ {
+  "key": "m|What deductions should I expect?",
+  "who": "m",
+  "text": "What deductions should I expect?"
+ },
+ {
+  "key": "f|Income tax, National Insurance and your pension. You join the pension scheme automatically, but you can opt out.",
+  "who": "f",
+  "text": "Income tax, National Insurance and your pension. You join the pension scheme automatically, but you can opt out."
+ },
+ {
+  "key": "m|I’ll stay in. What about overtime?",
+  "who": "m",
+  "text": "I’ll stay in. What about overtime?"
+ },
+ {
+  "key": "f|Weekend overtime is paid at time and a half.",
+  "who": "f",
+  "text": "Weekend overtime is paid at time and a half."
+ },
+ {
+  "key": "m|Great. And how much holiday entitlement do I get?",
+  "who": "m",
+  "text": "Great. And how much holiday entitlement do I get?"
+ },
+ {
+  "key": "f|Twenty-five days plus bank holidays. You can carry over five days into the next year.",
+  "who": "f",
+  "text": "Twenty-five days plus bank holidays. You can carry over five days into the next year."
+ },
+ {
+  "key": "m|That sounds like a good package. Thanks, Helen.",
+  "who": "m",
+  "text": "That sounds like a good package. Thanks, Helen."
+ },
+ {
+  "key": "m|Have you seen the new rota? I’m on the night shift again next week.",
+  "who": "m",
+  "text": "Have you seen the new rota? I’m on the night shift again next week."
+ },
+ {
+  "key": "f|Again? At least the hourly rate is higher for unsocial hours.",
+  "who": "f",
+  "text": "Again? At least the hourly rate is higher for unsocial hours."
+ },
+ {
+  "key": "m|True, but I’d rather have a pay rise. My basic pay hasn’t changed in two years.",
+  "who": "m",
+  "text": "True, but I’d rather have a pay rise. My basic pay hasn’t changed in two years."
+ },
+ {
+  "key": "f|Isn’t there a pay review in April?",
+  "who": "f",
+  "text": "Isn’t there a pay review in April?"
+ },
+ {
+  "key": "m|There is, but the trade union says the offer is too low.",
+  "who": "m",
+  "text": "There is, but the trade union says the offer is too low."
+ },
+ {
+  "key": "f|Some people are even talking about industrial action.",
+  "who": "f",
+  "text": "Some people are even talking about industrial action."
+ },
+ {
+  "key": "m|I hope not. Friends of mine were made redundant last year, and the redundancy pay wasn’t much.",
+  "who": "m",
+  "text": "I hope not. Friends of mine were made redundant last year, and the redundancy pay wasn’t much."
+ },
+ {
+  "key": "f|That’s why I asked about flexible working instead. I’d like to do a job share with Siti.",
+  "who": "f",
+  "text": "That’s why I asked about flexible working instead. I’d like to do a job share with Siti."
+ },
+ {
+  "key": "m|Would you earn less?",
+  "who": "m",
+  "text": "Would you earn less?"
+ },
+ {
+  "key": "f|Yes, but my contracted hours would drop to twenty a week, and I could look after my son.",
+  "who": "f",
+  "text": "Yes, but my contracted hours would drop to twenty a week, and I could look after my son."
+ },
+ {
+  "key": "m|Makes sense. Put your request in writing, then.",
+  "who": "m",
+  "text": "Makes sense. Put your request in writing, then."
+ },
+ {
+  "key": "f|I already have. HR will reply within a month.",
+  "who": "f",
+  "text": "I already have. HR will reply within a month."
+ },
+ {
+  "key": "f|Welcome to the team, Hendra. I’m Claire, your line manager, so you’ll report to me.",
+  "who": "f",
+  "text": "Welcome to the team, Hendra. I’m Claire, your line manager, so you’ll report to me."
+ },
+ {
+  "key": "m|Thanks. Who’s in charge when you’re not here?",
+  "who": "m",
+  "text": "Thanks. Who’s in charge when you’re not here?"
+ },
+ {
+  "key": "f|The duty manager. Their name is always on the board by the shop floor.",
+  "who": "f",
+  "text": "The duty manager. Their name is always on the board by the shop floor."
+ },
+ {
+  "key": "m|Got it. How do I record my hours?",
+  "who": "m",
+  "text": "Got it. How do I record my hours?"
+ },
+ {
+  "key": "f|Clock in on the machine in the staff room, and fill in your timesheet every Friday.",
+  "who": "f",
+  "text": "Clock in on the machine in the staff room, and fill in your timesheet every Friday."
+ },
+ {
+  "key": "m|And what should I wear?",
+  "who": "m",
+  "text": "And what should I wear?"
+ },
+ {
+  "key": "f|Your uniform, and keep your ID badge on this lanyard at all times.",
+  "who": "f",
+  "text": "Your uniform, and keep your ID badge on this lanyard at all times."
+ },
+ {
+  "key": "m|What if I need to change a shift?",
+  "who": "m",
+  "text": "What if I need to change a shift?"
+ },
+ {
+  "key": "f|Swap with a colleague first, then let me know so I can update the rota.",
+  "who": "f",
+  "text": "Swap with a colleague first, then let me know so I can update the rota."
+ },
+ {
+  "key": "m|Is there a staff handbook I should read?",
+  "who": "m",
+  "text": "Is there a staff handbook I should read?"
+ },
+ {
+  "key": "f|Yes, it’s on the intranet. Please read the code of conduct and the data protection policy this week. Oh, and the prayer room is next to human resources.",
+  "who": "f",
+  "text": "Yes, it’s on the intranet. Please read the code of conduct and the data protection policy this week. Oh, and the prayer room is next to human resources."
+ },
+ {
+  "key": "m|Did you see the memo from head office this morning?",
+  "who": "m",
+  "text": "Did you see the memo from head office this morning?"
+ },
+ {
+  "key": "f|About hot-desking? Yes, it’s on the noticeboard too.",
+  "who": "f",
+  "text": "About hot-desking? Yes, it’s on the noticeboard too."
+ },
+ {
+  "key": "m|Apparently the new policy comes into effect on Monday.",
+  "who": "m",
+  "text": "Apparently the new policy comes into effect on Monday."
+ },
+ {
+  "key": "f|So we won’t have our own desks in the open-plan area anymore?",
+  "who": "f",
+  "text": "So we won’t have our own desks in the open-plan area anymore?"
+ },
+ {
+  "key": "m|No. But we can work from home two days a week, if our manager approves it.",
+  "who": "m",
+  "text": "No. But we can work from home two days a week, if our manager approves it."
+ },
+ {
+  "key": "f|That’s good news. But where do I keep my belongings?",
+  "who": "f",
+  "text": "That’s good news. But where do I keep my belongings?"
+ },
+ {
+  "key": "m|There are lockers by the storeroom. And confidential paperwork has to go in the filing cabinet.",
+  "who": "m",
+  "text": "There are lockers by the storeroom. And confidential paperwork has to go in the filing cabinet."
+ },
+ {
+  "key": "f|Fair enough. Is there anything else?",
+  "who": "f",
+  "text": "Fair enough. Is there anything else?"
+ },
+ {
+  "key": "m|Yes, a new rule about personal use of the printers. Someone printed a whole wedding album!",
+  "who": "m",
+  "text": "Yes, a new rule about personal use of the printers. Someone printed a whole wedding album!"
+ },
+ {
+  "key": "f|No way! Well, it says until further notice, so it might change again.",
+  "who": "f",
+  "text": "No way! Well, it says until further notice, so it might change again."
+ },
+ {
+  "key": "m|Before you start, Putri, I need to give you a short health and safety briefing.",
+  "who": "m",
+  "text": "Before you start, Putri, I need to give you a short health and safety briefing."
+ },
+ {
+  "key": "f|Of course. What protective equipment do I need?",
+  "who": "f",
+  "text": "Of course. What protective equipment do I need?"
+ },
+ {
+  "key": "m|On site you must wear a hard hat, safety boots and a high-visibility jacket at all times.",
+  "who": "m",
+  "text": "On site you must wear a hard hat, safety boots and a high-visibility jacket at all times."
+ },
+ {
+  "key": "f|What about ear protection near the machinery?",
+  "who": "f",
+  "text": "What about ear protection near the machinery?"
+ },
+ {
+  "key": "m|Use the ear defenders in the blue box. And never stand near a forklift while it’s moving.",
+  "who": "m",
+  "text": "Use the ear defenders in the blue box. And never stand near a forklift while it’s moving."
+ },
+ {
+  "key": "f|Understood. Where’s the nearest fire exit?",
+  "who": "f",
+  "text": "Understood. Where’s the nearest fire exit?"
+ },
+ {
+  "key": "m|Behind the loading bay. If the fire alarm goes off, evacuate at once and go to the assembly point in the car park.",
+  "who": "m",
+  "text": "Behind the loading bay. If the fire alarm goes off, evacuate at once and go to the assembly point in the car park."
+ },
+ {
+  "key": "f|And if someone gets hurt?",
+  "who": "f",
+  "text": "And if someone gets hurt?"
+ },
+ {
+  "key": "m|Call the first aider. That’s Joanne, and the first aid kit is in the office.",
+  "who": "m",
+  "text": "Call the first aider. That’s Joanne, and the first aid kit is in the office."
+ },
+ {
+  "key": "f|Do I have to report small accidents too?",
+  "who": "f",
+  "text": "Do I have to report small accidents too?"
+ },
+ {
+  "key": "m|Yes. Every accident, and even a near miss, goes in the accident book.",
+  "who": "m",
+  "text": "Yes. Every accident, and even a near miss, goes in the accident book."
+ },
+ {
+  "key": "m|Nadia, could you help me with the risk assessment for the new office?",
+  "who": "m",
+  "text": "Nadia, could you help me with the risk assessment for the new office?"
+ },
+ {
+  "key": "f|Sure. Let’s walk round and look for hazards.",
+  "who": "f",
+  "text": "Sure. Let’s walk round and look for hazards."
+ },
+ {
+  "key": "m|Well, this extension lead is overloaded. Four heaters on one plug!",
+  "who": "m",
+  "text": "Well, this extension lead is overloaded. Four heaters on one plug!"
+ },
+ {
+  "key": "f|That’s a real fire risk. Unplug two of them now.",
+  "who": "f",
+  "text": "That’s a real fire risk. Unplug two of them now."
+ },
+ {
+  "key": "m|Done. And look, these boxes obstruct the walkway.",
+  "who": "m",
+  "text": "Done. And look, these boxes obstruct the walkway."
+ },
+ {
+  "key": "f|They’re a tripping hazard. Someone could easily trip over them.",
+  "who": "f",
+  "text": "They’re a tripping hazard. Someone could easily trip over them."
+ },
+ {
+  "key": "m|I’ll move them. What about that coffee spill by the kitchen?",
+  "who": "m",
+  "text": "I’ll move them. What about that coffee spill by the kitchen?"
+ },
+ {
+  "key": "f|Put a warning sign out until it’s dry. The floor is very slippery.",
+  "who": "f",
+  "text": "Put a warning sign out until it’s dry. The floor is very slippery."
+ },
+ {
+  "key": "m|And the fire door is propped open again.",
+  "who": "m",
+  "text": "And the fire door is propped open again."
+ },
+ {
+  "key": "f|That must stay closed. Let’s add it to our control measures and email the team.",
+  "who": "f",
+  "text": "That must stay closed. Let’s add it to our control measures and email the team."
+ },
+ {
+  "key": "m|Good idea. Prevention is better than cure.",
+  "who": "m",
+  "text": "Good idea. Prevention is better than cure."
+ },
+ {
+  "key": "f|Thanks for coming, Dimas. This is your annual appraisal, so let’s look at your progress.",
+  "who": "f",
+  "text": "Thanks for coming, Dimas. This is your annual appraisal, so let’s look at your progress."
+ },
+ {
+  "key": "m|Sure. I feel I’ve learnt a lot since my induction.",
+  "who": "m",
+  "text": "Sure. I feel I’ve learnt a lot since my induction."
+ },
+ {
+  "key": "f|You have. Your mentor says you got used to the new system very quickly.",
+  "who": "f",
+  "text": "You have. Your mentor says you got used to the new system very quickly."
+ },
+ {
+  "key": "m|That’s kind. It was a steep learning curve at first.",
+  "who": "m",
+  "text": "That’s kind. It was a steep learning curve at first."
+ },
+ {
+  "key": "f|The feedback from customers is excellent too. What are your goals for next year?",
+  "who": "f",
+  "text": "The feedback from customers is excellent too. What are your goals for next year?"
+ },
+ {
+  "key": "m|I’d like to step up and lead a small team one day.",
+  "who": "m",
+  "text": "I’d like to step up and lead a small team one day."
+ },
+ {
+  "key": "f|Great. There’s a skills gap in our planning team, so how about a refresher course on spreadsheets?",
+  "who": "f",
+  "text": "Great. There’s a skills gap in our planning team, so how about a refresher course on spreadsheets?"
+ },
+ {
+  "key": "m|Yes, please. I’d also like to brush up on my presentation skills.",
+  "who": "m",
+  "text": "Yes, please. I’d also like to brush up on my presentation skills."
+ },
+ {
+  "key": "f|We have an in-house workshop in March. I’ll add it to your development plan.",
+  "who": "f",
+  "text": "We have an in-house workshop in March. I’ll add it to your development plan."
+ },
+ {
+  "key": "m|Could I also shadow Ben in planning for a few days?",
+  "who": "m",
+  "text": "Could I also shadow Ben in planning for a few days?"
+ },
+ {
+  "key": "f|Good idea. Hands-on experience is often the best way to learn.",
+  "who": "f",
+  "text": "Good idea. Hands-on experience is often the best way to learn."
+ },
+ {
+  "key": "f|How’s your apprenticeship going, Rahmat?",
+  "who": "f",
+  "text": "How’s your apprenticeship going, Rahmat?"
+ },
+ {
+  "key": "m|Really well. My trainer is patient and gives very clear instructions.",
+  "who": "m",
+  "text": "Really well. My trainer is patient and gives very clear instructions."
+ },
+ {
+  "key": "f|Lucky you. I feel a bit overwhelmed at the moment.",
+  "who": "f",
+  "text": "Lucky you. I feel a bit overwhelmed at the moment."
+ },
+ {
+  "key": "m|Why? Are you falling behind?",
+  "who": "m",
+  "text": "Why? Are you falling behind?"
+ },
+ {
+  "key": "f|A little. There’s so much theory, and the e-learning modules take ages.",
+  "who": "f",
+  "text": "A little. There’s so much theory, and the e-learning modules take ages."
+ },
+ {
+  "key": "m|Have you got a buddy? Mine helps me cope when it gets busy.",
+  "who": "m",
+  "text": "Have you got a buddy? Mine helps me cope when it gets busy."
+ },
+ {
+  "key": "f|Not yet. Maybe I should ask my supervisor for more guidance.",
+  "who": "f",
+  "text": "Not yet. Maybe I should ask my supervisor for more guidance."
+ },
+ {
+  "key": "m|Definitely. And keep a log of what you learn each day. It helps you reflect.",
+  "who": "m",
+  "text": "Definitely. And keep a log of what you learn each day. It helps you reflect."
+ },
+ {
+  "key": "f|That’s smart. When’s your next assessment?",
+  "who": "f",
+  "text": "That’s smart. When’s your next assessment?"
+ },
+ {
+  "key": "m|Next month. An assessor will observe me at work, so I need to stay on track.",
+  "who": "m",
+  "text": "Next month. An assessor will observe me at work, so I need to stay on track."
+ },
+ {
+  "key": "f|You’ll be fine. You’re clearly eager to learn.",
+  "who": "f",
+  "text": "You’ll be fine. You’re clearly eager to learn."
+ },
+ {
+  "key": "m|Wulan, could we schedule a meeting with the client this week?",
+  "who": "m",
+  "text": "Wulan, could we schedule a meeting with the client this week?"
+ },
+ {
+  "key": "f|Let me check my calendar. On Thursday morning I’m double-booked, unfortunately.",
+  "who": "f",
+  "text": "Let me check my calendar. On Thursday morning I’m double-booked, unfortunately."
+ },
+ {
+  "key": "m|What about Thursday afternoon?",
+  "who": "m",
+  "text": "What about Thursday afternoon?"
+ },
+ {
+  "key": "f|That clashes with my one-to-one with Priya. Could we push it back to Friday?",
+  "who": "f",
+  "text": "That clashes with my one-to-one with Priya. Could we push it back to Friday?"
+ },
+ {
+  "key": "m|Friday works. I’ll pencil in ten o’clock and send a video call link.",
+  "who": "m",
+  "text": "Friday works. I’ll pencil in ten o’clock and send a video call link."
+ },
+ {
+  "key": "f|Great. Shall I draft the agenda and circulate it tomorrow?",
+  "who": "f",
+  "text": "Great. Shall I draft the agenda and circulate it tomorrow?"
+ },
+ {
+  "key": "m|Yes, please. Could you take the minutes as well?",
+  "who": "m",
+  "text": "Yes, please. Could you take the minutes as well?"
+ },
+ {
+  "key": "f|Sure. Who’s going to chair it?",
+  "who": "f",
+  "text": "Sure. Who’s going to chair it?"
+ },
+ {
+  "key": "m|I will. Let’s stick to one hour, so we don’t run over again.",
+  "who": "m",
+  "text": "I will. Let’s stick to one hour, so we don’t run over again."
+ },
+ {
+  "key": "f|Good. At the end we should agree on action points and next steps.",
+  "who": "f",
+  "text": "Good. At the end we should agree on action points and next steps."
+ },
+ {
+  "key": "m|Perfect. I’ll also book a meeting room, so we can dial in together.",
+  "who": "m",
+  "text": "Perfect. I’ll also book a meeting room, so we can dial in together."
+ },
+ {
+  "key": "m|Fiona, have you got a minute? I’d like to talk about annual leave.",
+  "who": "m",
+  "text": "Fiona, have you got a minute? I’d like to talk about annual leave."
+ },
+ {
+  "key": "f|Of course. When do you want time off?",
+  "who": "f",
+  "text": "Of course. When do you want time off?"
+ },
+ {
+  "key": "m|Three weeks in July. My sister is getting married in Jakarta.",
+  "who": "m",
+  "text": "Three weeks in July. My sister is getting married in Jakarta."
+ },
+ {
+  "key": "f|Congratulations! Three weeks is quite long, though. Have you sent a leave request?",
+  "who": "f",
+  "text": "Congratulations! Three weeks is quite long, though. Have you sent a leave request?"
+ },
+ {
+  "key": "m|Not yet. I wanted to ask you first, because I know it’s short notice.",
+  "who": "m",
+  "text": "Not yet. I wanted to ask you first, because I know it’s short notice."
+ },
+ {
+  "key": "f|Thanks. Kate is on leave in July too, so the dates might overlap.",
+  "who": "f",
+  "text": "Thanks. Kate is on leave in July too, so the dates might overlap."
+ },
+ {
+  "key": "m|Could I take two weeks of annual leave and one week of unpaid leave?",
+  "who": "m",
+  "text": "Could I take two weeks of annual leave and one week of unpaid leave?"
+ },
+ {
+  "key": "f|That’s possible. Who could stand in for you at the Monday briefing?",
+  "who": "f",
+  "text": "That’s possible. Who could stand in for you at the Monday briefing?"
+ },
+ {
+  "key": "m|Ravi could deputise. I’ll do a full handover before I go.",
+  "who": "m",
+  "text": "Ravi could deputise. I’ll do a full handover before I go."
+ },
+ {
+  "key": "f|Then I’m happy to approve it. Remember to set your out of office message.",
+  "who": "f",
+  "text": "Then I’m happy to approve it. Remember to set your out of office message."
+ },
+ {
+  "key": "m|Will do. Thanks, Fiona. I’ll fill in the form today.",
+  "who": "m",
+  "text": "Will do. Thanks, Fiona. I’ll fill in the form today."
+ },
+ {
+  "key": "m|Good morning, customer service, Dimas speaking. How can I assist you today?",
+  "who": "m",
+  "text": "Good morning, customer service, Dimas speaking. How can I assist you today?"
+ },
+ {
+  "key": "f|Finally! I’ve been on hold for twenty minutes, and this is my third call this week.",
+  "who": "f",
+  "text": "Finally! I’ve been on hold for twenty minutes, and this is my third call this week."
+ },
+ {
+  "key": "m|I’m really sorry about the waiting time. I can understand why you’re frustrated.",
+  "who": "m",
+  "text": "I’m really sorry about the waiting time. I can understand why you’re frustrated."
+ },
+ {
+  "key": "f|My washing machine was supposed to arrive on Monday. Nobody came, and nobody called back.",
+  "who": "f",
+  "text": "My washing machine was supposed to arrive on Monday. Nobody came, and nobody called back."
+ },
+ {
+  "key": "m|Could you bear with me while I find your case? I just need to ask you a security question.",
+  "who": "m",
+  "text": "Could you bear with me while I find your case? I just need to ask you a security question."
+ },
+ {
+  "key": "f|Fine. But I’d like to make a formal complaint. The last person I spoke to was quite rude.",
+  "who": "f",
+  "text": "Fine. But I’d like to make a formal complaint. The last person I spoke to was quite rude."
+ },
+ {
+  "key": "m|I apologise for that. It’s not the standard we expect. I’ll take responsibility for your case from now on.",
+  "who": "m",
+  "text": "I apologise for that. It’s not the standard we expect. I’ll take responsibility for your case from now on."
+ },
+ {
+  "key": "m|It looks like there was a misunderstanding with the delivery address. I’ll investigate and get back to you by two o’clock.",
+  "who": "m",
+  "text": "It looks like there was a misunderstanding with the delivery address. I’ll investigate and get back to you by two o’clock."
+ },
+ {
+  "key": "f|I really hope so. I’ve been a loyal customer for years.",
+  "who": "f",
+  "text": "I really hope so. I’ve been a loyal customer for years."
+ },
+ {
+  "key": "m|And we appreciate that. As a goodwill gesture, we’ll compensate you with free delivery and a voucher.",
+  "who": "m",
+  "text": "And we appreciate that. As a goodwill gesture, we’ll compensate you with free delivery and a voucher."
+ },
+ {
+  "key": "f|Thank you. That’s the first helpful response I’ve had all week.",
+  "who": "f",
+  "text": "Thank you. That’s the first helpful response I’ve had all week."
+ },
+ {
+  "key": "f|Since you’ll be front-line staff, first impressions matter. Always greet people with a smile.",
+  "who": "f",
+  "text": "Since you’ll be front-line staff, first impressions matter. Always greet people with a smile."
+ },
+ {
+  "key": "m|What if a member is upset when they walk in?",
+  "who": "m",
+  "text": "What if a member is upset when they walk in?"
+ },
+ {
+  "key": "f|Stay calm and listen. Try to empathise, and never tell someone to calm down. It only makes things worse.",
+  "who": "f",
+  "text": "Stay calm and listen. Try to empathise, and never tell someone to calm down. It only makes things worse."
+ },
+ {
+  "key": "m|Should I apologise even if it isn’t our fault?",
+  "who": "m",
+  "text": "Should I apologise even if it isn’t our fault?"
+ },
+ {
+  "key": "f|You can say you’re sorry they had a bad experience. A sympathetic manner can defuse most situations.",
+  "who": "f",
+  "text": "You can say you’re sorry they had a bad experience. A sympathetic manner can defuse most situations."
+ },
+ {
+  "key": "m|And if I can’t resolve the problem myself?",
+  "who": "m",
+  "text": "And if I can’t resolve the problem myself?"
+ },
+ {
+  "key": "f|Take a message and pass it to the manager. Don’t promise a resolution you can’t deliver. We need to manage expectations.",
+  "who": "f",
+  "text": "Take a message and pass it to the manager. Don’t promise a resolution you can’t deliver. We need to manage expectations."
+ },
+ {
+  "key": "m|What about the feedback forms on the desk?",
+  "who": "m",
+  "text": "What about the feedback forms on the desk?"
+ },
+ {
+  "key": "f|Offer one to every member. We also have a suggestion box, and we read every comment.",
+  "who": "f",
+  "text": "Offer one to every member. We also have a suggestion box, and we read every comment."
+ },
+ {
+  "key": "m|It sounds like customer satisfaction is a big deal here.",
+  "who": "m",
+  "text": "It sounds like customer satisfaction is a big deal here."
+ },
+ {
+  "key": "f|It is. Most new members join through word of mouth, so we always try to go the extra mile.",
+  "who": "f",
+  "text": "It is. Most new members join through word of mouth, so we always try to go the extra mile."
+ },
+ {
+  "key": "f|Thanks for meeting me. Could you tell me how the company started?",
+  "who": "f",
+  "text": "Thanks for meeting me. Could you tell me how the company started?"
+ },
+ {
+  "key": "m|Of course. I founded it eight years ago as a small business with one coffee van.",
+  "who": "m",
+  "text": "Of course. I founded it eight years ago as a small business with one coffee van."
+ },
+ {
+  "key": "f|And now you run a chain of six cafés. Was it profitable from the start?",
+  "who": "f",
+  "text": "And now you run a chain of six cafés. Was it profitable from the start?"
+ },
+ {
+  "key": "m|Not at all. We made a loss in the first year and only managed to break even in the second.",
+  "who": "m",
+  "text": "Not at all. We made a loss in the first year and only managed to break even in the second."
+ },
+ {
+  "key": "f|What changed?",
+  "who": "f",
+  "text": "What changed?"
+ },
+ {
+  "key": "m|We found a better supplier and started buying beans in bulk, which cut our overheads.",
+  "who": "m",
+  "text": "We found a better supplier and started buying beans in bulk, which cut our overheads."
+ },
+ {
+  "key": "f|You also have some big competitors on the high street. How do you compete?",
+  "who": "f",
+  "text": "You also have some big competitors on the high street. How do you compete?"
+ },
+ {
+  "key": "m|Quality. Our customer base is loyal because the product is consistent, and our marketing is mostly online.",
+  "who": "m",
+  "text": "Quality. Our customer base is loyal because the product is consistent, and our marketing is mostly online."
+ },
+ {
+  "key": "f|Would you ever sell a franchise?",
+  "who": "f",
+  "text": "Would you ever sell a franchise?"
+ },
+ {
+  "key": "m|Maybe. An investor has offered capital so we can expand, but I want it to stay a family business.",
+  "who": "m",
+  "text": "Maybe. An investor has offered capital so we can expand, but I want it to stay a family business."
+ },
+ {
+  "key": "f|That’s really useful for my project. Thank you so much.",
+  "who": "f",
+  "text": "That’s really useful for my project. Thank you so much."
+ },
+ {
+  "key": "f|Have you seen the figures for the last quarter?",
+  "who": "f",
+  "text": "Have you seen the figures for the last quarter?"
+ },
+ {
+  "key": "m|Yes. Sales are up eight per cent, but our margin is lower because of higher shipping costs.",
+  "who": "m",
+  "text": "Yes. Sales are up eight per cent, but our margin is lower because of higher shipping costs."
+ },
+ {
+  "key": "f|The board will ask about that. What’s our strategy?",
+  "who": "f",
+  "text": "The board will ask about that. What’s our strategy?"
+ },
+ {
+  "key": "m|I’d suggest we outsource the logistics. A distribution company could handle the warehouse more cheaply.",
+  "who": "m",
+  "text": "I’d suggest we outsource the logistics. A distribution company could handle the warehouse more cheaply."
+ },
+ {
+  "key": "f|Is that really more cost-effective?",
+  "who": "f",
+  "text": "Is that really more cost-effective?"
+ },
+ {
+  "key": "m|According to the quote we received, yes. We’d save about twenty thousand pounds a year.",
+  "who": "m",
+  "text": "According to the quote we received, yes. We’d save about twenty thousand pounds a year."
+ },
+ {
+  "key": "f|Good. And what about exports? Demand in Asia is growing fast.",
+  "who": "f",
+  "text": "Good. And what about exports? Demand in Asia is growing fast."
+ },
+ {
+  "key": "m|Our market research shows a gap there. We could launch the new range in Singapore first.",
+  "who": "m",
+  "text": "Our market research shows a gap there. We could launch the new range in Singapore first."
+ },
+ {
+  "key": "f|The managing director will like that. Growth abroad is her top priority.",
+  "who": "f",
+  "text": "The managing director will like that. Growth abroad is her top priority."
+ },
+ {
+  "key": "m|I’ll put it all in a short presentation for the shareholders.",
+  "who": "m",
+  "text": "I’ll put it all in a short presentation for the shareholders."
+ },
+ {
+  "key": "m|Our internet has been down for a week. I want to write a formal letter to the company, but I’m not sure how to start.",
+  "who": "m",
+  "text": "Our internet has been down for a week. I want to write a formal letter to the company, but I’m not sure how to start."
+ },
+ {
+  "key": "f|Do you know the name of the manager?",
+  "who": "f",
+  "text": "Do you know the name of the manager?"
+ },
+ {
+  "key": "m|No, so should I write Dear Sir or Madam?",
+  "who": "m",
+  "text": "No, so should I write Dear Sir or Madam?"
+ },
+ {
+  "key": "f|Yes, and then you finish with Yours faithfully. Now explain the purpose in the first paragraph.",
+  "who": "f",
+  "text": "Yes, and then you finish with Yours faithfully. Now explain the purpose in the first paragraph."
+ },
+ {
+  "key": "m|How about this. I am writing to complain about the poor service we have received since the first of May.",
+  "who": "m",
+  "text": "How about this. I am writing to complain about the poor service we have received since the first of May."
+ },
+ {
+  "key": "f|Good. Then say what happened. Mention that you called three times and nobody helped.",
+  "who": "f",
+  "text": "Good. Then say what happened. Mention that you called three times and nobody helped."
+ },
+ {
+  "key": "m|Should I say that the service is unacceptable?",
+  "who": "m",
+  "text": "Should I say that the service is unacceptable?"
+ },
+ {
+  "key": "f|Definitely. Then ask them to take action. For example, I would be grateful if you could refund one month of the bill.",
+  "who": "f",
+  "text": "Definitely. Then ask them to take action. For example, I would be grateful if you could refund one month of the bill."
+ },
+ {
+  "key": "m|And add that I need it fixed as a matter of urgency, because I work from home.",
+  "who": "m",
+  "text": "And add that I need it fixed as a matter of urgency, because I work from home."
+ },
+ {
+  "key": "f|Keep a polite tone, though, and don’t use any contractions. End with I look forward to hearing from you.",
+  "who": "f",
+  "text": "Keep a polite tone, though, and don’t use any contractions. End with I look forward to hearing from you."
+ },
+ {
+  "key": "m|Great. I’ll also enclose a copy of my contract.",
+  "who": "m",
+  "text": "Great. I’ll also enclose a copy of my contract."
+ },
+ {
+  "key": "f|My friend Anna sent me an email last month, and I still haven’t replied. Can you check my answer?",
+  "who": "f",
+  "text": "My friend Anna sent me an email last month, and I still haven’t replied. Can you check my answer?"
+ },
+ {
+  "key": "m|Sure. It’s an informal email, so you can start with Dear Anna or just Hi.",
+  "who": "m",
+  "text": "Sure. It’s an informal email, so you can start with Dear Anna or just Hi."
+ },
+ {
+  "key": "f|I wrote Dear Anna. Then, It was lovely to hear from you. I hope you are well.",
+  "who": "f",
+  "text": "I wrote Dear Anna. Then, It was lovely to hear from you. I hope you are well."
+ },
+ {
+  "key": "m|Nice. You should apologise for the delay in replying, too.",
+  "who": "m",
+  "text": "Nice. You should apologise for the delay in replying, too."
+ },
+ {
+  "key": "f|Then I tell her my news. Guess what? I passed my IELTS exam!",
+  "who": "f",
+  "text": "Then I tell her my news. Guess what? I passed my IELTS exam!"
+ },
+ {
+  "key": "m|Brilliant. Didn’t she invite you to visit her in Leeds?",
+  "who": "m",
+  "text": "Brilliant. Didn’t she invite you to visit her in Leeds?"
+ },
+ {
+  "key": "f|Yes. I wrote, Thank you for the invitation. I would be delighted to come in August.",
+  "who": "f",
+  "text": "Yes. I wrote, Thank you for the invitation. I would be delighted to come in August."
+ },
+ {
+  "key": "m|Ask her a question too, so she has something to answer. Something like Do you fancy going to the coast together?",
+  "who": "m",
+  "text": "Ask her a question too, so she has something to answer. Something like Do you fancy going to the coast together?"
+ },
+ {
+  "key": "f|Good idea. And at the end, Give my love to your family. Write back soon.",
+  "who": "f",
+  "text": "Good idea. And at the end, Give my love to your family. Write back soon."
+ },
+ {
+  "key": "m|Then sign off with Love or Best wishes. Kind regards would sound too formal for a close friend.",
+  "who": "m",
+  "text": "Then sign off with Love or Best wishes. Kind regards would sound too formal for a close friend."
+ },
+ {
+  "key": "f|Perfect. Many thanks, Oliver. I owe you one.",
+  "who": "f",
+  "text": "Perfect. Many thanks, Oliver. I owe you one."
+ },
+ {
+  "key": "m|Today’s essay asks whether working from home does more harm than good. What’s your opinion?",
+  "who": "m",
+  "text": "Today’s essay asks whether working from home does more harm than good. What’s your opinion?"
+ },
+ {
+  "key": "f|Personally, I’m in favour of it. In my experience, people are more productive at home.",
+  "who": "f",
+  "text": "Personally, I’m in favour of it. In my experience, people are more productive at home."
+ },
+ {
+  "key": "m|That’s a valid point, but you need evidence. Can you think of an example?",
+  "who": "m",
+  "text": "That’s a valid point, but you need evidence. Can you think of an example?"
+ },
+ {
+  "key": "f|Workers save hours of travel every week, so they have more time and energy.",
+  "who": "f",
+  "text": "Workers save hours of travel every week, so they have more time and energy."
+ },
+ {
+  "key": "m|Good. Now, what’s the main disadvantage?",
+  "who": "m",
+  "text": "Good. Now, what’s the main disadvantage?"
+ },
+ {
+  "key": "f|People can feel lonely, and that may have an impact on their mental health in the long run.",
+  "who": "f",
+  "text": "People can feel lonely, and that may have an impact on their mental health in the long run."
+ },
+ {
+  "key": "m|Exactly. A strong essay should weigh up both sides before you give your stance.",
+  "who": "m",
+  "text": "Exactly. A strong essay should weigh up both sides before you give your stance."
+ },
+ {
+  "key": "f|So in the introduction I explain the topic, and in the conclusion I say what I think?",
+  "who": "f",
+  "text": "So in the introduction I explain the topic, and in the conclusion I say what I think?"
+ },
+ {
+  "key": "m|Yes. You could write, on balance, I believe the benefits outweigh the drawbacks.",
+  "who": "m",
+  "text": "Yes. You could write, on balance, I believe the benefits outweigh the drawbacks."
+ },
+ {
+  "key": "f|And I should avoid a generalisation like everyone hates the office.",
+  "who": "f",
+  "text": "And I should avoid a generalisation like everyone hates the office."
+ },
+ {
+  "key": "m|Absolutely. Say a growing number of people prefer it instead. It sounds much more convincing.",
+  "who": "m",
+  "text": "Absolutely. Say a growing number of people prefer it instead. It sounds much more convincing."
+ },
+ {
+  "key": "f|Did you hear the council wants to ban cars from the city centre? It’s quite controversial.",
+  "who": "f",
+  "text": "Did you hear the council wants to ban cars from the city centre? It’s quite controversial."
+ },
+ {
+  "key": "m|I know. To be honest, I have mixed feelings about it.",
+  "who": "m",
+  "text": "I know. To be honest, I have mixed feelings about it."
+ },
+ {
+  "key": "f|I’m convinced it’s a good idea. Cleaner air would make a difference to everyone.",
+  "who": "f",
+  "text": "I’m convinced it’s a good idea. Cleaner air would make a difference to everyone."
+ },
+ {
+  "key": "m|While it is true that pollution is harmful to our health, shops in the centre might lose customers.",
+  "who": "m",
+  "text": "While it is true that pollution is harmful to our health, shops in the centre might lose customers."
+ },
+ {
+  "key": "f|That’s the argument the critics use, but I think they underestimate how many people walk or cycle.",
+  "who": "f",
+  "text": "That’s the argument the critics use, but I think they underestimate how many people walk or cycle."
+ },
+ {
+  "key": "m|Maybe. But it depends on the person. Older people might be better off with a car.",
+  "who": "m",
+  "text": "Maybe. But it depends on the person. Older people might be better off with a car."
+ },
+ {
+  "key": "f|The council should take that into account, of course. Free buses could be an alternative to driving.",
+  "who": "f",
+  "text": "The council should take that into account, of course. Free buses could be an alternative to driving."
+ },
+ {
+  "key": "m|That’s a realistic solution. So perhaps we can reach a compromise.",
+  "who": "m",
+  "text": "That’s a realistic solution. So perhaps we can reach a compromise."
+ },
+ {
+  "key": "f|Exactly. I’m not against drivers. I just think air quality should be the top priority.",
+  "who": "f",
+  "text": "Exactly. I’m not against drivers. I just think air quality should be the top priority."
+ },
+ {
+  "key": "m|Well, it’s a good topic for a debate. You almost convinced me.",
+  "who": "m",
+  "text": "Well, it’s a good topic for a debate. You almost convinced me."
+ },
+ {
+  "key": "m|Here’s the question. Many countries have an ageing population. What problems does this cause?",
+  "who": "m",
+  "text": "Here’s the question. Many countries have an ageing population. What problems does this cause?"
+ },
+ {
+  "key": "f|Well, life expectancy keeps rising, but the birth rate is falling in many places.",
+  "who": "f",
+  "text": "Well, life expectancy keeps rising, but the birth rate is falling in many places."
+ },
+ {
+  "key": "m|And what does that mean for the economy?",
+  "who": "m",
+  "text": "And what does that mean for the economy?"
+ },
+ {
+  "key": "f|There are fewer young people in the workforce, so some industries face a labour shortage.",
+  "who": "f",
+  "text": "There are fewer young people in the workforce, so some industries face a labour shortage."
+ },
+ {
+  "key": "m|Good. What about healthcare and pensions?",
+  "who": "m",
+  "text": "Good. What about healthcare and pensions?"
+ },
+ {
+  "key": "f|They put a huge burden on public spending, because the state has to pay for more care.",
+  "who": "f",
+  "text": "They put a huge burden on public spending, because the state has to pay for more care."
+ },
+ {
+  "key": "m|So how should governments tackle the problem?",
+  "who": "m",
+  "text": "So how should governments tackle the problem?"
+ },
+ {
+  "key": "f|Some have raised the retirement age. Others welcome more immigrants to fill jobs.",
+  "who": "f",
+  "text": "Some have raised the retirement age. Others welcome more immigrants to fill jobs."
+ },
+ {
+  "key": "m|Is migration a good solution, in your view?",
+  "who": "m",
+  "text": "Is migration a good solution, in your view?"
+ },
+ {
+  "key": "f|Partly. It brings diversity and new skills, but there needs to be enough housing and public services.",
+  "who": "f",
+  "text": "Partly. It brings diversity and new skills, but there needs to be enough housing and public services."
+ },
+ {
+  "key": "m|That’s a well-balanced answer. You used the vocabulary really naturally.",
+  "who": "m",
+  "text": "That’s a well-balanced answer. You used the vocabulary really naturally."
+ },
+ {
+  "key": "f|Did you see the news? The prisons are so full that the government might release some prisoners early.",
+  "who": "f",
+  "text": "Did you see the news? The prisons are so full that the government might release some prisoners early."
+ },
+ {
+  "key": "m|I saw it. I think longer sentences aren’t really working.",
+  "who": "m",
+  "text": "I saw it. I think longer sentences aren’t really working."
+ },
+ {
+  "key": "f|But surely prison is a deterrent? People are afraid of being punished.",
+  "who": "f",
+  "text": "But surely prison is a deterrent? People are afraid of being punished."
+ },
+ {
+  "key": "m|Not always. Many people who commit a crime do it again after they leave. Rehabilitation might work better.",
+  "who": "m",
+  "text": "Not always. Many people who commit a crime do it again after they leave. Rehabilitation might work better."
+ },
+ {
+  "key": "f|I agree for a minor offence. But what about violence? The victims deserve justice.",
+  "who": "f",
+  "text": "I agree for a minor offence. But what about violence? The victims deserve justice."
+ },
+ {
+  "key": "m|Of course, serious criminals should go to prison. That’s what courts are for.",
+  "who": "m",
+  "text": "Of course, serious criminals should go to prison. That’s what courts are for."
+ },
+ {
+  "key": "f|What would you do about anti-social behaviour in town centres, then?",
+  "who": "f",
+  "text": "What would you do about anti-social behaviour in town centres, then?"
+ },
+ {
+  "key": "m|More police on the streets and better youth centres. Poverty and unemployment are often part of the cause.",
+  "who": "m",
+  "text": "More police on the streets and better youth centres. Poverty and unemployment are often part of the cause."
+ },
+ {
+  "key": "f|Some cities are also using more surveillance cameras.",
+  "who": "f",
+  "text": "Some cities are also using more surveillance cameras."
+ },
+ {
+  "key": "m|True, but too much surveillance worries me. It raises questions about human rights.",
+  "who": "m",
+  "text": "True, but too much surveillance worries me. It raises questions about human rights."
+ },
+ {
+  "key": "f|I can’t decide whether to do my master’s in the UK or at home.",
+  "who": "f",
+  "text": "I can’t decide whether to do my master’s in the UK or at home."
+ },
+ {
+  "key": "m|Well, on the one hand, a British degree is well known. On the other hand, it’s very expensive.",
+  "who": "m",
+  "text": "Well, on the one hand, a British degree is well known. On the other hand, it’s very expensive."
+ },
+ {
+  "key": "f|Exactly. Although I’ve saved some money, it won’t be enough unless I get a scholarship.",
+  "who": "f",
+  "text": "Exactly. Although I’ve saved some money, it won’t be enough unless I get a scholarship."
+ },
+ {
+  "key": "m|In that case, apply for several scholarships so that you have more chances.",
+  "who": "m",
+  "text": "In that case, apply for several scholarships so that you have more chances."
+ },
+ {
+  "key": "f|I’m planning to. Besides, a course in the UK only takes one year, whereas here it takes two.",
+  "who": "f",
+  "text": "I’m planning to. Besides, a course in the UK only takes one year, whereas here it takes two."
+ },
+ {
+  "key": "m|That’s a big advantage. In fact, you’d start working a year earlier.",
+  "who": "m",
+  "text": "That’s a big advantage. In fact, you’d start working a year earlier."
+ },
+ {
+  "key": "f|However, I’m worried about being far from my family.",
+  "who": "f",
+  "text": "However, I’m worried about being far from my family."
+ },
+ {
+  "key": "m|That’s natural. Even so, you can call them every day. Moreover, living abroad will improve your English.",
+  "who": "m",
+  "text": "That’s natural. Even so, you can call them every day. Moreover, living abroad will improve your English."
+ },
+ {
+  "key": "f|True. Thanks to you, I feel a bit more confident.",
+  "who": "f",
+  "text": "True. Thanks to you, I feel a bit more confident."
+ },
+ {
+  "key": "m|Overall, I think you should go, as long as the money works out.",
+  "who": "m",
+  "text": "Overall, I think you should go, as long as the money works out."
+ },
+ {
+  "key": "f|The topic is online learning. Firstly, let’s list the advantages.",
+  "who": "f",
+  "text": "The topic is online learning. Firstly, let’s list the advantages."
+ },
+ {
+  "key": "m|It’s flexible, for instance, students can watch lectures whenever they want.",
+  "who": "m",
+  "text": "It’s flexible, for instance, students can watch lectures whenever they want."
+ },
+ {
+  "key": "f|Good. In addition, it’s cheaper, because students don’t have to travel.",
+  "who": "f",
+  "text": "Good. In addition, it’s cheaper, because students don’t have to travel."
+ },
+ {
+  "key": "m|Secondly, we need the disadvantages. Students may feel isolated due to the lack of contact.",
+  "who": "m",
+  "text": "Secondly, we need the disadvantages. Students may feel isolated due to the lack of contact."
+ },
+ {
+  "key": "f|And unlike a classroom, nobody checks that you’re paying attention.",
+  "who": "f",
+  "text": "And unlike a classroom, nobody checks that you’re paying attention."
+ },
+ {
+  "key": "m|As a result, some students fall behind. According to one study, many don’t finish their courses.",
+  "who": "m",
+  "text": "As a result, some students fall behind. According to one study, many don’t finish their courses."
+ },
+ {
+  "key": "f|Nevertheless, it works well for adults with jobs, such as my sister.",
+  "who": "f",
+  "text": "Nevertheless, it works well for adults with jobs, such as my sister."
+ },
+ {
+  "key": "m|Right. To some extent, it depends on how motivated the student is.",
+  "who": "m",
+  "text": "Right. To some extent, it depends on how motivated the student is."
+ },
+ {
+  "key": "f|Finally, the conclusion. On the whole, online learning is useful, provided that students get some support.",
+  "who": "f",
+  "text": "Finally, the conclusion. On the whole, online learning is useful, provided that students get some support."
+ },
+ {
+  "key": "m|Perfect. In other words, it should add to classroom learning rather than replace it.",
+  "who": "m",
+  "text": "Perfect. In other words, it should add to classroom learning rather than replace it."
+ }
+]

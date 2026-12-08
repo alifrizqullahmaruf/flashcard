@@ -30,6 +30,8 @@ export const EN_COURSE: CourseApi = {
   visual: (w) => EN_VISUALS[`${w.de}|${w.id}`],
   loadIcons: () => import('@/lib/en/visual-icons.json').then((m) => m.default as Record<string, string>),
   loadPron: () => import('@/lib/en/pron.json').then((m) => m.default as unknown as Record<string, PronEntry>),
+  loadDialogs: () =>
+    Promise.all([import('@/lib/en/dialogs'), import('@/lib/en/dialog-audio.json')]).then(([d, a]) => ({ dialogs: d.DIALOGS, audio: a.default as Record<string, string> })),
   hasGender: false,
   langName: 'Inggris',
   kindLabels: { noun: 'Noun', verb: 'Verb', adj: 'Adjective', num: 'Number', other: 'Word' },

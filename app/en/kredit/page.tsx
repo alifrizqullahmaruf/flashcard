@@ -44,12 +44,12 @@ export default function EnKreditPage() {
           aplikasi memakai suara bawaan perangkat.
         </p>
         <p>
-          Rekaman tes Listening memakai Cori dan beberapa pembicara dari model Piper <b>VCTK</b>, yang dilatih dari <i>CSTR VCTK Corpus</i> (Yamagishi, Veaux &amp; MacDonald, University of
+          Rekaman tes Listening dan dialog di kartu memakai Cori dan beberapa pembicara dari model Piper <b>VCTK</b>, yang dilatih dari <i>CSTR VCTK Corpus</i> (Yamagishi, Veaux &amp; MacDonald, University of
           Edinburgh, 2019), lisensi{' '}
           <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer" className="underline">
             CC BY 4.0
           </a>
-          . Perubahan: suara sintetis dari naskah yang kami tulis sendiri. Naskah dan soal Listening ditulis sendiri, tidak diambil dari materi IELTS resmi.
+          . Perubahan: suara sintetis dari naskah yang kami tulis sendiri. Naskah dialog, naskah dan soal Listening ditulis sendiri, tidak diambil dari materi IELTS resmi.
         </p>
       </section>
 

@@ -70,7 +70,7 @@ export default function Dialogs({ cat }: { cat: Category }) {
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Record<string, string> }) {
-  const { speaker } = useCourse()
+  const { speaker, course } = useCourse()
   const [showId, setShowId] = useState(false)
   const [role, setRole] = useState<'a' | 'b' | null>(null)
   const [revealed, setRevealed] = useState<Set<number>>(new Set())
@@ -78,8 +78,8 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
   const [current, setCurrent] = useState<number | null>(null)
   const [open, setOpen] = useState<{ line: number; w: Word } | null>(null)
   const run = useRef(0) // bumped to cancel "play all"
-  const lines = useMemo(() => d.lines.map((l) => ({ ...l, pieces: markWords(l.text, words) })), [d, words])
-  const used = useMemo(() => wordsUsed(d, words), [d, words])
+  const lines = useMemo(() => d.lines.map((l) => ({ ...l, pieces: markWords(l.text, words, course) })), [d, words, course])
+  const used = useMemo(() => wordsUsed(d, words, course), [d, words, course])
 
   useEffect(
     () => () => {
