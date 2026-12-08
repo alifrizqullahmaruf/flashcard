@@ -4,29 +4,31 @@
  * gap fill (forms, notes, tables), multiple choice, choose two, matching and map labelling.
  * With `review`, every question shows its mark, the right answer and an explanation.
  */
-import { Check, Headphones, X } from 'lucide-react'
+import { Check, FileText, Headphones, X } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { limitText } from '@/lib/en/tes/check'
-import { letter, type Answers, type QResult } from '@/lib/en/tes/listening/score'
+import { letter, type Answers, type QBase } from '@/lib/en/tes/listening/score'
 import type { Group, MapSpec, Part, ScriptLine } from '@/lib/en/tes/listening/types'
 
-type Review = Record<number, QResult> | null
-interface Props {
+export type Review = Record<number, QBase> | null
+export interface Props {
   answers: Answers
   onAnswer: (n: number, v: string) => void
   review: Review
-  /** review: play the recording from the line that holds this answer */
+  /** review: play the recording from the line that holds this answer (Reading: show it in the text) */
   onListen?: (n: number) => void
+  /** Reading: the review button says "Lihat di teks" instead of "Dengar bagian ini" */
+  source?: 'audio' | 'text'
 }
 
 const card = 'bg-surface border border-ink-faint rounded-card-lg p-4 flex flex-col gap-3'
 
-function Num({ n, r }: { n: number; r?: QResult }) {
+export function Num({ n, r }: { n: number; r?: QBase }) {
   const tone = !r ? 'bg-ink text-white' : r.mark === 'correct' ? 'bg-mint text-white' : 'bg-coral text-white'
   return <span className={`inline-flex items-center justify-center min-w-6 h-6 px-1 rounded-md text-[12px] font-bold tabular-nums ${tone}`}>{n}</span>
 }
 
-function Feedback({ r, onListen, label }: { r: QResult; onListen?: (n: number) => void; label?: string }) {
+export function Feedback({ r, onListen, label, source = 'audio' }: { r: QBase; onListen?: (n: number) => void; label?: string; source?: 'audio' | 'text' }) {
   const ok = r.mark === 'correct'
   return (
     <div className={`text-sm rounded-btn px-3 py-2 flex flex-col gap-1 ${ok ? 'bg-mint-soft' : 'bg-coral-soft'}`}>
@@ -42,8 +44,8 @@ function Feedback({ r, onListen, label }: { r: QResult; onListen?: (n: number) =
       <p>{r.explain}</p>
       {onListen && (
         <button type="button" onClick={() => onListen(r.n)} className="self-start text-[13px] font-bold text-ink-muted flex items-center gap-1">
-          <Headphones size={14} />
-          Dengar bagian ini
+          {source === 'text' ? <FileText size={14} /> : <Headphones size={14} />}
+          {source === 'text' ? 'Lihat di teks' : 'Dengar bagian ini'}
         </button>
       )}
     </div>
@@ -52,7 +54,7 @@ function Feedback({ r, onListen, label }: { r: QResult; onListen?: (n: number) =
 
 /* ── gap fill ─────────────────────────────────────── */
 
-function GapInput({ n, value, onChange, r }: { n: number; value: string; onChange: (v: string) => void; r?: QResult }) {
+function GapInput({ n, value, onChange, r }: { n: number; value: string; onChange: (v: string) => void; r?: QBase }) {
   const tone = !r ? 'border-ink-subtle' : r.mark === 'correct' ? 'border-mint bg-mint-soft' : 'border-coral bg-coral-soft'
   return (
     <span className="inline-flex items-center gap-1 align-middle my-0.5">
@@ -80,7 +82,7 @@ function withGaps(text: string, p: Props, review: Review): ReactNode[] {
   })
 }
 
-function GapGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'gap' }> }) {
+export function GapGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'gap' }> }) {
   const blocks: ReactNode[] = []
   let table: string[][] = []
   const flush = () => {
@@ -134,7 +136,7 @@ function GapGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'gap' }> }) {
       </p>
       {g.title && <p className="font-bold text-center">{g.title}</p>}
       <div className="text-[15px]">{blocks}</div>
-      {p.review && g.items.map((it) => p.review![it.n] && <Feedback key={it.n} r={p.review![it.n]} onListen={p.onListen} />)}
+      {p.review && g.items.map((it) => p.review![it.n] && <Feedback key={it.n} r={p.review![it.n]} onListen={p.onListen} source={p.source} />)}
     </>
   )
 }
@@ -153,7 +155,7 @@ function Option({ label, text, selected, onClick, disabled, tone }: { label: str
   )
 }
 
-function McqGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'mcq' }> }) {
+export function McqGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'mcq' }> }) {
   return (
     <>
       {g.items.map((it) => {
@@ -170,7 +172,7 @@ function McqGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'mcq' }> }) {
               const tone = r ? (L === it.answer ? 'ok' : sel ? 'bad' : undefined) : undefined
               return <Option key={L} label={L} text={o} selected={sel} disabled={!!r} tone={tone} onClick={() => p.onAnswer(it.n, L)} />
             })}
-            {r && <Feedback r={r} onListen={p.onListen} />}
+            {r && <Feedback r={r} onListen={p.onListen} source={p.source} />}
           </div>
         )
       })}
@@ -178,7 +180,7 @@ function McqGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'mcq' }> }) {
   )
 }
 
-function MultiGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'multi' }> }) {
+export function MultiGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'multi' }> }) {
   const chosen = [p.answers[g.n[0]], p.answers[g.n[1]]].filter(Boolean) as string[]
   const r = p.review?.[g.n[0]]
   const toggle = (L: string) => {
@@ -206,6 +208,7 @@ function MultiGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'multi' }> 
           label={`${g.n[0]}–${g.n[1]}`}
           r={{ ...r, mark: r.mark === 'correct' && p.review?.[g.n[1]]?.mark === 'correct' ? 'correct' : r.mark === 'blank' ? 'blank' : 'wrong' }}
           onListen={p.onListen}
+          source={p.source}
         />
       )}
     </div>
@@ -213,7 +216,7 @@ function MultiGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'multi' }> 
 }
 
 /** One row per question with letter buttons (matching and map labelling). */
-function LetterRows({ items, letters, ...p }: Props & { items: { n: number; text: string; answer: string }[]; letters: string[] }) {
+export function LetterRows({ items, letters, ...p }: Props & { items: { n: number; text: string; answer: string }[]; letters: string[] }) {
   return (
     <div className="flex flex-col gap-3">
       {items.map((it) => {
@@ -243,7 +246,7 @@ function LetterRows({ items, letters, ...p }: Props & { items: { n: number; text
                 )
               })}
             </div>
-            {r && <Feedback r={r} onListen={p.onListen} />}
+            {r && <Feedback r={r} onListen={p.onListen} source={p.source} />}
           </div>
         )
       })}
@@ -251,7 +254,7 @@ function LetterRows({ items, letters, ...p }: Props & { items: { n: number; text
   )
 }
 
-function MatchGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'match' }> }) {
+export function MatchGroup({ g, ...p }: Props & { g: Extract<Group, { kind: 'match' }> }) {
   const letters = g.options.map((_, i) => letter(i))
   return (
     <>

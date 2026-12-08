@@ -7,6 +7,16 @@ import type { Group, Part } from './types'
 /** What the learner entered: question number → typed text or chosen letter. */
 export type Answers = Record<number, string>
 
+/** What a question's review needs, in Listening and Reading. */
+export interface QBase {
+  n: number
+  mark: Mark
+  given: string
+  /** the correct answer as shown in review */
+  expected: string
+  explain: string
+}
+
 export interface QResult {
   n: number
   kind: Group['kind']

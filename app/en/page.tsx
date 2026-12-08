@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link'
-import { BookOpen, ChevronRight, Headphones, Layers } from 'lucide-react'
+import { BookOpen, ChevronRight, FileText, Headphones, Layers } from 'lucide-react'
 import { Logo } from '@/components/learn/Logo'
 import { CourseSwitcher, Heading, ProgressRow, RowLink, Section, StreakChip } from '@/components/learn/ui'
 import { EnContextCard, EnTodayCard } from '@/components/en/EnToday'
@@ -13,13 +13,13 @@ import { overallBand } from '@/lib/en/score'
 import { destination } from '@/lib/en/targets'
 import { EN_CATEGORIES } from '@/lib/en/content'
 import { nextGrammarTopic } from '@/lib/en/progress'
-import { nextListening } from '@/lib/en/tes/store'
+import { nextListening, nextReading } from '@/lib/en/tes/store'
 
 const fmt = (b: number) => b.toFixed(1).replace('.', ',')
 
 /** Klar English home — same sections as Klar Deutsch: Hari ini · Target · Lanjut grammar · Kosakata. */
 export default function EnHome() {
-  const data = useProgress(() => ({ p: getEnProfile(), next: nextGrammarTopic(), listening: nextListening() }))
+  const data = useProgress(() => ({ p: getEnProfile(), next: nextGrammarTopic(), listening: nextListening(), reading: nextReading() }))
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const p = data.p
   const d = destination(p.destination)
@@ -71,6 +71,12 @@ export default function EnHome() {
           icon={<Headphones size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
           title={data.listening.title}
           subtitle={data.listening.subtitle}
+        />
+        <RowLink
+          href={data.reading.href}
+          icon={<FileText size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
+          title={data.reading.title}
+          subtitle={data.reading.subtitle}
         />
       </Section>
 

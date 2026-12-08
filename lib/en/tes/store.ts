@@ -4,6 +4,7 @@
  */
 import { readKey, writeKey } from '@/lib/learn/storage'
 import { LISTENING } from './listening'
+import { DRILLS, READING } from './reading'
 
 export interface ListeningSim {
   id: string // ISO timestamp of completion
@@ -62,4 +63,56 @@ export function nextListening(s = getListeningResults()): { href: string; title:
   const untested = LISTENING.find((t) => !s.sims.some((x) => x.set === t.id))
   const t = untested ?? LISTENING[0]
   return { href: `/en/tes/listening/${t.id}`, title: `Simulasi Listening ${t.title}`, subtitle: sum.latest ? `Band terakhir ${fmt(sum.latest.band)}` : '40 soal, diputar sekali' }
+}
+
+/* ── Reading (General Training) ───────────────────────── */
+
+export interface ReadingSim {
+  id: string // ISO timestamp of completion
+  set: string
+  raw: number // out of 40
+  band: number
+  bySection: number[] // correct per section (14, 13, 13)
+  minutes: number // time used
+}
+
+const READING_KEY = 'en:exam:reading'
+
+export function getReadingResults(): ExamState<ReadingSim> {
+  const s = readKey<ExamState<ReadingSim>>(READING_KEY, { practice: {}, sims: [] })
+  return { practice: s.practice ?? {}, sims: s.sims ?? [] }
+}
+
+/** `${set}:s${n}` for a test section, `drill:${id}` for a B1 drill. */
+export const readingKey = (set: string, section: number | string) => (set === 'drill' ? `drill:${section}` : `${set}:s${section}`)
+
+/** Best % per section or drill. */
+export function recordReadingPractice(key: string, correct: number, total: number) {
+  const s = getReadingResults()
+  const pct = Math.round((correct / Math.max(1, total)) * 100)
+  if (s.practice[key] && s.practice[key].best >= pct) return
+  writeKey(READING_KEY, { ...s, practice: { ...s.practice, [key]: { best: pct, at: new Date().toISOString() } } })
+}
+
+export function recordReadingSim(set: string, raw: number, band: number, bySection: number[], minutes: number): ReadingSim {
+  const s = getReadingResults()
+  const r: ReadingSim = { id: new Date().toISOString(), set, raw, band, bySection, minutes }
+  writeKey(READING_KEY, { ...s, sims: [r, ...s.sims].slice(0, 30) })
+  return r
+}
+
+export function readingSummary(s = getReadingResults()) {
+  const latest = s.sims[0] ?? null
+  const best = s.sims.reduce<ReadingSim | null>((b, x) => (!b || x.raw > b.raw ? x : b), null)
+  return { latest, best, count: s.sims.length }
+}
+
+/** What to do next in Reading: the B1 drills first, then a full simulation of each set. */
+export function nextReading(s = getReadingResults()): { href: string; title: string; subtitle: string } {
+  const sum = readingSummary(s)
+  const fmt = (b: number) => b.toFixed(1).replace('.', ',')
+  const drill = DRILLS.find((d) => !s.practice[readingKey('drill', d.id)])
+  if (drill) return { href: `/en/tes/reading/dasar/${drill.id}`, title: `Reading dasar · ${drill.title}`, subtitle: 'Teks pendek B1 + tips cara mengerjakan' }
+  const t = READING.find((x) => !s.sims.some((y) => y.set === x.id)) ?? READING[0]
+  return { href: `/en/tes/reading/${t.id}`, title: `Simulasi Reading ${t.title}`, subtitle: sum.latest ? `Band terakhir ${fmt(sum.latest.band)}` : '40 soal, 60 menit · perkiraan band' }
 }

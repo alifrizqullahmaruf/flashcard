@@ -235,7 +235,9 @@ Dua set per modul. Konten: audit bahasa sebelum rilis.
    - 4 bagian sesuai format; dialog 2–3 suara.
    - Isian dengan batas kata, peta/denah, menjodohkan.
    - Mode ujian: putar 1×. Mode latihan: ulang + transkrip.
-2. **Reading GT (1 sesi)**
+2. **Reading GT (1 sesi)** ✅ (9 Des 2026)
+   - **Hasil:** 2 set × 3 section (14/13/13 soal, ±2.160 kata per set) + 7 latihan dasar B1 (satu jenis soal per teks pendek, tips bahasa Indonesia), `lib/en/tes/reading`, spesifikasi `05-spec-reading.md`. Setiap set memuat ketujuh jenis soal (TFNG, judul paragraf, informasi di paragraf, menjodohkan, pilihan ganda, pilih dua, isian/jawaban singkat). Diaudit reviewer terpisah.
+   - Layar HP: tab Teks/Soal + tab per teks, ketuk kalimat untuk menandai, timer 60 menit (habis → langsung dinilai), rapor raw/40 → band GT + per section + per jenis soal, pembahasan dengan "Lihat di teks" yang menyorot kalimat bukti. Latihan per section tanpa waktu. Hasil di `en:exam:reading` (tersinkron), tampil di Tes, Progress, Beranda. Cek: `npx tsx scripts/en-reading/validate.ts` + `tests/unit/en-reading.test.ts`.
    - S1–S3 sesuai format; semua jenis soal resmi.
    - Panel teks + soal, highlight.
    - Penjelasan jawaban menunjuk kalimat di teks (terutama Not Given).
