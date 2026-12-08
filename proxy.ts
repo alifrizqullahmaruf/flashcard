@@ -17,7 +17,7 @@ export function proxy(request: NextRequest) {
   }
 
   // Klar Deutsch and Klar English require an account (Google). The offline fallback page stays public.
-  if (/^\/(de|mulai|en)(\/|$)/.test(pathname)) {
+  if (/^\/(de|mulai|en|ja)(\/|$)/.test(pathname)) {
     if (session || pathname === '/de/offline') return NextResponse.next()
     const url = new URL('/masuk', request.url)
     url.searchParams.set('next', pathname + request.nextUrl.search)
