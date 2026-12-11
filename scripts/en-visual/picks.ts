@@ -115,7 +115,75 @@ export const EMOJI: Record<string, string> = {
   Hi: '👋', signature: '✍️',
   // society
   police: '👮', law: '⚖️', 'society/court': '🧑‍⚖️?', urban: '🏙️', rural: '🏞️?', 'public transport': '🚌',
-  'artificial intelligence': '🤖', statistics: '📊', trend: '📈', surveillance: '📹?', 'state school': '🏫?',
+  'artificial intelligence': '🤖', statistics: '📊', trend: '📈', surveillance: '📹?',   'state school': '🏫?',
+
+  // ---- expanded concrete coverage (reviewed by hand) ----
+  // time-numbers
+  hour: '🕐', minute: '⏱️', duration: '⏳', daily: '📆', weekly: '🗓️', measurement: '📐',
+  // personal
+  household: '🏠', appearance: '🪞',
+  // housing
+  garden: '🌳', mattress: '🛏️', storage: '🗃️', 'chest of drawers': '🗄️',
+  // transport
+  'pedestrian crossing': '🚸', directions: '🧭', exit: '🚪', fine: '💸', 'replacement bus': '🚌',
+  // travel
+  booking: '📆', hostel: '🛏️', passport: '🪪', souvenir: '🎁', landmark: '🗼', sightseeing: '📸',
+  'baggage reclaim': '🛄', 'duty-free': '🛍️',
+  // shopping
+  refund: '💸', voucher: '🎟️', 'opening hours': '🕒', 'free of charge': '🆓', postage: '📮',
+  material: '🧵', 'second-hand': '♻️', warranty: '📜?',
+  // money
+  savings: '🐷', insurance: '🛡️', 'expiry date': '📅', fee: '💸',
+  // health
+  asthma: '🫁', stitches: '🧵', ankle: '🦶', appointment: '📅', prescription: '📝', 'mental health': '🧠',
+  // leisure
+  pitch: '⚽?', court: '🎾?', 'rowing machine': '🚣?', 'sports hall': '🏟️?',
+  'book club': '📖', 'day out': '🎡', quiz: '❓',
+  // courses
+  classroom: '🏫', dictionary: '📖', worksheet: '📄', research: '🔬', presentation: '📊',
+  // community
+  'town hall': '🏛️', 'food bank': '🥫', pothole: '🕳️', litter: '🚯', photocopier: '🖨️',
+  'notice board': '📌?', 'bus shelter': '🚏?', neighbourhood: '🏡',
+  // food
+  menu: '📋', 'café': '☕', pork: '🐖', lamb: '🐑', alcohol: '🍷', recipe: '📖',
+  vegetarian: '🥗', vegan: '🌱', 'main course': '🍛', lunch: '🥪', dinner: '🍲',
+  snack: '🍿', tip: '💵', roast: '🍗?', sparkling: '🫧', fresh: '🥬', frozen: '🧊',
+  // events
+  festival: '🎪', fair: '🎡', gig: '🎸', stage: '🎭', entrance: '🚪', refreshments: '🥤', speech: '🎤',
+  // repairs
+  flood: '🌊', heating: '♨️?', freezer: '❄️', cooker: '🍳?', 'extractor fan': '🌀?',
+  meter: '⏲️?', 'spare part': '⚙️', thermostat: '🌡️',
+  // environment
+  frost: '❄️', humid: '💦', climate: '🌍', wildlife: '🦌', nature: '🌿', deforestation: '🪓?',
+  'natural disaster': '🌪️', drought: '🏜️', breeze: '🍃', 'carbon footprint': '👣',
+  endangered: '🐼', extinct: '🦕',
+  // technology
+  charger: '🔌', software: '💿', 'IT support': '🧑‍💻', network: '🕸️', profile: '👤',
+  // verbs
+  'focus on': '🎯', solve: '🧩', protect: '🛡️', receive: '📥', increase: '📈', reduce: '📉',
+  suggest: '💡', remove: '🗑️', store: '📦', discover: '🔍', organise: '📋', warn: '⚠️',
+  // jobs
+  CV: '📄', 'cover letter': '✉️', 'job offer': '📨', deadline: '⏳', uniform: '👔',
+  engineer: '🧑‍🔧', advert: '📰',
+  // workplace
+  premises: '🏢', paperwork: '📄', newsletter: '📰', storeroom: '📦', 'key holder': '🔑',
+  // safety
+  'safety boots': '🥾', harness: '🪢', scaffolding: '🏗️', forklift: '🚜', defibrillator: '🫀',
+  'ear defenders': '🎧', signage: '🪧', ventilation: '🌀', machinery: '⚙️',
+  sharp: '🔪', 'assembly point': '🚩',
+  // training
+  workshop: '🛠️', 'e-learning': '💻', theory: '📖', trainee: '🧑‍🎓', trainer: '🧑‍🏫',
+  // meetings
+  agenda: '📋', minutes: '📝', 'conference call': '📞', 'time zone': '🌍', slide: '📊',
+  // customers
+  questionnaire: '📋', 'call centre': '🎧', interpreter: '🗣️', 'suggestion box': '📥',
+  // business
+  catalogue: '📖', logistics: '🚚', retail: '🏬', chain: '⛓️', 'trade fair': '🎪',
+  // contracts
+  contract: '📄', salary: '💷', payslip: '🧾', overtime: '⏰', shift: '🕒', payday: '📅',
+  retirement: '👴', 'holiday entitlement': '🏖️',
+  // society
+  community: '🏘️',
 }
 
 /** Number words (and units/clock times that read best as written numbers). */

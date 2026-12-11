@@ -1162,7 +1162,7 @@
   "icon": "balance-scale"
  },
  "court|pengadilan": {
-  "icon": "judge",
+  "icon": "tennis",
   "doubt": true
  },
  "urban|perkotaan": {
@@ -1191,6 +1191,550 @@
  "state school|sekolah negeri": {
   "icon": "school",
   "doubt": true
+ },
+ "hour|jam (durasi)": {
+  "icon": "one-oclock"
+ },
+ "minute|menit": {
+  "icon": "stopwatch"
+ },
+ "duration|durasi; lamanya": {
+  "icon": "hourglass-not-done"
+ },
+ "daily|harian; setiap hari": {
+  "icon": "tear-off-calendar"
+ },
+ "weekly|mingguan": {
+  "icon": "spiral-calendar"
+ },
+ "measurement|ukuran; pengukuran": {
+  "icon": "triangular-ruler"
+ },
+ "household|rumah tangga, seisi rumah": {
+  "icon": "house"
+ },
+ "appearance|penampilan": {
+  "icon": "mirror"
+ },
+ "garden|kebun, halaman": {
+  "icon": "deciduous-tree"
+ },
+ "mattress|kasur": {
+  "icon": "bed"
+ },
+ "storage|ruang penyimpanan": {
+  "icon": "card-file-box"
+ },
+ "storage|penyimpanan, memori": {
+  "icon": "card-file-box"
+ },
+ "chest of drawers|lemari laci": {
+  "icon": "file-cabinet"
+ },
+ "pedestrian crossing|penyeberangan jalan, zebra cross": {
+  "icon": "children-crossing"
+ },
+ "directions|petunjuk arah": {
+  "icon": "compass"
+ },
+ "exit|pintu keluar; jalan keluar": {
+  "icon": "door"
+ },
+ "fine|denda": {
+  "icon": "money-with-wings"
+ },
+ "replacement bus|bus pengganti": {
+  "icon": "bus"
+ },
+ "booking|pemesanan": {
+  "icon": "tear-off-calendar"
+ },
+ "hostel|hostel, penginapan murah": {
+  "icon": "bed"
+ },
+ "passport|paspor": {
+  "icon": "identification-card"
+ },
+ "souvenir|oleh-oleh, cendera mata": {
+  "icon": "wrapped-gift"
+ },
+ "landmark|tengara, bangunan terkenal": {
+  "icon": "tokyo-tower"
+ },
+ "sightseeing|jalan-jalan melihat tempat wisata": {
+  "icon": "camera-with-flash"
+ },
+ "baggage reclaim|tempat pengambilan bagasi": {
+  "icon": "baggage-claim"
+ },
+ "duty-free|bebas bea": {
+  "icon": "shopping-bags"
+ },
+ "refund|pengembalian uang; mengembalikan uang": {
+  "icon": "money-with-wings"
+ },
+ "voucher|voucher, kupon": {
+  "icon": "admission-tickets"
+ },
+ "opening hours|jam buka": {
+  "icon": "three-oclock"
+ },
+ "free of charge|gratis, tanpa biaya": {
+  "icon": "free-button"
+ },
+ "postage|ongkos kirim": {
+  "icon": "postbox"
+ },
+ "material|bahan": {
+  "icon": "thread"
+ },
+ "second-hand|bekas": {
+  "icon": "recycling-symbol"
+ },
+ "warranty|garansi (tertulis)": {
+  "icon": "scroll",
+  "doubt": true
+ },
+ "savings|tabungan": {
+  "icon": "pig-face"
+ },
+ "insurance|asuransi": {
+  "icon": "shield"
+ },
+ "expiry date|tanggal kedaluwarsa": {
+  "icon": "calendar"
+ },
+ "fee|biaya": {
+  "icon": "money-with-wings"
+ },
+ "asthma|asma": {
+  "icon": "lungs"
+ },
+ "stitches|jahitan (luka)": {
+  "icon": "thread"
+ },
+ "ankle|pergelangan kaki": {
+  "icon": "foot"
+ },
+ "appointment|janji temu": {
+  "icon": "calendar"
+ },
+ "prescription|resep dokter": {
+  "icon": "memo"
+ },
+ "mental health|kesehatan mental": {
+  "icon": "brain"
+ },
+ "pitch|lapangan (sepak bola)": {
+  "icon": "soccer-ball",
+  "doubt": true
+ },
+ "court|lapangan (tenis, badminton)": {
+  "icon": "tennis",
+  "doubt": true
+ },
+ "rowing machine|mesin dayung": {
+  "icon": "person-rowing-boat",
+  "doubt": true
+ },
+ "sports hall|gedung olahraga": {
+  "icon": "stadium",
+  "doubt": true
+ },
+ "book club|klub buku": {
+  "icon": "open-book"
+ },
+ "day out|jalan-jalan sehari": {
+  "icon": "ferris-wheel"
+ },
+ "quiz|kuis": {
+  "icon": "red-question-mark"
+ },
+ "classroom|ruang kelas": {
+  "icon": "school"
+ },
+ "dictionary|kamus": {
+  "icon": "open-book"
+ },
+ "worksheet|lembar kerja": {
+  "icon": "page-facing-up"
+ },
+ "research|penelitian; riset": {
+  "icon": "microscope"
+ },
+ "presentation|presentasi": {
+  "icon": "bar-chart"
+ },
+ "town hall|balai kota": {
+  "icon": "classical-building"
+ },
+ "food bank|bank makanan": {
+  "icon": "canned-food"
+ },
+ "pothole|lubang di jalan": {
+  "icon": "hole"
+ },
+ "litter|sampah berserakan; membuang sampah sembarangan": {
+  "icon": "no-littering"
+ },
+ "photocopier|mesin fotokopi": {
+  "icon": "printer"
+ },
+ "notice board|papan pengumuman": {
+  "icon": "pushpin",
+  "doubt": true
+ },
+ "bus shelter|halte bus beratap": {
+  "icon": "bus-stop",
+  "doubt": true
+ },
+ "neighbourhood|lingkungan tempat tinggal": {
+  "icon": "house-with-garden"
+ },
+ "menu|menu; daftar makanan": {
+  "icon": "clipboard"
+ },
+ "café|kafe; kedai": {
+  "icon": "hot-beverage"
+ },
+ "pork|daging babi": {
+  "icon": "pig"
+ },
+ "lamb|daging domba muda; anak domba": {
+  "icon": "ewe"
+ },
+ "alcohol|alkohol": {
+  "icon": "wine-glass"
+ },
+ "recipe|resep (masakan)": {
+  "icon": "open-book"
+ },
+ "vegetarian|vegetarian (tanpa daging)": {
+  "icon": "green-salad"
+ },
+ "vegan|vegan (tanpa produk hewani)": {
+  "icon": "seedling"
+ },
+ "main course|hidangan utama": {
+  "icon": "curry-rice"
+ },
+ "lunch|makan siang": {
+  "icon": "sandwich"
+ },
+ "dinner|makan malam": {
+  "icon": "pot-of-food"
+ },
+ "snack|camilan; kudapan": {
+  "icon": "popcorn"
+ },
+ "tip|uang tip": {
+  "icon": "dollar-banknote"
+ },
+ "roast|memanggang (di oven); panggang": {
+  "icon": "poultry-leg",
+  "doubt": true
+ },
+ "sparkling|bersoda (air)": {
+  "icon": "bubbles"
+ },
+ "fresh|segar": {
+  "icon": "leafy-green"
+ },
+ "frozen|beku": {
+  "icon": "ice"
+ },
+ "festival|festival": {
+  "icon": "circus-tent"
+ },
+ "fair|pameran; bazar": {
+  "icon": "ferris-wheel"
+ },
+ "fair|adil; lumayan": {
+  "icon": "ferris-wheel"
+ },
+ "gig|pertunjukan musik (kecil)": {
+  "icon": "guitar"
+ },
+ "stage|panggung": {
+  "icon": "performing-arts"
+ },
+ "entrance|pintu masuk": {
+  "icon": "door"
+ },
+ "refreshments|hidangan ringan; minuman": {
+  "icon": "cup-with-straw"
+ },
+ "speech|pidato; sambutan": {
+  "icon": "microphone"
+ },
+ "flood|banjir; membanjiri": {
+  "icon": "water-wave"
+ },
+ "heating|pemanas (ruangan)": {
+  "icon": "hot-springs",
+  "doubt": true
+ },
+ "freezer|freezer, lemari pembeku": {
+  "icon": "snowflake"
+ },
+ "cooker|kompor (dengan oven)": {
+  "icon": "cooking",
+  "doubt": true
+ },
+ "extractor fan|kipas penghisap (exhaust)": {
+  "icon": "cyclone",
+  "doubt": true
+ },
+ "meter|meteran (listrik/gas/air)": {
+  "icon": "timer-clock",
+  "doubt": true
+ },
+ "spare part|suku cadang": {
+  "icon": "gear"
+ },
+ "thermostat|termostat": {
+  "icon": "thermometer"
+ },
+ "frost|embun beku": {
+  "icon": "snowflake"
+ },
+ "humid|lembap; gerah": {
+  "icon": "sweat-droplets"
+ },
+ "climate|iklim": {
+  "icon": "globe-showing-europe-africa"
+ },
+ "wildlife|satwa liar": {
+  "icon": "deer"
+ },
+ "nature|alam": {
+  "icon": "herb"
+ },
+ "deforestation|penggundulan hutan": {
+  "icon": "axe",
+  "doubt": true
+ },
+ "natural disaster|bencana alam": {
+  "icon": "tornado"
+ },
+ "drought|kekeringan; kemarau panjang": {
+  "icon": "desert"
+ },
+ "breeze|angin sepoi-sepoi": {
+  "icon": "leaf-fluttering-in-wind"
+ },
+ "carbon footprint|jejak karbon": {
+  "icon": "footprints"
+ },
+ "endangered|terancam punah": {
+  "icon": "panda"
+ },
+ "extinct|punah": {
+  "icon": "sauropod"
+ },
+ "charger|pengisi daya, charger": {
+  "icon": "electric-plug"
+ },
+ "software|perangkat lunak": {
+  "icon": "optical-disk"
+ },
+ "IT support|dukungan TI, bagian TI": {
+  "icon": "technologist"
+ },
+ "network|jaringan": {
+  "icon": "spider-web"
+ },
+ "profile|profil": {
+  "icon": "bust-in-silhouette"
+ },
+ "focus on|berfokus pada": {
+  "icon": "bullseye"
+ },
+ "solve|memecahkan; menyelesaikan": {
+  "icon": "puzzle-piece"
+ },
+ "protect|melindungi": {
+  "icon": "shield"
+ },
+ "receive|menerima": {
+  "icon": "inbox-tray"
+ },
+ "increase|menaikkan; meningkat": {
+  "icon": "chart-increasing"
+ },
+ "reduce|mengurangi; menurunkan": {
+  "icon": "chart-decreasing"
+ },
+ "suggest|menyarankan; mengusulkan": {
+  "icon": "light-bulb"
+ },
+ "remove|melepas; menghapus; memindahkan": {
+  "icon": "wastebasket"
+ },
+ "store|menyimpan": {
+  "icon": "package"
+ },
+ "discover|menemukan; mengetahui": {
+  "icon": "magnifying-glass-tilted-left"
+ },
+ "organise|mengatur; menyelenggarakan": {
+  "icon": "clipboard"
+ },
+ "warn|memperingatkan": {
+  "icon": "warning"
+ },
+ "CV|CV, daftar riwayat hidup": {
+  "icon": "page-facing-up"
+ },
+ "cover letter|surat lamaran, surat pengantar": {
+  "icon": "envelope"
+ },
+ "job offer|tawaran kerja": {
+  "icon": "incoming-envelope"
+ },
+ "deadline|batas waktu, tenggat": {
+  "icon": "hourglass-not-done"
+ },
+ "uniform|seragam": {
+  "icon": "necktie"
+ },
+ "engineer|insinyur; teknisi": {
+  "icon": "mechanic"
+ },
+ "advert|iklan": {
+  "icon": "newspaper"
+ },
+ "premises|lokasi/gedung usaha": {
+  "icon": "office-building"
+ },
+ "paperwork|urusan administrasi; dokumen": {
+  "icon": "page-facing-up"
+ },
+ "newsletter|buletin; nawala": {
+  "icon": "newspaper"
+ },
+ "storeroom|gudang; ruang penyimpanan": {
+  "icon": "package"
+ },
+ "key holder|pemegang kunci": {
+  "icon": "key"
+ },
+ "safety boots|sepatu keselamatan": {
+  "icon": "hiking-boot"
+ },
+ "harness|sabuk pengaman tubuh": {
+  "icon": "knot"
+ },
+ "scaffolding|perancah": {
+  "icon": "building-construction"
+ },
+ "forklift|forklift": {
+  "icon": "tractor"
+ },
+ "defibrillator|defibrilator (AED)": {
+  "icon": "anatomical-heart"
+ },
+ "ear defenders|pelindung telinga (headset)": {
+  "icon": "headphone"
+ },
+ "signage|rambu-rambu; papan tanda": {
+  "icon": "placard"
+ },
+ "ventilation|ventilasi": {
+  "icon": "cyclone"
+ },
+ "machinery|mesin-mesin": {
+  "icon": "gear"
+ },
+ "sharp|tajam": {
+  "icon": "kitchen-knife"
+ },
+ "assembly point|titik kumpul": {
+  "icon": "triangular-flag"
+ },
+ "workshop|lokakarya; bengkel kerja": {
+  "icon": "hammer-and-wrench"
+ },
+ "e-learning|pembelajaran daring": {
+  "icon": "laptop"
+ },
+ "theory|teori": {
+  "icon": "open-book"
+ },
+ "trainee|peserta pelatihan, karyawan magang": {
+  "icon": "student"
+ },
+ "trainer|pelatih, instruktur": {
+  "icon": "teacher"
+ },
+ "agenda|susunan acara rapat": {
+  "icon": "clipboard"
+ },
+ "minutes|notulen rapat": {
+  "icon": "memo"
+ },
+ "conference call|panggilan konferensi": {
+  "icon": "telephone-receiver"
+ },
+ "time zone|zona waktu": {
+  "icon": "globe-showing-europe-africa"
+ },
+ "slide|slide, halaman presentasi": {
+  "icon": "bar-chart"
+ },
+ "questionnaire|kuesioner, angket": {
+  "icon": "clipboard"
+ },
+ "call centre|pusat panggilan": {
+  "icon": "headphone"
+ },
+ "interpreter|juru bahasa (lisan)": {
+  "icon": "speaking-head"
+ },
+ "suggestion box|kotak saran": {
+  "icon": "inbox-tray"
+ },
+ "catalogue|katalog": {
+  "icon": "open-book"
+ },
+ "logistics|logistik": {
+  "icon": "delivery-truck"
+ },
+ "retail|ritel, eceran": {
+  "icon": "department-store"
+ },
+ "chain|jaringan (toko/hotel)": {
+  "icon": "chains"
+ },
+ "trade fair|pameran dagang": {
+  "icon": "circus-tent"
+ },
+ "contract|kontrak": {
+  "icon": "page-facing-up"
+ },
+ "salary|gaji (tetap)": {
+  "icon": "pound-banknote"
+ },
+ "payslip|slip gaji": {
+  "icon": "receipt"
+ },
+ "overtime|lembur": {
+  "icon": "alarm-clock"
+ },
+ "shift|giliran kerja; sif": {
+  "icon": "three-oclock"
+ },
+ "payday|hari gajian": {
+  "icon": "calendar"
+ },
+ "retirement|masa pensiun": {
+  "icon": "old-man"
+ },
+ "holiday entitlement|jatah cuti": {
+  "icon": "beach-with-umbrella"
+ },
+ "community|masyarakat; komunitas": {
+  "icon": "houses"
  },
  "zero|nol": {
   "number": "0"
