@@ -1,7 +1,9 @@
 # Rencana — Klar 日本語: persiapan JFT-Basic A2 untuk kerja
 
 - Versi 1 (9 Des 2026). Rute `/ja`, prefix data `ja:`.
-- Status: **Fase 1 selesai** (belum di-commit).
+- Status: **Fase 1 selesai & sudah di `main`** (commit `7a955e5`).
+- Fase 1.5 (paritas dengan Klar Deutsch/English): unduh offline (`/ja/offline` + tombol di Progress), readiness 50% kata matang + 50% pola dikuasai, manifest PWA netral untuk semua kursus.
+- Fase 2 (selesai): contoh kalimat + furigana untuk seluruh 198 kata, Latihan konteks (`/ja/konteks`: rumpang & dikte), Dialog per deck (12 deck), latihan JFT per bagian (`/ja/tes/latihan/[section]`), tanggal tes & hitung mundur.
 
 ## Tujuan
 Pekerja Indonesia lulus **JFT-Basic A2.2 (skor 200+)**, syarat bahasa visa kerja SSW (Tokutei Ginou).
@@ -31,15 +33,16 @@ Pekerja Indonesia lulus **JFT-Basic A2.2 (skor 200+)**, syarat bahasa visa kerja
 | Bagian | Isi |
 |---|---|
 | Inti | `COURSES` + `'ja'`; `lib/ja/text.ts` (furigana `漢字[かんじ]`, cloze `{{は}}`, romaji, normalisasi kana); `Word.ruby` |
-| Kartu | 4 deck kana + 12 deck A1/A2.1/A2.2 (406 kartu), furigana di judul kartu, baris romaji, mode ketik kana; kanji per deck + urutan goresan |
-| Materi | 5 topik: partikel (A1); izin/larangan, keinginan/urutan (A2.1); syarat/bantuan, ungkapan kerja (A2.2) |
-| Tes | Simulasi 4 bagian (32 soal, 45 dtk/soal), level materi A1/A2.1/A2.2, riwayat `ja:exam:jft` |
-| Lainnya | Onboarding (target, mulai dari kana/A1, kecepatan), Beranda, Hari ini, Progress (siap = kata ≥ 21 hari), tabel kana, kredit |
-| Kode bersama | `CourseApi.typed` (penilaian ketik per kursus), tombol huruf khusus dari `grammar.typingKeys` |
+| Kartu | 4 deck kana + 12 deck A1/A2.1/A2.2 (406 kartu), furigana di judul kartu, baris romaji, mode ketik kana; kanji per deck + urutan goresan; contoh kalimat + furigana untuk seluruh 198 kata; tab Dialog (12 deck) |
+| Materi | 10 topik: partikel & kata sifat (A1); izin, keinginan/urutan, bentuk biasa, perbandingan (A2.1); syarat/bantuan, ungkapan kerja, potensial, penghitung (A2.2) |
+| Konteks | `/ja/konteks`: kalimat rumpang & dikte dari kalimat contoh kata yang sudah dipelajari |
+| Tes | Simulasi 4 bagian (32 soal, 45 dtk/soal) + latihan per bagian dengan skor terbaik, level materi A1/A2.1/A2.2, riwayat `ja:exam:jft` |
+| Lainnya | Onboarding (target, mulai dari kana/A1, kecepatan, tanggal tes + hitung mundur), Beranda, Hari ini, Progress (siap = 50% kata matang + 50% pola), tabel kana, kredit, unduh offline |
+| Kode bersama | `CourseApi.typed` (penilaian ketik per kursus), tombol huruf khusus dari `grammar.typingKeys`, `CourseApi.loadDialogs`, marka kata dialog Jepang |
 
 ## Fase berikutnya (usulan)
-1. Kalimat contoh per kata (mengaktifkan Latihan konteks dan Dialog).
-2. Audio rekaman (Piper/VOICEVOX dengan lisensi yang cocok) menggantikan suara perangkat.
+1. ~~Kalimat contoh per kata~~ (selesai) dan ~~Dialog~~ (selesai, masih memakai suara perangkat).
+2. Audio rekaman (Piper/VOICEVOX dengan lisensi yang cocok) menggantikan suara perangkat, termasuk dialog.
 3. Konten lanjutan: lebih banyak deck A2.1/A2.2 (±1.000 kata), teks bacaan panjang (pengumuman, jadwal, papan tanda).
-4. Listening berbentuk percakapan pendek, bukan hanya kata.
+4. Listening berbentuk percakapan pendek bernaik audio, bukan hanya kata.
 5. Latihan menulis kanji (trace).

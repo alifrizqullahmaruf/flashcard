@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ChevronRight, Lock } from 'lucide-react'
 import { CATEGORIES, LEVELS, type Category } from '@/lib/de/content'
 import { CategoryIcon } from '@/components/de/icons'
+import { DeckProgressBar, LevelProgressBar } from '@/components/learn/CourseProgress'
 
 /** Theme groups so a long category list stays scannable. Unknown slugs fall into "Lainnya". */
 const GROUPS: { label: string; slugs: string[] }[] = [
@@ -32,6 +33,7 @@ export default function KartuPage() {
       {LEVELS.map((lv) => {
         const cats = CATEGORIES[lv.id]
         const total = cats.reduce((n, c) => n + c.words.length, 0)
+        const progressCats = cats.map((c) => ({ slug: c.slug, words: c.words.map((w) => w.de) }))
         return (
           <section key={lv.id} className="flex flex-col gap-3">
             <div className="flex items-baseline gap-2">
@@ -40,6 +42,7 @@ export default function KartuPage() {
                 {cats.length ? `${cats.length} kategori · ${total} kata` : <><Lock size={13} />Segera hadir</>}
               </span>
             </div>
+            <LevelProgressBar level={lv.id} cats={progressCats} />
             {grouped(cats).map((g) => (
               <div key={g.label} className="flex flex-col gap-2">
                 <p className="de-label">{g.label}</p>
@@ -50,6 +53,9 @@ export default function KartuPage() {
                       <div className="flex-1 min-w-0">
                         <p className="font-medium leading-tight">{c.title}</p>
                         <p className="text-[13px] text-ink-subtle">{c.titleDe} · {c.words.length} kata</p>
+                        <span className="mt-1.5 block">
+                          <DeckProgressBar level={lv.id} cat={{ slug: c.slug, words: c.words.map((w) => w.de) }} />
+                        </span>
                       </div>
                       <ChevronRight className="text-ink-subtle" size={18} />
                     </Link>

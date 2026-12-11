@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { geist } from '@/lib/de/font'
 import DeNav from '@/components/de/DeNav'
 import { PwaRegister } from '@/components/de/Pwa'
+import { EngagementToasts } from '@/components/learn/Engagement'
 import { AccountGate } from '@/components/de/Account'
 
 
@@ -21,6 +22,7 @@ export default function DeLayout({ children }: { children: React.ReactNode }) {
       <DeNav />
       <PwaRegister />
       <AccountGate />
+      <EngagementToasts />
     </div>
   )
 }

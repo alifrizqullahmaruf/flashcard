@@ -3,7 +3,7 @@ import { isSyncKey } from '@/lib/learn/keys'
 import { kanjiChars, normalizeKana, parseRuby, romajiOf, sameKana, stripMarkup, toSpokenText, typedToKana } from '@/lib/ja/text'
 import { JA_CATEGORIES, buildJaPron, readingOf } from '@/lib/ja/content'
 import { JA_GRAMMAR, JA_PRACTICE } from '@/lib/ja/grammar'
-import { EXAM_SECTIONS, buildExam, scoreExam } from '@/lib/ja/exam'
+import { EXAM_SECTIONS, buildExam, buildSectionPractice, estimateLevel, scoreExam } from '@/lib/ja/exam'
 import { JA_LEVELS } from '@/lib/ja/levels'
 
 /** Deterministic rng for exam tests. */
@@ -69,11 +69,29 @@ describe('Japanese decks', () => {
   it('romaji line exists for every non-kana word, never for kana drills', () => {
     const pron = buildJaPron()
     expect(pron['学生']).toEqual(['gakusei', 'がくせい'])
+    expect(pron['こんにちは'][0]).toBe('konnichiwa')
+    expect(pron['こんばんは'][0]).toBe('konbanwa')
     expect(pron['あ']).toBeUndefined()
     for (const lv of ['a1', 'a21', 'a22'] as const) for (const c of JA_CATEGORIES[lv]) for (const w of c.words) expect(pron[w.de], w.de).toBeTruthy()
   })
   it('hints never contain raw furigana markup', () => {
     for (const cats of Object.values(JA_CATEGORIES)) for (const c of cats) for (const w of c.words) expect(w.hint ?? '', w.de).not.toMatch(/\[/)
+  })
+})
+
+describe('Japanese example sentences', () => {
+  it('every non-kana word has a sentence that contains its headword', () => {
+    for (const lv of ['a1', 'a21', 'a22'] as const)
+      for (const c of JA_CATEGORIES[lv])
+        for (const w of c.words) {
+          expect(w.example, w.de).toBeTruthy()
+          expect(w.exampleId, w.de).toBeTruthy()
+          expect(w.example, w.de).toContain(w.de)
+          if (w.exampleRuby) expect(stripMarkup(w.exampleRuby), w.de).toBe(w.example)
+        }
+  })
+  it('kana cards keep the example row empty (their romaji is the answer)', () => {
+    for (const c of JA_CATEGORIES.kana) for (const w of c.words) expect(w.example, w.de).toBe('')
   })
 })
 
@@ -131,6 +149,20 @@ describe('JFT-Basic simulation', () => {
     const { pct, bySection } = scoreExam(qs, {})
     expect(pct).toBe(0)
     expect(bySection.script.total).toBe(10)
+  })
+  it('builds per-section practice with the official section sizes', () => {
+    for (const s of EXAM_SECTIONS) {
+      const qs = buildSectionPractice('a22', s.id, seeded(11))
+      expect(qs.length, s.id).toBe(s.size)
+      expect(qs.every((q) => q.section === s.id), s.id).toBe(true)
+    }
+  })
+  it('estimates a JFT level from the simulation percentage, with a disclaimer', () => {
+    expect(estimateLevel(90).id).toBe('a22')
+    expect(estimateLevel(70).id).toBe('a21')
+    expect(estimateLevel(50).id).toBe('a1')
+    expect(estimateLevel(20).label).toBe('di bawah A1')
+    expect(estimateLevel(90).range).toBe('200–250')
   })
   it('results are synced under an accepted key', () => {
     expect(isSyncKey('ja:exam:jft')).toBe(true)

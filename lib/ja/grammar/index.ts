@@ -9,6 +9,11 @@ import * as izin from './izin'
 import * as harian from './harian'
 import * as lanjut from './lanjut'
 import * as ungkapan from './ungkapan'
+import * as sifat from './sifat'
+import * as biasa from './biasa'
+import * as perbandingan from './perbandingan'
+import * as potensial from './potensial'
+import * as penghitung from './penghitung'
 
 export type GrammarLevel = { id: string; label: string; exam: string; vocab: string; topics: GrammarTopic[] }
 
@@ -16,9 +21,21 @@ type Mod = { TOPIC: { slug: string; title: string; summary: string }; LESSON: st
 const topic = (m: Mod): GrammarTopic => ({ ...m.TOPIC, body: m.LESSON })
 
 const LEVELS: { id: string; label: string; exam: string; vocab: string; mods: Mod[] }[] = [
-  { id: 'a1', label: 'A1', exam: 'JFT-Basic 145–174', vocab: 'kalimat dasar', mods: [partikel] },
-  { id: 'a21', label: 'A2.1', exam: 'JFT-Basic 175–199', vocab: 'aturan & kegiatan sehari-hari', mods: [izin, harian] },
-  { id: 'a22', label: 'A2.2', exam: 'JFT-Basic 200+', vocab: 'instruksi kerja & ungkapan', mods: [lanjut, ungkapan] },
+  { id: 'a1', label: 'A1', exam: 'JFT-Basic 145–174', vocab: 'kalimat dasar', mods: [partikel, sifat] },
+  {
+    id: 'a21',
+    label: 'A2.1',
+    exam: 'JFT-Basic 175–199',
+    vocab: 'aturan & kegiatan sehari-hari',
+    mods: [izin, harian, biasa, perbandingan],
+  },
+  {
+    id: 'a22',
+    label: 'A2.2',
+    exam: 'JFT-Basic 200+',
+    vocab: 'instruksi kerja & ungkapan',
+    mods: [lanjut, ungkapan, potensial, penghitung],
+  },
 ]
 
 export const JA_GRAMMAR: GrammarLevel[] = LEVELS.map(({ mods, ...lv }) => ({ ...lv, topics: mods.map(topic) }))

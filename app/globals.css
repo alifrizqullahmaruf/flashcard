@@ -100,7 +100,8 @@ body {
   .pop-in,
   .flame-pulse,
   .wiggle,
-  .slide-up {
+  .slide-up,
+  .stagger-up > * {
     transition: none !important;
     animation: none !important;
   }
@@ -136,6 +137,18 @@ body {
 .slide-up {
   animation: slide-up 0.4s ease-out backwards;
 }
+
+/* Page entrance: each direct child slides up a little later than the one above. */
+.stagger-up > * {
+  animation: slide-up 0.4s ease-out backwards;
+}
+.stagger-up > *:nth-child(2) { animation-delay: 0.05s; }
+.stagger-up > *:nth-child(3) { animation-delay: 0.1s; }
+.stagger-up > *:nth-child(4) { animation-delay: 0.15s; }
+.stagger-up > *:nth-child(5) { animation-delay: 0.2s; }
+.stagger-up > *:nth-child(6) { animation-delay: 0.25s; }
+.stagger-up > *:nth-child(7) { animation-delay: 0.3s; }
+.stagger-up > *:nth-child(8) { animation-delay: 0.35s; }
 
 @keyframes flame-pulse {
   0%, 100% { transform: scale(1) rotate(-2deg); }
@@ -466,6 +479,7 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .flip-inner { transition: none; }
   .card-enter { animation: none !important; }
+  .tab-fade-in { animation: none !important; }
   .shake, .pop-good, .sheet-up, .confetti-piece { animation: none !important; }
   .confetti-piece { display: none; }
 }

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowLeft } from 'lucide-react'
 import DailySession from '@/components/de/DailySession'
+import { TrackLastRoute } from '@/components/learn/Engagement'
 
 export const metadata = { title: 'Hari ini' }
 
@@ -8,6 +9,7 @@ export const metadata = { title: 'Hari ini' }
 export default function JaHariIniPage() {
   return (
     <div className="flex flex-col gap-4">
+      <TrackLastRoute course="ja" route="/ja/hari-ini" />
       <Link href="/ja" className="text-sm font-extrabold text-ink-muted flex items-center gap-1 w-fit">
         <ArrowLeft size={16} strokeWidth={2.6} />
         Beranda

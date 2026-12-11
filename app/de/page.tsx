@@ -7,12 +7,13 @@ import { ContextCard, NextTopicCard, ReadinessRow, StreakChip, TodayCard } from 
 import { InstallCard } from '@/components/de/Pwa'
 import { AccountChip } from '@/components/de/Account'
 import { CourseSwitcher, Heading, Section } from '@/components/learn/ui'
+import { LevelChip, QuestsCard, ReminderBanner } from '@/components/learn/Engagement'
 
 export default function DeHome() {
   const a1 = LEVELS[0]
   const cats = CATEGORIES.a1
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-col gap-8 stagger-up">
       <header className="flex items-center justify-between">
         <Logo />
         <div className="flex items-center gap-4">
@@ -22,11 +23,18 @@ export default function DeHome() {
         </div>
       </header>
 
+      <ReminderBanner course="de" href="/de/hari-ini" />
+
       <section className="flex flex-col gap-3">
-        <Heading as="div" label="Heute" title="Hari ini" />
+        <div className="flex items-end justify-between gap-3">
+          <Heading as="div" label="Heute" title="Hari ini" />
+          <LevelChip course="de" href="/de/progress" />
+        </div>
         <TodayCard />
         <ContextCard />
       </section>
+
+      <QuestsCard course="de" />
 
       <InstallCard variant="home" />
 

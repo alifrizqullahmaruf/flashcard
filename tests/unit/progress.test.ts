@@ -71,7 +71,7 @@ describe('streak', () => {
     vi.setSystemTime(new Date('2026-11-25T09:00:00'))
     bumpStreak()
     bumpStreak() // same day: no double count
-    expect(getStreak()).toEqual({ count: 2, doneToday: true })
+    expect(getStreak()).toEqual({ count: 2, doneToday: true, best: 2, shields: 0 })
     vi.setSystemTime(new Date('2026-11-28T09:00:00'))
     expect(getStreak().count).toBe(0)
     bumpStreak()

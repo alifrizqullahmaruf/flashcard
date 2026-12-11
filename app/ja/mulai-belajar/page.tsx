@@ -22,6 +22,7 @@ export default function JaOnboarding() {
   const [target, setTarget] = useState<JaProfile['target'] | null>(existing?.target ?? null)
   const [start, setStart] = useState<JaProfile['start'] | null>(existing?.start ?? null)
   const [daily, setDaily] = useState<DailyPace>(existing?.dailyNew ?? 10)
+  const [examDate, setExamDate] = useState<string>(existing?.examDate ?? '')
 
   const isClient = useSyncExternalStore(
     () => () => {},
@@ -32,7 +33,7 @@ export default function JaOnboarding() {
 
   function done() {
     if (!target || !start) return
-    saveJaProfile({ target, start, dailyNew: daily })
+    saveJaProfile({ target, start, dailyNew: daily, examDate: examDate || null })
     const next = new URLSearchParams(window.location.search).get('next') ?? '/ja'
     window.location.replace(/^\/ja(\/|$)/.test(next) && !next.startsWith('/ja/mulai-belajar') ? next : '/ja')
   }
@@ -83,6 +84,18 @@ export default function JaOnboarding() {
         <section key="pace" className="slide-up flex flex-col gap-4">
           <StepTitle title="Berapa kata baru per hari?" hint="Ulangan kata lama dihitung terpisah." />
           <DailyPacePicker value={daily} onChange={setDaily} />
+          <label className="bg-surface border border-ink-faint rounded-card-lg px-4 py-3 flex items-center gap-3">
+            <span className="flex-1 text-sm">
+              Tanggal tes JFT
+              <span className="block text-[12px] text-ink-subtle">Opsional — dipakai untuk hitung mundur.</span>
+            </span>
+            <input
+              type="date"
+              value={examDate}
+              onChange={(e) => setExamDate(e.target.value)}
+              className="bg-transparent text-sm font-medium text-right"
+            />
+          </label>
         </section>
       )}
     </OnboardingFrame>

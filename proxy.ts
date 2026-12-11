@@ -16,9 +16,9 @@ export function proxy(request: NextRequest) {
     return session ? NextResponse.redirect(new URL('/de', request.url)) : NextResponse.next()
   }
 
-  // Klar Deutsch and Klar English require an account (Google). The offline fallback page stays public.
+  // Klar Deutsch, Klar English and Klar Japanese require an account (Google). The offline fallback pages stay public.
   if (/^\/(de|mulai|en|ja)(\/|$)/.test(pathname)) {
-    if (session || pathname === '/de/offline') return NextResponse.next()
+    if (session || pathname === '/de/offline' || pathname === '/ja/offline') return NextResponse.next()
     const url = new URL('/masuk', request.url)
     url.searchParams.set('next', pathname + request.nextUrl.search)
     return NextResponse.redirect(url)

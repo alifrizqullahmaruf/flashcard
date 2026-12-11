@@ -192,3 +192,32 @@ export function recordExam(level: JaLevelId, pct: number, bySection: Record<Exam
   writeKey(KEY, { ...s, sims: [r, ...s.sims].slice(0, 30) })
   return r
 }
+
+/* ── practice per section (same generated bank as the simulation) ── */
+
+/** Questions of one section only — a shorter, untimed practice run. */
+export function buildSectionPractice(level: JaLevelId, section: ExamSection, rng: Rng = Math.random): ExamQuestion[] {
+  return buildExam(level, rng).filter((q) => q.section === section)
+}
+
+export function practiceBest(level: JaLevelId, section: ExamSection) {
+  return getExamResults().practice[`${level}:${section}`]
+}
+
+export function recordPractice(level: JaLevelId, section: ExamSection, pct: number) {
+  const s = getExamResults()
+  const key = `${level}:${section}`
+  const best = Math.max(s.practice[key]?.best ?? 0, pct)
+  writeKey(KEY, { ...s, practice: { ...s.practice, [key]: { best, at: new Date().toISOString() } } })
+  return best
+}
+
+/** Rough level estimate from a simulation percentage (the official 10–250 conversion is not published). */
+export type EstimatedLevel = { id: 'below' | 'a1' | 'a21' | 'a22'; label: string; range: string }
+
+export function estimateLevel(pct: number): EstimatedLevel {
+  if (pct >= 80) return { id: 'a22', label: 'A2.2', range: '200–250' }
+  if (pct >= 62) return { id: 'a21', label: 'A2.1', range: '175–199' }
+  if (pct >= 42) return { id: 'a1', label: 'A1', range: '145–174' }
+  return { id: 'below', label: 'di bawah A1', range: '< 145' }
+}

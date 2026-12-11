@@ -1,26 +1,30 @@
 'use client'
 import Link from 'next/link'
-import { BookOpen, ChevronRight, GraduationCap, Layers, Type } from 'lucide-react'
+import { BookOpen, ChevronRight, Flame, GraduationCap, Layers, Timer, Type } from 'lucide-react'
 import { Logo } from '@/components/learn/Logo'
 import { CourseSwitcher, Heading, ProgressRow, RowLink, Section, StreakChip } from '@/components/learn/ui'
-import { JaTodayCard } from '@/components/ja/JaToday'
+import { JaContextCard, JaTodayCard } from '@/components/ja/JaToday'
+import { ContinueCard, LevelChip, QuestsCard, ReminderBanner } from '@/components/learn/Engagement'
 import { AccountChip } from '@/components/de/Account'
 import { Disclaimer } from '@/components/ja/Disclaimer'
 import { useProgress } from '@/lib/de/useProgress'
-import { getJaProfile } from '@/lib/ja/profile'
+import { daysUntil, getJaProfile } from '@/lib/ja/profile'
 import { JA_CATEGORIES } from '@/lib/ja/content'
+import { hardWords } from '@/lib/ja/hard'
 import { nextGrammarTopic } from '@/lib/ja/progress'
 import { readiness } from '@/lib/ja/readiness'
 
 /** Klar Japanese home — same sections as the other courses: Hari ini · Target · Lanjut pola · Kosakata. */
 export default function JaHome() {
-  const data = useProgress(() => ({ p: getJaProfile(), next: nextGrammarTopic(), r: readiness() }))
+  const data = useProgress(() => ({ p: getJaProfile(), next: nextGrammarTopic(), r: readiness(), hard: hardWords().length }))
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const { r, next } = data
+  const days = daysUntil(data.p.examDate)
+  const countdown = days == null ? '' : days === 0 ? ' · tes hari ini' : ` · tes ${days} hari lagi`
   const startLevel = data.p.start === 'kana' ? 'kana' : 'a1'
 
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-col gap-8 stagger-up">
       <header className="flex items-center justify-between">
         <Logo course="ja" />
         <div className="flex items-center gap-4">
@@ -30,16 +34,40 @@ export default function JaHome() {
         </div>
       </header>
 
+      <ReminderBanner course="ja" href="/ja/hari-ini" />
+
       <section className="flex flex-col gap-3">
-        <Heading as="div" label="今日 · Today" title="Hari ini" />
+        <div className="flex items-end justify-between gap-3">
+          <Heading as="div" label="今日 · Today" title="Hari ini" />
+          <LevelChip course="ja" href="/ja/progress" />
+        </div>
         <JaTodayCard />
+        <JaContextCard />
       </section>
+
+      <QuestsCard course="ja" />
+
+      <Section label="Cepat & fokus">
+        <RowLink
+          href="/ja/cepat"
+          icon={<Timer size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
+          title="Sesi 1 menit"
+          subtitle="Ulang cepat beberapa kartu saat waktu mepet"
+        />
+        <RowLink
+          href="/ja/kata-sulit"
+          icon={<Flame size={18} strokeWidth={1.6} className="text-ink-muted shrink-0" />}
+          title={`Kata sulit${data.hard ? ` · ${data.hard}` : ''}`}
+          subtitle={data.hard ? 'Kata yang sering lupa, diulang sebentar' : 'Belum ada kata yang sering lupa'}
+        />
+        <ContinueCard course="ja" />
+      </Section>
 
       <Section label="Target tes">
         <ProgressRow
           href="/ja/progress"
           title={`JFT-Basic ${r.targetLabel}`}
-          subtitle={`${r.mature} dari ${r.total} kata dikuasai${r.lastSim ? ` · simulasi terakhir ${r.lastSim.pct}%` : ''}`}
+          subtitle={`${r.mature}/${r.total} kata matang · ${r.grammarMastered}/${r.grammarTotal} pola · simulasi ${r.bestSimPct == null ? '–' : `${r.bestSimPct}%`}${countdown}`}
           value={`${r.pct}%`}
           unit="siap"
           pct={r.pct}

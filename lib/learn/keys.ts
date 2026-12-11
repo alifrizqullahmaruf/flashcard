@@ -15,7 +15,7 @@ const C = COURSES.join('|')
 /** Per-item progress: FSRS cards, grammar cards, topic status, new-per-day, known words, exam results. */
 const ITEM = new RegExp(`^(${C}):(srs|gsrs|topic|new|known|exam):[a-z0-9:_-]+$`, 'i')
 /** Single documents per course. */
-const SINGLE = new RegExp(`^(${C}):(streak|profile)$`)
+const SINGLE = new RegExp(`^(${C}):(streak|profile|xp)$`)
 
 export const isSyncKey = (k: string) => ITEM.test(k) || SINGLE.test(k)
 

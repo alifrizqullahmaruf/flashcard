@@ -9,17 +9,32 @@ import { TopicStageIcon } from '@/components/de/TopicStatus'
 import { InstallCard, OfflineDownload } from '@/components/de/Pwa'
 import { deOfflineUrls } from '@/components/de/offline-urls'
 import { Heading, StatHero } from '@/components/learn/ui'
+import { BadgeWall, SettingsCard, WeeklyRecap, XpCard } from '@/components/learn/ProgressExtras'
+import { getXpState } from '@/lib/learn/engagement'
 
 export default function ProgressPage() {
   const lv = LEVELS[0]
   const cats = CATEGORIES.a1
   const ready = lv.topics.filter((t) => t.body)
-  const data = useProgress(() => ({
-    readiness: levelReadiness('a1'),
-    counts: Object.fromEntries(cats.map((c) => [c.slug, countStates('a1', c.slug)])) as Record<string, Record<CardState, number>>,
-    streak: getStreak().count,
-    stages: Object.fromEntries(ready.map((t) => [t.slug, topicStage(getTopicStatus('a1', t.slug))])),
-  }))
+  const data = useProgress(() => {
+    const readiness = levelReadiness('a1')
+    const x = getXpState('de')
+    const st = getStreak()
+    return {
+      readiness,
+      counts: Object.fromEntries(cats.map((c) => [c.slug, countStates('a1', c.slug)])) as Record<string, Record<CardState, number>>,
+      streak: st.count,
+      stages: Object.fromEntries(ready.map((t) => [t.slug, topicStage(getTopicStatus('a1', t.slug))])),
+      metrics: {
+        streak: Math.max(st.count, st.best),
+        words: readiness.hafal,
+        reviews: x.reviews,
+        accuracy: x.reviews ? Math.round((x.correct / x.reviews) * 100) : 0,
+        days: x.days,
+        exams: x.sims + x.sections,
+      },
+    }
+  })
 
   if (!data) return <div className="skeleton h-96 rounded-card-lg" />
   const r = data.readiness
@@ -40,12 +55,18 @@ export default function ProgressPage() {
         note="Dihitung dari materi & kosakata yang sudah tersedia di MVP ini. Kata dianggap hafal permanen setelah jarak ulangnya ≥ 21 hari."
       />
 
+      <XpCard course="de" />
+
       <Link href="/de/ujian" className="bg-surface border border-ink-faint rounded-card-lg px-4 py-3 flex items-center gap-3 text-sm">
         <span className="flex-1">
           <b>Siap ujian?</b> Lihat skor per modul (Hören, Lesen, Schreiben, Sprechen) & coba simulasi.
         </span>
         <span className="text-ink-subtle">→</span>
       </Link>
+
+      <WeeklyRecap course="de" />
+
+      <BadgeWall metrics={data.metrics} />
 
       <section className="flex flex-col gap-3">
         <p className="de-label">Materi grammar</p>
@@ -88,6 +109,8 @@ export default function ProgressPage() {
           )
         })}
       </section>
+
+      <SettingsCard course="de" />
 
       <section className="flex flex-col gap-3">
         <p className="de-label">Aplikasi & akun</p>

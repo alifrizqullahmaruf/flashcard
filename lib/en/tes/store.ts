@@ -3,6 +3,7 @@
  * Klar Deutsch's exam results, so lib/de/sync.ts merges them: best % per part, simulations by id).
  */
 import { readKey, writeKey } from '@/lib/learn/storage'
+import { recordEvent } from '@/lib/learn/engagement'
 import { LISTENING } from './listening'
 import { DRILLS, READING } from './reading'
 
@@ -28,6 +29,7 @@ export function getListeningResults(): ExamState<ListeningSim> {
 export const practiceKey = (set: string, part: number) => `${set}:p${part}`
 
 export function recordListeningPractice(set: string, part: number, correct: number) {
+  recordEvent('en', 'section')
   const s = getListeningResults()
   const k = practiceKey(set, part)
   const pct = Math.round(correct * 10) // 10 questions per part
@@ -36,6 +38,7 @@ export function recordListeningPractice(set: string, part: number, correct: numb
 }
 
 export function recordListeningSim(set: string, raw: number, band: number, byPart: number[]): ListeningSim {
+  recordEvent('en', 'sim')
   const s = getListeningResults()
   const r: ListeningSim = { id: new Date().toISOString(), set, raw, band, byPart }
   writeKey(KEY, { ...s, sims: [r, ...s.sims].slice(0, 30) })
@@ -88,6 +91,7 @@ export const readingKey = (set: string, section: number | string) => (set === 'd
 
 /** Best % per section or drill. */
 export function recordReadingPractice(key: string, correct: number, total: number) {
+  recordEvent('en', 'section')
   const s = getReadingResults()
   const pct = Math.round((correct / Math.max(1, total)) * 100)
   if (s.practice[key] && s.practice[key].best >= pct) return
@@ -95,6 +99,7 @@ export function recordReadingPractice(key: string, correct: number, total: numbe
 }
 
 export function recordReadingSim(set: string, raw: number, band: number, bySection: number[], minutes: number): ReadingSim {
+  recordEvent('en', 'sim')
   const s = getReadingResults()
   const r: ReadingSim = { id: new Date().toISOString(), set, raw, band, bySection, minutes }
   writeKey(READING_KEY, { ...s, sims: [r, ...s.sims].slice(0, 30) })

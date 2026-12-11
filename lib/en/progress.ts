@@ -22,6 +22,18 @@ export function cardStates(level: string, cat: string): Record<string, CardState
   return Object.fromEntries((c?.words ?? []).map((w) => [w.de, srs.stateOf(map[w.de])]))
 }
 
+/** Words whose review interval is ≥ 21 days — the badge metric. */
+export function matureWords(): number {
+  let n = 0
+  for (const [level, cats] of Object.entries(EN_CATEGORIES)) {
+    for (const c of cats) {
+      const map = srs.getSrs(C, level, c.slug)
+      for (const w of c.words) if (srs.stateOf(map[w.de]) === 'hafal') n++
+    }
+  }
+  return n
+}
+
 export function getDue(level: string, cat: string): string[] {
   const now = Date.now()
   return Object.entries(srs.getSrs(C, level, cat))

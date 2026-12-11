@@ -1,5 +1,6 @@
 /** Exam practice results (synced with the account as `de:exam:a1`). */
 import { readKey, writeKey } from '../progress'
+import { recordEvent } from '@/lib/learn/engagement'
 import type { ModuleId } from './types'
 import { verdict, type Points } from './score'
 
@@ -25,6 +26,7 @@ export function getExam(): ExamState {
 export const practiceKey = (m: ModuleId, set: string, teil: number) => `${m}:${set}:${teil}`
 
 export function recordPractice(m: ModuleId, set: string, teil: number, pct: number) {
+  recordEvent('de', 'section')
   const s = getExam()
   const k = practiceKey(m, set, teil)
   const prev = s.practice[k]
@@ -33,6 +35,7 @@ export function recordPractice(m: ModuleId, set: string, teil: number, pct: numb
 }
 
 export function recordSimulation(set: string, points: Points): SimResult {
+  recordEvent('de', 'sim')
   const s = getExam()
   const r: SimResult = { id: new Date().toISOString(), set, points, total: verdict(points).total }
   writeKey(KEY, { ...s, sims: [r, ...s.sims].slice(0, 30) })

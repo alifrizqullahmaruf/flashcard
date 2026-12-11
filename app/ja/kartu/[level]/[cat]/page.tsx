@@ -4,6 +4,7 @@ import { ArrowLeft, Layers } from 'lucide-react'
 import CardStudy from '@/components/de/CardStudy'
 import CardStats from '@/components/de/CardStats'
 import { KanjiStrip } from '@/components/ja/KanjiStroke'
+import { TrackLastRoute } from '@/components/learn/Engagement'
 import { JA_CATEGORIES, getJaCategory } from '@/lib/ja/content'
 import { JA_LEVELS } from '@/lib/ja/levels'
 import { kanjiChars } from '@/lib/ja/text'
@@ -21,7 +22,8 @@ export default async function JaCategoryPage({ params }: { params: Promise<{ lev
   const kanji = kanjiChars(c.words.map((w) => w.de).join(''))
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 stagger-up">
+      <TrackLastRoute course="ja" route={`/ja/kartu/${level}/${cat}`} />
       <Link href="/ja/kartu" className="text-sm font-extrabold text-ink-muted flex items-center gap-1 w-fit">
         <ArrowLeft size={16} strokeWidth={2.6} />
         Kartu

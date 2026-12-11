@@ -93,6 +93,9 @@ export function getNewWords(limit: number): JaCardRef[] {
 export const findWord = (level: string, cat: string, word: string) =>
   JA_CATEGORIES[level as JaLevelId]?.find((c) => c.slug === cat)?.words.find((w) => w.de === word)
 
+/** Words with an FSRS card in this deck (used by "Latihan konteks" and "Dialog"). */
+export const studiedWords = (level: string, cat: string) => new Set(Object.keys(srs.getSrs(C, level, cat)))
+
 /* ── readiness per JFT level ─────────────────────────── */
 
 export type LevelProgress = { level: JaLevelId; total: number; seen: number; mature: number }

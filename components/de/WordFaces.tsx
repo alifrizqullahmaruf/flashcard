@@ -48,7 +48,10 @@ export function Front({ w, hint = true }: { w: Word; hint?: boolean }) {
       <span className="absolute left-0 top-6 bottom-6 w-[3px] rounded-r" style={{ background: genderColor(w) }} />
       <div className="flex items-start justify-between gap-2">
         <span className="de-label">{wordMeta(w, kindLabels)}</span>
-        <Speak text={spoken(w)} withSlow size="sm" />
+        <div className="flex items-center gap-2 shrink-0">
+          <WordVisual w={w} size={40} />
+          <Speak text={spoken(w)} withSlow size="sm" />
+        </div>
       </div>
       <div>
         <WordTitle w={w} />
@@ -113,7 +116,7 @@ export function Details({ w }: { w: Word }) {
       {w.example && (
         <div className="py-2.5 border-t border-ink-faint flex items-start gap-2">
           <div className="flex-1">
-            <p className="text-[15px] font-medium">{w.example}</p>
+            <p className="text-[15px] font-medium">{w.exampleRuby ? <Ruby text={w.exampleRuby} /> : w.example}</p>
             <p className="text-sm text-ink-muted">{w.exampleId}</p>
           </div>
           <Speak text={w.example} size="sm" />

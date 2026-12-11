@@ -9,6 +9,8 @@ export type JaProfile = {
   /** JFT-Basic level aimed for (A2.2 = 200+, the SSW requirement). */
   target: 'a21' | 'a22'
   dailyNew: 5 | 10 | 20
+  /** Planned exam date, yyyy-mm-dd (optional). */
+  examDate?: string | null
   onboarded: true
   updatedAt: number
 }
@@ -21,4 +23,11 @@ export function getJaProfile(): JaProfile | null {
 
 export function saveJaProfile(p: Omit<JaProfile, 'onboarded' | 'updatedAt'>) {
   writeKey(PROFILE_KEY, { ...p, onboarded: true, updatedAt: Date.now() })
+}
+
+/** Whole days until the exam (null when no date set or already past). */
+export function daysUntil(examDate: string | null | undefined, now = new Date()): number | null {
+  if (!examDate) return null
+  const d = Math.ceil((Date.parse(`${examDate}T00:00:00`) - new Date(now.toDateString()).getTime()) / 86_400_000)
+  return d >= 0 ? d : null
 }

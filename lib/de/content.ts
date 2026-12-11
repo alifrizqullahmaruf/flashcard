@@ -40,6 +40,8 @@ export interface Word {
   forms?: string // verbs: er-form · Perfekt
   example: string
   exampleId: string
+  /** Klar Japanese: the example sentence with furigana markup, 毎朝[まいあさ]パンを食[た]べる。 */
+  exampleRuby?: string
   hint?: string
   /** Klar Japanese: the headword with furigana markup, 日本[にほん]. `de` stays the plain text. */
   ruby?: string

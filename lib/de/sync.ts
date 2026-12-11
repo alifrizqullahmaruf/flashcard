@@ -53,10 +53,34 @@ export function mergeValue(key: string, local: unknown, remote: unknown): unknow
   if (kind === 'new') return Math.max(Number(local), Number(remote))
   if (kind === 'known') return [...new Set([...(local as string[]), ...(remote as string[])])]
   if (kind === 'streak') {
-    const a = local as { last: string; count: number }
-    const b = remote as { last: string; count: number }
-    if (a.last === b.last) return { last: a.last, count: Math.max(a.count, b.count) }
-    return a.last > b.last ? a : b
+    const a = local as { last: string; count: number; best?: number; shields?: number }
+    const b = remote as { last: string; count: number; best?: number; shields?: number }
+    const best = Math.max(Number(a.best ?? 0), Number(b.best ?? 0), Number(a.count ?? 0), Number(b.count ?? 0))
+    const shields = Math.max(Number(a.shields ?? 0), Number(b.shields ?? 0))
+    if (a.last === b.last) return { last: a.last, count: Math.max(a.count, b.count), best, shields }
+    return a.last > b.last ? { ...a, best, shields } : { ...b, best, shields }
+  }
+  // XP ledger: totals only grow, so take the largest value of each counter
+  if (kind === 'xp') {
+    const a = local as Record<string, number | string | undefined>
+    const b = remote as Record<string, number | string | undefined>
+    const max = (k: string) => Math.max(Number(a[k] ?? 0), Number(b[k] ?? 0))
+    const lastDay = [a.lastDay, b.lastDay].filter((x): x is string => typeof x === 'string').sort().pop()
+    return {
+      xp: max('xp'),
+      days: max('days'),
+      reviews: max('reviews'),
+      correct: max('correct'),
+      newWords: max('newWords'),
+      grammar: max('grammar'),
+      contexts: max('contexts'),
+      dialogs: max('dialogs'),
+      kana: max('kana'),
+      sections: max('sections'),
+      sims: max('sims'),
+      sessions: max('sessions'),
+      ...(lastDay ? { lastDay } : {}),
+    }
   }
   // exam practice: best score per part, simulations merged by id (newest 30 kept)
   if (kind === 'exam') {

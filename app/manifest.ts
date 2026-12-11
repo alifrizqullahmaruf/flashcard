@@ -3,11 +3,11 @@ import type { MetadataRoute } from 'next'
 /** Web App Manifest → lets phones install Klar to the home screen (PWA). */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Klar — Bahasa Jerman sampai lulus Goethe',
+    name: 'Klar — Belajar bahasa untuk kerja & hidup',
     short_name: 'Klar',
-    description: 'Belajar bahasa Jerman A1–C2 untuk Goethe-Zertifikat: materi, latihan, dan flashcard bersuara.',
-    id: '/de',
-    start_url: '/de',
+    description: 'Kursus bahasa Jerman, Inggris, dan Jepang untuk lulus tes: materi, latihan, dan flashcard bersuara.',
+    id: '/',
+    start_url: '/mulai',
     scope: '/',
     display: 'standalone',
     orientation: 'portrait',

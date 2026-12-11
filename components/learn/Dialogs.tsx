@@ -11,6 +11,7 @@ import type { Category, Word } from '@/lib/de/content'
 import { lineKey, markWords, wordsUsed, type Dialog, type DialogLang, type DialogSet } from '@/lib/learn/dialog'
 import { playToEnd, stopAudio } from '@/components/learn/audio'
 import { useCourse } from '@/components/learn/course'
+import { recordEvent } from '@/lib/learn/engagement'
 import { IconBadge, spoken } from '@/components/de/WordFaces'
 
 const loaded = new Map<string, Promise<DialogSet>>()
@@ -78,10 +79,17 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
   const [current, setCurrent] = useState<number | null>(null)
   const [open, setOpen] = useState<{ line: number; w: Word } | null>(null)
   const run = useRef(0) // bumped to cancel "play all"
-  // dialogs exist only for de and en (a course without loadDialogs never shows this tab)
-  const lang: DialogLang = course === 'en' ? 'en' : 'de'
+  const awarded = useRef(false)
+  // dialogs exist for every course that provides loadDialogs (de, en, ja)
+  const lang: DialogLang = course === 'en' ? 'en' : course === 'ja' ? 'ja' : 'de'
   const lines = useMemo(() => d.lines.map((l) => ({ ...l, pieces: markWords(l.text, words, lang) })), [d, words, lang])
   const used = useMemo(() => wordsUsed(d, words, lang), [d, words, lang])
+
+  function award() {
+    if (awarded.current) return
+    awarded.current = true
+    recordEvent(course, 'dialog')
+  }
 
   useEffect(
     () => () => {
@@ -103,6 +111,7 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
 
   async function playAll() {
     if (playing) return stop()
+    award()
     const me = ++run.current
     setPlaying(true)
     if (role) setRevealed(new Set())
@@ -131,6 +140,7 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
       setRevealed((r) => new Set(r).add(i))
       return
     }
+    award()
     run.current++
     setPlaying(false)
     setCurrent(i)
@@ -144,7 +154,7 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
   }
 
   return (
-    <div className="paper-card border-2 border-ink-faint rounded-card-lg p-4 flex flex-col gap-4">
+    <div className="paper-card border-2 border-ink-faint rounded-card-lg p-4 flex flex-col gap-4 tab-fade-in">
       <div className="flex gap-3 items-start">
         <IconBadge bg="var(--color-sky-soft)" color="var(--color-sky-dark)">
           <MessagesSquare size={22} />

@@ -4,6 +4,7 @@ import JaNav from '@/components/ja/JaNav'
 import { JaGate } from '@/components/ja/JaGate'
 import { JaCourse } from '@/components/ja/course'
 import { PwaRegister } from '@/components/de/Pwa'
+import { EngagementToasts } from '@/components/learn/Engagement'
 
 export const metadata: Metadata = {
   title: { default: 'Klar 日本語 — Persiapan JFT-Basic A2 untuk kerja', template: '%s · Klar 日本語' },
@@ -24,6 +25,7 @@ export default function JaLayout({ children }: { children: React.ReactNode }) {
       <JaNav />
       <PwaRegister />
       <JaGate />
+      <EngagementToasts />
     </div>
   )
 }

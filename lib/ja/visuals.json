@@ -1,0 +1,527 @@
+{
+ "おはようございます|selamat pagi": {
+  "icon": "sunrise"
+ },
+ "こんにちは|selamat siang / halo": {
+  "icon": "waving-hand"
+ },
+ "こんばんは|selamat malam": {
+  "icon": "cityscape-at-dusk"
+ },
+ "ありがとうございます|terima kasih": {
+  "icon": "folded-hands"
+ },
+ "すみません|permisi / maaf": {
+  "icon": "person-bowing"
+ },
+ "はじめまして|salam kenal (saat pertama bertemu)": {
+  "icon": "handshake"
+ },
+ "いただきます|selamat makan (sebelum makan)": {
+  "icon": "fork-and-knife-with-plate"
+ },
+ "おやすみなさい|selamat tidur": {
+  "icon": "crescent-moon"
+ },
+ "いってきます|saya berangkat dulu": {
+  "icon": "person-walking"
+ },
+ "ただいま|saya pulang": {
+  "icon": "house"
+ },
+ "はい|ya": {
+  "icon": "check-mark-button"
+ },
+ "いいえ|tidak / bukan": {
+  "icon": "cross-mark"
+ },
+ "大丈夫です|tidak apa-apa / baik-baik saja": {
+  "icon": "ok-hand"
+ },
+ "今日|hari ini": {
+  "icon": "calendar"
+ },
+ "明日|besok": {
+  "icon": "next-track-button"
+ },
+ "昨日|kemarin": {
+  "icon": "last-track-button"
+ },
+ "毎日|setiap hari": {
+  "icon": "repeat-button"
+ },
+ "午前|pagi hari (a.m.)": {
+  "icon": "sunrise"
+ },
+ "午後|siang–sore (p.m.)": {
+  "icon": "sunset"
+ },
+ "何時|jam berapa": {
+  "icon": "one-oclock"
+ },
+ "半|setengah (… lewat 30 menit)": {
+  "icon": "one-thirty"
+ },
+ "月曜日|hari Senin": {
+  "icon": "spiral-calendar"
+ },
+ "日曜日|hari Minggu": {
+  "icon": "tear-off-calendar"
+ },
+ "週末|akhir pekan": {
+  "icon": "beach-with-umbrella"
+ },
+ "家族|keluarga": {
+  "icon": "house"
+ },
+ "父|ayah (sendiri)": {
+  "icon": "man"
+ },
+ "母|ibu (sendiri)": {
+  "icon": "woman"
+ },
+ "兄|kakak laki-laki (sendiri)": {
+  "icon": "boy"
+ },
+ "姉|kakak perempuan (sendiri)": {
+  "icon": "girl"
+ },
+ "子ども|anak": {
+  "icon": "child"
+ },
+ "友だち|teman": {
+  "icon": "busts-in-silhouette"
+ },
+ "先生|guru": {
+  "icon": "teacher"
+ },
+ "会社員|karyawan perusahaan": {
+  "icon": "briefcase"
+ },
+ "学生|pelajar / mahasiswa": {
+  "icon": "graduation-cap"
+ },
+ "ご飯|nasi / makanan": {
+  "icon": "cooked-rice"
+ },
+ "肉|daging": {
+  "icon": "cut-of-meat"
+ },
+ "魚|ikan": {
+  "icon": "fish"
+ },
+ "野菜|sayur": {
+  "icon": "broccoli"
+ },
+ "果物|buah": {
+  "icon": "red-apple"
+ },
+ "卵|telur": {
+  "icon": "egg"
+ },
+ "お茶|teh (hijau)": {
+  "icon": "teacup-without-handle"
+ },
+ "牛乳|susu": {
+  "icon": "glass-of-milk"
+ },
+ "パン|roti": {
+  "icon": "bread"
+ },
+ "店|toko": {
+  "icon": "convenience-store"
+ },
+ "コンビニ|minimarket": {
+  "icon": "department-store"
+ },
+ "いくら|berapa (harganya)": {
+  "icon": "money-bag"
+ },
+ "円|yen": {
+  "icon": "yen-banknote"
+ },
+ "高い|mahal / tinggi": {
+  "icon": "money-with-wings"
+ },
+ "安い|murah": {
+  "icon": "label"
+ },
+ "おいしい|enak": {
+  "icon": "face-savoring-food"
+ },
+ "ください|tolong beri / minta …": {
+  "icon": "folded-hands"
+ },
+ "日|hari / matahari": {
+  "icon": "sun"
+ },
+ "月|bulan": {
+  "icon": "crescent-moon"
+ },
+ "水|air": {
+  "icon": "droplet"
+ },
+ "木|pohon": {
+  "icon": "deciduous-tree"
+ },
+ "お金|uang": {
+  "icon": "money-bag"
+ },
+ "山|gunung": {
+  "icon": "mountain"
+ },
+ "川|sungai": {
+  "icon": "national-park"
+ },
+ "人|orang": {
+  "icon": "person"
+ },
+ "口|mulut": {
+  "icon": "mouth"
+ },
+ "目|mata": {
+  "icon": "eye"
+ },
+ "手|tangan": {
+  "icon": "raised-hand"
+ },
+ "足|kaki": {
+  "icon": "foot"
+ },
+ "大きい|besar": {
+  "icon": "elephant"
+ },
+ "小さい|kecil": {
+  "icon": "ant"
+ },
+ "上|atas": {
+  "icon": "up-arrow"
+ },
+ "下|bawah": {
+  "icon": "down-arrow"
+ },
+ "右|kanan": {
+  "icon": "right-arrow"
+ },
+ "左|kiri": {
+  "icon": "left-arrow"
+ },
+ "入口|pintu masuk": {
+  "icon": "door"
+ },
+ "駅|stasiun": {
+  "icon": "station"
+ },
+ "電車|kereta listrik": {
+  "icon": "railway-car"
+ },
+ "仕事|pekerjaan": {
+  "icon": "briefcase"
+ },
+ "会社|perusahaan": {
+  "icon": "office-building"
+ },
+ "工場|pabrik": {
+  "icon": "factory"
+ },
+ "上司|atasan": {
+  "icon": "office-worker"
+ },
+ "同僚|rekan kerja": {
+  "icon": "busts-in-silhouette"
+ },
+ "給料|gaji": {
+  "icon": "money-bag"
+ },
+ "休み|libur / istirahat": {
+  "icon": "person-in-bed"
+ },
+ "残業|lembur": {
+  "icon": "night-with-stars"
+ },
+ "会議|rapat": {
+  "icon": "speaking-head"
+ },
+ "遅刻|terlambat (datang)": {
+  "icon": "alarm-clock"
+ },
+ "説明|penjelasan": {
+  "icon": "speech-balloon"
+ },
+ "書類|dokumen": {
+  "icon": "page-facing-up"
+ },
+ "制服|seragam": {
+  "icon": "necktie"
+ },
+ "道具|alat / perkakas": {
+  "icon": "wrench"
+ },
+ "掃除|bersih-bersih": {
+  "icon": "broom"
+ },
+ "片付ける|merapikan / membereskan": {
+  "icon": "package"
+ },
+ "確認する|memeriksa / memastikan": {
+  "icon": "check-mark-button"
+ },
+ "報告する|melapor": {
+  "icon": "loudspeaker"
+ },
+ "病院|rumah sakit": {
+  "icon": "hospital"
+ },
+ "医者|dokter": {
+  "icon": "stethoscope"
+ },
+ "薬|obat": {
+  "icon": "pill"
+ },
+ "熱|demam": {
+  "icon": "thermometer"
+ },
+ "頭|kepala": {
+  "icon": "brain"
+ },
+ "痛い|sakit (nyeri)": {
+  "icon": "confounded-face"
+ },
+ "風邪|masuk angin / flu": {
+  "icon": "sneezing-face"
+ },
+ "けが|luka / cedera": {
+  "icon": "adhesive-bandage"
+ },
+ "せき|batuk": {
+  "icon": "face-with-medical-mask"
+ },
+ "保険証|kartu asuransi kesehatan": {
+  "icon": "identification-card"
+ },
+ "受付|meja pendaftaran / resepsionis": {
+  "icon": "bellhop-bell"
+ },
+ "気分が悪い|merasa tidak enak badan": {
+  "icon": "nauseated-face"
+ },
+ "休む|beristirahat / tidak masuk kerja": {
+  "icon": "person-in-bed"
+ },
+ "行く|pergi": {
+  "icon": "person-walking"
+ },
+ "来る|datang": {
+  "icon": "person-running"
+ },
+ "帰る|pulang": {
+  "icon": "house"
+ },
+ "食べる|makan": {
+  "icon": "fork-and-knife-with-plate"
+ },
+ "飲む|minum": {
+  "icon": "cup-with-straw"
+ },
+ "見る|melihat": {
+  "icon": "eyes"
+ },
+ "聞く|mendengar / bertanya": {
+  "icon": "ear"
+ },
+ "話す|berbicara": {
+  "icon": "speaking-head"
+ },
+ "読む|membaca": {
+  "icon": "open-book"
+ },
+ "書く|menulis": {
+  "icon": "writing-hand"
+ },
+ "買う|membeli": {
+  "icon": "shopping-cart"
+ },
+ "待つ|menunggu": {
+  "icon": "hourglass-not-done"
+ },
+ "働く|bekerja": {
+  "icon": "briefcase"
+ },
+ "使う|memakai / menggunakan": {
+  "icon": "hammer-and-wrench"
+ },
+ "始まる|dimulai": {
+  "icon": "play-button"
+ },
+ "終わる|selesai": {
+  "icon": "stop-button"
+ },
+ "教える|mengajar / memberi tahu": {
+  "icon": "teacher"
+ },
+ "覚える|mengingat / menghafal": {
+  "icon": "brain"
+ },
+ "バス|bus": {
+  "icon": "bus"
+ },
+ "切符|tiket": {
+  "icon": "ticket"
+ },
+ "降りる|turun (dari kendaraan)": {
+  "icon": "door"
+ },
+ "乗り換え|pindah kereta / transit": {
+  "icon": "repeat-button"
+ },
+ "道|jalan": {
+  "icon": "motorway"
+ },
+ "信号|lampu lalu lintas": {
+  "icon": "vertical-traffic-light"
+ },
+ "まっすぐ|lurus": {
+  "icon": "up-arrow"
+ },
+ "曲がる|belok": {
+  "icon": "right-arrow-curving-left"
+ },
+ "近い|dekat": {
+  "icon": "round-pushpin"
+ },
+ "遠い|jauh": {
+  "icon": "straight-ruler"
+ },
+ "地図|peta": {
+  "icon": "world-map"
+ },
+ "自転車|sepeda": {
+  "icon": "bicycle"
+ },
+ "空港|bandara": {
+  "icon": "airplane"
+ },
+ "火事|kebakaran": {
+  "icon": "fire"
+ },
+ "台風|topan": {
+  "icon": "cyclone"
+ },
+ "避難|evakuasi / mengungsi": {
+  "icon": "person-running"
+ },
+ "危ない|berbahaya": {
+  "icon": "warning"
+ },
+ "注意|perhatian / hati-hati": {
+  "icon": "red-exclamation-mark"
+ },
+ "禁止|dilarang": {
+  "icon": "no-entry"
+ },
+ "立入禁止|dilarang masuk": {
+  "icon": "prohibited"
+ },
+ "非常口|pintu darurat": {
+  "icon": "door"
+ },
+ "救急車|ambulans": {
+  "icon": "ambulance"
+ },
+ "警察|polisi": {
+  "icon": "police-officer"
+ },
+ "安全|aman / keselamatan": {
+  "icon": "check-mark-button"
+ },
+ "ヘルメット|helm pengaman": {
+  "icon": "rescue-workers-helmet"
+ },
+ "手袋|sarung tangan": {
+  "icon": "gloves"
+ },
+ "気をつける|berhati-hati": {
+  "icon": "eyes"
+ },
+ "市役所|kantor pemerintah kota": {
+  "icon": "classical-building"
+ },
+ "郵便局|kantor pos": {
+  "icon": "postbox"
+ },
+ "銀行|bank": {
+  "icon": "bank"
+ },
+ "住所|alamat": {
+  "icon": "round-pushpin"
+ },
+ "在留カード|kartu izin tinggal": {
+  "icon": "identification-card"
+ },
+ "申込書|formulir pendaftaran": {
+  "icon": "memo"
+ },
+ "手続き|prosedur / urusan administrasi": {
+  "icon": "clipboard"
+ },
+ "家賃|uang sewa rumah": {
+  "icon": "house"
+ },
+ "ごみ|sampah": {
+  "icon": "wastebasket"
+ },
+ "燃えるごみ|sampah yang bisa dibakar": {
+  "icon": "fire"
+ },
+ "引っ越し|pindahan rumah": {
+  "icon": "package"
+ },
+ "近所|lingkungan sekitar rumah / tetangga": {
+  "icon": "houses"
+ },
+ "予約|reservasi / janji temu": {
+  "icon": "calendar"
+ },
+ "振り込み|transfer (uang)": {
+  "icon": "money-with-wings"
+ },
+ "一|satu (1)": {
+  "number": "1"
+ },
+ "二|dua (2)": {
+  "number": "2"
+ },
+ "三|tiga (3)": {
+  "number": "3"
+ },
+ "四|empat (4)": {
+  "number": "4"
+ },
+ "五|lima (5)": {
+  "number": "5"
+ },
+ "六|enam (6)": {
+  "number": "6"
+ },
+ "七|tujuh (7)": {
+  "number": "7"
+ },
+ "八|delapan (8)": {
+  "number": "8"
+ },
+ "九|sembilan (9)": {
+  "number": "9"
+ },
+ "十|sepuluh (10)": {
+  "number": "10"
+ },
+ "百|seratus (100)": {
+  "number": "100"
+ },
+ "千|seribu (1.000)": {
+  "number": "1.000"
+ },
+ "万|sepuluh ribu (10.000)": {
+  "number": "10.000"
+ }
+}

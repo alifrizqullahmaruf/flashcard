@@ -7,7 +7,7 @@ export const metadata = { title: 'Tabel kana' }
 
 export default function JaKanaPage() {
   return (
-    <div className="flex flex-col gap-5">
+    <div className="flex flex-col gap-5 stagger-up">
       <Link href="/ja/kartu" className="text-sm font-extrabold text-ink-muted flex items-center gap-1 w-fit">
         <ArrowLeft size={16} strokeWidth={2.6} />
         Kartu

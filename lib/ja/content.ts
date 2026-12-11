@@ -30,12 +30,14 @@ export const readingOf = (w: Word) => (w.ruby ? kanaReading(w.ruby) : w.de) ?? w
  * Romaji is always shown while studying (learner's choice); the exam simulation hides it.
  */
 export function buildJaPron(): Record<string, PronEntry> {
+  // は is pronounced "wa" in these fixed greetings; wanakana alone would say "ha".
+  const GREETING_ROMAJI: Record<string, string> = { こんにちは: 'konnichiwa', こんばんは: 'konbanwa' }
   const out: Record<string, PronEntry> = {}
   for (const [level, cats] of Object.entries(JA_CATEGORIES)) {
     if (level === 'kana') continue
     for (const c of cats)
       for (const w of c.words) {
-        const romaji = romajiOf(w.ruby ?? w.de)
+        const romaji = GREETING_ROMAJI[w.de] ?? romajiOf(w.ruby ?? w.de)
         if (romaji) out[w.de] = [romaji, w.ruby ? readingOf(w) : '']
       }
   }

@@ -8,6 +8,8 @@ import { gradeTyped, type TypedResult } from '@/lib/de/answer'
 import { useProgress } from '@/lib/de/useProgress'
 import { useCourse } from '@/components/learn/course'
 import { Details, Front, FrontReverse, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
+import { recordEvent } from '@/lib/learn/engagement'
+import { playUi } from '@/lib/learn/sound'
 
 const THRESHOLD = 90
 
@@ -114,7 +116,7 @@ const GRADE_UI: Record<Grade, { label: string; cls: string }> = {
 }
 
 function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Category; words: Word[]; mode: Mode; onRestart: () => void }) {
-  const { bumpStreak, review, speaker, langName, typed: typedApi, grammar } = useCourse()
+  const { bumpStreak, review, speaker, langName, typed: typedApi, grammar, course } = useCourse()
   const [order, setOrder] = useState<Word[]>(words)
   const [idx, setIdx] = useState(0)
   const [flipped, setFlipped] = useState(false)
@@ -136,6 +138,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
     if (flying || !w) return
     setFlying(true)
     haptic(grade === 'lupa' ? [25, 30, 25] : 15)
+    playUi(course, grade === 'lupa' ? 'bad' : 'good')
     if (grade === 'sulit') {
       setDx(0)
       setDy(-window.innerHeight * 0.9) // "Sulit" flies up
@@ -144,7 +147,10 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
       setDy(40)
     }
     window.setTimeout(() => {
-      if (idx + 1 >= order.length && grade !== 'lupa') bumpStreak()
+      if (idx + 1 >= order.length && grade !== 'lupa') {
+        bumpStreak()
+        recordEvent(course, 'session')
+      }
       // forgotten earlier this round → keep the "tomorrow" schedule from that Lupa
       const failedBefore = order.slice(0, idx).some((x) => x.de === w.de)
       if (!(grade !== 'lupa' && failedBefore)) review(level, cat.slug, w.de, grade)
@@ -172,6 +178,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
     const r = (typedApi?.grade ?? gradeTyped)(typed, w)
     setResult(r)
     haptic(r.grade === 'hafal' ? 15 : r.grade === 'sulit' ? 10 : [25, 30, 25])
+    playUi(course, r.grade === 'lupa' ? 'bad' : 'good')
     setFlipped(true)
     speaker.speak(spoken(w))
   }

@@ -17,5 +17,9 @@ export default async function JaLatihanPage({
   const t = lv?.topics.find((x) => x.slug === topic)
   const practice = getJaPractice(level, topic)
   if (!lv || !t || !practice) notFound()
-  return <LatihanView lv={lv} t={t} base="/ja" practice={practice} bagian={bagian} />
+  return (
+    <div className="tab-fade-in">
+      <LatihanView lv={lv} t={t} base="/ja" practice={practice} bagian={bagian} />
+    </div>
+  )
 }

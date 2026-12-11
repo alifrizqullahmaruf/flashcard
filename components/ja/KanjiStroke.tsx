@@ -182,7 +182,7 @@ export function KanjiStrip({ kanji }: { kanji: string[] }) {
       <p className="de-label">Kanji di deck ini · ketuk untuk urutan goresan</p>
       <div className="flex gap-1.5 flex-wrap">
         {kanji.map((k, i) => (
-          <button key={k} type="button" lang="ja" onClick={() => setOpen(i)} className="w-10 h-10 rounded-card bg-surface border border-ink-faint text-lg btn-press">
+          <button key={k} type="button" lang="ja" onClick={() => setOpen(i)} className="w-10 h-10 rounded-card bg-surface border border-ink-faint text-lg btn-press transition-transform duration-150 active:scale-90 hover:bg-bg-soft">
             {k}
           </button>
         ))}

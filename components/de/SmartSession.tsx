@@ -6,6 +6,8 @@ import { GENDER_STYLE, type Category, type Gender, type Word } from '@/lib/de/co
 import Speak from '@/components/de/Speak'
 import { useCourse } from '@/components/learn/course'
 import { BottomSheet, Details, IconBadge, WordTitle, haptic, spoken } from '@/components/de/WordFaces'
+import { recordEvent } from '@/lib/learn/engagement'
+import { playUi } from '@/lib/learn/sound'
 
 /**
  * "Sesi Pintar" — Memrise/Quizlet-Learn style ladder:
@@ -49,7 +51,7 @@ const norm = (s: string) =>
 type Feedback = { ok: boolean; msg: string } | null
 
 export default function SmartSession({ level, cat, onRestart }: { level: string; cat: Category; onRestart: () => void }) {
-  const { bumpStreak, dailyNewTarget, getDue, hasSrs, newLeftToday, nextDueLabel, review, speaker } = useCourse()
+  const { bumpStreak, dailyNewTarget, getDue, hasSrs, newLeftToday, nextDueLabel, review, speaker, course } = useCourse()
   const [queue, setQueue] = useState<Task[] | null>(null)
   const [plan, setPlan] = useState<Map<string, Step[]>>(new Map())
   const [doneCount, setDoneCount] = useState(0)
@@ -146,6 +148,7 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
       setMistakes((m) => ({ ...m, [task.w.de]: (m[task.w.de] ?? 0) + 1 }))
       haptic([30, 40, 30])
     }
+    playUi(course, ok ? 'good' : 'bad')
     speaker.speak(spoken(task.w))
   }
 
@@ -167,7 +170,10 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
       }
     }
     if (nextTask) rest.splice(Math.min(REINSERT_AT, rest.length), 0, nextTask)
-    if (!rest.length) bumpStreak()
+    if (!rest.length) {
+      bumpStreak()
+      recordEvent(course, 'session')
+    }
     setQueue(rest)
     setDoneCount((n) => n + 1)
     setFeedback(null)

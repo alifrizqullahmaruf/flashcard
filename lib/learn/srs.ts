@@ -4,6 +4,7 @@
  */
 import { createEmptyCard, fsrs, Rating, TypeConvert, type Card as FsrsCard } from 'ts-fsrs'
 import { key, type CourseId } from './keys'
+import { recordEvent } from './engagement'
 import { readKey, today, writeKey } from './storage'
 
 /**
@@ -61,6 +62,9 @@ export function review(c: CourseId, level: string, cat: string, word: string, gr
   if (g !== 'lupa') known.add(word)
   else known.delete(word)
   writeKey(knownKey(c, level, cat), [...known])
+
+  recordEvent(c, 'review', { ok: g !== 'lupa' })
+  if (isNew) recordEvent(c, 'new')
 }
 
 export function dueLabel(ts: number): string {
@@ -87,28 +91,49 @@ export function reviewGrammar(c: CourseId, level: string, topic: string, idx: nu
   const map = getGsrs(c, level, topic)
   map[idx] = scheduler.next(map[idx] ?? createEmptyCard(), new Date(), good ? Rating.Good : Rating.Again).card
   writeKey(gsrsKey(c, level, topic), map)
+  recordEvent(c, 'grammar', { ok: good })
 }
 
 /* ── streak ───────────────────────────────────────── */
 
-type Streak = { last: string; count: number }
+export type Streak = { last: string; count: number; best?: number; shields?: number }
+
+/** Previous local calendar day as yyyy-mm-dd (noon avoids DST edges). */
+function dayBefore(t: string, n: number) {
+  const d = new Date(`${t}T12:00:00`)
+  d.setDate(d.getDate() - n)
+  return d.toLocaleDateString('sv')
+}
+
+/**
+ * Pure streak transition. One shield repairs a single missed day; every 7th
+ * consecutive day earns a new shield (max 2). `best` keeps the personal record.
+ */
+export function nextStreak(s: Streak | null, t: string): Streak {
+  if (s?.last === t) return s
+  const yesterday = dayBefore(t, 1)
+  const twoDays = dayBefore(t, 2)
+  const shieldsBefore = s?.shields ?? 0
+  const repaired = s?.last === twoDays && shieldsBefore > 0
+  const count = s?.last === yesterday || repaired ? (s.count ?? 0) + 1 : 1
+  let shields = repaired ? shieldsBefore - 1 : shieldsBefore
+  if (count > 0 && count % 7 === 0) shields = Math.min(2, shields + 1)
+  return { last: t, count, best: Math.max(s?.best ?? 0, s?.count ?? 0, count), shields }
+}
 
 /** Call when a study session is finished. */
 export function bumpStreak(c: CourseId) {
   const k = key(c, 'streak')
   const s = readKey<Streak | null>(k, null)
-  const t = today()
-  if (s?.last === t) return
-  const y = new Date()
-  y.setDate(y.getDate() - 1)
-  writeKey(k, { last: t, count: s?.last === today(y) ? s.count + 1 : 1 })
+  const next = nextStreak(s, today())
+  if (next !== s) writeKey(k, next)
 }
 
-export function getStreak(c: CourseId): { count: number; doneToday: boolean } {
+export function getStreak(c: CourseId): { count: number; doneToday: boolean; best: number; shields: number } {
   const s = readKey<Streak | null>(key(c, 'streak'), null)
-  if (!s) return { count: 0, doneToday: false }
+  if (!s) return { count: 0, doneToday: false, best: 0, shields: 0 }
   const y = new Date()
   y.setDate(y.getDate() - 1)
   const alive = s.last === today() || s.last === today(y)
-  return { count: alive ? s.count : 0, doneToday: s.last === today() }
+  return { count: alive ? s.count : 0, doneToday: s.last === today(), best: Math.max(s.best ?? 0, s.count), shields: s.shields ?? 0 }
 }

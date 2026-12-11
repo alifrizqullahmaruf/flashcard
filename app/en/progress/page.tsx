@@ -1,6 +1,8 @@
 'use client'
 import Link from 'next/link'
 import { Heading, ListCard, Section, StatHero } from '@/components/learn/ui'
+import { BadgeWall, SettingsCard, WeeklyRecap, XpCard } from '@/components/learn/ProgressExtras'
+import { getXpState } from '@/lib/learn/engagement'
 import { TargetBands } from '@/components/en/TargetBands'
 import { Disclaimer } from '@/components/en/Disclaimer'
 import { InstallCard, OfflineDownload } from '@/components/de/Pwa'
@@ -9,6 +11,7 @@ import { useProgress } from '@/lib/de/useProgress'
 import { getStreak } from '@/lib/learn/srs'
 import { EN_LEVELS, levelForBand } from '@/lib/en/levels'
 import { getEnProfile } from '@/lib/en/profile'
+import { matureWords } from '@/lib/en/progress'
 import { overallBand } from '@/lib/en/score'
 import { CHECKED, destination } from '@/lib/en/targets'
 import { listeningSummary, readingSummary } from '@/lib/en/tes/store'
@@ -23,7 +26,24 @@ const DOCS = [
 
 /** Klar English progress — same frame as Klar Deutsch (big readiness card first), with bands instead of %. */
 export default function EnProgress() {
-  const data = useProgress(() => ({ p: getEnProfile(), streak: getStreak('en').count, listening: listeningSummary().latest?.band ?? null, reading: readingSummary().latest?.band ?? null }))
+  const data = useProgress(() => {
+    const x = getXpState('en')
+    const st = getStreak('en')
+    return {
+      p: getEnProfile(),
+      streak: st.count,
+      listening: listeningSummary().latest?.band ?? null,
+      reading: readingSummary().latest?.band ?? null,
+      metrics: {
+        streak: Math.max(st.count, st.best),
+        words: matureWords(),
+        reviews: x.reviews,
+        accuracy: x.reviews ? Math.round((x.correct / x.reviews) * 100) : 0,
+        days: x.days,
+        exams: x.sims + x.sections,
+      },
+    }
+  })
   if (!data?.p) return <div className="skeleton h-96 rounded-card-lg" />
   const p = data.p
   const d = destination(p.destination)
@@ -46,6 +66,8 @@ export default function EnProgress() {
         note="Perkiraan band muncul setelah kamu mengerjakan latihan dan tes simulasi. Band di aplikasi ini perkiraan, bukan nilai resmi."
       />
 
+      <XpCard course="en" />
+
       <Section label="Target per skill">
         <TargetBands target={p.target} current={{ ...(data.listening == null ? {} : { listening: data.listening }), ...(data.reading == null ? {} : { reading: data.reading }) }} />
         <div className="text-sm text-ink-muted flex flex-col gap-1">
@@ -63,6 +85,10 @@ export default function EnProgress() {
         </div>
       </Section>
 
+      <WeeklyRecap course="en" />
+
+      <BadgeWall metrics={data.metrics} />
+
       <Section label="Dokumen resmi">
         <ListCard>
           {DOCS.map((x) => (
@@ -73,6 +99,8 @@ export default function EnProgress() {
           ))}
         </ListCard>
       </Section>
+
+      <SettingsCard course="en" />
 
       <Section label="Aplikasi">
         <InstallCard variant="progress" />

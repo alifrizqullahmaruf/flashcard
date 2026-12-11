@@ -16,5 +16,9 @@ export default async function JaTopicPage({ params }: { params: Promise<{ level:
   const lv = getJaGrammarLevel(level)
   const t = lv?.topics.find((x) => x.slug === topic)
   if (!lv || !t?.body) notFound()
-  return <TopicView lv={lv} t={{ ...t, body: t.body }} base="/ja" getPractice={getJaPractice} />
+  return (
+    <div className="tab-fade-in">
+      <TopicView lv={lv} t={{ ...t, body: t.body }} base="/ja" getPractice={getJaPractice} />
+    </div>
+  )
 }

@@ -5,9 +5,11 @@ import { ArrowLeft, ArrowRight, CircleCheck, CircleX, Clock, Volume2 } from 'luc
 import { useCourse } from '@/components/learn/course'
 import { ChoiceList, StepTitle } from '@/components/learn/ui'
 import { haptic } from '@/components/de/WordFaces'
-import { EXAM_SECONDS_PER_QUESTION, EXAM_SECTIONS, buildExam, recordExam, scoreExam, type ExamQuestion, type JaSim } from '@/lib/ja/exam'
+import { EXAM_SECONDS_PER_QUESTION, EXAM_SECTIONS, buildExam, estimateLevel, recordExam, scoreExam, type ExamQuestion, type JaSim } from '@/lib/ja/exam'
 import { JA_LEVELS, type JaLevelId } from '@/lib/ja/levels'
 import { getJaProfile } from '@/lib/ja/profile'
+import { recordEvent } from '@/lib/learn/engagement'
+import { playUi } from '@/lib/learn/sound'
 
 type Run = { level: JaLevelId; questions: ExamQuestion[]; endsAt: number }
 
@@ -16,11 +18,13 @@ const sectionOf = (id: string) => EXAM_SECTIONS.find((s) => s.id === id)!
 
 /** JFT-Basic simulation: 4 sections, a timer, no romaji or furigana; results stay out of the card schedule. */
 export default function JftSimulation() {
+  const { course } = useCourse()
   const [level, setLevel] = useState<JaLevelId>(() => (typeof window === 'undefined' ? 'a22' : (getJaProfile()?.target ?? 'a22')))
   const [run, setRun] = useState<Run | null>(null)
   const [i, setI] = useState(0)
   const [answers, setAnswers] = useState<Record<string, string>>({})
   const [result, setResult] = useState<JaSim | null>(null)
+  const finished = useRef(false)
   const isClient = useSyncExternalStore(
     () => () => {},
     () => true,
@@ -33,12 +37,16 @@ export default function JftSimulation() {
     setI(0)
     setAnswers({})
     setResult(null)
+    finished.current = false
   }
 
   function finish(final: Record<string, string>) {
-    if (!run) return
+    if (!run || finished.current) return
+    finished.current = true
     const { pct, bySection } = scoreExam(run.questions, final)
     setResult(recordExam(run.level, pct, bySection))
+    recordEvent(course, 'sim')
+    playUi(course, 'claim')
   }
 
   if (!isClient) return <div className="skeleton h-96 rounded-card-lg" />
@@ -128,7 +136,7 @@ function Question({ q, onChoose }: { q: ExamQuestion; onChoose: (o: string) => v
   }, [q.speak, speaker])
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex flex-col gap-3 slide-up">
       <div className="paper-card border-2 border-ink-faint rounded-card-lg p-6 flex flex-col gap-3 items-center text-center min-h-[11rem] justify-center">
         <p className="text-sm text-ink-muted">{q.prompt}</p>
         {q.ja && (
@@ -156,11 +164,15 @@ function Question({ q, onChoose }: { q: ExamQuestion; onChoose: (o: string) => v
 
 function Result({ run, answers, sim, onAgain }: { run: Run; answers: Record<string, string>; sim: JaSim; onAgain: () => void }) {
   const wrong = run.questions.filter((q) => answers[q.qid] !== q.answer)
+  const est = estimateLevel(sim.pct)
   return (
     <div className="flex flex-col gap-5">
-      <div className="bg-surface border border-ink-faint rounded-card-lg p-5 flex flex-col gap-3">
+      <div className="bg-surface border border-ink-faint rounded-card-lg p-5 flex flex-col gap-3 bounce-in">
         <p className="de-label">Hasil simulasi · {JA_LEVELS.find((l) => l.id === run.level)?.label}</p>
         <p className="text-[2.5rem] font-semibold tracking-tight leading-none">{sim.pct}%</p>
+        <p className="text-sm text-ink-muted">
+          Perkiraan level: <b className="text-ink">{est.label}</b> ({est.range})
+        </p>
         <div className="flex flex-col gap-2">
           {EXAM_SECTIONS.map((s) => {
             const sc = sim.bySection[s.id]
@@ -174,19 +186,19 @@ function Result({ run, answers, sim, onAgain }: { run: Run; answers: Record<stri
                   </span>
                 </div>
                 <div className="h-1 rounded-pill bg-bg-soft overflow-hidden">
-                  <div className="h-full bg-ink" style={{ width: `${pct}%` }} />
+                  <div className="h-full bg-ink transition-[width] duration-500 ease-out" style={{ width: `${pct}%` }} />
                 </div>
               </div>
             )
           })}
         </div>
-        <p className="text-[12px] text-ink-subtle">Persentase benar dari soal latihan Klar, bukan skor resmi JFT-Basic (10–250).</p>
+        <p className="text-[12px] text-ink-subtle">Persentase benar dari soal latihan Klar, bukan skor resmi JFT-Basic (10–250). Perkiraan level dihitung dari persentase, bukan konversi resmi.</p>
       </div>
 
       {wrong.length > 0 && (
         <section className="flex flex-col gap-2">
           <p className="de-label">Yang perlu diulang · {wrong.length}</p>
-          <div className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint">
+          <div className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint stagger-up">
             {wrong.map((q) => (
               <div key={q.qid} className="px-4 py-3 flex gap-3 items-start">
                 <CircleX size={16} className="text-error mt-1 shrink-0" />

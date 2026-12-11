@@ -19,7 +19,7 @@ export type Dialog = {
 }
 
 /** Language of the dialog text: decides how inflected forms are recognised. */
-export type DialogLang = 'de' | 'en'
+export type DialogLang = 'de' | 'en' | 'ja'
 
 /** Audio manifest key of a line: voice + whitespace-normalised text. */
 export const lineKey = (voice: Voice, text: string) => `${voice}|${text.trim().replace(/\s+/g, ' ')}`
@@ -108,6 +108,7 @@ const baseOf = (tok: string) => tok.replace(/’s$/, '').replace(/’$/, '')
  * highlight them. Multi-word entries (Guten Tag, book a table) match as a whole; longer entries win.
  */
 export function markWords(text: string, words: Word[], lang: DialogLang = 'de'): Piece[] {
+  if (lang === 'ja') return markJa(text, words)
   const de = lang === 'de'
   const parts = text.split(/([^\p{L}\p{N}ßäöüÄÖÜ'’-]+)/u) // words at even indexes, separators at odd
   const toks = parts.map((p, i) => (i % 2 === 0 ? tokenOf(p, lang) : ''))
@@ -157,6 +158,40 @@ export function markWords(text: string, words: Word[], lang: DialogLang = 'de'):
     else out.push({ t: parts[i] })
   }
   return out
+}
+
+// ── Japanese: no spaces, so match each deck word's kana reading as a substring ──
+const JA_FURIGANA = /([㐀-䶿一-鿿豈-﫿々〆ヶ]+)\[([^\]]+)\]/g
+const jaReading = (w: Word) => (w.ruby ?? w.de).replace(JA_FURIGANA, '$2')
+
+/**
+ * Japanese lines are written in kana. Longest readings win, so お願いします beats はい inside it.
+ * Readings shorter than two kana are not highlighted: a lone め or て would match inside unrelated words.
+ */
+function markJa(text: string, words: Word[]): Piece[] {
+  const cands = words
+    .map((w) => ({ w, t: jaReading(w) }))
+    .filter((c) => c.t.length >= 2)
+    .sort((a, b) => b.t.length - a.t.length)
+  const pieces: Piece[] = []
+  let plain = ''
+  let i = 0
+  while (i < text.length) {
+    const hit = cands.find((c) => text.startsWith(c.t, i))
+    if (hit) {
+      if (plain) {
+        pieces.push({ t: plain })
+        plain = ''
+      }
+      pieces.push({ t: hit.t, w: hit.w })
+      i += hit.t.length
+    } else {
+      plain += text[i]
+      i++
+    }
+  }
+  if (plain) pieces.push({ t: plain })
+  return pieces
 }
 
 /** Deck words a dialog uses, in order of first use. */

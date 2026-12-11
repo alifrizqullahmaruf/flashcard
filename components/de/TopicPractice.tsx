@@ -23,6 +23,8 @@ import { cap, matchSpeakable, orderText, pairSpeech, solution } from '@/lib/de/s
 import { MASTERY_PCT } from '@/lib/learn/topics'
 import { useCourse } from '@/components/learn/course'
 import { BottomSheet, Confetti, IconBadge, haptic } from '@/components/de/WordFaces'
+import { recordEvent } from '@/lib/learn/engagement'
+import { playUi } from '@/lib/learn/sound'
 
 const TYPE_ICON: Record<ExType, LucideIcon> = {
   mcq: ListChecks,
@@ -143,6 +145,7 @@ function Session({
     // Only the full practice ("Semua") can make a topic "Dikuasai"
     if (!section) recordPracticeScore(level, topic, pct)
     course.bumpStreak()
+    recordEvent(course.course, 'session')
   }
 
   function answer(ok: boolean, msg = '') {
@@ -150,6 +153,7 @@ function Session({
     setFeedback({ ok, msg })
     setAnim(ok ? 'pop-good' : 'shake')
     haptic(ok ? 15 : [30, 40, 30])
+    playUi(course.course, ok ? 'good' : 'bad')
     const sol = solution(cur.ex)
     if (sol) course.speaker.speak(sol)
     if (!(cur.idx in firstTry)) {

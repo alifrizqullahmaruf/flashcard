@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { BookOpen, ChevronRight, FileText, Headphones, Layers } from 'lucide-react'
 import { Logo } from '@/components/learn/Logo'
 import { CourseSwitcher, Heading, ProgressRow, RowLink, Section, StreakChip } from '@/components/learn/ui'
+import { LevelChip, QuestsCard, ReminderBanner } from '@/components/learn/Engagement'
 import { EnContextCard, EnTodayCard } from '@/components/en/EnToday'
 import { AccountChip } from '@/components/de/Account'
 import { Disclaimer } from '@/components/en/Disclaimer'
@@ -29,7 +30,7 @@ export default function EnHome() {
   const test = p.testType === 'academic' ? 'IELTS Academic' : 'IELTS General Training'
 
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-col gap-8 stagger-up">
       <header className="flex items-center justify-between">
         <Logo course="en" />
         <div className="flex items-center gap-4">
@@ -39,11 +40,18 @@ export default function EnHome() {
         </div>
       </header>
 
+      <ReminderBanner course="en" href="/en/hari-ini" />
+
       <section className="flex flex-col gap-3">
-        <Heading as="div" label="Today" title="Hari ini" />
+        <div className="flex items-end justify-between gap-3">
+          <Heading as="div" label="Today" title="Hari ini" />
+          <LevelChip course="en" href="/en/progress" />
+        </div>
         <EnTodayCard />
         <EnContextCard />
       </section>
+
+      <QuestsCard course="en" />
 
       <Section label="Target tes">
         <ProgressRow

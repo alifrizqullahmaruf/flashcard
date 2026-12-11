@@ -8,7 +8,7 @@ export const metadata = { title: 'Kredit' }
 /** Sources and licences used by Klar Japanese. */
 export default function JaKredit() {
   return (
-    <div className="flex flex-col gap-5 text-[15px] leading-relaxed">
+    <div className="flex flex-col gap-5 text-[15px] leading-relaxed stagger-up">
       <Link href="/ja/progress" className="text-sm font-extrabold text-ink-muted flex items-center gap-1 w-fit">
         <ArrowLeft size={16} strokeWidth={2.6} />
         Progress
@@ -46,6 +46,12 @@ export default function JaKredit() {
             JFT-Basic
           </a>
           .
+        </p>
+      </section>
+      <section className="flex flex-col gap-1">
+        <p className="font-semibold">Gambar kartu</p>
+        <p className="text-ink-muted">
+          Gambar pada kartu kosakata memakai <b>Fluent Emoji</b> (gaya Flat) © Microsoft Corporation, lisensi MIT. Pilihan gambar per kata dicek manual; kata abstrak sengaja tanpa gambar.
         </p>
       </section>
       <section className="flex flex-col gap-1">

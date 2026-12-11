@@ -7,6 +7,8 @@ import { useCourse } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
 import Speak from '@/components/de/Speak'
 import { BottomSheet, Confetti, IconBadge, haptic } from '@/components/de/WordFaces'
+import { recordEvent } from '@/lib/learn/engagement'
+import { playUi } from '@/lib/learn/sound'
 
 const MIN_WORDS = 5
 const KINDS: { id: CtxKind; label: string; hint: string; Icon: typeof PencilLine }[] = [
@@ -78,7 +80,7 @@ export default function ContextPractice() {
 }
 
 function Session({ items, onAgain, onExit }: { items: CtxItem[]; onAgain: () => void; onExit: () => void }) {
-  const { speaker, bumpStreak } = useCourse()
+  const { speaker, bumpStreak, course } = useCourse()
   const [pos, setPos] = useState(0)
   const [scores, setScores] = useState<number[]>([])
   const [fb, setFb] = useState<{ score: number; msg?: string; tokens?: DiffToken[] } | null>(null)
@@ -104,11 +106,16 @@ function Session({ items, onAgain, onExit }: { items: CtxItem[]; onAgain: () => 
     setFb({ score, ...extra })
     setScores((s) => [...s, score])
     haptic(score >= 1 ? 15 : score >= 0.7 ? 10 : [30, 40, 30])
+    playUi(course, score >= 1 ? 'good' : 'bad')
+    recordEvent(course, 'context', { ok: score >= 1 })
     speaker.speak(cur.w.example)
   }
 
   function next() {
-    if (pos + 1 >= items.length) bumpStreak()
+    if (pos + 1 >= items.length) {
+      bumpStreak()
+      recordEvent(course, 'session')
+    }
     setFb(null)
     setPos((p) => p + 1)
   }

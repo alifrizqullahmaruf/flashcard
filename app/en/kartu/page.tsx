@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ChevronRight, Layers } from 'lucide-react'
 import { ComingSoon } from '@/components/en/ComingSoon'
 import { Heading, ListCard } from '@/components/learn/ui'
+import { DeckProgressBar, LevelProgressBar } from '@/components/learn/CourseProgress'
 import { EN_CATEGORIES } from '@/lib/en/content'
 import { EN_LEVELS } from '@/lib/en/levels'
 
@@ -32,6 +33,7 @@ export default function EnKartu() {
         const cats = EN_CATEGORIES[lv.id]
         if (!cats.length) return null
         const words = cats.reduce((n, c) => n + c.words.length, 0)
+        const progressCats = cats.map((c) => ({ slug: c.slug, words: c.words.map((w) => w.de) }))
         return (
           <section key={lv.id} className="flex flex-col gap-3">
             <div className="flex items-baseline gap-2">
@@ -40,11 +42,17 @@ export default function EnKartu() {
                 band {lv.bands} · {cats.length} topik · {words} kata
               </span>
             </div>
+            <LevelProgressBar level={lv.id} cats={progressCats} />
             <ListCard>
               {cats.map((c) => (
                 <Link key={c.slug} href={`/en/kartu/${lv.id}/${c.slug}`} className="flex items-center gap-3 px-4 py-3 active:bg-bg-soft transition-colors">
                   <Layers size={16} className="text-ink-muted" />
-                  <span className="flex-1 font-medium">{c.title}</span>
+                  <span className="flex-1 min-w-0 font-medium">
+                    <span className="block leading-tight">{c.title}</span>
+                    <span className="mt-1.5 block">
+                      <DeckProgressBar level={lv.id} cat={{ slug: c.slug, words: c.words.map((w) => w.de) }} />
+                    </span>
+                  </span>
                   <span className="text-sm text-ink-subtle">{c.words.length}</span>
                   <ChevronRight size={16} strokeWidth={1.75} className="text-ink-subtle" />
                 </Link>

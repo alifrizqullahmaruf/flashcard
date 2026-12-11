@@ -4,6 +4,7 @@ import EnNav from '@/components/en/EnNav'
 import { EnGate } from '@/components/en/EnGate'
 import { EnCourse } from '@/components/en/course'
 import { PwaRegister } from '@/components/de/Pwa'
+import { EngagementToasts } from '@/components/learn/Engagement'
 
 export const metadata: Metadata = {
   title: { default: 'Klar English — Persiapan IELTS General Training untuk kerja', template: '%s · Klar English' },
@@ -24,6 +25,7 @@ export default function EnLayout({ children }: { children: React.ReactNode }) {
       <EnNav />
       <PwaRegister />
       <EnGate />
+      <EngagementToasts />
     </div>
   )
 }

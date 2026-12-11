@@ -41,7 +41,7 @@ export function MateriList({
       {levels.map((lv, idx) => (
         <details key={lv.id} open={idx === 0} className="bg-surface border border-ink-faint rounded-card-lg overflow-hidden group">
           <summary className="list-none cursor-pointer px-4 py-4 flex items-center gap-4">
-            <span className="text-[1.75rem] font-semibold tracking-tight w-10 shrink-0 leading-none">{lv.label}</span>
+            <span className="text-[1.75rem] font-semibold tracking-tight w-16 shrink-0 leading-none">{lv.label}</span>
             <div className="flex-1 min-w-0">
               <p className="font-medium leading-tight">{lv.exam}</p>
               <p className="text-xs text-ink-subtle mt-1">{lv.topics.length} topik · {lv.vocab}</p>

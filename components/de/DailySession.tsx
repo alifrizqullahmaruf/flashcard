@@ -7,6 +7,8 @@ import type { Exercise } from '@/lib/de/exercises'
 import type { Grade } from '@/lib/de/progress'
 import { useCourse, type CardRef, type CourseApi, type GrammarRef } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
+import { recordEvent } from '@/lib/learn/engagement'
+import { playUi } from '@/lib/learn/sound'
 import { solution } from '@/lib/de/speech-texts'
 import Speak from '@/components/de/Speak'
 import { ExerciseBody } from '@/components/de/TopicPractice'
@@ -86,7 +88,10 @@ export default function DailySession() {
     setQueue((q) => {
       const rest = q!.slice(1)
       if (requeue) rest.splice(Math.min(REQUEUE_AT, rest.length), 0, requeue)
-      if (!rest.length) bumpStreak()
+      if (!rest.length) {
+        bumpStreak()
+        recordEvent(c.course, 'session')
+      }
       return rest
     })
     if (requeue) setTotal((t) => t + 1)
@@ -122,6 +127,7 @@ export default function DailySession() {
               // A word forgotten earlier in this session keeps its "tomorrow" schedule,
               // even if the learner gets it right on the retry.
               if (!(!forgot && cur.tries > 0)) review(cur.ref.level, cur.ref.cat, cur.ref.word, grade)
+              playUi(c.course, forgot ? 'bad' : 'good')
               setStats((s) => ({ ...s, hafal: s.hafal + (forgot ? 0 : 1), belum: s.belum + (forgot ? 1 : 0) }))
               // "Lupa" → once more in this session (max 2×), FSRS brings it back tomorrow
               advance(forgot && cur.tries < 2 ? { ...cur, id: uid++, tries: cur.tries + 1 } : undefined)

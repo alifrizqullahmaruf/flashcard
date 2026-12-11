@@ -6,7 +6,7 @@
  */
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import { ArrowLeft, ArrowRight, Check, ChevronDown, ChevronRight, CircleCheck, Flame } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, ChevronDown, ChevronRight, CircleCheck, Flame, Shield } from 'lucide-react'
 import { getStreak } from '@/lib/learn/srs'
 import type { CourseId } from '@/lib/learn/keys'
 import { useProgress } from '@/lib/de/useProgress'
@@ -60,9 +60,15 @@ export function StreakChip({ course }: { course: CourseId }) {
   const s = useProgress(() => getStreak(course))
   const n = s?.count ?? 0
   return (
-    <span className="text-sm font-medium flex items-center gap-1" title="Streak harian">
+    <span className="text-sm font-medium flex items-center gap-1" title={`Streak harian · ${s?.shields ?? 0} shield`}>
       <Flame size={16} strokeWidth={1.75} className={s?.doneToday ? 'text-[#EA580C]' : 'text-ink-subtle'} fill={s?.doneToday ? 'currentColor' : 'none'} />
       <span className={s?.doneToday ? 'text-ink' : 'text-ink-muted'}>{n}</span>
+      {!!s?.shields && (
+        <span className="flex items-center gap-0.5 text-ink-subtle text-[12px] font-bold">
+          <Shield size={13} strokeWidth={2} />
+          {s.shields}
+        </span>
+      )}
     </span>
   )
 }
@@ -185,7 +191,7 @@ export function StatHero({
         </div>
       )}
       <div className="h-1 rounded-pill bg-bg-soft overflow-hidden">
-        <div className="h-full bg-ink transition-all" style={{ width: `${pct}%` }} />
+        <div className="h-full bg-ink transition-[width] duration-500 ease-out" style={{ width: `${pct}%` }} />
       </div>
       <div className={`grid ${three ? 'grid-cols-3' : 'grid-cols-2'} divide-x divide-ink-faint border-t border-ink-faint pt-3 text-sm`}>
         {stats.map((s, i) => (
