@@ -25,13 +25,20 @@ describe('route protection (proxy)', () => {
   it('logged-in users get through and skip the login page', () => {
     expect(go('/de', true).status).toBe(200)
     expect(go('/de/akun', true).status).toBe(200)
-    expect(go('/masuk', true)).toEqual({ status: 307, to: '/de' })
+    expect(go('/masuk', true)).toEqual({ status: 307, to: '/mulai' })
   })
   it('the login page is public when logged out', () => {
     expect(go('/masuk').status).toBe(200)
   })
-  it('old Hafalin app still uses its own login', () => {
-    expect(go('/hafalin')).toEqual({ status: 307, to: '/login' })
-    expect(go('/login', true)).toEqual({ status: 307, to: '/hafalin' })
+  it.each(['/login', '/hafalin', '/decks/123/study', '/folders/new', '/profile', '/search', '/stats'])(
+    'redirects old bookmarks from %s to the language picker',
+    (path) => {
+      expect(go(path)).toEqual({ status: 307, to: '/mulai' })
+      expect(go(path, true)).toEqual({ status: 307, to: '/mulai' })
+    },
+  )
+  it('keeps the requested language after redirecting to sign-in', () => {
+    expect(go('/en').to).toBe('/masuk?next=%2Fen')
+    expect(go('/ja').to).toBe('/masuk?next=%2Fja')
   })
 })

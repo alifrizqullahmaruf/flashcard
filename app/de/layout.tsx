@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next'
-import { geist } from '@/lib/de/font'
 import DeNav from '@/components/de/DeNav'
 import { PwaRegister } from '@/components/de/Pwa'
 import { EngagementToasts } from '@/components/learn/Engagement'
@@ -17,7 +16,7 @@ export const viewport: Viewport = { themeColor: '#FAFAFA' }
 
 export default function DeLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`de-ui ${geist.variable} min-h-dvh`}>
+    <div className="de-ui min-h-dvh">
       <main className="mx-auto max-w-md px-5 pt-6 pb-8">{children}</main>
       <DeNav />
       <PwaRegister />

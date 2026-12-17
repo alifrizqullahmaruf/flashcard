@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parents[2]
 TEXTS = Path(__file__).with_name("texts.json")
 OUT = ROOT / "public" / "audio" / "de"
 MANIFEST = ROOT / "lib" / "de" / "audio-manifest.json"
-UA = {"User-Agent": "HafalinMVP/0.1 (educational prototype)"}
+UA = {"User-Agent": "Klar/0.1 (educational audio)"}
 
 # Trim leading/trailing silence and even out loudness so clips feel consistent.
 AF = (

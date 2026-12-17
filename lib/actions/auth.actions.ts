@@ -1,6 +1,5 @@
 'use server'
 import { cookies } from 'next/headers'
-import { redirect } from 'next/navigation'
 import { adminAuth } from '@/lib/firebase/admin'
 import { SESSION_COOKIE_NAME } from '@/lib/auth'
 
@@ -30,13 +29,6 @@ export async function createSession(idToken: string): Promise<{ success: boolean
   }
 }
 
-export async function logout() {
-  const cookieStore = await cookies()
-  cookieStore.delete(SESSION_COOKIE_NAME)
-  redirect('/login')
-}
-
-/** Klar: clear the session cookie without redirecting (the client routes to /masuk). */
 export async function endSession() {
   const cookieStore = await cookies()
   cookieStore.delete(SESSION_COOKIE_NAME)

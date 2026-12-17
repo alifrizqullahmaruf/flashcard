@@ -12,7 +12,7 @@ import { join } from 'node:path'
 import { CATEGORIES, type LevelId, type Word } from '../../lib/de/content'
 
 const CACHE = join(__dirname, '.cache')
-const UA = 'HafalinMVP/0.1 (educational prototype; vocabulary check)'
+const UA = 'Klar/0.1 (educational vocabulary check)'
 const GENDER: Record<string, Word['gender']> = { m: 'der', f: 'die', n: 'das' }
 
 type Report = { level: string; cat: string; word: string; status: 'OK' | 'MISMATCH' | 'WARN' | 'NOT_FOUND'; note: string }

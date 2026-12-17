@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowLeft, CircleUserRound, Cloud, CloudOff, FolderOpen, LogOut, RefreshCw, Trash2 } from 'lucide-react'
+import { ArrowLeft, CircleUserRound, Cloud, CloudOff, LogOut, RefreshCw, Trash2 } from 'lucide-react'
 import { signOut } from 'firebase/auth'
 import { auth, hasFirebaseConfig } from '@/lib/firebase/client'
 import { endSession } from '@/lib/actions/auth.actions'
@@ -55,7 +55,7 @@ export default function AkunPage() {
   }
 
   async function wipe() {
-    if (!window.confirm('Hapus semua progres Klar (kartu, materi, streak, profil) dari akun dan HP ini? Deck & folder Hafalin lama tidak ikut terhapus. Tindakan ini tidak bisa dibatalkan.')) return
+    if (!window.confirm('Hapus semua progres Klar (kartu, materi, streak, profil) dari akun dan HP ini? Tindakan ini tidak bisa dibatalkan.')) return
     setBusy('delete')
     try {
       await deleteKlarData()
@@ -136,10 +136,6 @@ export default function AkunPage() {
       <section className="flex flex-col gap-3">
         <p className="de-label">Lainnya</p>
         <div className="bg-surface border border-ink-faint rounded-card-lg divide-y divide-ink-faint overflow-hidden">
-          <Link href="/hafalin" className="flex items-center gap-3 px-4 py-3 active:bg-bg-soft">
-            <FolderOpen size={18} className="text-ink-muted" />
-            <span className="flex-1 text-sm">Deck & folder lama (Hafalin)</span>
-          </Link>
           <button onClick={logout} disabled={!!busy} className="w-full flex items-center gap-3 px-4 py-3 text-left active:bg-bg-soft disabled:opacity-50">
             <LogOut size={18} className="text-ink-muted" />
             <span className="flex-1 text-sm">{busy === 'out' ? 'Keluar…' : 'Keluar'}</span>

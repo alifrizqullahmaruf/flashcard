@@ -2,17 +2,16 @@ import Link from 'next/link'
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen bg-cream flex items-center justify-center px-6">
+    <main className="de-ui min-h-dvh flex items-center justify-center px-6">
       <div className="text-center">
-        <h1 className="font-display text-7xl text-ink mb-4">404</h1>
-        <p className="text-ink-muted text-sm mb-8">Halaman tidak ditemukan.</p>
+        <h1 className="text-4xl font-semibold text-ink mb-4">Halaman tidak ditemukan</h1>
         <Link
-          href="/decks"
+          href="/mulai"
           className="text-ink underline underline-offset-4 text-sm hover:text-ink-muted transition-colors"
         >
-          Kembali ke Decks
+          Pilih bahasa
         </Link>
       </div>
-    </div>
+    </main>
   )
 }

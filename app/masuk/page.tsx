@@ -1,12 +1,10 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
-import Link from 'next/link'
 import { BookOpen, Cloud, Layers } from 'lucide-react'
 import { GoogleAuthProvider, getRedirectResult, onAuthStateChanged, signInWithPopup, signInWithRedirect, type AuthError, type User } from 'firebase/auth'
 import { auth, hasFirebaseConfig } from '@/lib/firebase/client'
 import { createSession } from '@/lib/actions/auth.actions'
 import { initialSync } from '@/lib/de/sync'
-import { getProfile } from '@/lib/de/progress'
 import { Logo } from '@/components/de/Logo'
 
 const ERRORS: Record<string, string> = {
@@ -17,10 +15,9 @@ const ERRORS: Record<string, string> = {
   'auth/too-many-requests': 'Terlalu banyak percobaan. Tunggu sebentar.',
 }
 
-/** Only allow internal Klar paths as the post-login target. */
 function nextPath(): string {
-  const n = new URLSearchParams(window.location.search).get('next') ?? '/de'
-  return /^\/(de|mulai)(\/|$|\?)/.test(n) ? n : '/de'
+  const target = new URLSearchParams(window.location.search).get('next') ?? '/mulai'
+  return /^\/(de|en|ja|mulai)(\/|$|\?|#)/.test(target) ? target : '/mulai'
 }
 
 export default function MasukPage() {
@@ -37,10 +34,9 @@ export default function MasukPage() {
     try {
       const res = await createSession(await user.getIdToken())
       if (!res.success) throw new Error(res.error ?? 'Login gagal di server.')
-      // pull the learner's progress first (max 8 s), so a returning user skips onboarding
+      // The destination handles onboarding for the chosen language after progress sync.
       await Promise.race([initialSync(user), new Promise((r) => setTimeout(r, 8000))])
-      const next = nextPath()
-      window.location.replace(getProfile()?.onboarded ? next : `/de/mulai-belajar?next=${encodeURIComponent(next)}`)
+      window.location.replace(nextPath())
     } catch (e) {
       finishing.current = false
       setError(e instanceof Error ? e.message : 'Login gagal. Coba lagi.')
@@ -85,7 +81,7 @@ export default function MasukPage() {
   return (
     <main className="mx-auto max-w-md px-5 py-12 min-h-dvh flex flex-col">
       <Logo size="lg" />
-      <h1 className="text-[2rem] font-semibold tracking-tight leading-tight mt-8">Belajar bahasa Jerman sampai lulus Goethe.</h1>
+      <h1 className="text-[2rem] font-semibold tracking-tight leading-tight mt-8">Belajar bahasa Jerman, Inggris, dan Jepang.</h1>
       <ul className="mt-6 flex flex-col gap-3 text-[15px]">
         {[
           { Icon: BookOpen, text: 'Materi grammar A1–C2 dengan latihan' },
@@ -118,13 +114,6 @@ export default function MasukPage() {
           </button>
         )}
         {error && <p className="text-sm text-[#B91C1C]">{error}</p>}
-        <p className="text-xs text-ink-subtle leading-relaxed">
-          Satu akun untuk semua perangkatmu. Akun yang sama juga membuka deck & folder lama di{' '}
-          <Link href="/login" className="underline">
-            Hafalin
-          </Link>
-          .
-        </p>
       </div>
     </main>
   )

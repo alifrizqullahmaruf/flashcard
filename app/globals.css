@@ -40,9 +40,8 @@
   --color-cream:      #F7F9FB;
   --color-cream-dark: #EEF2F6;
 
-  /* Typography — DUAL FONT SYSTEM */
-  --font-sans:    var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-bricolage), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans:    var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 
   /* Radii */
   --radius-card: 1rem;
@@ -54,31 +53,16 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
-  background-color: var(--color-bg);
-  color: var(--color-ink);
+  background-color: #FAFAFA;
+  color: #0A0A0A;
   min-height: 100%;
 }
 
-/* === LUSH BACKGROUND — applied directly to body =========================
- * Layered backgrounds (top to bottom in CSS = front to back in render):
- *   1. Dot grid pattern (subtle notebook feel)
- *   2-5. Four soft pastel color blobs in corners (mint, sun, coral, sky)
- *   6. Solid base color
- * All fixed-attachment so bg stays put while content scrolls. */
 body {
   font-family: var(--font-sans);
   font-feature-settings: 'cv11', 'ss01';
   -webkit-tap-highlight-color: transparent;
   min-height: 100dvh;
-  background-color: var(--color-bg);
-  background-image:
-    radial-gradient(circle at center, rgba(31, 41, 55, 0.07) 1px, transparent 1.4px),
-    radial-gradient(ellipse 70% 55% at 5% 0%, rgba(0, 212, 168, 0.18), transparent 60%),
-    radial-gradient(ellipse 55% 45% at 95% 8%, rgba(255, 210, 63, 0.16), transparent 60%),
-    radial-gradient(ellipse 60% 50% at 0% 100%, rgba(255, 118, 118, 0.14), transparent 60%),
-    radial-gradient(ellipse 55% 55% at 100% 95%, rgba(77, 184, 255, 0.13), transparent 60%);
-  background-size: 28px 28px, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
-  background-attachment: fixed;
 }
 
 /* Display font helper — for hero, big numbers, section titles */
@@ -489,7 +473,7 @@ body {
 .no-scrollbar::-webkit-scrollbar { display: none; }
 
 /* ═══════════════════════════════════════════════════════════════════
-   Hafalin Deutsch — "Calm Minimal + Swiss" (scoped to .de-ui)
+   Klar course styles (scoped to .de-ui)
    Neutral UI; the only strong colours are der/die/das + right/wrong.
    ═══════════════════════════════════════════════════════════════════ */
 .de-ui {
