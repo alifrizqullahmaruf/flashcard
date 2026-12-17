@@ -2,11 +2,10 @@ import { JA_CATEGORIES } from '@/lib/ja/content'
 import { EXAM_SECTIONS } from '@/lib/ja/exam'
 import { JA_GRAMMAR, JA_PRACTICE } from '@/lib/ja/grammar'
 import { JA_LEVELS } from '@/lib/ja/levels'
+import CARD_AUDIO from '@/lib/ja/card-audio.json'
+import DIALOG_AUDIO from '@/lib/ja/dialog-audio.json'
 
-/**
- * Everything Klar Japanese needs offline: pages (decks, kana table, grammar lessons + practice,
- * JFT simulation). There is no recorded audio yet — the device voice (ja-JP) needs no download.
- */
+/** Klar Japanese decks, kana, grammar, JFT practice and dialog audio for offline use. */
 export function jaOfflineUrls(): string[] {
   const pages = ['/ja', '/mulai', '/ja/offline', '/ja/hari-ini', '/ja/kartu', '/ja/kana', '/ja/konteks', '/ja/materi', '/ja/progress', '/ja/tes', '/ja/tes/simulasi', '/ja/kredit']
   for (const s of EXAM_SECTIONS) pages.push(`/ja/tes/latihan/${s.id}`)
@@ -16,5 +15,5 @@ export function jaOfflineUrls(): string[] {
       pages.push(`/ja/materi/${lv.id}/${t.slug}`)
       if (JA_PRACTICE[lv.id]?.[t.slug]) pages.push(`/ja/materi/${lv.id}/${t.slug}/latihan`)
     }
-  return pages
+  return [...new Set([...pages, ...Object.values(CARD_AUDIO), ...Object.values(DIALOG_AUDIO)])]
 }

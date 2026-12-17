@@ -9,7 +9,7 @@ import { fold } from '@/lib/de/context'
 
 export type Voice = 'm' | 'f'
 export type Speaker = { name: string; voice: Voice }
-export type DialogLine = { who: 'a' | 'b'; text: string; id: string }
+export type DialogLine = { who: 'a' | 'b'; text: string; id: string; romaji?: string; speech?: string }
 export type Dialog = {
   title: string // Indonesian, e.g. "Kenalan di kelas"
   scene: string // one Indonesian sentence: where, who

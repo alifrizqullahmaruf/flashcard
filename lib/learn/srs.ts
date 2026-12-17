@@ -22,6 +22,7 @@ const RATING: Record<Grade, Rating.Again | Rating.Hard | Rating.Good> = { lupa: 
 
 export type CardState = 'baru' | 'belajar' | 'hafal' | 'sulit'
 export type SrsMap = Record<string, FsrsCard>
+type VocabCard = FsrsCard & { lastGrade?: Grade }
 
 export function stateOf(c: FsrsCard | undefined): CardState {
   if (!c) return 'baru'
@@ -36,9 +37,21 @@ const srsKey = (c: CourseId, level: string, cat: string) => key(c, 'srs', level,
 const knownKey = (c: CourseId, level: string, cat: string) => key(c, 'known', level, cat)
 const newKey = (c: CourseId, day: string) => key(c, 'new', day)
 
-export function getSrs(c: CourseId, level: string, cat: string): SrsMap {
-  const raw = readKey<Record<string, unknown>>(srsKey(c, level, cat), {})
-  return Object.fromEntries(Object.entries(raw).map(([w, card]) => [w, TypeConvert.card(card as FsrsCard)]))
+export function getSrs(c: CourseId, level: string, cat: string): Record<string, VocabCard> {
+  const raw = readKey<Record<string, VocabCard>>(srsKey(c, level, cat), {})
+  return Object.fromEntries(Object.entries(raw).map(([w, card]) => [w, TypeConvert.card(card) as VocabCard]))
+}
+
+function wasEasy(card: VocabCard): boolean {
+  if (card.lastGrade !== undefined) return card.lastGrade === 'hafal'
+  // Older cards lack the rating. The initial FSRS values can identify a single review.
+  if (card.reps !== 1 || !card.last_review) return false
+  const easy = scheduler.next(createEmptyCard(card.last_review), card.last_review, Rating.Good).card
+  return card.difficulty === easy.difficulty && card.stability === easy.stability
+}
+
+export function getEasyWords(c: CourseId, level: string, cat: string): Set<string> {
+  return new Set(Object.entries(getSrs(c, level, cat)).filter(([, card]) => wasEasy(card)).map(([word]) => word))
 }
 
 export function getKnown(c: CourseId, level: string, cat: string): string[] {
@@ -54,7 +67,8 @@ export function review(c: CourseId, level: string, cat: string, word: string, gr
   const g: Grade = grade === true ? 'hafal' : grade === false ? 'lupa' : grade
   const map = getSrs(c, level, cat)
   const isNew = !map[word]
-  map[word] = scheduler.next(map[word] ?? createEmptyCard(), new Date(), RATING[g]).card
+  const card = scheduler.next(map[word] ?? createEmptyCard(), new Date(), RATING[g]).card
+  map[word] = { ...card, lastGrade: g }
   writeKey(srsKey(c, level, cat), map)
   if (isNew) writeKey(newKey(c, today()), newToday(c) + 1)
 

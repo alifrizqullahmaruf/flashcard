@@ -42,6 +42,7 @@ export function dailyNewTarget(): number {
 
 export const getKnown = (level: string, cat: string) => srs.getKnown(C, level, cat)
 export const review = (level: string, cat: string, word: string, grade: Grade | boolean) => srs.review(C, level, cat, word, grade)
+export const getEasyWords = (level: string, cat: string) => srs.getEasyWords(C, level, cat)
 
 export function cardStates(level: string, cat: string): Record<string, CardState> {
   const map = srs.getSrs(C, level, cat)

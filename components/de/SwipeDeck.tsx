@@ -1,5 +1,5 @@
 'use client'
-import { useRef, useState, useSyncExternalStore } from 'react'
+import { useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
 import Link from 'next/link'
 import { CalendarCheck, Check, Eye, Keyboard, PartyPopper, RotateCcw, Waves, X } from 'lucide-react'
 import type { Category, Word } from '@/lib/de/content'
@@ -11,7 +11,8 @@ import { Details, Front, FrontReverse, IconBadge, haptic, spoken } from '@/compo
 import { recordEvent } from '@/lib/learn/engagement'
 import { playUi } from '@/lib/learn/sound'
 
-const THRESHOLD = 90
+const THRESHOLD = 72
+const TAP_SLOP = 6
 
 /* ── card mode (remembered per device) ─────────────── */
 
@@ -31,7 +32,7 @@ function readMode(): Mode {
     return 'lihat'
   }
 }
-function setMode(m: Mode) {
+export function setFlashcardMode(m: Mode) {
   try {
     localStorage.setItem(MODE_KEY, m)
   } catch {
@@ -93,7 +94,7 @@ export default function SwipeDeck({ level, cat, onRestart }: { level: string; ca
             key={m.id}
             role="radio"
             aria-checked={mode === m.id}
-            onClick={() => setMode(m.id)}
+            onClick={() => setFlashcardMode(m.id)}
             title={m.hint.replace('Jerman', langName)}
             className={`flex-1 h-8 rounded-[8px] text-[13px] font-medium flex items-center justify-center gap-1.5 transition ${
               mode === m.id ? 'bg-surface text-ink shadow-sm' : 'text-ink-muted'
@@ -127,7 +128,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
   const [counts, setCounts] = useState<Record<Grade, number>>({ lupa: 0, sulit: 0, hafal: 0 })
   const [typed, setTyped] = useState('')
   const [result, setResult] = useState<TypedResult | null>(null)
-  const start = useRef<{ x: number; y: number } | null>(null)
+  const start = useRef<{ id: number; x: number; y: number; moved: boolean } | null>(null)
   const inputRef = useRef<HTMLInputElement>(null)
 
   const w = order[idx]
@@ -167,10 +168,8 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
   }
 
   function flip() {
-    setFlipped((f) => {
-      if (!f && reverse && w) speaker.speak(spoken(w)) // reveal → hear the word in the course language
-      return !f
-    })
+    if (!flipped && reverse && w) speaker.speak(spoken(w))
+    setFlipped(!flipped)
   }
 
   function check() {
@@ -183,31 +182,47 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
     speaker.speak(spoken(w))
   }
 
-  function onPointerDown(e: React.PointerEvent) {
-    if (flying) return
-    ;(e.currentTarget as HTMLElement).setPointerCapture(e.pointerId)
-    start.current = { x: e.clientX, y: e.clientY }
-    setDragging(true)
+  function onPointerDown(e: PointerEvent<HTMLDivElement>) {
+    if (flying || start.current || !e.isPrimary || e.button !== 0) return
+    e.currentTarget.setPointerCapture(e.pointerId)
+    start.current = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: false }
   }
-  function onPointerMove(e: React.PointerEvent) {
-    if (!dragging || !start.current) return
-    setDx(e.clientX - start.current.x)
-    setDy(e.clientY - start.current.y)
-  }
-  function onPointerUp() {
-    if (!dragging) return
-    setDragging(false)
-    start.current = null
-    if (Math.abs(dx) < 6 && Math.abs(dy) < 6) {
-      flip()
-      setDx(0)
-      setDy(0)
-    } else if (dx > THRESHOLD) rate('hafal')
-    else if (dx < -THRESHOLD) rate('lupa')
-    else {
-      setDx(0)
-      setDy(0)
+
+  function onPointerMove(e: PointerEvent<HTMLDivElement>) {
+    const drag = start.current
+    if (!drag || drag.id !== e.pointerId) return
+    const x = e.clientX - drag.x
+    const y = e.clientY - drag.y
+    if (!drag.moved) {
+      if (Math.max(Math.abs(x), Math.abs(y)) < TAP_SLOP) return
+      if (Math.abs(y) > Math.abs(x)) {
+        cancelDrag(e)
+        return
+      }
+      drag.moved = true
+      setDragging(true)
     }
+    setDx(x)
+    setDy(y)
+  }
+
+  function cancelDrag(e: PointerEvent<HTMLDivElement>) {
+    if (start.current?.id !== e.pointerId) return
+    start.current = null
+    setDragging(false)
+    setDx(0)
+    setDy(0)
+    if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId)
+  }
+
+  function onPointerUp(e: PointerEvent<HTMLDivElement>) {
+    const drag = start.current
+    if (!drag || drag.id !== e.pointerId) return
+    const x = e.clientX - drag.x
+    const y = e.clientY - drag.y
+    cancelDrag(e)
+    if (Math.abs(x) >= THRESHOLD && Math.abs(x) > Math.abs(y)) rate(x > 0 ? 'hafal' : 'lupa')
+    else if (!drag.moved && Math.max(Math.abs(x), Math.abs(y)) < TAP_SLOP) flip()
   }
 
   if (done) {
@@ -253,7 +268,14 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
         <div className="h-full bg-mint transition-all duration-300" style={{ width: `${(idx / order.length) * 100}%` }} />
       </div>
 
-      <div className={`relative ${typing ? 'h-[clamp(12rem,calc(100dvh-33rem),20rem)]' : 'h-[clamp(15rem,calc(100dvh-28rem),27rem)]'}`}>
+      <div
+        className={`relative touch-pan-y ${typing ? 'h-[clamp(12rem,calc(100dvh-33rem),20rem)]' : 'h-[clamp(15rem,calc(100dvh-28rem),27rem)]'}`}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerUp}
+        onPointerCancel={cancelDrag}
+        onLostPointerCapture={cancelDrag}
+      >
         {/* Stack behind */}
         {behind
           .map((bw, k) => {
@@ -261,7 +283,8 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
             return (
               <div
                 key={`${bw.de}-${idx + k + 1}`}
-                className="absolute inset-0 paper-card border-2 border-ink-faint rounded-card-lg"
+                className="pointer-events-none absolute inset-0 paper-card border-2 border-ink-faint rounded-card-lg"
+                inert
                 style={{
                   transform: `translateY(${depth * 14}px) scale(${1 - depth * 0.05})`,
                   transition: dragging ? 'none' : 'transform 0.3s ease-out',
@@ -278,22 +301,18 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
         {/* Top card */}
         <div
           key={`${w.de}-${idx}`}
-          className="absolute inset-0 z-20 touch-none cursor-grab active:cursor-grabbing card-enter"
+          className="absolute inset-0 z-20 cursor-grab active:cursor-grabbing"
           style={{
             transform: `translate(${dx}px, ${dy * (flying ? 1 : 0.35)}px) rotate(${dx / 16}deg)`,
             transition: dragging ? 'none' : 'transform 0.28s cubic-bezier(0.2, 0.8, 0.3, 1.1)',
           }}
-          onPointerDown={onPointerDown}
-          onPointerMove={onPointerMove}
-          onPointerUp={onPointerUp}
-          onPointerCancel={onPointerUp}
         >
-          <div className="flip-scene h-full">
+          <div className="flip-scene card-enter h-full">
             <div className={`flip-inner ${flipped ? 'is-flipped' : ''}`}>
-              <div className="flip-face paper-card border-2 border-ink-faint rounded-card-lg">
+              <div className="flip-face touch-pan-y paper-card border-2 border-ink-faint rounded-card-lg" inert={flipped}>
                 {frontFace(w)}
               </div>
-              <div className="flip-face flip-back paper-card border-2 border-ink-faint rounded-card-lg p-5">
+              <div className="flip-face flip-back touch-pan-y paper-card border-2 border-ink-faint rounded-card-lg p-5" inert={!flipped}>
                 <Details w={w} />
               </div>
             </div>

@@ -5,6 +5,8 @@ import {
   cardStates,
   dailyNewTarget,
   dirtyKeys,
+  getEasyWords,
+  getNewWords,
   getStreak,
   getTopicStatus,
   isSyncKey,
@@ -44,6 +46,26 @@ describe('review grades (FSRS)', () => {
     review('a1', 'familie', 'Vater', 'hafal')
     expect(cardStates('a1', 'familie').Vater).toBe('belajar')
   })
+  it('eligibility follows the most recent Hafal rating, including before the card matures', () => {
+    review('a1', 'familie', 'Vater', 'hafal')
+    review('a1', 'familie', 'Mutter', 'sulit')
+    review('a1', 'familie', 'Kind', 'lupa')
+    expect(getEasyWords('a1', 'familie')).toEqual(new Set(['Vater']))
+    vi.setSystemTime(new Date('2026-11-25T09:00:00'))
+    review('a1', 'familie', 'Vater', 'sulit')
+    expect(getEasyWords('a1', 'familie').size).toBe(0)
+  })
+  it('recovers an old first Hafal rating without accepting old Sulit or ambiguous cards', () => {
+    review('a1', 'familie', 'Vater', true)
+    review('a1', 'familie', 'Mutter', 'sulit')
+    review('a1', 'familie', 'Kind', 'hafal')
+    vi.setSystemTime(new Date('2026-11-30T09:00:00'))
+    review('a1', 'familie', 'Kind', 'hafal')
+    const cards = srs()
+    for (const card of Object.values(cards) as { lastGrade?: string }[]) delete card.lastGrade
+    localStorage.setItem('de:srs:a1:familie', JSON.stringify(cards))
+    expect(getEasyWords('a1', 'familie')).toEqual(new Set(['Vater']))
+  })
   it('counts new words per day against the profile target', () => {
     expect(dailyNewTarget()).toBe(10)
     saveProfile({ goal: 'kerja', targetLevel: 'b1', dailyNew: 5 })
@@ -52,6 +74,15 @@ describe('review grades (FSRS)', () => {
     review('a1', 'familie', 'Mutter', 'hafal') // same word again: not new
     expect(newLeftToday()).toBe(3)
   })
+})
+
+it('introduces the official A1 numbers before personal vocabulary in the daily queue', () => {
+  const queue = getNewWords(100)
+  const lastNumber = queue.findLastIndex(({ cat }) => cat === 'zahlen')
+  const introduction = queue.findIndex(({ cat }) => cat === 'person')
+  expect(lastNumber).toBeGreaterThan(0)
+  expect(introduction).toBeGreaterThan(lastNumber)
+  expect(new Set(queue.slice(0, lastNumber + 1).map(({ cat }) => cat))).toEqual(new Set(['zahlen']))
 })
 
 describe('topics', () => {

@@ -61,6 +61,7 @@ describe('sync flow', () => {
     await sync.initialSync(user('anna'))
     const remote = server.get('anna')!
     expect(remote.has('de:srs:a1:familie')).toBe(true)
+    expect(JSON.parse(remote.get('de:srs:a1:familie')!).Vater.lastGrade).toBe('hafal')
     expect(JSON.parse(remote.get('de:profile')!).dailyNew).toBe(20)
     expect(progress.dirtyKeys()).toEqual([])
   })

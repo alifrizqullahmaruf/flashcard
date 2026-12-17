@@ -1,7 +1,7 @@
 /**
  * Audio for any course language, in order of preference:
  *  1. Native-speaker recording (when the manifest has one) for single words
- *  2. Pre-recorded Piper voice (files listed in the course's audio manifest)
+ *  2. Pre-generated speech (files listed in the course's audio manifest)
  *  3. Device speech synthesis as a last resort (best voice for the language)
  */
 export type AudioEntry = { tts: string; native?: { src: string; author: string; license: string; word: string; page?: string } }
@@ -15,13 +15,14 @@ export type Speaker = {
 
 let player: HTMLAudioElement | null = null
 
-function playFile(src: string, slow: boolean) {
+function playFile(src: string, rate: number) {
   window.speechSynthesis?.cancel()
   if (!player) player = new Audio()
   player.pause()
   player.src = src
   player.preservesPitch = true // slow down without the "chipmunk" effect
-  player.playbackRate = slow ? 0.7 : 1
+  player.defaultPlaybackRate = rate
+  player.playbackRate = rate
   return player.play()
 }
 
@@ -56,38 +57,52 @@ function speakSynth(text: string, rate: number, lang: string) {
 }
 
 /**
- * Play one clip (or the device voice when there is no file) and resolve when it has
- * finished or was stopped, so a caller can play lines one after another.
+ * Play one line and resolve when it finishes or is stopped. A playback failure
+ * resolves to false so the dialog can stop and show feedback.
  */
-export function playToEnd(src: string | undefined, text: string, lang: string, slow = false): Promise<void> {
+export function playToEnd(src: string | undefined, text: string, lang: string, rate?: number): Promise<boolean> {
   return new Promise((resolve) => {
-    if (typeof window === 'undefined') return resolve()
+    if (typeof window === 'undefined') return resolve(false)
     const viaSynth = () => {
-      if (!('speechSynthesis' in window)) return resolve()
+      if (!('speechSynthesis' in window)) return resolve(false)
       const synth = window.speechSynthesis
+      const voice = pickVoice(lang)
+      if (!voice && lang === 'ja-JP') return resolve(false)
       synth.cancel()
       const u = new SpeechSynthesisUtterance(text)
       u.lang = lang
-      u.rate = slow ? 0.6 : 0.9
-      const voice = pickVoice(lang)
+      u.rate = rate ?? 0.9
       if (voice) u.voice = voice
-      u.onend = u.onerror = () => resolve()
+      u.onend = () => resolve(true)
+      u.onerror = (event) => resolve(event.error === 'canceled' || event.error === 'interrupted')
       synth.speak(u)
     }
     if (!src) return viaSynth()
     if (!player) player = new Audio()
     const p = player
-    const done = () => {
+    const cleanup = () => {
       p.removeEventListener('ended', done)
       p.removeEventListener('pause', done)
-      resolve()
+      p.removeEventListener('error', failed)
     }
-    playFile(src, slow)
+    const done = () => {
+      cleanup()
+      resolve(true)
+    }
+    const failed = () => {
+      cleanup()
+      viaSynth()
+    }
+    playFile(src, rate ?? 1)
       .then(() => {
         p.addEventListener('ended', done)
         p.addEventListener('pause', done)
+        p.addEventListener('error', failed)
       })
-      .catch(viaSynth)
+      .catch((error: unknown) => {
+        if (error instanceof Error && error.name === 'AbortError') resolve(true)
+        else failed()
+      })
   })
 }
 
@@ -103,13 +118,13 @@ export function makeSpeaker(manifest: Record<string, AudioEntry>, key: (text: st
   const audioFor = (text: string) => manifest[key(text)]
   function speak(text: string, rate = 0.9) {
     if (typeof window === 'undefined') return false
-    const slow = rate < 0.8
+    const playbackRate = rate < 0.8 ? 0.7 : 1
     const e = audioFor(text)
     if (e) {
       const src = e.native?.src ?? e.tts
-      playFile(src, slow).catch(() => {
+      playFile(src, playbackRate).catch(() => {
         // native file failed? try the TTS file, then the device voice
-        if (src !== e.tts) playFile(e.tts, slow).catch(() => speakSynth(text, rate, lang))
+        if (src !== e.tts) playFile(e.tts, playbackRate).catch(() => speakSynth(text, rate, lang))
         else speakSynth(text, rate, lang)
       })
       return true

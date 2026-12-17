@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useProgress } from '@/lib/de/useProgress'
 import { ArrowRight, Brain, CircleCheck, CircleX, Ear, Keyboard, Snail, Sprout, Target, TreeDeciduous, Trophy, Volume2, type LucideIcon } from 'lucide-react'
 import { GENDER_STYLE, type Category, type Gender, type Word } from '@/lib/de/content'
+import { getEasyWords } from '@/lib/de/progress'
 import Speak from '@/components/de/Speak'
 import { useCourse } from '@/components/learn/course'
 import { BottomSheet, Details, IconBadge, WordTitle, haptic, spoken } from '@/components/de/WordFaces'
@@ -22,7 +23,7 @@ const NEW_PER_SESSION = 5
 const REINSERT_AT = 2
 
 const STEP_LABEL: Record<Step, { text: string; Icon: LucideIcon }> = {
-  intro: { text: 'Kata baru', Icon: Sprout },
+  intro: { text: 'Kenali kata', Icon: Sprout },
   meaning: { text: 'Pilih arti', Icon: Brain },
   gender: { text: 'der, die, atau das?', Icon: Target },
   listen: { text: 'Dengar & pilih', Icon: Ear },
@@ -31,7 +32,15 @@ const STEP_LABEL: Record<Step, { text: string; Icon: LucideIcon }> = {
 
 const isGenderNoun = (w: Word) => !!w.gender && w.plural !== 'Pl.'
 
-function ladder(w: Word, isNew: boolean): Step[] {
+function ladder(w: Word, isNew: boolean, easy: Set<string> | null, options: Word[]): Step[] {
+  if (easy) {
+    if (!easy.has(w.de)) return ['intro', 'type']
+    const steps: Step[] = []
+    if (options.some((option) => option.id !== w.id)) steps.push('meaning')
+    if (isGenderNoun(w)) steps.push('gender')
+    if (options.some((option) => spoken(option) !== spoken(w))) steps.push('listen')
+    return [...steps, 'type']
+  }
   if (!isNew) return ['meaning', 'type']
   return ['intro', 'meaning', ...(isGenderNoun(w) ? (['gender'] as Step[]) : []), 'listen', 'type']
 }
@@ -53,7 +62,7 @@ type Feedback = { ok: boolean; msg: string } | null
 export default function SmartSession({ level, cat, onRestart }: { level: string; cat: Category; onRestart: () => void }) {
   const { bumpStreak, dailyNewTarget, getDue, hasSrs, newLeftToday, nextDueLabel, review, speaker, course } = useCourse()
   const [queue, setQueue] = useState<Task[] | null>(null)
-  const [plan, setPlan] = useState<Map<string, Step[]>>(new Map())
+  const [plan, setPlan] = useState<{ steps: Map<string, Step[]>; options: Word[] }>({ steps: new Map(), options: cat.words })
   const [doneCount, setDoneCount] = useState(0)
   const [mistakes, setMistakes] = useState<Record<string, number>>({})
   const [feedback, setFeedback] = useState<Feedback>(null)
@@ -69,6 +78,7 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
   const snap = useProgress(() => ({
     due: getDue(level, cat.slug),
     seen: cat.words.filter((w) => hasSrs(level, cat.slug, w.de)).map((w) => w.de),
+    easy: course === 'de' && level === 'a1' ? [...getEasyWords(level, cat.slug)] : null,
     left: newLeftToday(),
     target: dailyNewTarget(),
   }))
@@ -80,10 +90,12 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
     const allowance = extra ? NEW_PER_SESSION : Math.min(NEW_PER_SESSION, snap.left)
     const fresh = unseen.slice(0, allowance)
     const words = [...reviews.map((w) => ({ w, isNew: false })), ...fresh.map((w) => ({ w, isNew: true }))]
-    const p = new Map(words.map(({ w, isNew }) => [w.de, ladder(w, isNew)]))
+    const easy = snap.easy ? new Set(snap.easy) : null
+    const options = easy ? cat.words.filter((w) => easy.has(w.de)) : cat.words
+    const steps = new Map(words.map(({ w, isNew }) => [w.de, ladder(w, isNew, easy, options)]))
     setCapped(fresh.length === 0 && unseen.length > 0)
-    setPlan(p)
-    setQueue(words.map(({ w }, i) => ({ w, step: p.get(w.de)![0], id: i })))
+    setPlan({ steps, options })
+    setQueue(words.map(({ w }, i) => ({ w, step: steps.get(w.de)![0], id: i })))
     setNextId(words.length)
   }
 
@@ -157,7 +169,7 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
     const ok = task.step === 'intro' || feedback?.ok
     const rest = queue.slice(1)
     setNextId((n) => n + 1)
-    const steps = plan.get(task.w.de)!
+    const steps = plan.steps.get(task.w.de)!
     let nextTask: Task | null = null
     if (!ok) nextTask = { ...task, id: nextId }
     else {
@@ -192,7 +204,7 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
       <div key={task.id} className="slide-up flex flex-col gap-4">
         <StepLabel step={task.step} />
         <div className={anim} onAnimationEnd={() => setAnim('')}>
-          <TaskBody task={task} words={cat.words} feedback={feedback} onAnswer={answer} />
+          <TaskBody task={task} words={plan.options} feedback={feedback} onAnswer={answer} />
         </div>
       </div>
 
@@ -258,9 +270,12 @@ function TaskBody({
   const [picked, setPicked] = useState<string | null>(null)
 
   const options = useMemo(() => {
-    const others = shuffle(words.filter((x) => x.de !== w.de)).slice(0, 3)
+    if (step !== 'meaning' && step !== 'listen') return []
+    const label = step === 'meaning' ? (word: Word) => word.id : spoken
+    const distinct = new Map(words.filter((word) => label(word) !== label(w)).map((word) => [label(word), word]))
+    const others = shuffle([...distinct.values()]).slice(0, 3)
     return shuffle([w, ...others])
-  }, [w, words])
+  }, [step, w, words])
 
   const card = 'paper-card border-2 border-ink-faint rounded-card-lg'
 

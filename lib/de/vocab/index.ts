@@ -31,7 +31,7 @@ import zahlen from './a1/zahlen'
 import zeit from './a1/zeit'
 
 export const CATEGORIES: Record<LevelId, Category[]> = {
-  a1: [person, formular, familie, leute, zahlen, zeit, essen, einkaufen, wohnen, alltag, dinge, stadt, reisen, unterwegs, koerper, arbeit, schule, freizeit, kommunikation, wetter, farben, verben, adverbien, kleinwoerter, pronomen],
+  a1: [zahlen, person, formular, familie, leute, zeit, essen, einkaufen, wohnen, alltag, dinge, stadt, reisen, unterwegs, koerper, arbeit, schule, freizeit, kommunikation, wetter, farben, verben, adverbien, kleinwoerter, pronomen],
   a2: [],
   b1: [],
   b2: [],

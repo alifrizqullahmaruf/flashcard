@@ -1,7 +1,7 @@
 'use client'
 /**
- * Klar Japanese for the shared study screens: Japanese progress (course 'ja'), the device's
- * Japanese voice, romaji as the "Ucapan" line, typed answers in kana (romaji converts live).
+ * Klar Japanese for the shared study screens: Japanese progress, audio with a device
+ * fallback, romaji as the "Ucapan" line, and typed answers in kana.
  */
 import type { ReactNode } from 'react'
 import { CourseProvider, type CourseApi, type TypedApi, type Visual } from '@/components/learn/course'
@@ -10,12 +10,18 @@ import type { CtxRef } from '@/lib/de/context'
 import * as ja from '@/lib/ja/progress'
 import { buildJaPool } from '@/lib/ja/context'
 import { buildJaPron, readingOf } from '@/lib/ja/content'
+import CARD_AUDIO from '@/lib/ja/card-audio.json'
+import DIALOG_AUDIO from '@/lib/ja/dialog-audio.json'
 import JA_VISUALS_RAW from '@/lib/ja/visuals.json'
 import { getJaGrammarLevel, getJaPractice } from '@/lib/ja/grammar'
-import { normalizeKana, sameKana, typedToKana } from '@/lib/ja/text'
+import { jaAudioKey, normalizeKana, sameKana, typedToKana } from '@/lib/ja/text'
 
-/** No recorded audio yet: the device voice (ja-JP) reads everything. */
-export const jaSpeaker = makeSpeaker({}, (t) => t.trim(), 'ja-JP')
+const audioEntries = Object.fromEntries([
+  ...Object.entries(DIALOG_AUDIO).map(([key, tts]) => [jaAudioKey(key.slice(2)), { tts }] as const),
+  ...Object.entries(CARD_AUDIO).map(([key, tts]) => [key, { tts }] as const),
+])
+
+export const jaSpeaker = makeSpeaker(audioEntries, jaAudioKey, 'ja-JP')
 
 /** Card pictures, keyed "word|meaning" (scripts/ja-visual/build.ts). */
 const JA_VISUALS = JA_VISUALS_RAW as Record<string, Visual>
@@ -40,7 +46,7 @@ export const JA_COURSE: CourseApi = {
   visual: (w) => JA_VISUALS[`${w.de}|${w.id}`],
   loadIcons: () => import('@/lib/ja/visual-icons.json').then((m) => m.default as Record<string, string>),
   loadPron: () => Promise.resolve(buildJaPron()),
-  loadDialogs: () => import('@/lib/ja/dialogs').then((d) => ({ dialogs: d.DIALOGS, audio: {} })),
+  loadDialogs: () => import('@/lib/ja/dialogs').then((d) => ({ dialogs: d.DIALOGS, audio: DIALOG_AUDIO })),
   hasGender: false,
   langName: 'Jepang',
   kindLabels: { noun: '名詞 · kata benda', verb: '動詞 · kata kerja', adj: '形容詞 · kata sifat', num: '数字 · angka', other: '表現 · ungkapan' },

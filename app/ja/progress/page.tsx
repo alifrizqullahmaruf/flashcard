@@ -107,7 +107,7 @@ export default function JaProgress() {
           <span className="text-ink-subtle">›</span>
         </Link>
         <InstallCard variant="progress" />
-        <OfflineDownload urls={jaOfflineUrls} doneKey="ja:offline-downloaded" what="semua kartu, materi, dan tabel kana" />
+        <OfflineDownload urls={jaOfflineUrls} doneKey="ja:offline-downloaded" what="semua kartu, materi, tabel kana, serta audio kartu dan dialog" />
       </Section>
 
       <div className="flex flex-col gap-1 text-xs font-bold text-ink-subtle">

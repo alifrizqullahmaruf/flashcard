@@ -11,8 +11,27 @@ export const dynamic = 'force-static'
 
 const VERSION = (process.env.VERCEL_GIT_COMMIT_SHA ?? '').slice(0, 12) || `local-${Date.now()}`
 
+// Development can retire an old worker via the page or via the browser's update check.
+const DEV_WORKER = `
+  if (typeof window === 'undefined') {
+    self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
+    self.addEventListener('activate', event => event.waitUntil(self.registration.unregister()));
+  } else if ('serviceWorker' in navigator) {
+    const workers = navigator.serviceWorker;
+    workers.getRegistration('/').then(async registration => {
+      const worker = registration?.active ?? registration?.waiting ?? registration?.installing;
+      if (!worker || registration.scope !== location.origin + '/') return;
+      if (new URL(worker.scriptURL).pathname !== '/sw.js') return;
+      const controlled = Boolean(workers.controller);
+      if (await registration.unregister() && controlled) location.reload();
+    }).catch(() => {});
+  }
+`
+
 export function GET() {
-  const src = readFileSync(join(process.cwd(), 'lib/pwa/sw.js'), 'utf8').replace("const VERSION = '__VERSION__'", `const VERSION = '${VERSION}'`)
+  const src = process.env.NODE_ENV === 'development'
+    ? DEV_WORKER
+    : readFileSync(join(process.cwd(), 'lib/pwa/sw.js'), 'utf8').replace("const VERSION = '__VERSION__'", `const VERSION = '${VERSION}'`)
   return new Response(src, {
     headers: {
       'Content-Type': 'application/javascript; charset=utf-8',

@@ -56,7 +56,17 @@ export default function JaKredit() {
       </section>
       <section className="flex flex-col gap-1">
         <p className="font-semibold">Suara</p>
-        <p className="text-ink-muted">Suara bahasa Jepang memakai suara bawaan perangkatmu (ja-JP). Kualitasnya tergantung perangkat.</p>
+        <p className="text-ink-muted">
+          Audio kartu dan dialog dibuat dengan{' '}
+          <a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" rel="noreferrer" className="underline">
+            Kokoro-82M
+          </a>{' '}
+          (Apache 2.0), memakai suara jf_alpha dan jm_kumo. Data pelatihan jm_kumo mencakup{' '}
+          <a href="https://github.com/koniwa/koniwa" target="_blank" rel="noreferrer" className="underline">
+            Koniwa
+          </a>{' '}
+          (CC BY 3.0).
+        </p>
       </section>
       <Disclaimer />
     </div>

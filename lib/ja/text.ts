@@ -30,6 +30,9 @@ export function kanjiChars(s: string): string[] {
 /** Drop furigana and cloze brackets: the plain text as it appears in the exam. */
 export const stripMarkup = (term: string) => term.replace(FURIGANA_RE, '$1').replace(CLOZE_RE, '$1')
 
+/** Card and dialog audio share keys for plain and annotated spellings. */
+export const jaAudioKey = (text: string) => stripMarkup(text).replace(/\s+/g, '').replace(/。$/, '')
+
 /** Replace annotated kanji with their reading (what is typed and read aloud). */
 export const toSpokenText = (term: string) => term.replace(FURIGANA_RE, '$2').replace(CLOZE_RE, '$1')
 

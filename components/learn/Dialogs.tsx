@@ -70,12 +70,19 @@ export default function Dialogs({ cat }: { cat: Category }) {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
+const DIALOG_SPEEDS = {
+  slow: { rate: 0.6, gapMs: 1200 },
+  normal: { rate: 1, gapMs: 350 },
+} as const
+
 function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Record<string, string> }) {
   const { speaker, course } = useCourse()
-  const [showId, setShowId] = useState(false)
+  const [showId, setShowId] = useState(true)
+  const [speed, setSpeed] = useState<keyof typeof DIALOG_SPEEDS>('slow')
   const [role, setRole] = useState<'a' | 'b' | null>(null)
   const [revealed, setRevealed] = useState<Set<number>>(new Set())
   const [playing, setPlaying] = useState(false)
+  const [audioError, setAudioError] = useState(false)
   const [current, setCurrent] = useState<number | null>(null)
   const [open, setOpen] = useState<{ line: number; w: Word } | null>(null)
   const run = useRef(0) // bumped to cancel "play all"
@@ -91,16 +98,20 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
     recordEvent(course, 'dialog')
   }
 
-  useEffect(
-    () => () => {
-      run.current++
+  useEffect(() => {
+    if (course === 'ja') window.speechSynthesis?.getVoices()
+    const playback = run
+    return () => {
+      playback.current++
       stopAudio()
-    },
-    [],
-  )
+    }
+  }, [course])
 
-  const src = (i: number) => audio[lineKey(d[d.lines[i].who].voice, d.lines[i].text)]
-  const say = (i: number) => playToEnd(src(i), d.lines[i].text, speaker.lang)
+  function say(i: number) {
+    const line = d.lines[i]
+    const src = audio[lineKey(d[line.who].voice, line.text)]
+    return playToEnd(src, line.speech ?? line.text, speaker.lang, DIALOG_SPEEDS[speed].rate)
+  }
 
   function stop() {
     run.current++
@@ -111,6 +122,7 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
 
   async function playAll() {
     if (playing) return stop()
+    setAudioError(false)
     award()
     const me = ++run.current
     setPlaying(true)
@@ -125,8 +137,14 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
         setRevealed((r) => new Set(r).add(i))
         await sleep(500)
       } else {
-        await say(i)
-        await sleep(350)
+        const played = await say(i)
+        if (run.current !== me) return
+        if (!played) {
+          stop()
+          setAudioError(true)
+          return
+        }
+        await sleep(DIALOG_SPEEDS[speed].gapMs)
       }
     }
     if (run.current === me) {
@@ -141,10 +159,15 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
       return
     }
     award()
-    run.current++
+    const me = ++run.current
     setPlaying(false)
+    setAudioError(false)
     setCurrent(i)
-    say(i).then(() => setCurrent((c) => (c === i ? null : c)))
+    void say(i).then((played) => {
+      if (run.current !== me) return
+      setCurrent(null)
+      if (!played) setAudioError(true)
+    })
   }
 
   function chooseRole(r: 'a' | 'b') {
@@ -181,6 +204,27 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
           Terjemahan
         </button>
       </div>
+      <label className="flex items-center gap-2 text-sm">
+        <span className="font-medium text-ink-muted">Kecepatan</span>
+        <select
+          value={speed}
+          onChange={(event) => {
+            stop()
+            setSpeed(event.target.value === 'normal' ? 'normal' : 'slow')
+          }}
+          className="h-9 rounded-btn border border-ink-faint bg-surface px-2.5 text-sm font-medium"
+        >
+          <option value="slow">Pelan ({DIALOG_SPEEDS.slow.rate.toLocaleString('id-ID')}×)</option>
+          <option value="normal">Normal ({DIALOG_SPEEDS.normal.rate.toLocaleString('id-ID')}×)</option>
+        </select>
+      </label>
+      {audioError && (
+        <p role="status" className="text-sm text-ink-muted">
+          {course === 'ja'
+            ? 'Audio dialog belum bisa diputar. Coba periksa koneksi atau suara bahasa Jepang di perangkatmu.'
+            : 'Audio dialog belum bisa diputar.'}
+        </p>
+      )}
 
       <div className="flex items-center gap-2 flex-wrap text-[13px]">
         <span className="text-ink-muted font-semibold">Latihan peran:</span>
@@ -220,7 +264,7 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
                 {hidden ? (
                   <span className="block text-[15px] text-ink-muted italic">Giliranmu, ketuk untuk melihat</span>
                 ) : (
-                  <span className="block text-[16px] leading-snug">
+                  <span lang={lang} className="block text-[16px] leading-snug">
                     {l.pieces.map((p, k) =>
                       p.w ? (
                         <button
@@ -241,7 +285,10 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
                     <Volume2 size={14} className="inline ml-1.5 -mt-0.5 text-ink-subtle" aria-hidden />
                   </span>
                 )}
-                {showId && !hidden && <span className="block text-[13px] text-ink-muted mt-1">{l.id}</span>}
+                {!hidden && l.romaji && (
+                  <span lang="ja-Latn" className="mt-1.5 block text-sm font-medium leading-snug text-ink-muted">{l.romaji}</span>
+                )}
+                {showId && !hidden && <span className="mt-1.5 block text-sm leading-snug text-ink-muted">{l.id}</span>}
               </div>
               {open?.line === i && !hidden && <WordNote w={open.w} />}
             </li>
