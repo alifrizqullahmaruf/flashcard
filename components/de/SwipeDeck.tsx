@@ -1,13 +1,11 @@
 'use client'
 import { useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
-import Link from 'next/link'
-import { CalendarCheck, Check, Eye, Keyboard, PartyPopper, RotateCcw, Waves, X } from 'lucide-react'
+import { Check, Eye, Keyboard, PartyPopper, RotateCcw, Waves, X } from 'lucide-react'
 import type { Category, Word } from '@/lib/de/content'
 import type { Grade } from '@/lib/de/progress'
 import { gradeTyped, type TypedResult } from '@/lib/de/answer'
-import { useProgress } from '@/lib/de/useProgress'
 import { useCourse } from '@/components/learn/course'
-import { Details, Front, FrontReverse, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
+import { Details, Front, FrontReverse, IconBadge, haptic } from '@/components/de/WordFaces'
 import { recordEvent } from '@/lib/learn/engagement'
 import { playUi } from '@/lib/learn/sound'
 
@@ -57,35 +55,13 @@ function useMode(): Mode {
  * Sulit (middle button, FSRS Hard — remembered with effort, shorter interval),
  * Hafal (swipe right, FSRS Good — rests until due).
  */
-export default function SwipeDeck({ level, cat, onRestart }: { level: string; cat: Category; onRestart: () => void }) {
-  const { getResting, nextDueLabel, base, langName } = useCourse()
+export default function SwipeDeck({ level, cat, onRestart }: {
+  level: string
+  cat: Category
+  onRestart: () => void
+}) {
+  const { langName } = useCourse()
   const mode = useMode()
-  // read once per mount; the deck itself is not affected by later writes
-  const snapshot = useProgress(() => ({ resting: [...getResting(level, cat.slug)], next: nextDueLabel(level, cat.slug) }))
-  // Pick the deck once (when storage is readable) so swiping doesn't reshuffle it
-  const [deck, setDeck] = useState<{ words: Word[]; next: string | null; cram: boolean } | null>(null)
-  if (snapshot && !deck) {
-    const resting = new Set(snapshot.resting)
-    setDeck({ words: cat.words.filter((w) => !resting.has(w.de)), next: snapshot.next, cram: false })
-  }
-
-  if (!deck) return <div className="skeleton h-80 rounded-card-lg" />
-
-  if (!deck.words.length) {
-    return (
-      <div className="paper-card border-2 border-ink-faint rounded-card-lg p-6 text-center flex flex-col gap-3 items-center">
-        <IconBadge><CalendarCheck size={30} /></IconBadge>
-        <p className="font-display font-extrabold text-xl">Semua kartu sedang istirahat</p>
-        <p className="text-ink-muted text-sm">
-          Kartu yang kamu tandai <b>Hafal</b> akan muncul lagi saat waktunya diulang ({deck.next ?? '-'}). Mengulang terlalu cepat kurang efektif.
-        </p>
-        <Link href={`${base}/hari-ini`} className="w-full h-12 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center">Lihat tugas Hari ini</Link>
-        <button onClick={() => setDeck({ ...deck, words: cat.words, cram: true })} className="text-sm font-medium text-ink-muted underline">
-          Tetap latihan semua kartu
-        </button>
-      </div>
-    )
-  }
   return (
     <div className="flex flex-col gap-3">
       <div className="flex items-center gap-1 p-1 rounded-btn bg-bg-soft" role="radiogroup" aria-label="Arah kartu">
@@ -105,7 +81,7 @@ export default function SwipeDeck({ level, cat, onRestart }: { level: string; ca
           </button>
         ))}
       </div>
-      <Deck key={`${deck.cram ? 'cram' : 'due'}-${mode}`} level={level} cat={cat} words={deck.words} mode={mode} onRestart={onRestart} />
+      <Deck key={mode} level={level} cat={cat} mode={mode} onRestart={onRestart} />
     </div>
   )
 }
@@ -116,9 +92,14 @@ const GRADE_UI: Record<Grade, { label: string; cls: string }> = {
   hafal: { label: 'Hafal', cls: 'bg-ink text-white' },
 }
 
-function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Category; words: Word[]; mode: Mode; onRestart: () => void }) {
+function Deck({ level, cat, mode, onRestart }: {
+  level: string
+  cat: Category
+  mode: Mode
+  onRestart: () => void
+}) {
   const { bumpStreak, review, speaker, langName, typed: typedApi, grammar, course } = useCourse()
-  const [order, setOrder] = useState<Word[]>(words)
+  const [order, setOrder] = useState(cat.words)
   const [idx, setIdx] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [dx, setDx] = useState(0)
@@ -168,7 +149,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
   }
 
   function flip() {
-    if (!flipped && reverse && w) speaker.speak(spoken(w))
+    if (!flipped && reverse && w) speaker.speak(w)
     setFlipped(!flipped)
   }
 
@@ -179,7 +160,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
     haptic(r.grade === 'hafal' ? 15 : r.grade === 'sulit' ? 10 : [25, 30, 25])
     playUi(course, r.grade === 'lupa' ? 'bad' : 'good')
     setFlipped(true)
-    speaker.speak(spoken(w))
+    speaker.speak(w)
   }
 
   function onPointerDown(e: PointerEvent<HTMLDivElement>) {
@@ -239,7 +220,7 @@ function Deck({ level, cat, words, mode, onRestart }: { level: string; cat: Cate
           ))}
         </div>
         <p className="text-xs text-ink-subtle">
-          <b>Hafal</b> istirahat beberapa hari · <b>Sulit</b> diulang lebih cepat · <b>Lupa</b> muncul lagi besok di Hari ini.
+          Kamu bisa langsung mengulang. Nilaimu memperbarui saran di Hari ini.
         </p>
         <button onClick={onRestart} className="h-12 px-5 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center gap-1.5">Ulangi ronde</button>
       </div>

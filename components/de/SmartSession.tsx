@@ -1,9 +1,9 @@
 'use client'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useProgress } from '@/lib/de/useProgress'
-import { ArrowRight, Brain, CircleCheck, CircleX, Ear, Keyboard, Snail, Sprout, Target, TreeDeciduous, Trophy, Volume2, type LucideIcon } from 'lucide-react'
+import { ArrowRight, Brain, CircleCheck, CircleX, Ear, Keyboard, Snail, Sprout, Target, Trophy, Volume2, type LucideIcon } from 'lucide-react'
 import { GENDER_STYLE, type Category, type Gender, type Word } from '@/lib/de/content'
-import { getEasyWords } from '@/lib/de/progress'
+import { getEasyWords } from '@/lib/learn/srs'
 import Speak from '@/components/de/Speak'
 import { useCourse } from '@/components/learn/course'
 import { BottomSheet, Details, IconBadge, WordTitle, haptic, spoken } from '@/components/de/WordFaces'
@@ -32,17 +32,14 @@ const STEP_LABEL: Record<Step, { text: string; Icon: LucideIcon }> = {
 
 const isGenderNoun = (w: Word) => !!w.gender && w.plural !== 'Pl.'
 
-function ladder(w: Word, isNew: boolean, easy: Set<string> | null, options: Word[]): Step[] {
-  if (easy) {
-    if (!easy.has(w.de)) return ['intro', 'type']
-    const steps: Step[] = []
-    if (options.some((option) => option.id !== w.id)) steps.push('meaning')
-    if (isGenderNoun(w)) steps.push('gender')
-    if (options.some((option) => spoken(option) !== spoken(w))) steps.push('listen')
-    return [...steps, 'type']
-  }
-  if (!isNew) return ['meaning', 'type']
-  return ['intro', 'meaning', ...(isGenderNoun(w) ? (['gender'] as Step[]) : []), 'listen', 'type']
+function ladder(w: Word, easy: Set<string>, options: Word[]): Step[] {
+  if (!easy.has(w.de)) return ['intro', 'type']
+  const steps: Step[] = []
+  if (options.some((option) => option.id !== w.id)) steps.push('meaning')
+  if (isGenderNoun(w)) steps.push('gender')
+  if (options.some((option) => spoken(option) !== spoken(w))) steps.push('listen')
+  steps.push('type')
+  return steps
 }
 
 function shuffle<T>(a: T[]): T[] {
@@ -59,8 +56,15 @@ const norm = (s: string) =>
 
 type Feedback = { ok: boolean; msg: string } | null
 
-export default function SmartSession({ level, cat, onRestart }: { level: string; cat: Category; onRestart: () => void }) {
-  const { bumpStreak, dailyNewTarget, getDue, hasSrs, newLeftToday, nextDueLabel, review, speaker, course } = useCourse()
+const RESULT_BUTTON = 'h-12 px-5 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center gap-1.5'
+
+export default function SmartSession({ level, cat, onRestart, practice }: {
+  level: string
+  cat: Category
+  onRestart: () => void
+  practice: { start: number; onStart: (start: number) => void }
+}) {
+  const { bumpStreak, review, speaker, course } = useCourse()
   const [queue, setQueue] = useState<Task[] | null>(null)
   const [plan, setPlan] = useState<{ steps: Map<string, Step[]>; options: Word[] }>({ steps: new Map(), options: cat.words })
   const [doneCount, setDoneCount] = useState(0)
@@ -70,32 +74,21 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
   const [answered, setAnswered] = useState(0)
   const [learned, setLearned] = useState<string[]>([])
   const [anim, setAnim] = useState<'' | 'shake' | 'pop-good'>('')
-  const [extra, setExtra] = useState(false) // learner chose to go past the daily new-word target
-  const [capped, setCapped] = useState(false)
   const [nextId, setNextId] = useState(0)
 
+  const { start } = practice
+  const nextStart = start + NEW_PER_SESSION
+  const wordCount = cat.words.length
+
   // Build the session once storage is readable (derive-during-render, no effect)
-  const snap = useProgress(() => ({
-    due: getDue(level, cat.slug),
-    seen: cat.words.filter((w) => hasSrs(level, cat.slug, w.de)).map((w) => w.de),
-    easy: course === 'de' && level === 'a1' ? [...getEasyWords(level, cat.slug)] : null,
-    left: newLeftToday(),
-    target: dailyNewTarget(),
-  }))
+  const snap = useProgress(() => [...getEasyWords(course, level, cat.slug)])
   if (snap && queue === null) {
-    const due = new Set(snap.due)
-    const seen = new Set(snap.seen)
-    const reviews = cat.words.filter((w) => due.has(w.de)).slice(0, 5)
-    const unseen = cat.words.filter((w) => !seen.has(w.de))
-    const allowance = extra ? NEW_PER_SESSION : Math.min(NEW_PER_SESSION, snap.left)
-    const fresh = unseen.slice(0, allowance)
-    const words = [...reviews.map((w) => ({ w, isNew: false })), ...fresh.map((w) => ({ w, isNew: true }))]
-    const easy = snap.easy ? new Set(snap.easy) : null
-    const options = easy ? cat.words.filter((w) => easy.has(w.de)) : cat.words
-    const steps = new Map(words.map(({ w, isNew }) => [w.de, ladder(w, isNew, easy, options)]))
-    setCapped(fresh.length === 0 && unseen.length > 0)
+    const words = cat.words.slice(start, nextStart)
+    const easy = new Set(snap)
+    const options = cat.words.filter((w) => easy.has(w.de))
+    const steps = new Map(words.map((w) => [w.de, ladder(w, easy, options)]))
     setPlan({ steps, options })
-    setQueue(words.map(({ w }, i) => ({ w, step: steps.get(w.de)![0], id: i })))
+    setQueue(words.map((w, i) => ({ w, step: steps.get(w.de)![0], id: i })))
     setNextId(words.length)
   }
 
@@ -104,46 +97,39 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
   // Auto-play audio for intro & listening steps
   useEffect(() => {
     if (task && (task.step === 'intro' || task.step === 'listen')) {
-      const t = window.setTimeout(() => speaker.speak(spoken(task.w)), 250)
+      const t = window.setTimeout(() => speaker.speak(task.w), 250)
       return () => window.clearTimeout(t)
     }
   }, [task, speaker])
 
   if (!queue) return <div className="skeleton h-80 rounded-card-lg" />
 
+  const roundLabel = (
+    <p className="text-sm font-medium text-ink-muted">
+      Ronde {Math.floor(start / NEW_PER_SESSION) + 1} dari {Math.ceil(wordCount / NEW_PER_SESSION)} · Kata {start + 1}–{Math.min(nextStart, wordCount)} dari {wordCount}
+    </p>
+  )
+
   if (!task) {
-    if (doneCount === 0 && capped) {
-      return (
-        <div className="paper-card border-2 border-ink-faint rounded-card-lg p-6 text-center flex flex-col gap-3 items-center">
-          <IconBadge><Trophy size={30} /></IconBadge>
-          <p className="font-display font-extrabold text-xl">Target {snap?.target} kata baru hari ini tercapai!</p>
-          <p className="text-ink-muted text-sm">Otak butuh waktu untuk menyimpan kata baru. Besok kamu dapat {snap?.target} kata lagi, plus ulangan kata hari ini.</p>
-          <button onClick={() => { setExtra(true); setQueue(null) }} className="text-sm font-extrabold text-ink-muted underline">Tetap tambah {NEW_PER_SESSION} kata lagi</button>
-        </div>
-      )
-    }
-    if (doneCount === 0) {
-      const next = nextDueLabel(level, cat.slug)
-      return (
-        <div className="paper-card border-2 border-ink-faint rounded-card-lg p-6 text-center flex flex-col gap-2 items-center">
-          <IconBadge><TreeDeciduous size={30} /></IconBadge>
-          <p className="font-display font-extrabold text-xl">Semua kata sudah dipelajari!</p>
-          <p className="text-ink-muted">Review berikutnya: <b>{next ?? '-'}</b>. Kata yang jatuh tempo otomatis masuk ke <b>Hari ini</b> di Beranda.</p>
-        </div>
-      )
-    }
     const acc = answered ? Math.round((correct / answered) * 100) : 100
     return (
       <div className="paper-card border-2 border-ink-faint rounded-card-lg p-6 text-center flex flex-col gap-3 items-center bounce-in">
         <IconBadge bg="#FFF7D6" color="#F5B800"><Trophy size={30} /></IconBadge>
         <p className="font-display font-extrabold text-2xl">Sesi selesai!</p>
+        {roundLabel}
         <div className="grid grid-cols-3 gap-2 w-full">
           <Stat label="Kata" value={`${learned.length}`} />
           <Stat label="Akurasi" value={`${acc}%`} />
           <Stat label="Benar" value={`${correct}`} />
         </div>
-        <p className="text-sm text-ink-muted">Review berikutnya: <b>{nextDueLabel(level, cat.slug) ?? '-'}</b></p>
-        <button onClick={onRestart} className="h-12 px-5 rounded-btn bg-ink text-white font-medium btn-press flex items-center justify-center gap-1.5">Sesi berikutnya</button>
+        {wordCount > NEW_PER_SESSION && (
+          <button onClick={() => practice.onStart(nextStart < wordCount ? nextStart : 0)} className={RESULT_BUTTON}>
+            {nextStart < wordCount ? 'Lanjut ronde berikutnya' : 'Mulai dari awal'}
+          </button>
+        )}
+        <button onClick={onRestart} className={wordCount > NEW_PER_SESSION ? 'text-sm font-extrabold text-ink-muted underline' : RESULT_BUTTON}>
+          Ulangi ronde
+        </button>
       </div>
     )
   }
@@ -161,7 +147,7 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
       haptic([30, 40, 30])
     }
     playUi(course, ok ? 'good' : 'bad')
-    speaker.speak(spoken(task.w))
+    speaker.speak(task.w)
   }
 
   function advance() {
@@ -195,6 +181,7 @@ export default function SmartSession({ level, cat, onRestart }: { level: string;
   const total = doneCount + queue.length
   return (
     <div className="flex flex-col gap-4">
+      {roundLabel}
       <div className="flex items-center gap-3">
         <div className="flex-1 h-1 rounded-pill bg-bg-soft overflow-hidden">
           <div className="h-full bg-mint rounded-pill transition-all duration-500" style={{ width: `${(doneCount / total) * 100}%` }} />
@@ -331,19 +318,19 @@ function TaskBody({
           {step === 'meaning' ? (
             <>
               <WordTitle w={w} />
-              <Speak text={spoken(w)} withSlow />
+              <Speak text={w} withSlow />
             </>
           ) : (
             <>
               <button
-                onClick={() => speaker.speak(spoken(w))}
+                onClick={() => speaker.speak(w)}
                 className="w-24 h-24 rounded-pill bg-sky text-white text-4xl flex items-center justify-center btn-press"
                
                 aria-label="Putar lagi"
               >
                 <Volume2 size={40} strokeWidth={2.2} />
               </button>
-              <button onClick={() => speaker.speak(spoken(w), 0.55)} className="text-sm font-extrabold text-sky-dark flex items-center gap-1.5"><Snail size={16} strokeWidth={2.4} />Putar pelan</button>
+              <button onClick={() => speaker.speak(w, 0.55)} className="text-sm font-extrabold text-sky-dark flex items-center gap-1.5"><Snail size={16} strokeWidth={2.4} />Putar pelan</button>
             </>
           )}
         </div>

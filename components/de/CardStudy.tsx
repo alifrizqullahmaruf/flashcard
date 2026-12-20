@@ -9,30 +9,48 @@ import { useCourse } from '@/components/learn/course'
 import SmartSession from '@/components/de/SmartSession'
 import SwipeDeck, { setFlashcardMode } from '@/components/de/SwipeDeck'
 import Dialogs from '@/components/learn/Dialogs'
-import { Hint, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
+import { Hint, IconBadge, haptic } from '@/components/de/WordFaces'
 
 type Mode = 'pintar' | 'kartu' | 'artikel' | 'dialog'
 
 const MODES: { id: Mode; label: string; Icon: LucideIcon }[] = [
-  { id: 'pintar', label: 'Sesi Pintar', Icon: Brain },
   { id: 'kartu', label: 'Flashcard', Icon: Layers },
+  { id: 'pintar', label: 'Sesi Pintar', Icon: Brain },
   { id: 'artikel', label: 'Artikel', Icon: Target },
   { id: 'dialog', label: 'Dialog', Icon: MessagesSquare },
 ]
 
 const COLS: Record<number, string> = { 2: 'grid-cols-2', 3: 'grid-cols-3', 4: 'grid-cols-4' }
 
-export default function CardStudy({ level, cat }: { level: string; cat: Category }) {
+export default function CardStudy({ level, cat, subset }: {
+  level: string
+  cat: Category
+  subset: boolean
+}) {
   const { hasGender, loadDialogs } = useCourse()
-  // the article drill only exists for languages with der/die/das; dialogs only where the course has them
-  const modes = MODES.filter((m) => (m.id !== 'artikel' || hasGender) && (m.id !== 'dialog' || loadDialogs))
-  const [mode, setMode] = useState<Mode>('pintar')
+  // Dialogs cover the whole category, not an individual word group.
+  const articles = hasGender && cat.words.some((w) => w.gender && w.plural !== 'Pl.')
+  const modes = MODES.filter(
+    (m) => (m.id !== 'artikel' || articles) && (m.id !== 'dialog' || (!subset && loadDialogs && level !== 'kana')),
+  )
+  const [mode, setMode] = useState<Mode>('kartu')
   const [run, setRun] = useState(0) // bump to restart the current mode
+  const [practiceStart, setPracticeStart] = useState(0)
   const restart = () => setRun((r) => r + 1)
+
+  function switchMode(next: Mode) {
+    setMode(next)
+    setPracticeStart(0)
+    restart()
+  }
 
   function learnCards() {
     setFlashcardMode('lihat')
-    setMode('kartu')
+    switchMode('kartu')
+  }
+
+  function startRound(start: number) {
+    setPracticeStart(start)
     restart()
   }
 
@@ -42,10 +60,7 @@ export default function CardStudy({ level, cat }: { level: string; cat: Category
         {modes.map((m) => (
           <button
             key={m.id}
-            onClick={() => {
-              setMode(m.id)
-              restart()
-            }}
+            onClick={() => switchMode(m.id)}
             className={`py-2 rounded-pill ${modes.length > 3 ? 'text-[12px] gap-1' : 'text-[13px] gap-1.5'} font-extrabold transition-all flex items-center justify-center whitespace-nowrap ${
               mode === m.id ? 'bg-surface text-ink shadow scale-[1.03]' : 'text-ink-muted'
             }`}
@@ -57,7 +72,14 @@ export default function CardStudy({ level, cat }: { level: string; cat: Category
       </div>
 
       <div key={`${mode}-${run}`} className="tab-fade-in">
-        {mode === 'pintar' && <SmartSession level={level} cat={cat} onRestart={restart} />}
+        {mode === 'pintar' && (
+          <SmartSession
+            level={level}
+            cat={cat}
+            onRestart={restart}
+            practice={{ start: practiceStart, onStart: startRound }}
+          />
+        )}
         {mode === 'kartu' && <SwipeDeck level={level} cat={cat} onRestart={restart} />}
         {mode === 'artikel' && (
           <ArticlePractice
@@ -179,7 +201,7 @@ function ArticleQuiz({ deck, onRestart }: { deck: Word[]; onRestart: () => void 
                 setPick(g)
                 setAnim(ok ? 'pop-good' : 'shake')
                 haptic(ok ? 15 : [30, 40, 30])
-                speaker.speak(spoken(w))
+                speaker.speak(w)
                 if (ok) setScore((s) => s + 1)
               }}
               className="py-4 rounded-btn font-display font-extrabold text-xl text-white btn-press"

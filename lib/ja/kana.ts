@@ -19,7 +19,7 @@ export const GOJUON: KanaRow[] = [
   { label: 'm', cells: [c('ま', 'ma'), c('み', 'mi'), c('む', 'mu'), c('め', 'me'), c('も', 'mo')] },
   { label: 'y', cells: [c('や', 'ya'), null, c('ゆ', 'yu'), null, c('よ', 'yo')] },
   { label: 'r', cells: [c('ら', 'ra'), c('り', 'ri'), c('る', 'ru'), c('れ', 're'), c('ろ', 'ro')] },
-  { label: 'w', cells: [c('わ', 'wa'), null, null, null, c('を', 'wo')] },
+  { label: 'w', cells: [c('わ', 'wa'), null, null, null, c('を', 'wo (o)')] },
   { label: 'n', cells: [c('ん', 'n'), null, null, null, null] },
 ]
 

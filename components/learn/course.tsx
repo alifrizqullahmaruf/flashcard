@@ -45,10 +45,6 @@ export type CourseApi = {
   /** Word-type labels in the target language (Nomen / Noun …). */
   kindLabels: Record<Word['kind'], string>
   review: (level: string, cat: string, word: string, grade: Grade | boolean) => void
-  getDue: (level: string, cat: string) => string[]
-  getResting: (level: string, cat: string) => Set<string>
-  hasSrs: (level: string, cat: string, word: string) => boolean
-  nextDueLabel: (level: string, cat: string) => string | null
   cardStates: (level: string, cat: string) => Record<string, CardState>
   newLeftToday: () => number
   dailyNewTarget: () => number
@@ -104,10 +100,6 @@ export const DE_COURSE: CourseApi = {
   langName: 'Jerman',
   kindLabels: { noun: 'Nomen', verb: 'Verb', adj: 'Adjektiv', num: 'Zahl', other: 'Wort' },
   review: de.review,
-  getDue: de.getDue,
-  getResting: de.getResting,
-  hasSrs: de.hasSrs,
-  nextDueLabel: de.nextDueLabel,
   cardStates: de.cardStates,
   newLeftToday: de.newLeftToday,
   dailyNewTarget: de.dailyNewTarget,

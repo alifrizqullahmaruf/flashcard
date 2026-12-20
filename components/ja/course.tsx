@@ -5,21 +5,26 @@
  */
 import type { ReactNode } from 'react'
 import { CourseProvider, type CourseApi, type TypedApi, type Visual } from '@/components/learn/course'
-import { makeSpeaker } from '@/components/learn/audio'
+import { makeSpeaker, type AudioEntry } from '@/components/learn/audio'
 import type { CtxRef } from '@/lib/de/context'
 import * as ja from '@/lib/ja/progress'
 import { buildJaPool } from '@/lib/ja/context'
 import { buildJaPron, readingOf } from '@/lib/ja/content'
+import { forEachCardSpeech } from '@/lib/ja/card-speech'
 import CARD_AUDIO from '@/lib/ja/card-audio.json'
 import DIALOG_AUDIO from '@/lib/ja/dialog-audio.json'
 import JA_VISUALS_RAW from '@/lib/ja/visuals.json'
 import { getJaGrammarLevel, getJaPractice } from '@/lib/ja/grammar'
 import { jaAudioKey, normalizeKana, sameKana, typedToKana } from '@/lib/ja/text'
 
-const audioEntries = Object.fromEntries([
-  ...Object.entries(DIALOG_AUDIO).map(([key, tts]) => [jaAudioKey(key.slice(2)), { tts }] as const),
-  ...Object.entries(CARD_AUDIO).map(([key, tts]) => [key, { tts }] as const),
-])
+const audioEntries: Record<string, AudioEntry> = {}
+for (const [key, tts] of Object.entries(DIALOG_AUDIO)) audioEntries[jaAudioKey(key.slice(2))] = { tts }
+const clips: Record<string, string> = CARD_AUDIO
+forEachCardSpeech((key, reading, speech) => {
+  const entry = { tts: clips[key], speech }
+  audioEntries[key] = entry
+  audioEntries[reading] = entry
+})
 
 export const jaSpeaker = makeSpeaker(audioEntries, jaAudioKey, 'ja-JP')
 
@@ -51,10 +56,6 @@ export const JA_COURSE: CourseApi = {
   langName: 'Jepang',
   kindLabels: { noun: '名詞 · kata benda', verb: '動詞 · kata kerja', adj: '形容詞 · kata sifat', num: '数字 · angka', other: '表現 · ungkapan' },
   review: ja.review,
-  getDue: ja.getDue,
-  getResting: ja.getResting,
-  hasSrs: ja.hasSrs,
-  nextDueLabel: ja.nextDueLabel,
   cardStates: ja.cardStates,
   newLeftToday: ja.newLeftToday,
   dailyNewTarget: ja.dailyNewTarget,

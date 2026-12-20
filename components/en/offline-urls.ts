@@ -1,4 +1,6 @@
 import { EN_CATEGORIES } from '@/lib/en/content'
+import { EN_GROUPS } from '@/lib/en/card-groups'
+import { groupsFor, groupSlugs } from '@/lib/learn/card-groups'
 import { EN_GRAMMAR, getEnPractice } from '@/lib/en/grammar'
 import MANIFEST from '@/lib/en/audio-manifest.json'
 import LISTENING_AUDIO from '@/lib/en/listening-audio.json'
@@ -9,7 +11,13 @@ import { DRILLS, READING } from '@/lib/en/tes/reading'
 /** Everything Klar English needs offline: pages (cards, grammar lessons + practice, Listening and Reading tests) and all audio, dialogs included. */
 export function enOfflineUrls(): string[] {
   const pages = ['/en', '/mulai', '/de/offline', '/en/hari-ini', '/en/konteks', '/en/kartu', '/en/progress', '/en/materi', '/en/tes', '/en/kredit']
-  for (const [level, cats] of Object.entries(EN_CATEGORIES)) for (const c of cats) pages.push(`/en/kartu/${level}/${c.slug}`)
+  for (const [level, cats] of Object.entries(EN_CATEGORIES)) {
+    for (const c of cats) {
+      const parent = `/en/kartu/${level}/${c.slug}`
+      pages.push(parent)
+      for (const slug of groupSlugs(groupsFor(EN_GROUPS, level, c.slug))) pages.push(`${parent}/${slug}`)
+    }
+  }
   for (const lv of EN_GRAMMAR)
     for (const t of lv.topics) {
       pages.push(`/en/materi/${lv.id}/${t.slug}`)

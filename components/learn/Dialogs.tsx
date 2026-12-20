@@ -303,7 +303,7 @@ function DialogView({ d, words, audio }: { d: Dialog; words: Word[]; audio: Reco
             {used.map((w) => (
               <button
                 key={w.de}
-                onClick={() => speaker.speak(spoken(w))}
+                onClick={() => speaker.speak(w)}
                 className="px-2.5 py-1 rounded-pill bg-mint-soft text-[13px] text-left"
               >
                 <span className="font-semibold">{spoken(w)}</span> <span className="text-ink-muted">· {w.id}</span>
@@ -321,7 +321,7 @@ function WordNote({ w }: { w: Word }) {
   return (
     <button
       type="button"
-      onClick={() => speaker.speak(spoken(w))}
+      onClick={() => speaker.speak(w)}
       className="mt-1 mx-1 px-3 py-1.5 rounded-btn bg-mint-soft text-[13px] flex items-center gap-1.5 bounce-in"
     >
       <Volume2 size={14} className="text-mint-deep" />

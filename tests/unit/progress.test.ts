@@ -11,11 +11,15 @@ import {
   getTopicStatus,
   isSyncKey,
   newLeftToday,
+  nextDueLabel,
   recordPracticeScore,
   review,
   saveProfile,
   topicStage,
 } from '@/lib/de/progress'
+import { numberGroups } from '@/lib/de/number-groups'
+import zahlen from '@/lib/de/vocab/a1/zahlen'
+import { selectGroup } from '@/lib/learn/card-groups'
 
 const srs = () => JSON.parse(localStorage.getItem('de:srs:a1:familie') ?? '{}')
 
@@ -74,6 +78,16 @@ describe('review grades (FSRS)', () => {
     review('a1', 'familie', 'Mutter', 'hafal') // same word again: not new
     expect(newLeftToday()).toBe(3)
   })
+})
+
+it('keeps number reviews in the original deck but only shows the next review for the selected group', () => {
+  const money = selectGroup(zahlen, numberGroups, 'uang')!
+  review('a1', 'zahlen', 'erste', 'lupa')
+  expect(nextDueLabel('a1', 'zahlen', money.words)).toBeNull()
+  review('a1', 'zahlen', 'Euro', 'hafal')
+  expect(cardStates('a1', 'zahlen').Euro).toBe('belajar')
+  vi.advanceTimersByTime(24 * 60 * 60 * 1000)
+  expect(nextDueLabel('a1', 'zahlen', money.words)).toMatch(/^(besok|\d+ hari lagi)$/)
 })
 
 it('introduces the official A1 numbers before personal vocabulary in the daily queue', () => {

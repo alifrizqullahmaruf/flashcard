@@ -1,33 +1,30 @@
-import { JA_CATEGORIES, readingOf } from '../../lib/ja/content'
-import { toKatakanaChars } from '../../lib/ja/kana'
-import { jaAudioKey, toSpokenText } from '../../lib/ja/text'
+import { forEachCardSpeech } from '../../lib/ja/card-speech'
 
-const lines = new Map<string, { key: string; voice: 'f'; speech: string }>()
-const aliases: [string, string][] = []
+type CardLine = { key: string; voice: 'f'; source: string; reading: string; speech: string }
+const lines = new Map<string, CardLine>()
+const aliases: [string, CardLine][] = []
 
-function add(text: string, speech: string) {
-  const key = jaAudioKey(text)
-  if (key && !lines.has(key)) lines.set(key, { key, voice: 'f', speech })
-}
-
-for (const level of ['a1', 'a21', 'a22', 'kana'] as const) {
-  for (const category of JA_CATEGORIES[level]) {
-    for (const word of category.words) {
-      const reading = readingOf(word)
-      // Katakana preserves the standalone readings of は and へ (ha and he).
-      add(word.de, level === 'kana' ? toKatakanaChars(reading) : reading.replace(/\s+/g, ''))
-      aliases.push([jaAudioKey(reading), jaAudioKey(word.de)])
-      if (word.example) {
-        add(word.example, word.example.replace(/\s+/g, ''))
-        if (word.exampleRuby) aliases.push([jaAudioKey(toSpokenText(word.exampleRuby)), jaAudioKey(word.example)])
-      }
-    }
+forEachCardSpeech((key, reading, speech) => {
+  const expected = speech.replace(/\s+/g, '')
+  const previous = lines.get(key)
+  if (previous) {
+    if (previous.speech.replace(/。$/, '') !== expected.replace(/。$/, '')) throw new Error(`Conflicting readings for ${key}`)
+    return
   }
-}
 
-for (const [key, original] of aliases) {
-  const line = lines.get(original)
-  if (key && line && !lines.has(key)) lines.set(key, { ...line, key })
+  // Keep sentence punctuation for the voice. One-mora vocabulary (二, 日…)
+  // shares its exact sound with the corresponding kana drill.
+  const suffix = expected.endsWith('。') ? '。' : ''
+  const source = reading.length === 1 || /^[ぁ-ゖァ-ヶ][ゃゅょャュョ]$/.test(key) ? expected : key + suffix
+  const line: CardLine = { key, voice: 'f', source, reading: reading + suffix, speech: expected }
+  lines.set(key, line)
+  if (key !== reading) aliases.push([reading, line])
+})
+
+for (const [key, line] of aliases) {
+  const other = lines.get(key)
+  if (!other) lines.set(key, { ...line, key })
+  else if (other.speech !== line.speech) throw new Error(`Conflicting kana alias ${key}`)
 }
 
 process.stdout.write(JSON.stringify([...lines.values()]))

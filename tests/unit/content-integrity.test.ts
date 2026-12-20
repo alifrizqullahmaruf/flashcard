@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { CATEGORIES, LEVELS } from '@/lib/de/content'
+import { numberGroups } from '@/lib/de/number-groups'
 import { PRACTICE } from '@/lib/de/exercises'
 import { audioKey, lessonExamples, lessonSpeech, matchSpeakable, pairSpeech, solution, spoken } from '@/lib/de/speech-texts'
 import MANIFEST from '@/lib/de/audio-manifest.json'
@@ -7,6 +8,15 @@ import MANIFEST from '@/lib/de/audio-manifest.json'
 const manifest = MANIFEST as Record<string, { tts: string }>
 
 describe('vocabulary data', () => {
+  it('offers every Zahlen card in exactly one subcategory without mixing prices or ordinals into counting', () => {
+    const numbers = CATEGORIES.a1.find((c) => c.slug === 'zahlen')!
+    const terms = (slug: string) => numberGroups.find((g) => g.slug === slug)!.terms
+    expect(numberGroups.flatMap((g) => terms(g.slug)).sort()).toEqual(numbers.words.map((w) => w.de).sort())
+    expect(terms('uang')).toEqual(expect.arrayContaining(['Euro', 'Cent', 'Preis', 'kosten']))
+    expect(terms('urutan')).toEqual(expect.arrayContaining(['erste', 'zweite', 'dritte']))
+    expect(terms('1-100')).toEqual(expect.arrayContaining(['eins', 'zehn', 'elf', 'zwanzig', 'einundzwanzig', 'hundert']))
+  })
+
   for (const [level, cats] of Object.entries(CATEGORIES)) {
     const words = cats.flatMap((c) => c.words.map((w) => ({ c: c.slug, w })))
     if (!words.length) continue

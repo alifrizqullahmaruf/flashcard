@@ -59,3 +59,9 @@ export function lessonExamples(body: string): [string, string][] {
 
 /** Manifest key: whitespace-normalised text. */
 export const audioKey = (text: string) => text.trim().replace(/\s+/g, ' ')
+
+/** The same key selects the phonetic guide and recording, never the text to speak or type. */
+export function pronunciationKey(w: Word): string {
+  const text = audioKey(spoken(w))
+  return w.pronVariant ? `${text}|${w.kind}` : text
+}

@@ -4,12 +4,20 @@
  *  2. Pre-generated speech (files listed in the course's audio manifest)
  *  3. Device speech synthesis as a last resort (best voice for the language)
  */
-export type AudioEntry = { tts: string; native?: { src: string; author: string; license: string; word: string; page?: string } }
+import type { Word } from '@/lib/de/content'
+import { pronunciationKey, spoken } from '@/lib/de/speech-texts'
+
+export type AudioEntry = {
+  tts: string
+  /** Reading for device synthesis when the written text is ambiguous. */
+  speech?: string
+  native?: { src: string; author: string; license: string; word: string; page?: string }
+}
 
 export type Speaker = {
   /** Play text. rate < 0.8 = slow mode. Returns false when nothing can play. */
-  speak: (text: string, rate?: number) => boolean
-  audioFor: (text: string) => AudioEntry | undefined
+  speak: (text: string | Word, rate?: number) => boolean
+  audioFor: (text: string | Word) => AudioEntry | undefined
   lang: string
 }
 
@@ -46,11 +54,12 @@ function pickVoice(lang: string): SpeechSynthesisVoice | undefined {
 function speakSynth(text: string, rate: number, lang: string) {
   if (!('speechSynthesis' in window)) return false
   const synth = window.speechSynthesis
+  const voice = pickVoice(lang)
+  if (!voice && lang === 'ja-JP') return false
   synth.cancel()
   const u = new SpeechSynthesisUtterance(text)
   u.lang = lang
   u.rate = rate
-  const voice = pickVoice(lang)
   if (voice) u.voice = voice
   synth.speak(u)
   return true
@@ -115,21 +124,27 @@ export function stopAudio() {
 
 /** A speaker for one language: `manifest` maps audio keys to files, `key` turns text into a manifest key. */
 export function makeSpeaker(manifest: Record<string, AudioEntry>, key: (text: string) => string, lang: string): Speaker {
-  const audioFor = (text: string) => manifest[key(text)]
-  function speak(text: string, rate = 0.9) {
+  const audioFor = (input: string | Word) => manifest[key(typeof input === 'string' ? input : pronunciationKey(input))]
+  function speak(input: string | Word, rate = 0.9) {
     if (typeof window === 'undefined') return false
+    const entry = audioFor(input)
+    const synth = () => speakSynth(entry?.speech ?? (typeof input === 'string' ? input : spoken(input)), rate, lang)
+    if (!entry) return synth()
+
     const playbackRate = rate < 0.8 ? 0.7 : 1
-    const e = audioFor(text)
-    if (e) {
-      const src = e.native?.src ?? e.tts
-      playFile(src, playbackRate).catch(() => {
-        // native file failed? try the TTS file, then the device voice
-        if (src !== e.tts) playFile(e.tts, playbackRate).catch(() => speakSynth(text, rate, lang))
-        else speakSynth(text, rate, lang)
+    const src = entry.native?.src ?? entry.tts
+    playFile(src, playbackRate).catch((error: Error) => {
+      // Switching cards or speeds cancels play(); never restart the previous word.
+      if (error.name === 'AbortError') return
+      if (src === entry.tts) {
+        synth()
+        return
+      }
+      playFile(entry.tts, playbackRate).catch((reason: Error) => {
+        if (reason.name !== 'AbortError') synth()
       })
-      return true
-    }
-    return speakSynth(text, rate, lang)
+    })
+    return true
   }
   return { speak, audioFor, lang }
 }

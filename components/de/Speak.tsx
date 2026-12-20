@@ -3,6 +3,8 @@ import { useEffect, useSyncExternalStore } from 'react'
 import { Snail, Volume2, type LucideIcon } from 'lucide-react'
 import { useCourse } from '@/components/learn/course'
 import { deSpeaker } from './speaker'
+import type { Word } from '@/lib/de/content'
+import { spoken } from '@/lib/de/speech-texts'
 
 export { deSpeaker }
 
@@ -14,7 +16,8 @@ export const speakDe = (text: string, rate = 0.9) => deSpeaker.speak(text, rate)
 const noopSubscribe = () => () => {}
 
 /** Speaker button (+ optional slow button). Plays in the current course's language. */
-export default function Speak({ text, size = 'md', withSlow = false }: { text: string; size?: 'sm' | 'md'; withSlow?: boolean }) {
+export default function Speak({ text, size = 'md', withSlow = false }: { text: string | Word; size?: 'sm' | 'md'; withSlow?: boolean }) {
+  const label = typeof text === 'string' ? text : spoken(text)
   const { speaker } = useCourse()
   // server: assume supported; client: real check (no setState-in-effect)
   const supported = useSyncExternalStore(
@@ -52,8 +55,8 @@ export default function Speak({ text, size = 'md', withSlow = false }: { text: s
 
   return (
     <span className="inline-flex gap-1.5">
-      {btn(`Dengarkan: ${text}`, Volume2, 0.9)}
-      {withSlow && btn(`Dengarkan pelan: ${text}`, Snail, 0.55)}
+      {btn(`Dengarkan: ${label}`, Volume2, 0.9)}
+      {withSlow && btn(`Dengarkan pelan: ${label}`, Snail, 0.55)}
     </span>
   )
 }

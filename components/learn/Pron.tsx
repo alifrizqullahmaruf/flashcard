@@ -8,7 +8,7 @@ import { useEffect, useState } from 'react'
 import { HelpCircle } from 'lucide-react'
 import type { Word } from '@/lib/de/content'
 import type { PronEntry } from '@/lib/learn/pron'
-import { spoken } from '@/lib/de/speech-texts'
+import { pronunciationKey } from '@/lib/de/speech-texts'
 import { useCourse } from '@/components/learn/course'
 
 const loaded = new Map<string, Promise<Record<string, PronEntry>>>()
@@ -16,7 +16,7 @@ const loaded = new Map<string, Promise<Record<string, PronEntry>>>()
 /** Pronunciation of a word card (null while loading or when the word has none). */
 export function usePron(w: Word): PronEntry | null {
   const course = useCourse()
-  const key = spoken(w).trim().replace(/\s+/g, ' ')
+  const key = pronunciationKey(w)
   const [pron, setPron] = useState<{ key: string; p: PronEntry | null } | null>(null)
   useEffect(() => {
     let alive = true

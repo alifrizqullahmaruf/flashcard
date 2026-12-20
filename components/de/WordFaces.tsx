@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import { Lightbulb, Mic } from 'lucide-react'
+import { Lightbulb, Mic, Volume2 } from 'lucide-react'
 import { GENDER_STYLE, type Word } from '@/lib/de/content'
 import Speak from '@/components/de/Speak'
 import { useCourse } from '@/components/learn/course'
@@ -9,7 +9,6 @@ import { PronLine, PronRow } from '@/components/learn/Pron'
 import { Ruby } from '@/components/learn/Ruby'
 
 export { spoken } from '@/lib/de/speech-texts'
-import { spoken } from '@/lib/de/speech-texts'
 
 export function haptic(pattern: number | number[]) {
   try {
@@ -50,7 +49,7 @@ export function Front({ w, hint = true }: { w: Word; hint?: boolean }) {
         <span className="de-label">{wordMeta(w, kindLabels)}</span>
         <div className="flex items-center gap-2 shrink-0">
           <WordVisual w={w} size={40} />
-          <Speak text={spoken(w)} withSlow size="sm" />
+          <Speak text={w} withSlow size="sm" />
         </div>
       </div>
       <div>
@@ -64,18 +63,23 @@ export function Front({ w, hint = true }: { w: Word; hint?: boolean }) {
 
 /** Reverse front (Indonesian → German): shows the meaning, the learner recalls the German word. */
 export function FrontReverse({ w, hint = 'Ketuk untuk melihat jawaban' }: { w: Word; hint?: string }) {
-  const { kindLabels, langName } = useCourse()
+  const { kindLabels, langName, course, visual } = useCourse()
+  const numeral = course === 'de' && w.kind === 'num' ? visual(w)?.number : undefined
   return (
     <div className="relative flex flex-col justify-between h-full p-6 pl-7 text-left">
       <span className="absolute left-0 top-6 bottom-6 w-[3px] rounded-r bg-ink-faint" />
       <span className="de-label">Indonesia → {langName} · {kindLabels[w.kind]}</span>
-      <div>
-        <div className="mb-3">
-          <WordVisual w={w} size={72} />
+      {numeral && /^\d+$/.test(numeral) ? (
+        <p className="de-word text-7xl text-center">{numeral}</p>
+      ) : (
+        <div>
+          <div className="mb-3">
+            <WordVisual w={w} size={72} />
+          </div>
+          <p className="text-[2rem] font-semibold tracking-tight leading-tight break-words">{w.id}</p>
+          {w.gender && <p className="text-sm text-ink-muted mt-2">Jawab lengkap dengan artikel: der, die, atau das</p>}
         </div>
-        <p className="text-[2rem] font-semibold tracking-tight leading-tight break-words">{w.id}</p>
-        {w.gender && <p className="text-sm text-ink-muted mt-2">Jawab lengkap dengan artikel: der, die, atau das</p>}
-      </div>
+      )}
       <span className="text-xs text-ink-subtle">{hint}</span>
     </div>
   )
@@ -93,13 +97,13 @@ function Row({ k, children }: { k: string; children: React.ReactNode }) {
 /** Back of a card / word detail: Swiss grid of label → value. */
 export function Details({ w }: { w: Word }) {
   const { speaker, kindLabels } = useCourse()
-  const native = speaker.audioFor(spoken(w))?.native
+  const audio = speaker.audioFor(w)
   return (
     <div className="relative flex flex-col text-left pl-3">
       <span className="absolute left-[-0.25rem] top-1 bottom-1 w-[3px] rounded-r" style={{ background: genderColor(w) }} />
       <div className="flex items-start justify-between gap-2">
         <span className="de-label">{wordMeta(w, kindLabels)}</span>
-        <Speak text={spoken(w)} withSlow size="sm" />
+        <Speak text={w} withSlow size="sm" />
       </div>
       <div className="mt-2 mb-3 flex items-center justify-between gap-3">
         <WordTitle w={w} size="text-[2rem]" />
@@ -123,9 +127,9 @@ export function Details({ w }: { w: Word }) {
         </div>
       )}
       {w.hint && <Hint text={w.hint} />}
-      {native && (
+      {audio && (
         <p className="de-label flex items-center gap-1 mt-1">
-          <Mic size={11} strokeWidth={2} />Rekaman penutur asli
+          {audio.native ? <><Mic size={11} />Rekaman penutur asli</> : <><Volume2 size={11} />Suara sintetis</>}
         </p>
       )}
     </div>

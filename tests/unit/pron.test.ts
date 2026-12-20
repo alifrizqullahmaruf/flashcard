@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { toPron } from '@/lib/learn/pron'
 import { CATEGORIES } from '@/lib/de/content'
 import { EN_CATEGORIES } from '@/lib/en/content'
-import { spoken } from '@/lib/de/speech-texts'
+import { pronunciationKey } from '@/lib/de/speech-texts'
 import DE_PRON from '@/lib/de/pron.json'
 import EN_PRON from '@/lib/en/pron.json'
 
@@ -49,12 +49,19 @@ describe('toPron — English', () => {
 })
 
 describe('pron.json', () => {
-  const key = (s: string) => s.trim().replace(/\s+/g, ' ')
-  it('covers every German and English headword', () => {
-    const de = DE_PRON as Record<string, unknown>
-    const en = EN_PRON as Record<string, unknown>
-    for (const cats of Object.values(CATEGORIES)) for (const c of cats) for (const w of c.words) expect(de[key(spoken(w))], spoken(w)).toBeTruthy()
-    for (const cats of Object.values(EN_CATEGORIES)) for (const c of cats) for (const w of c.words) expect(en[key(w.de)], w.de).toBeTruthy()
+  it('covers every German and English headword, including contextual readings', () => {
+    for (const [categories, guides] of [[CATEGORIES, DE_PRON], [EN_CATEGORIES, EN_PRON]] as const) {
+      for (const c of Object.values(categories).flat()) {
+        for (const word of c.words) expect(guides, word.de).toHaveProperty([pronunciationKey(word)])
+      }
+    }
+  })
+  it('preserves German compound boundaries, consonant clusters and verb stress', () => {
+    expect(DE_PRON['der Familienstand'][1]).toContain('ʃtant')
+    expect(DE_PRON['der Erwachsene'][1]).toContain('vaksənə')
+    expect(DE_PRON['die Postleitzahl'][0]).toBe('dii POST-lait-tsaal')
+    expect(DE_PRON.wohin[1]).toBe('/voːˈhɪn/')
+    expect(DE_PRON.zumachen[0]).toBe('TSUU-ma-khen')
   })
   it('respellings use only letters a learner can read', () => {
     for (const p of [DE_PRON, EN_PRON]) for (const [k, [say]] of Object.entries(p as unknown as Record<string, [string, string]>)) expect(say, k).toMatch(/^[a-zA-ZéèüöÉÈÜÖ' -]+$/)

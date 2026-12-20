@@ -33,7 +33,7 @@ export default function CardStats({ level, cat }: { level: string; cat: Category
   if (!states) return <div className="skeleton h-14 rounded-card" />
 
   const counts: Record<CardState, number> = { baru: 0, belajar: 0, hafal: 0, sulit: 0 }
-  for (const s of Object.values(states)) counts[s]++
+  for (const w of cat.words) counts[states[w.de]]++
   const sulit = cat.words.filter((w) => states[w.de] === 'sulit')
 
   return (

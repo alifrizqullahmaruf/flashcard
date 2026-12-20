@@ -119,7 +119,7 @@ export default function ProgressPage() {
           <span className="text-ink-subtle">›</span>
         </Link>
         <InstallCard variant="progress" />
-        <OfflineDownload urls={deOfflineUrls} doneKey="de:offline-downloaded" what="semua materi, kartu, dan suara A1 (±20 MB)" />
+        <OfflineDownload urls={deOfflineUrls} doneKey="de:offline-downloaded" what="semua materi, kartu, dan suara A1" />
       </section>
 
       <Link href="/de/kredit" className="text-xs font-bold text-ink-subtle underline self-center">Kredit audio &amp; suara</Link>

@@ -104,7 +104,7 @@ export default function EnProgress() {
 
       <Section label="Aplikasi">
         <InstallCard variant="progress" />
-        <OfflineDownload urls={enOfflineUrls} doneKey="en:offline-downloaded" what="semua kartu kosakata dan suaranya (±65 MB)" />
+        <OfflineDownload urls={enOfflineUrls} doneKey="en:offline-downloaded" what="semua kartu kosakata dan suaranya" />
       </Section>
 
       <Link href="/en/kredit" className="text-xs font-bold text-ink-subtle underline self-center">

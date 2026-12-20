@@ -1,28 +1,23 @@
 /**
  * Collects every German string the app reads aloud → scripts/de-audio/texts.json
  * Run: npx tsx scripts/de-audio/collect.ts
- * Then: python scripts/de-audio/build.py  (records/fetches the audio)
+ * Then: python scripts/de-audio/build.py --voice path/to/de_DE-thorsten-high.onnx
  */
 import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { CATEGORIES, LEVELS } from '../../lib/de/content'
 import { PRACTICE } from '../../lib/de/exercises'
-import { audioKey, lessonExamples, lessonSpeech, matchSpeakable, pairSpeech, solution, spoken } from '../../lib/de/speech-texts'
+import { audioKey, lessonExamples, lessonSpeech, matchSpeakable, pairSpeech, pronunciationKey, solution } from '../../lib/de/speech-texts'
 
-type Item = { key: string; lemma?: string }
-const items = new Map<string, Item>()
-const add = (text: string | null, lemma?: string) => {
-  if (!text) return
-  const key = audioKey(text)
-  const prev = items.get(key)
-  items.set(key, { key, lemma: prev?.lemma ?? lemma })
+const items = new Set<string>()
+const add = (text: string | null) => {
+  if (text) items.add(audioKey(text))
 }
 
 for (const cats of Object.values(CATEGORIES)) {
   for (const c of cats) {
     for (const w of c.words) {
-      // single-word lemma → try a native-speaker recording from Wiktionary
-      add(spoken(w), /\s/.test(w.de) ? undefined : w.de)
+      add(pronunciationKey(w))
       add(w.example)
     }
   }
@@ -37,6 +32,6 @@ for (const topics of Object.values(PRACTICE)) {
   }
 }
 
-const out = [...items.values()]
+const out = [...items].map((key) => ({ key }))
 writeFileSync(join(__dirname, 'texts.json'), JSON.stringify(out, null, 1))
-console.log(`${out.length} texts (${out.filter((x) => x.lemma).length} with a lemma)`)
+console.log(`${out.length} texts`)

@@ -1,12 +1,12 @@
 {
  "January": {
-  "tts": "/audio/en/tts/0aba1143361c.mp3"
+  "tts": "/audio/en/tts/38918d6b9380.mp3"
  },
  "My contract starts on the third of January.": {
   "tts": "/audio/en/tts/0242d8503e21.mp3"
  },
  "February": {
-  "tts": "/audio/en/tts/6881e8a44b48.mp3"
+  "tts": "/audio/en/tts/3ef3941c0f41.mp3"
  },
  "The rent goes up in February every year.": {
   "tts": "/audio/en/tts/de3da1a0e5c5.mp3"
@@ -36,7 +36,7 @@
   "tts": "/audio/en/tts/853ecdc14cc5.mp3"
  },
  "July": {
-  "tts": "/audio/en/tts/99408b890365.mp3"
+  "tts": "/audio/en/tts/ea88b4194036.mp3"
  },
  "Schools in England usually finish for summer in late July.": {
   "tts": "/audio/en/tts/78f18ec8750e.mp3"
@@ -114,7 +114,7 @@
   "tts": "/audio/en/tts/5b7d4471db32.mp3"
  },
  "weekend": {
-  "tts": "/audio/en/tts/0f542f74b8c1.mp3"
+  "tts": "/audio/en/tts/1ead0b923318.mp3"
  },
  "What are you doing at the weekend?": {
   "tts": "/audio/en/tts/f6ce8dae3773.mp3"
@@ -174,13 +174,13 @@
   "tts": "/audio/en/tts/7060aa9c9858.mp3"
  },
  "half past": {
-  "tts": "/audio/en/tts/97bd8406d432.mp3"
+  "tts": "/audio/en/tts/e378f93bad3b.mp3"
  },
  "The meeting starts at half past nine.": {
   "tts": "/audio/en/tts/44028fa80f3d.mp3"
  },
  "quarter past": {
-  "tts": "/audio/en/tts/5626c15f7b74.mp3"
+  "tts": "/audio/en/tts/48bab3bc8401.mp3"
  },
  "The bus comes at quarter past every hour.": {
   "tts": "/audio/en/tts/e718f3a23b0e.mp3"
@@ -204,7 +204,7 @@
   "tts": "/audio/en/tts/e467c4de54b6.mp3"
  },
  "24-hour clock": {
-  "tts": "/audio/en/tts/1b9fa348f4b1.mp3"
+  "tts": "/audio/en/tts/7a9826a8e830.mp3"
  },
  "Train times are shown using the 24-hour clock, so 18.45 means quarter to seven.": {
   "tts": "/audio/en/tts/6871982b9cc9.mp3"
@@ -270,7 +270,7 @@
   "tts": "/audio/en/tts/7430884db399.mp3"
  },
  "last": {
-  "tts": "/audio/en/tts/9d6ba5805027.mp3"
+  "tts": "/audio/en/tts/63b52a875f84.mp3"
  },
  "The training session lasts about two hours.": {
   "tts": "/audio/en/tts/10634ca8c4c3.mp3"
@@ -312,7 +312,7 @@
   "tts": "/audio/en/tts/151eed3d0b00.mp3"
  },
  "million": {
-  "tts": "/audio/en/tts/b3a3d585d3d4.mp3"
+  "tts": "/audio/en/tts/0b21b462e29f.mp3"
  },
  "The city has a population of about two million.": {
   "tts": "/audio/en/tts/9c9f4cc4f18d.mp3"
@@ -384,13 +384,13 @@
   "tts": "/audio/en/tts/fca8b5e2e118.mp3"
  },
  "twenty-first": {
-  "tts": "/audio/en/tts/618c0391d025.mp3"
+  "tts": "/audio/en/tts/4a865e18968a.mp3"
  },
  "The flat will be available from the twenty-first of August.": {
   "tts": "/audio/en/tts/554369314e53.mp3"
  },
  "thirteen": {
-  "tts": "/audio/en/tts/23a14c63d89a.mp3"
+  "tts": "/audio/en/tts/83c367a07244.mp3"
  },
  "The bus number is thirteen, not thirty.": {
   "tts": "/audio/en/tts/66faea0e3350.mp3"
@@ -552,7 +552,7 @@
   "tts": "/audio/en/tts/5edc6115a67b.mp3"
  },
  "fifteen": {
-  "tts": "/audio/en/tts/000f09e4d5c8.mp3"
+  "tts": "/audio/en/tts/b9f9e930f1bc.mp3"
  },
  "The pharmacy closes in fifteen minutes, so we need to hurry.": {
   "tts": "/audio/en/tts/d1765860e5ac.mp3"
@@ -570,7 +570,7 @@
   "tts": "/audio/en/tts/0d87e037133d.mp3"
  },
  "the day after tomorrow": {
-  "tts": "/audio/en/tts/b331b2815ace.mp3"
+  "tts": "/audio/en/tts/ab8a2abf5973.mp3"
  },
  "The repair man is coming the day after tomorrow.": {
   "tts": "/audio/en/tts/2b748b729687.mp3"
@@ -579,7 +579,7 @@
   "tts": "/audio/en/tts/4d0d8ab7c0c6.mp3"
  },
  "The password must include upper and lower case letters.": {
-  "tts": "/audio/en/tts/e051216229a3.mp3"
+  "tts": "/audio/en/tts/96093163b0bf.mp3"
  },
  "surname": {
   "tts": "/audio/en/tts/c2f9cfd6a3d7.mp3"
@@ -603,7 +603,7 @@
   "tts": "/audio/en/tts/50fe6dc05bf1.mp3"
  },
  "The bank asked for my full name exactly as it appears in my passport.": {
-  "tts": "/audio/en/tts/ead41d2dd087.mp3"
+  "tts": "/audio/en/tts/8823b372586b.mp3"
  },
  "maiden name": {
   "tts": "/audio/en/tts/5afb29afea51.mp3"
@@ -624,13 +624,13 @@
   "tts": "/audio/en/tts/24b711d9ec0e.mp3"
  },
  "date of birth": {
-  "tts": "/audio/en/tts/37d1256828bb.mp3"
+  "tts": "/audio/en/tts/5c10f9da6f58.mp3"
  },
  "Enter your date of birth in the format DD/MM/YYYY.": {
   "tts": "/audio/en/tts/0e33a00c17dd.mp3"
  },
  "place of birth": {
-  "tts": "/audio/en/tts/71dc24d66fbd.mp3"
+  "tts": "/audio/en/tts/1dbcf45b43a2.mp3"
  },
  "My place of birth is Surabaya, but I grew up in Malang.": {
   "tts": "/audio/en/tts/ff5bc3b0a94e.mp3"
@@ -651,7 +651,7 @@
   "tts": "/audio/en/tts/e4849d5ab4ee.mp3"
  },
  "What nationality is written in your passport?": {
-  "tts": "/audio/en/tts/10c108145ae1.mp3"
+  "tts": "/audio/en/tts/32d0813f7423.mp3"
  },
  "citizen": {
   "tts": "/audio/en/tts/b0caf5267346.mp3"
@@ -696,7 +696,7 @@
   "tts": "/audio/en/tts/9c9ae5944cb0.mp3"
  },
  "engaged": {
-  "tts": "/audio/en/tts/4ca4918e0aee.mp3"
+  "tts": "/audio/en/tts/84ce859a26b8.mp3"
  },
  "They got engaged last summer and plan to marry next year.": {
   "tts": "/audio/en/tts/5f1307cda9c1.mp3"
@@ -729,7 +729,7 @@
   "tts": "/audio/en/tts/3664272025f8.mp3"
  },
  "Please update your contact details if you change your phone number.": {
-  "tts": "/audio/en/tts/1de72b5d9e5c.mp3"
+  "tts": "/audio/en/tts/09455da67a76.mp3"
  },
  "emergency contact": {
   "tts": "/audio/en/tts/104f99782e46.mp3"
@@ -738,7 +738,7 @@
   "tts": "/audio/en/tts/46eaf8b65fad.mp3"
  },
  "next of kin": {
-  "tts": "/audio/en/tts/ddc976d94cb5.mp3"
+  "tts": "/audio/en/tts/23ac241c8ae5.mp3"
  },
  "The hospital form asks who your next of kin is.": {
   "tts": "/audio/en/tts/ac707231dd94.mp3"
@@ -780,10 +780,10 @@
   "tts": "/audio/en/tts/2e4bcb61bf9a.mp3"
  },
  "proof of identity": {
-  "tts": "/audio/en/tts/c2a3e76ad916.mp3"
+  "tts": "/audio/en/tts/57651e7465d6.mp3"
  },
  "You need to bring proof of identity, such as a passport.": {
-  "tts": "/audio/en/tts/66892baae500.mp3"
+  "tts": "/audio/en/tts/5d6f2daa78bf.mp3"
  },
  "hometown": {
   "tts": "/audio/en/tts/705253348ce4.mp3"
@@ -888,7 +888,7 @@
   "tts": "/audio/en/tts/5741828993a4.mp3"
  },
  "aunt": {
-  "tts": "/audio/en/tts/297eb6626301.mp3"
+  "tts": "/audio/en/tts/5620f26c271f.mp3"
  },
  "My aunt helped me find my first job abroad.": {
   "tts": "/audio/en/tts/0bf7c2d805ed.mp3"
@@ -918,7 +918,7 @@
   "tts": "/audio/en/tts/ccbc0b539465.mp3"
  },
  "in-laws": {
-  "tts": "/audio/en/tts/0de07cb8c81f.mp3"
+  "tts": "/audio/en/tts/791e9923c6cf.mp3"
  },
  "We are spending Christmas with my in-laws this year.": {
   "tts": "/audio/en/tts/a25ee6293754.mp3"
@@ -972,13 +972,13 @@
   "tts": "/audio/en/tts/85c5d687688e.mp3"
  },
  "look after": {
-  "tts": "/audio/en/tts/c9ce11827f41.mp3"
+  "tts": "/audio/en/tts/6f5fa684f523.mp3"
  },
  "Who will look after your children while you are at work?": {
   "tts": "/audio/en/tts/ac122d4b03d5.mp3"
  },
  "take after": {
-  "tts": "/audio/en/tts/2da8792a0cfd.mp3"
+  "tts": "/audio/en/tts/32e384c8791b.mp3"
  },
  "Everyone says I take after my father.": {
   "tts": "/audio/en/tts/654ff30ce7d0.mp3"
@@ -1002,7 +1002,7 @@
   "tts": "/audio/en/tts/d09155cb8233.mp3"
  },
  "middle-aged": {
-  "tts": "/audio/en/tts/f452306778f8.mp3"
+  "tts": "/audio/en/tts/7ebbbcdd320f.mp3"
  },
  "The manager is a middle-aged man with grey hair.": {
   "tts": "/audio/en/tts/10b60971fdf8.mp3"
@@ -1092,7 +1092,7 @@
   "tts": "/audio/en/tts/ed151f122206.mp3"
  },
  "good-looking": {
-  "tts": "/audio/en/tts/1cf8d9bc5278.mp3"
+  "tts": "/audio/en/tts/12c8ed75dcec.mp3"
  },
  "He is a good-looking young man with a friendly smile.": {
   "tts": "/audio/en/tts/f9cb1aa5035b.mp3"
@@ -1128,13 +1128,13 @@
   "tts": "/audio/en/tts/683deb5c9a52.mp3"
  },
  "easy-going": {
-  "tts": "/audio/en/tts/356f0c35fd53.mp3"
+  "tts": "/audio/en/tts/1162e9dd6a01.mp3"
  },
  "My landlord is quite easy-going about small things.": {
   "tts": "/audio/en/tts/9ce9c4cdc926.mp3"
  },
  "hard-working": {
-  "tts": "/audio/en/tts/ca04763ea2ba.mp3"
+  "tts": "/audio/en/tts/5f011e036451.mp3"
  },
  "Our new colleague is hard-working and always on time.": {
   "tts": "/audio/en/tts/c93d2e0c313e.mp3"
@@ -1212,7 +1212,7 @@
   "tts": "/audio/en/tts/ba348ca79da6.mp3"
  },
  "fiancé": {
-  "tts": "/audio/en/tts/32deef4ca101.mp3"
+  "tts": "/audio/en/tts/87aa14efaf18.mp3"
  },
  "My fiancé is moving to Glasgow after our wedding.": {
   "tts": "/audio/en/tts/5a48b3f62aaa.mp3"
@@ -1230,13 +1230,13 @@
   "tts": "/audio/en/tts/217d65ebf915.mp3"
  },
  "studio flat": {
-  "tts": "/audio/en/tts/5b8e7b27093f.mp3"
+  "tts": "/audio/en/tts/a79b76e86a48.mp3"
  },
  "A studio flat has one main room for living and sleeping.": {
   "tts": "/audio/en/tts/905deeaaa1ca.mp3"
  },
  "block of flats": {
-  "tts": "/audio/en/tts/d99faa705434.mp3"
+  "tts": "/audio/en/tts/d4c9fb9d5021.mp3"
  },
  "We live on the sixth floor of a large block of flats.": {
   "tts": "/audio/en/tts/4c020e1811ff.mp3"
@@ -1248,7 +1248,7 @@
   "tts": "/audio/en/tts/be8af6c7601d.mp3"
  },
  "semi-detached": {
-  "tts": "/audio/en/tts/5cbcbd3b4694.mp3"
+  "tts": "/audio/en/tts/8499939e67f3.mp3"
  },
  "They bought a semi-detached house on a quiet street.": {
   "tts": "/audio/en/tts/c035f39b313c.mp3"
@@ -1284,7 +1284,7 @@
   "tts": "/audio/en/tts/eb1cbe23c0f5.mp3"
  },
  "en-suite": {
-  "tts": "/audio/en/tts/6db77d730b44.mp3"
+  "tts": "/audio/en/tts/1345b3f7723d.mp3"
  },
  "The double room has an en-suite bathroom.": {
   "tts": "/audio/en/tts/3ed0555af11a.mp3"
@@ -1428,7 +1428,7 @@
   "tts": "/audio/en/tts/13c5df0cd47b.mp3"
  },
  "chest of drawers": {
-  "tts": "/audio/en/tts/998b362265d9.mp3"
+  "tts": "/audio/en/tts/2ba8b23e8a73.mp3"
  },
  "There is a chest of drawers next to the bed.": {
   "tts": "/audio/en/tts/7a774c6114aa.mp3"
@@ -1548,19 +1548,19 @@
   "tts": "/audio/en/tts/1510745e70f4.mp3"
  },
  "in advance": {
-  "tts": "/audio/en/tts/8ff82c58c0b4.mp3"
+  "tts": "/audio/en/tts/187bb40caf8c.mp3"
  },
  "The landlord wants one month's rent in advance.": {
   "tts": "/audio/en/tts/061e756a2718.mp3"
  },
  "guarantor": {
-  "tts": "/audio/en/tts/99c6b0f7c93d.mp3"
+  "tts": "/audio/en/tts/66e1ba57d2c1.mp3"
  },
  "Without a UK guarantor, I had to pay six months upfront.": {
   "tts": "/audio/en/tts/0621a8628979.mp3"
  },
  "upfront": {
-  "tts": "/audio/en/tts/ef3fa8292a23.mp3"
+  "tts": "/audio/en/tts/d48ff08b91e4.mp3"
  },
  "Some landlords ask international tenants to pay the rent upfront.": {
   "tts": "/audio/en/tts/e4d9eec03808.mp3"
@@ -1740,7 +1740,7 @@
   "tts": "/audio/en/tts/9795f1898e8a.mp3"
  },
  "sublet": {
-  "tts": "/audio/en/tts/5eee418d0c6c.mp3"
+  "tts": "/audio/en/tts/52205ed64934.mp3"
  },
  "You cannot sublet your room without the landlord's permission.": {
   "tts": "/audio/en/tts/e06f2d023c80.mp3"
@@ -1752,7 +1752,7 @@
   "tts": "/audio/en/tts/4b22a9257320.mp3"
  },
  "house-hunting": {
-  "tts": "/audio/en/tts/500c1605a5e6.mp3"
+  "tts": "/audio/en/tts/772a0fa917de.mp3"
  },
  "We spent every weekend in March house-hunting.": {
   "tts": "/audio/en/tts/2b2552565d1a.mp3"
@@ -2004,7 +2004,7 @@
   "tts": "/audio/en/tts/21ab3f928348.mp3"
  },
  "off-peak": {
-  "tts": "/audio/en/tts/7da24699fe43.mp3"
+  "tts": "/audio/en/tts/d8ef47c13174.mp3"
  },
  "Off-peak tickets are only valid after half past nine.": {
   "tts": "/audio/en/tts/5722604b2171.mp3"
@@ -2028,7 +2028,7 @@
   "tts": "/audio/en/tts/dfa4ed68966b.mp3"
  },
  "underground": {
-  "tts": "/audio/en/tts/81d52df9e2ed.mp3"
+  "tts": "/audio/en/tts/284c663061a4.mp3"
  },
  "It is quicker to take the underground than a taxi.": {
   "tts": "/audio/en/tts/dc3fabd47d2f.mp3"
@@ -2082,7 +2082,7 @@
   "tts": "/audio/en/tts/401eb96a1b29.mp3"
  },
  "ticket barrier": {
-  "tts": "/audio/en/tts/3d438089fa3d.mp3"
+  "tts": "/audio/en/tts/94ee9e565105.mp3"
  },
  "Put your ticket in the ticket barrier to get through.": {
   "tts": "/audio/en/tts/07ee037f38d3.mp3"
@@ -2154,7 +2154,7 @@
   "tts": "/audio/en/tts/c7ebe5d75696.mp3"
  },
  "vehicle": {
-  "tts": "/audio/en/tts/f7a874803e56.mp3"
+  "tts": "/audio/en/tts/25ef68de1923.mp3"
  },
  "Large vehicles are not allowed on this road.": {
   "tts": "/audio/en/tts/a96c8ca5098e.mp3"
@@ -2196,7 +2196,7 @@
   "tts": "/audio/en/tts/8a8241657042.mp3"
  },
  "one-way": {
-  "tts": "/audio/en/tts/6f1efe8e9044.mp3"
+  "tts": "/audio/en/tts/6f291268b69d.mp3"
  },
  "You cannot turn here because it is a one-way street.": {
   "tts": "/audio/en/tts/3f57f9021faa.mp3"
@@ -2214,7 +2214,7 @@
   "tts": "/audio/en/tts/dc7be446e602.mp3"
  },
  "give someone a lift": {
-  "tts": "/audio/en/tts/c547e9632927.mp3"
+  "tts": "/audio/en/tts/c5f32ac49a39.mp3"
  },
  "A colleague gave me a lift home after the late shift.": {
   "tts": "/audio/en/tts/fd9b9fed3d08.mp3"
@@ -2244,7 +2244,7 @@
   "tts": "/audio/en/tts/d23ae5f236f1.mp3"
  },
  "go past": {
-  "tts": "/audio/en/tts/15be48a35c23.mp3"
+  "tts": "/audio/en/tts/c5a0acedf5ca.mp3"
  },
  "Go past the church and take the first right.": {
   "tts": "/audio/en/tts/1bb0acc2c671.mp3"
@@ -2313,13 +2313,13 @@
   "tts": "/audio/en/tts/e7dc2a0294d4.mp3"
  },
  "in front of": {
-  "tts": "/audio/en/tts/5a41d60abb4e.mp3"
+  "tts": "/audio/en/tts/44b8fe1fe4b6.mp3"
  },
  "I will wait for you in front of the cinema.": {
   "tts": "/audio/en/tts/53e9dc0136c6.mp3"
  },
  "at the end of": {
-  "tts": "/audio/en/tts/37837638535d.mp3"
+  "tts": "/audio/en/tts/f227449af30c.mp3"
  },
  "The surgery is at the end of this road on the left.": {
   "tts": "/audio/en/tts/5486d34f4dc1.mp3"
@@ -2463,7 +2463,7 @@
   "tts": "/audio/en/tts/65038414550d.mp3"
  },
  "single room": {
-  "tts": "/audio/en/tts/0bfffdb4b5cf.mp3"
+  "tts": "/audio/en/tts/7ccfacb0c1a4.mp3"
  },
  "A single room costs sixty pounds a night, including breakfast.": {
   "tts": "/audio/en/tts/90b1bff5a61d.mp3"
@@ -2481,7 +2481,7 @@
   "tts": "/audio/en/tts/e102c80fcc95.mp3"
  },
  "en suite": {
-  "tts": "/audio/en/tts/c2b434fbc08b.mp3"
+  "tts": "/audio/en/tts/3b2a9d1b843a.mp3"
  },
  "All our rooms are en suite and have free Wi-Fi.": {
   "tts": "/audio/en/tts/3ac73366b0fa.mp3"
@@ -2493,7 +2493,7 @@
   "tts": "/audio/en/tts/1c32fb1182d6.mp3"
  },
  "bed and breakfast": {
-  "tts": "/audio/en/tts/efd94aaa52c0.mp3"
+  "tts": "/audio/en/tts/c7dbe2e93c38.mp3"
  },
  "We found a lovely bed and breakfast in a small village.": {
   "tts": "/audio/en/tts/5f24a9af4bc9.mp3"
@@ -2547,7 +2547,7 @@
   "tts": "/audio/en/tts/3d3c8337c066.mp3"
  },
  "non-refundable": {
-  "tts": "/audio/en/tts/1f8fb3761451.mp3"
+  "tts": "/audio/en/tts/0f2274a15324.mp3"
  },
  "The cheaper rate is non-refundable, so think carefully before booking.": {
   "tts": "/audio/en/tts/4da6e90bf1fe.mp3"
@@ -2655,10 +2655,10 @@
   "tts": "/audio/en/tts/115675c36ed1.mp3"
  },
  "passport": {
-  "tts": "/audio/en/tts/46a4205f296a.mp3"
+  "tts": "/audio/en/tts/4809cc3be078.mp3"
  },
  "Your passport must be valid for at least six months.": {
-  "tts": "/audio/en/tts/b46b5c2ab3c4.mp3"
+  "tts": "/audio/en/tts/934d18b301b4.mp3"
  },
  "visa": {
   "tts": "/audio/en/tts/b2c05a77a6e2.mp3"
@@ -2670,13 +2670,13 @@
   "tts": "/audio/en/tts/d8224146daa7.mp3"
  },
  "My passport expires next March, so I need to renew it.": {
-  "tts": "/audio/en/tts/ffd41fb76b3d.mp3"
+  "tts": "/audio/en/tts/c66f71373317.mp3"
  },
  "renew": {
   "tts": "/audio/en/tts/9a4913195d1d.mp3"
  },
  "It can take several weeks to renew a passport.": {
-  "tts": "/audio/en/tts/5bef773b84d6.mp3"
+  "tts": "/audio/en/tts/a540f4f7b7b3.mp3"
  },
  "embassy": {
   "tts": "/audio/en/tts/293ac00c5f85.mp3"
@@ -2703,10 +2703,10 @@
   "tts": "/audio/en/tts/690022619c4e.mp3"
  },
  "passport control": {
-  "tts": "/audio/en/tts/8b52ea710186.mp3"
+  "tts": "/audio/en/tts/5b7603966876.mp3"
  },
  "The queue at passport control was very long this morning.": {
-  "tts": "/audio/en/tts/28faa69240b9.mp3"
+  "tts": "/audio/en/tts/0715c6750dd2.mp3"
  },
  "flight": {
   "tts": "/audio/en/tts/50229acff61b.mp3"
@@ -2727,7 +2727,7 @@
   "tts": "/audio/en/tts/833bdd951e4a.mp3"
  },
  "long-haul": {
-  "tts": "/audio/en/tts/f7da649240b8.mp3"
+  "tts": "/audio/en/tts/6165fbefa971.mp3"
  },
  "A long-haul flight from Jakarta to London takes about sixteen hours.": {
   "tts": "/audio/en/tts/cc1ebc31597c.mp3"
@@ -2757,7 +2757,7 @@
   "tts": "/audio/en/tts/fa751b3d523b.mp3"
  },
  "boarding pass": {
-  "tts": "/audio/en/tts/2a25e7b162a7.mp3"
+  "tts": "/audio/en/tts/2a1bc86d7b6e.mp3"
  },
  "You can show your boarding pass on your phone.": {
   "tts": "/audio/en/tts/0bb524379881.mp3"
@@ -2781,7 +2781,7 @@
   "tts": "/audio/en/tts/c27ccc6d03b9.mp3"
  },
  "duty-free": {
-  "tts": "/audio/en/tts/e6273399892e.mp3"
+  "tts": "/audio/en/tts/804602091877.mp3"
  },
  "We bought some duty-free perfume before the flight.": {
   "tts": "/audio/en/tts/fb4a52aea005.mp3"
@@ -2799,7 +2799,7 @@
   "tts": "/audio/en/tts/0dcb97c632b3.mp3"
  },
  "economy class": {
-  "tts": "/audio/en/tts/d2fcd2b5122e.mp3"
+  "tts": "/audio/en/tts/81a5907c3a88.mp3"
  },
  "The company only pays for economy class on short flights.": {
   "tts": "/audio/en/tts/1dd36711900f.mp3"
@@ -2835,7 +2835,7 @@
   "tts": "/audio/en/tts/3bafdcb7cfc0.mp3"
  },
  "all-inclusive": {
-  "tts": "/audio/en/tts/9ed16dadb8b2.mp3"
+  "tts": "/audio/en/tts/6c894fc5dfa2.mp3"
  },
  "We chose an all-inclusive hotel, so all meals were included.": {
   "tts": "/audio/en/tts/8a9ef575860f.mp3"
@@ -2847,7 +2847,7 @@
   "tts": "/audio/en/tts/7c6161e5efad.mp3"
  },
  "self-catering": {
-  "tts": "/audio/en/tts/0522f0f4fc89.mp3"
+  "tts": "/audio/en/tts/9bcf68a8fdef.mp3"
  },
  "We rented a self-catering cottage with a small kitchen.": {
   "tts": "/audio/en/tts/315d414e9487.mp3"
@@ -2859,7 +2859,7 @@
   "tts": "/audio/en/tts/deb6797d98b6.mp3"
  },
  "wake-up call": {
-  "tts": "/audio/en/tts/53306bc364f1.mp3"
+  "tts": "/audio/en/tts/4b7645a0c758.mp3"
  },
  "Could I have a wake-up call at six tomorrow?": {
   "tts": "/audio/en/tts/328d43c5c929.mp3"
@@ -3015,13 +3015,13 @@
   "tts": "/audio/en/tts/9784aad675c5.mp3"
  },
  "refund": {
-  "tts": "/audio/en/tts/c82a95fb2d53.mp3"
+  "tts": "/audio/en/tts/f3b3949251e3.mp3"
  },
  "I took the shoes back and asked for a refund.": {
   "tts": "/audio/en/tts/537e051054ac.mp3"
  },
  "faulty": {
-  "tts": "/audio/en/tts/c84a1459b5b7.mp3"
+  "tts": "/audio/en/tts/fcbb8c577db9.mp3"
  },
  "The kettle I bought yesterday is faulty and will not switch on.": {
   "tts": "/audio/en/tts/96a3a8c3cecb.mp3"
@@ -3057,7 +3057,7 @@
   "tts": "/audio/en/tts/cd44a9b426a4.mp3"
  },
  "out of stock": {
-  "tts": "/audio/en/tts/0c6853038595.mp3"
+  "tts": "/audio/en/tts/e9152b85b81e.mp3"
  },
  "I am afraid that model is out of stock at the moment.": {
   "tts": "/audio/en/tts/3210063efb04.mp3"
@@ -3081,7 +3081,7 @@
   "tts": "/audio/en/tts/c3305d38d0dd.mp3"
  },
  "proof of purchase": {
-  "tts": "/audio/en/tts/64ab37ac81e7.mp3"
+  "tts": "/audio/en/tts/7eb145a91d11.mp3"
  },
  "We cannot give a refund without proof of purchase.": {
   "tts": "/audio/en/tts/c46922754c81.mp3"
@@ -3213,7 +3213,7 @@
   "tts": "/audio/en/tts/549685217fba.mp3"
  },
  "self-checkout": {
-  "tts": "/audio/en/tts/9d2579eee44f.mp3"
+  "tts": "/audio/en/tts/c6286e247b74.mp3"
  },
  "The self-checkout would not accept my bag, so I asked for help.": {
   "tts": "/audio/en/tts/c2043def82fb.mp3"
@@ -3243,19 +3243,19 @@
   "tts": "/audio/en/tts/d7c3ced316bb.mp3"
  },
  "basket": {
-  "tts": "/audio/en/tts/cd14730cdce5.mp3"
+  "tts": "/audio/en/tts/9996549bae91.mp3"
  },
  "I only need a few things, so I will take a basket.": {
-  "tts": "/audio/en/tts/745f1d500e92.mp3"
+  "tts": "/audio/en/tts/940e18f053a6.mp3"
  },
  "carrier bag": {
-  "tts": "/audio/en/tts/f2935f89f1fc.mp3"
+  "tts": "/audio/en/tts/274b64928639.mp3"
  },
  "Shops in England charge for each carrier bag.": {
   "tts": "/audio/en/tts/5ac6f2423f28.mp3"
  },
  "aisle": {
-  "tts": "/audio/en/tts/6b99e38ac702.mp3"
+  "tts": "/audio/en/tts/bed3dc758e73.mp3"
  },
  "You will find the rice in aisle seven.": {
   "tts": "/audio/en/tts/4ba152ace9e6.mp3"
@@ -3309,7 +3309,7 @@
   "tts": "/audio/en/tts/cf2c5882f0b6.mp3"
  },
  "material": {
-  "tts": "/audio/en/tts/a55e36771be6.mp3"
+  "tts": "/audio/en/tts/7aef4cdd9889.mp3"
  },
  "What material is this dress made of?": {
   "tts": "/audio/en/tts/8819bc93a1b0.mp3"
@@ -3381,7 +3381,7 @@
   "tts": "/audio/en/tts/73d64e561a5f.mp3"
  },
  "second-hand": {
-  "tts": "/audio/en/tts/7ddfb701bc3c.mp3"
+  "tts": "/audio/en/tts/b9b15222629e.mp3"
  },
  "We furnished the flat with second-hand furniture.": {
   "tts": "/audio/en/tts/53e5d00e7cb6.mp3"
@@ -3423,7 +3423,7 @@
   "tts": "/audio/en/tts/a1c46a88a911.mp3"
  },
  "courier": {
-  "tts": "/audio/en/tts/b9125525a059.mp3"
+  "tts": "/audio/en/tts/f3c38cd43c1c.mp3"
  },
  "The courier left the parcel with my neighbour.": {
   "tts": "/audio/en/tts/49e57e9ad59a.mp3"
@@ -3459,7 +3459,7 @@
   "tts": "/audio/en/tts/3226fd8b0aca.mp3"
  },
  "free of charge": {
-  "tts": "/audio/en/tts/b85177af16e0.mp3"
+  "tts": "/audio/en/tts/584e1c344a4c.mp3"
  },
  "Returns are free of charge within thirty days.": {
   "tts": "/audio/en/tts/5b22bfd9a595.mp3"
@@ -3480,7 +3480,7 @@
   "tts": "/audio/en/tts/08eea00eb819.mp3"
  },
  "If you are not happy, you can return it for a full refund.": {
-  "tts": "/audio/en/tts/81137e5fcd6f.mp3"
+  "tts": "/audio/en/tts/526a56561afd.mp3"
  },
  "returns policy": {
   "tts": "/audio/en/tts/01c88885ced3.mp3"
@@ -3543,7 +3543,7 @@
   "tts": "/audio/en/tts/b348388f0b95.mp3"
  },
  "terms and conditions": {
-  "tts": "/audio/en/tts/ee5a71f0d826.mp3"
+  "tts": "/audio/en/tts/df11bb6b51c1.mp3"
  },
  "Please read the terms and conditions before you pay.": {
   "tts": "/audio/en/tts/91107bd73b47.mp3"
@@ -3585,7 +3585,7 @@
   "tts": "/audio/en/tts/082aabbfdd42.mp3"
  },
  "gift-wrap": {
-  "tts": "/audio/en/tts/71638dbdb5b4.mp3"
+  "tts": "/audio/en/tts/f456e25c7e0e.mp3"
  },
  "Would you like us to gift-wrap it for you?": {
   "tts": "/audio/en/tts/5b7ae5c86da0.mp3"
@@ -3594,7 +3594,7 @@
   "tts": "/audio/en/tts/de1547f13b5f.mp3"
  },
  "You can change the quantity in your basket before you pay.": {
-  "tts": "/audio/en/tts/abfd2baf2bd1.mp3"
+  "tts": "/audio/en/tts/ce9eef5debc6.mp3"
  },
  "retailer": {
   "tts": "/audio/en/tts/9670c931ac20.mp3"
@@ -3669,16 +3669,16 @@
   "tts": "/audio/en/tts/6d2009cc73ce.mp3"
  },
  "IBAN": {
-  "tts": "/audio/en/tts/89af3dd8c0c5.mp3"
+  "tts": "/audio/en/tts/3cc77c949aba.mp3"
  },
  "For a transfer from Germany, they will need your IBAN.": {
-  "tts": "/audio/en/tts/8002c65f631c.mp3"
+  "tts": "/audio/en/tts/78c8ac05b1e4.mp3"
  },
  "branch": {
-  "tts": "/audio/en/tts/4b4ea5635396.mp3"
+  "tts": "/audio/en/tts/0f507b29ee56.mp3"
  },
  "The nearest branch closed last year, so I bank online now.": {
-  "tts": "/audio/en/tts/b8a0953a12e4.mp3"
+  "tts": "/audio/en/tts/30868b8be58b.mp3"
  },
  "online banking": {
   "tts": "/audio/en/tts/3fa20c00a375.mp3"
@@ -3705,7 +3705,7 @@
   "tts": "/audio/en/tts/637bc7914d15.mp3"
  },
  "transfer": {
-  "tts": "/audio/en/tts/e77fc399d7b5.mp3"
+  "tts": "/audio/en/tts/011a5096b9bf.mp3"
  },
  "I transferred the money to my sister in Jakarta yesterday.": {
   "tts": "/audio/en/tts/641ca480df70.mp3"
@@ -3822,7 +3822,7 @@
   "tts": "/audio/en/tts/8b7de647a913.mp3"
  },
  "cost of living": {
-  "tts": "/audio/en/tts/36bcf1f39d2e.mp3"
+  "tts": "/audio/en/tts/d24658908614.mp3"
  },
  "The cost of living in London is much higher than in the north.": {
   "tts": "/audio/en/tts/91374312d000.mp3"
@@ -3912,25 +3912,25 @@
   "tts": "/audio/en/tts/9b83609377e8.mp3"
  },
  "interest": {
-  "tts": "/audio/en/tts/c2f05b7a3cb4.mp3"
+  "tts": "/audio/en/tts/9421ccac136d.mp3"
  },
  "This account pays interest on balances over one thousand pounds.": {
   "tts": "/audio/en/tts/e3fae6854af3.mp3"
  },
  "interest rate": {
-  "tts": "/audio/en/tts/e916918c04da.mp3"
+  "tts": "/audio/en/tts/e2d9776f2418.mp3"
  },
  "The interest rate on credit cards can be very high.": {
   "tts": "/audio/en/tts/83de15b6f1d9.mp3"
  },
  "overdraft": {
-  "tts": "/audio/en/tts/1e8c80d84f92.mp3"
+  "tts": "/audio/en/tts/64f94fdf0bdf.mp3"
  },
  "I used my overdraft to pay the rent last month.": {
   "tts": "/audio/en/tts/6d7e4983d5d1.mp3"
  },
  "overdrawn": {
-  "tts": "/audio/en/tts/b584190066cb.mp3"
+  "tts": "/audio/en/tts/3a84c3744f38.mp3"
  },
  "Your account is overdrawn by forty-two pounds.": {
   "tts": "/audio/en/tts/fa60697ccb4b.mp3"
@@ -3966,7 +3966,7 @@
   "tts": "/audio/en/tts/3eb6436fbd64.mp3"
  },
  "payee": {
-  "tts": "/audio/en/tts/6fcd296f0afd.mp3"
+  "tts": "/audio/en/tts/b618a7f57f1d.mp3"
  },
  "Add your landlord as a new payee in the banking app.": {
   "tts": "/audio/en/tts/9133826dec68.mp3"
@@ -4080,7 +4080,7 @@
   "tts": "/audio/en/tts/9e9f510e5ded.mp3"
  },
  "run out of": {
-  "tts": "/audio/en/tts/09060ebfba42.mp3"
+  "tts": "/audio/en/tts/9ceccc6b5c56.mp3"
  },
  "I always run out of money before the end of the month.": {
   "tts": "/audio/en/tts/9c0042ee9c26.mp3"
@@ -4134,13 +4134,13 @@
   "tts": "/audio/en/tts/97614d906255.mp3"
  },
  "outgoings": {
-  "tts": "/audio/en/tts/fdd0f288a8e5.mp3"
+  "tts": "/audio/en/tts/0939ba562915.mp3"
  },
  "List all your outgoings before you plan a budget.": {
   "tts": "/audio/en/tts/6c193203771f.mp3"
  },
  "interest-free": {
-  "tts": "/audio/en/tts/1230ad853d77.mp3"
+  "tts": "/audio/en/tts/4abc6bcd7fde.mp3"
  },
  "The shop offers interest-free credit for twelve months.": {
   "tts": "/audio/en/tts/c46193fa9643.mp3"
@@ -4308,7 +4308,7 @@
   "tts": "/audio/en/tts/7a7dd39fdaf6.mp3"
  },
  "painkiller": {
-  "tts": "/audio/en/tts/65af7288f9de.mp3"
+  "tts": "/audio/en/tts/ff309f85abc3.mp3"
  },
  "I took a painkiller, but my back still hurts.": {
   "tts": "/audio/en/tts/26d694c17c4f.mp3"
@@ -4500,7 +4500,7 @@
   "tts": "/audio/en/tts/18c0e9593afa.mp3"
  },
  "check-up": {
-  "tts": "/audio/en/tts/089244332939.mp3"
+  "tts": "/audio/en/tts/2a1fad0f5cc4.mp3"
  },
  "I go to the dentist for a check-up twice a year.": {
   "tts": "/audio/en/tts/f19e27c56eb7.mp3"
@@ -4512,7 +4512,7 @@
   "tts": "/audio/en/tts/271a12c3a20f.mp3"
  },
  "X-ray": {
-  "tts": "/audio/en/tts/078d70681e78.mp3"
+  "tts": "/audio/en/tts/349b6245b47f.mp3"
  },
  "The X-ray showed that my wrist was not broken.": {
   "tts": "/audio/en/tts/24beb7f5882c.mp3"
@@ -4620,7 +4620,7 @@
   "tts": "/audio/en/tts/ebd4190f0167.mp3"
  },
  "plaster": {
-  "tts": "/audio/en/tts/95c92bae7646.mp3"
+  "tts": "/audio/en/tts/ceb4396a67a7.mp3"
  },
  "Have you got a plaster for this cut?": {
   "tts": "/audio/en/tts/c052e4d73a04.mp3"
@@ -4656,7 +4656,7 @@
   "tts": "/audio/en/tts/079d681a342e.mp3"
  },
  "A&E": {
-  "tts": "/audio/en/tts/9ce3e1c4267b.mp3"
+  "tts": "/audio/en/tts/86a205bcf3cb.mp3"
  },
  "We waited four hours in A&E on Saturday night.": {
   "tts": "/audio/en/tts/1bde22692bc8.mp3"
@@ -5136,7 +5136,7 @@
   "tts": "/audio/en/tts/8acfcb3824e2.mp3"
  },
  "drop-in": {
-  "tts": "/audio/en/tts/1aa63b26830d.mp3"
+  "tts": "/audio/en/tts/47a58a8a3bcf.mp3"
  },
  "The drop-in badminton session is every Wednesday evening.": {
   "tts": "/audio/en/tts/96ad26a9b7fa.mp3"
@@ -5172,7 +5172,7 @@
   "tts": "/audio/en/tts/ec94999a5243.mp3"
  },
  "outdoor": {
-  "tts": "/audio/en/tts/4cfe0e5e1746.mp3"
+  "tts": "/audio/en/tts/9ab8cc5fa1d1.mp3"
  },
  "The outdoor pool is only open in the summer.": {
   "tts": "/audio/en/tts/4fc74f9b8161.mp3"
@@ -5304,13 +5304,13 @@
   "tts": "/audio/en/tts/31349e18232c.mp3"
  },
  "pastime": {
-  "tts": "/audio/en/tts/9e38ba7418c7.mp3"
+  "tts": "/audio/en/tts/e2ab7e80a343.mp3"
  },
  "Fishing is a popular pastime in rural areas.": {
   "tts": "/audio/en/tts/44f02b1804d4.mp3"
  },
  "craft": {
-  "tts": "/audio/en/tts/a21bc83a876b.mp3"
+  "tts": "/audio/en/tts/1f1fe365db18.mp3"
  },
  "The library runs a free craft group on Saturday mornings.": {
   "tts": "/audio/en/tts/ba0a9fc2987c.mp3"
@@ -5322,7 +5322,7 @@
   "tts": "/audio/en/tts/08f45e48325b.mp3"
  },
  "enthusiast": {
-  "tts": "/audio/en/tts/150db01c8e05.mp3"
+  "tts": "/audio/en/tts/d8ea9b6f4f16.mp3"
  },
  "The cycling club is run by a group of local enthusiasts.": {
   "tts": "/audio/en/tts/6ddb2e213baa.mp3"
@@ -5340,7 +5340,7 @@
   "tts": "/audio/en/tts/243889202e53.mp3"
  },
  "dancing": {
-  "tts": "/audio/en/tts/b601106bdc48.mp3"
+  "tts": "/audio/en/tts/1d046d31a95a.mp3"
  },
  "My wife and I go dancing at the community hall on Fridays.": {
   "tts": "/audio/en/tts/172fa1810f08.mp3"
@@ -5421,7 +5421,7 @@
   "tts": "/audio/en/tts/81aae54bc3a3.mp3"
  },
  "You can download the college prospectus from our website.": {
-  "tts": "/audio/en/tts/5c6dedaccf6f.mp3"
+  "tts": "/audio/en/tts/94f46683a7e3.mp3"
  },
  "open day": {
   "tts": "/audio/en/tts/3360ef05de84.mp3"
@@ -5460,19 +5460,19 @@
   "tts": "/audio/en/tts/1eee4c1fc34e.mp3"
  },
  "advanced": {
-  "tts": "/audio/en/tts/227745e22c5a.mp3"
+  "tts": "/audio/en/tts/51bcfc604bae.mp3"
  },
  "The advanced course focuses on writing formal reports.": {
   "tts": "/audio/en/tts/7a677612b68a.mp3"
  },
  "evening class": {
-  "tts": "/audio/en/tts/915b330216b9.mp3"
+  "tts": "/audio/en/tts/a6ba5eeae375.mp3"
  },
  "My wife goes to an evening class in photography on Wednesdays.": {
   "tts": "/audio/en/tts/81c982deb674.mp3"
  },
  "adult education": {
-  "tts": "/audio/en/tts/e3921a6638ea.mp3"
+  "tts": "/audio/en/tts/fea49bb6661a.mp3"
  },
  "The council’s adult education service offers courses in maths and English.": {
   "tts": "/audio/en/tts/34ee88273b20.mp3"
@@ -5514,7 +5514,7 @@
   "tts": "/audio/en/tts/71b2c06db8e5.mp3"
  },
  "syllabus": {
-  "tts": "/audio/en/tts/911513050b6d.mp3"
+  "tts": "/audio/en/tts/5f38b8b48774.mp3"
  },
  "The tutor gave us the syllabus on the first day.": {
   "tts": "/audio/en/tts/ec92b27e8872.mp3"
@@ -5526,16 +5526,16 @@
   "tts": "/audio/en/tts/05bb248928a0.mp3"
  },
  "class": {
-  "tts": "/audio/en/tts/120acf8ab206.mp3"
+  "tts": "/audio/en/tts/e1bb61ec34d5.mp3"
  },
  "There are no more than twelve students in each class.": {
   "tts": "/audio/en/tts/743a6eb36d37.mp3"
  },
  "classroom": {
-  "tts": "/audio/en/tts/901522865d80.mp3"
+  "tts": "/audio/en/tts/933f35114b81.mp3"
  },
  "Our classroom has moved to the second floor.": {
-  "tts": "/audio/en/tts/e95f469b7295.mp3"
+  "tts": "/audio/en/tts/e5e6042db288.mp3"
  },
  "lecture": {
   "tts": "/audio/en/tts/94fde04db0a7.mp3"
@@ -5622,7 +5622,7 @@
   "tts": "/audio/en/tts/7bcbcedd0313.mp3"
  },
  "coursework": {
-  "tts": "/audio/en/tts/b516ef211906.mp3"
+  "tts": "/audio/en/tts/187e6d8c860d.mp3"
  },
  "Half of the final mark comes from coursework.": {
   "tts": "/audio/en/tts/14129cb5e380.mp3"
@@ -5730,7 +5730,7 @@
   "tts": "/audio/en/tts/b77d9345699f.mp3"
  },
  "self-study": {
-  "tts": "/audio/en/tts/021b11d0a817.mp3"
+  "tts": "/audio/en/tts/9e0ff16e16e8.mp3"
  },
  "The course includes three hours of self-study each week.": {
   "tts": "/audio/en/tts/db3322c46ed2.mp3"
@@ -5817,7 +5817,7 @@
   "tts": "/audio/en/tts/6baad2f4b37e.mp3"
  },
  "Candidates must bring the passport they used to register.": {
-  "tts": "/audio/en/tts/80f48551eed2.mp3"
+  "tts": "/audio/en/tts/9fc6e44149b0.mp3"
  },
  "invigilator": {
   "tts": "/audio/en/tts/206407d265fa.mp3"
@@ -5826,22 +5826,22 @@
   "tts": "/audio/en/tts/620df3e67a74.mp3"
  },
  "answer sheet": {
-  "tts": "/audio/en/tts/afa02ee6b4a6.mp3"
+  "tts": "/audio/en/tts/ac7262bf7108.mp3"
  },
  "Write your answers on the answer sheet in pencil.": {
   "tts": "/audio/en/tts/4d2f47258407.mp3"
  },
  "pass": {
-  "tts": "/audio/en/tts/58b7b1847cc7.mp3"
+  "tts": "/audio/en/tts/f89c8d780ac0.mp3"
  },
  "He passed his driving theory test at the first attempt.": {
   "tts": "/audio/en/tts/7af523200282.mp3"
  },
  "resit": {
-  "tts": "/audio/en/tts/95fe43572052.mp3"
+  "tts": "/audio/en/tts/4b3f2e0a5bdc.mp3"
  },
  "The resit costs forty pounds and takes place in August.": {
-  "tts": "/audio/en/tts/8daba9394094.mp3"
+  "tts": "/audio/en/tts/5731e9bb5cef.mp3"
  },
  "mark": {
   "tts": "/audio/en/tts/85b4738c6fbd.mp3"
@@ -5886,10 +5886,10 @@
   "tts": "/audio/en/tts/7a14f72ac236.mp3"
  },
  "graduate": {
-  "tts": "/audio/en/tts/0e942d30f01c.mp3"
+  "tts": "/audio/en/tts/da57cb666d3f.mp3"
  },
  "I graduated from university in 2019.": {
-  "tts": "/audio/en/tts/90962274ede5.mp3"
+  "tts": "/audio/en/tts/708aeae7f83a.mp3"
  },
  "recognised": {
   "tts": "/audio/en/tts/f283252fa99b.mp3"
@@ -6012,7 +6012,7 @@
   "tts": "/audio/en/tts/b0f4910c84ae.mp3"
  },
  "proof of address": {
-  "tts": "/audio/en/tts/08dc840e7998.mp3"
+  "tts": "/audio/en/tts/57927a46b508.mp3"
  },
  "Please bring a recent bill as proof of address.": {
   "tts": "/audio/en/tts/ce0acfdf5753.mp3"
@@ -6039,7 +6039,7 @@
   "tts": "/audio/en/tts/c18a57185a12.mp3"
  },
  "Keep a copy of your residence permit with your passport.": {
-  "tts": "/audio/en/tts/40a73209e6f2.mp3"
+  "tts": "/audio/en/tts/f55ece76057c.mp3"
  },
  "permit": {
   "tts": "/audio/en/tts/cac5a88a49ad.mp3"
@@ -6090,16 +6090,16 @@
   "tts": "/audio/en/tts/d9e1f724330d.mp3"
  },
  "photocopier": {
-  "tts": "/audio/en/tts/a906d34d0b76.mp3"
+  "tts": "/audio/en/tts/c57a53d6abf7.mp3"
  },
  "The photocopier on the first floor costs ten pence per page.": {
   "tts": "/audio/en/tts/f5c03021e428.mp3"
  },
  "audiobook": {
-  "tts": "/audio/en/tts/0bc04ebde629.mp3"
+  "tts": "/audio/en/tts/b8da1dd9293c.mp3"
  },
  "With a library card you can download audiobooks for free.": {
-  "tts": "/audio/en/tts/a7f3ac0e6a17.mp3"
+  "tts": "/audio/en/tts/0590fbbd6620.mp3"
  },
  "drop-in session": {
   "tts": "/audio/en/tts/9649d5d4ca6e.mp3"
@@ -6192,7 +6192,7 @@
   "tts": "/audio/en/tts/9c882302c609.mp3"
  },
  "fundraising": {
-  "tts": "/audio/en/tts/ef0e6a200098.mp3"
+  "tts": "/audio/en/tts/e277410a2ace.mp3"
  },
  "The school is doing some fundraising for a new playground.": {
   "tts": "/audio/en/tts/7cea61daf0a5.mp3"
@@ -6327,7 +6327,7 @@
   "tts": "/audio/en/tts/93c3f979b8a2.mp3"
  },
  "footpath": {
-  "tts": "/audio/en/tts/ae4778801280.mp3"
+  "tts": "/audio/en/tts/7e6858a9bee8.mp3"
  },
  "A public footpath runs along the edge of the field.": {
   "tts": "/audio/en/tts/0737109b4b24.mp3"
@@ -6381,7 +6381,7 @@
   "tts": "/audio/en/tts/92ee5e0a0eb3.mp3"
  },
  "fly-tipping": {
-  "tts": "/audio/en/tts/3a323d263f74.mp3"
+  "tts": "/audio/en/tts/6d5cb41834ef.mp3"
  },
  "Fly-tipping is a crime and can lead to a large fine.": {
   "tts": "/audio/en/tts/5f61a789c4f3.mp3"
@@ -6579,10 +6579,10 @@
   "tts": "/audio/en/tts/c5119309db0a.mp3"
  },
  "buffet": {
-  "tts": "/audio/en/tts/b517b0affe8a.mp3"
+  "tts": "/audio/en/tts/cb181b96d6bf.mp3"
  },
  "The hotel has a breakfast buffet with hot and cold food.": {
-  "tts": "/audio/en/tts/ece9b0262d3b.mp3"
+  "tts": "/audio/en/tts/c0719ba674aa.mp3"
  },
  "help yourself": {
   "tts": "/audio/en/tts/42383885a4f7.mp3"
@@ -6603,7 +6603,7 @@
   "tts": "/audio/en/tts/b1fcf6ff5f32.mp3"
  },
  "halal": {
-  "tts": "/audio/en/tts/e6d9462af750.mp3"
+  "tts": "/audio/en/tts/420733d5c389.mp3"
  },
  "All the chicken we serve is halal.": {
   "tts": "/audio/en/tts/d9654986213d.mp3"
@@ -6633,7 +6633,7 @@
   "tts": "/audio/en/tts/2e9eacb9b9f8.mp3"
  },
  "gluten-free": {
-  "tts": "/audio/en/tts/797ba24ad65f.mp3"
+  "tts": "/audio/en/tts/6855684cb551.mp3"
  },
  "We can make most pizzas with a gluten-free base.": {
   "tts": "/audio/en/tts/802249bfea15.mp3"
@@ -6675,7 +6675,7 @@
   "tts": "/audio/en/tts/c9d75900ff71.mp3"
  },
  "use-by date": {
-  "tts": "/audio/en/tts/454a7b880139.mp3"
+  "tts": "/audio/en/tts/b8b77ea03714.mp3"
  },
  "Do not eat chicken after its use-by date.": {
   "tts": "/audio/en/tts/f75832db59a0.mp3"
@@ -6801,7 +6801,7 @@
   "tts": "/audio/en/tts/961db782fc2b.mp3"
  },
  "salty": {
-  "tts": "/audio/en/tts/35ff3fed3dfe.mp3"
+  "tts": "/audio/en/tts/572176dda196.mp3"
  },
  "The chips were far too salty to eat.": {
   "tts": "/audio/en/tts/7cbad44a1b96.mp3"
@@ -6849,7 +6849,7 @@
   "tts": "/audio/en/tts/b0d1a22e8301.mp3"
  },
  "recipe": {
-  "tts": "/audio/en/tts/bdf5833a7f15.mp3"
+  "tts": "/audio/en/tts/35f98a3ecaf9.mp3"
  },
  "Could you send me the recipe for your chicken soup?": {
   "tts": "/audio/en/tts/38fd5ef95b75.mp3"
@@ -7152,7 +7152,7 @@
   "tts": "/audio/en/tts/07c2484abe74.mp3"
  },
  "engagement": {
-  "tts": "/audio/en/tts/c3d7a4a730fb.mp3"
+  "tts": "/audio/en/tts/00e081df605e.mp3"
  },
  "They announced their engagement at a family lunch on Sunday.": {
   "tts": "/audio/en/tts/d9d117dda884.mp3"
@@ -7176,7 +7176,7 @@
   "tts": "/audio/en/tts/c21fac9ad582.mp3"
  },
  "graduation": {
-  "tts": "/audio/en/tts/70b66633611f.mp3"
+  "tts": "/audio/en/tts/0f8f05c4a0f8.mp3"
  },
  "My parents flew from Jakarta to attend my graduation.": {
   "tts": "/audio/en/tts/5d73a9939eea.mp3"
@@ -7308,7 +7308,7 @@
   "tts": "/audio/en/tts/298c46d3edd3.mp3"
  },
  "smart casual": {
-  "tts": "/audio/en/tts/1c17d4975b11.mp3"
+  "tts": "/audio/en/tts/3f9d8a2de00d.mp3"
  },
  "Smart casual is fine, but please don't wear trainers.": {
   "tts": "/audio/en/tts/5a3b6ac5f8af.mp3"
@@ -7359,7 +7359,7 @@
   "tts": "/audio/en/tts/6ccc54ec5adb.mp3"
  },
  "congratulations": {
-  "tts": "/audio/en/tts/7407cf208f5c.mp3"
+  "tts": "/audio/en/tts/fd9a85eeceda.mp3"
  },
  "Congratulations on your new job — we'll really miss you here.": {
   "tts": "/audio/en/tts/771d3442905d.mp3"
@@ -7521,7 +7521,7 @@
   "tts": "/audio/en/tts/604448600c9f.mp3"
  },
  "plus-one": {
-  "tts": "/audio/en/tts/672806006e25.mp3"
+  "tts": "/audio/en/tts/9a2131ad6056.mp3"
  },
  "The invitation says I can bring a plus-one to the wedding.": {
   "tts": "/audio/en/tts/655301608632.mp3"
@@ -7635,7 +7635,7 @@
   "tts": "/audio/en/tts/f498689e05be.mp3"
  },
  "out of order": {
-  "tts": "/audio/en/tts/c0413145ca8a.mp3"
+  "tts": "/audio/en/tts/3329cf41e3b6.mp3"
  },
  "The lift is out of order again, so please use the stairs.": {
   "tts": "/audio/en/tts/043aabdeaabe.mp3"
@@ -7653,7 +7653,7 @@
   "tts": "/audio/en/tts/e99f85c719f5.mp3"
  },
  "fault": {
-  "tts": "/audio/en/tts/2d32c5f23a01.mp3"
+  "tts": "/audio/en/tts/c945e562b42f.mp3"
  },
  "The engineer found an electrical fault in the cooker.": {
   "tts": "/audio/en/tts/8e2c2b4cf93d.mp3"
@@ -7725,7 +7725,7 @@
   "tts": "/audio/en/tts/8544ec4b66d1.mp3"
  },
  "draught": {
-  "tts": "/audio/en/tts/ba055c00eb33.mp3"
+  "tts": "/audio/en/tts/03ea94c4dd33.mp3"
  },
  "There is a cold draught coming under the door.": {
   "tts": "/audio/en/tts/a63226b09496.mp3"
@@ -7989,7 +7989,7 @@
   "tts": "/audio/en/tts/cc0d041bd56d.mp3"
  },
  "extractor fan": {
-  "tts": "/audio/en/tts/fd74a5444b55.mp3"
+  "tts": "/audio/en/tts/18740812ffb2.mp3"
  },
  "Turn on the extractor fan when you are cooking.": {
   "tts": "/audio/en/tts/88ca9d300a56.mp3"
@@ -8055,7 +8055,7 @@
   "tts": "/audio/en/tts/0e591fa214e4.mp3"
  },
  "tradesperson": {
-  "tts": "/audio/en/tts/e8103745fb3f.mp3"
+  "tts": "/audio/en/tts/73bb7dee8c82.mp3"
  },
  "It is hard to find a reliable tradesperson at short notice.": {
   "tts": "/audio/en/tts/94252282eeb1.mp3"
@@ -8079,7 +8079,7 @@
   "tts": "/audio/en/tts/fa873b41f02a.mp3"
  },
  "call-out charge": {
-  "tts": "/audio/en/tts/44d3e3de47fd.mp3"
+  "tts": "/audio/en/tts/f1a07644e838.mp3"
  },
  "There is a call-out charge of sixty pounds before any work starts.": {
   "tts": "/audio/en/tts/77c8e555bc9f.mp3"
@@ -8217,7 +8217,7 @@
   "tts": "/audio/en/tts/c37bd538856b.mp3"
  },
  "forecast": {
-  "tts": "/audio/en/tts/9038a6bcc45a.mp3"
+  "tts": "/audio/en/tts/9843cab791f3.mp3"
  },
  "The forecast says it will be dry until Thursday.": {
   "tts": "/audio/en/tts/0f778266c3c5.mp3"
@@ -8229,7 +8229,7 @@
   "tts": "/audio/en/tts/d477102de3de.mp3"
  },
  "Celsius": {
-  "tts": "/audio/en/tts/aec679c627b0.mp3"
+  "tts": "/audio/en/tts/8a017d6cd4e6.mp3"
  },
  "Water freezes at zero degrees Celsius.": {
   "tts": "/audio/en/tts/a6b5b9bd3a39.mp3"
@@ -8253,7 +8253,7 @@
   "tts": "/audio/en/tts/0260444e955c.mp3"
  },
  "overcast": {
-  "tts": "/audio/en/tts/3a0b4b254baa.mp3"
+  "tts": "/audio/en/tts/492875b3ddd7.mp3"
  },
  "The sky will stay overcast for most of the afternoon.": {
   "tts": "/audio/en/tts/b4eefd74b726.mp3"
@@ -8412,7 +8412,7 @@
   "tts": "/audio/en/tts/49a57d4050df.mp3"
  },
  "autumn": {
-  "tts": "/audio/en/tts/3e81d9c232e4.mp3"
+  "tts": "/audio/en/tts/5fd08c05b65b.mp3"
  },
  "The leaves start to fall in autumn.": {
   "tts": "/audio/en/tts/d08d8f56d7cc.mp3"
@@ -8520,7 +8520,7 @@
   "tts": "/audio/en/tts/92cbdb3605f4.mp3"
  },
  "energy-efficient": {
-  "tts": "/audio/en/tts/d180c3e26d54.mp3"
+  "tts": "/audio/en/tts/4a49fcd86752.mp3"
  },
  "Energy-efficient light bulbs last much longer.": {
   "tts": "/audio/en/tts/b1a4243d8408.mp3"
@@ -8550,7 +8550,7 @@
   "tts": "/audio/en/tts/6f6f138c6764.mp3"
  },
  "single-use": {
-  "tts": "/audio/en/tts/ada33a291ceb.mp3"
+  "tts": "/audio/en/tts/025ae12558a8.mp3"
  },
  "The council has banned single-use plastic at its events.": {
   "tts": "/audio/en/tts/78bd0f23a103.mp3"
@@ -8574,7 +8574,7 @@
   "tts": "/audio/en/tts/218e06b8d039.mp3"
  },
  "eco-friendly": {
-  "tts": "/audio/en/tts/03d50b47827e.mp3"
+  "tts": "/audio/en/tts/fc8d0520560c.mp3"
  },
  "We only use eco-friendly cleaning products in the hotel.": {
   "tts": "/audio/en/tts/c3db0da8c3b0.mp3"
@@ -8694,7 +8694,7 @@
   "tts": "/audio/en/tts/df6a5cfe6b2a.mp3"
  },
  "natural disaster": {
-  "tts": "/audio/en/tts/a816302d7b3d.mp3"
+  "tts": "/audio/en/tts/3359ff1ad896.mp3"
  },
  "Earthquakes and floods are common natural disasters in Indonesia.": {
   "tts": "/audio/en/tts/4eceb1ca5333.mp3"
@@ -8730,7 +8730,7 @@
   "tts": "/audio/en/tts/f28fdacf1dba.mp3"
  },
  "plant": {
-  "tts": "/audio/en/tts/8d5d02f6a3a5.mp3"
+  "tts": "/audio/en/tts/c77850c39462.mp3"
  },
  "Local volunteers planted five hundred trees along the road.": {
   "tts": "/audio/en/tts/106d430b3b93.mp3"
@@ -8790,10 +8790,10 @@
   "tts": "/audio/en/tts/ab5aa646fb03.mp3"
  },
  "password": {
-  "tts": "/audio/en/tts/79a5ea8971cc.mp3"
+  "tts": "/audio/en/tts/db180c1dd8c5.mp3"
  },
  "You must change your password every three months.": {
-  "tts": "/audio/en/tts/eba566132284.mp3"
+  "tts": "/audio/en/tts/25899c505091.mp3"
  },
  "username": {
   "tts": "/audio/en/tts/5cc93e84d9f2.mp3"
@@ -8814,16 +8814,16 @@
   "tts": "/audio/en/tts/f01ea6adbc26.mp3"
  },
  "download": {
-  "tts": "/audio/en/tts/5a77b6559e41.mp3"
+  "tts": "/audio/en/tts/c1c7fdb42547.mp3"
  },
  "Please download the form and return it by Friday.": {
-  "tts": "/audio/en/tts/8700d7fddd35.mp3"
+  "tts": "/audio/en/tts/26d5353f36be.mp3"
  },
  "upload": {
-  "tts": "/audio/en/tts/f4fe646c6f41.mp3"
+  "tts": "/audio/en/tts/953d463afc14.mp3"
  },
  "You can upload your documents as PDF files.": {
-  "tts": "/audio/en/tts/55fdfea82b30.mp3"
+  "tts": "/audio/en/tts/3cccacf120c6.mp3"
  },
  "signal": {
   "tts": "/audio/en/tts/36a9544a4d5f.mp3"
@@ -8835,7 +8835,7 @@
   "tts": "/audio/en/tts/4404d9dee59a.mp3"
  },
  "I can't log in because I've forgotten my password.": {
-  "tts": "/audio/en/tts/2045bc47f3f9.mp3"
+  "tts": "/audio/en/tts/d485f997a67b.mp3"
  },
  "log out": {
   "tts": "/audio/en/tts/d12bfec93194.mp3"
@@ -8862,7 +8862,7 @@
   "tts": "/audio/en/tts/551d11d604b2.mp3"
  },
  "The nurses record patient notes on a tablet.": {
-  "tts": "/audio/en/tts/a02ffdb19c7d.mp3"
+  "tts": "/audio/en/tts/86df27c2c540.mp3"
  },
  "mobile phone": {
   "tts": "/audio/en/tts/e827b893aaa3.mp3"
@@ -8922,10 +8922,13 @@
   "tts": "/audio/en/tts/9a63ce9b08e9.mp3"
  },
  "update": {
-  "tts": "/audio/en/tts/e99dc563a440.mp3"
+  "tts": "/audio/en/tts/6c74b0a478a7.mp3"
  },
  "My phone updates automatically every night.": {
-  "tts": "/audio/en/tts/550326cdfb4e.mp3"
+  "tts": "/audio/en/tts/21c9af6feada.mp3"
+ },
+ "upgrade|verb": {
+  "tts": "/audio/en/tts/69f1b7614cc0.mp3"
  },
  "I'm going to upgrade my phone when my contract ends.": {
   "tts": "/audio/en/tts/dc5984abb172.mp3"
@@ -8955,16 +8958,16 @@
   "tts": "/audio/en/tts/f4a191be7e44.mp3"
  },
  "document": {
-  "tts": "/audio/en/tts/e12abceb00b0.mp3"
+  "tts": "/audio/en/tts/42f193e3dc11.mp3"
  },
  "Save the document as a PDF before you send it.": {
-  "tts": "/audio/en/tts/a66cfda63c7a.mp3"
+  "tts": "/audio/en/tts/173d90ca01fe.mp3"
  },
  "attach": {
   "tts": "/audio/en/tts/30b1aa0b5d45.mp3"
  },
  "I have attached a copy of my passport.": {
-  "tts": "/audio/en/tts/e9aaa67e8274.mp3"
+  "tts": "/audio/en/tts/34500d16827f.mp3"
  },
  "attachment": {
   "tts": "/audio/en/tts/50bda301eba9.mp3"
@@ -8994,7 +8997,7 @@
   "tts": "/audio/en/tts/abc0d9d63058.mp3"
  },
  "copy and paste": {
-  "tts": "/audio/en/tts/3dd0024ebe7b.mp3"
+  "tts": "/audio/en/tts/b578635ed4cd.mp3"
  },
  "You can copy and paste the link into your browser.": {
   "tts": "/audio/en/tts/f3c8ff42b6b6.mp3"
@@ -9030,7 +9033,7 @@
   "tts": "/audio/en/tts/a28e85c80c99.mp3"
  },
  "Type your name exactly as it appears on your passport.": {
-  "tts": "/audio/en/tts/4010f4d2dae9.mp3"
+  "tts": "/audio/en/tts/eb617d5ca5b5.mp3"
  },
  "enter": {
   "tts": "/audio/en/tts/6a0e09e5697c.mp3"
@@ -9114,16 +9117,16 @@
   "tts": "/audio/en/tts/9c698dec3421.mp3"
  },
  "Back up your photos before you reset your phone.": {
-  "tts": "/audio/en/tts/b70ac9715603.mp3"
+  "tts": "/audio/en/tts/637cab284887.mp3"
  },
  "reset": {
-  "tts": "/audio/en/tts/41f88518c697.mp3"
+  "tts": "/audio/en/tts/0c6b6034254b.mp3"
  },
  "I had to reset my password three times this week.": {
-  "tts": "/audio/en/tts/852cc9ffa34e.mp3"
+  "tts": "/audio/en/tts/a9216f54f29b.mp3"
  },
  "restart": {
-  "tts": "/audio/en/tts/59edc88b0433.mp3"
+  "tts": "/audio/en/tts/1ddb0e773756.mp3"
  },
  "If the screen freezes, try restarting the computer.": {
   "tts": "/audio/en/tts/b415ab4454e5.mp3"
@@ -9237,10 +9240,10 @@
   "tts": "/audio/en/tts/d48024e99e07.mp3"
  },
  "Can you share your screen so we can see the document?": {
-  "tts": "/audio/en/tts/dcb9bf1e0d10.mp3"
+  "tts": "/audio/en/tts/30ecb72ccc43.mp3"
  },
  "social media": {
-  "tts": "/audio/en/tts/6b24d390be7d.mp3"
+  "tts": "/audio/en/tts/697e41200463.mp3"
  },
  "Many employers check candidates' social media before offering a job.": {
   "tts": "/audio/en/tts/78011b6547fb.mp3"
@@ -9249,7 +9252,7 @@
   "tts": "/audio/en/tts/18997be5abee.mp3"
  },
  "Update your profile with your new phone number.": {
-  "tts": "/audio/en/tts/078f4a12db67.mp3"
+  "tts": "/audio/en/tts/463cc055712d.mp3"
  },
  "privacy": {
   "tts": "/audio/en/tts/879a8ccf1597.mp3"
@@ -9414,10 +9417,10 @@
   "tts": "/audio/en/tts/1e929592cf78.mp3"
  },
  "increase": {
-  "tts": "/audio/en/tts/988f82498771.mp3"
+  "tts": "/audio/en/tts/0f088580ecd3.mp3"
  },
  "The rent will increase by five per cent next year.": {
-  "tts": "/audio/en/tts/6f8b938fc095.mp3"
+  "tts": "/audio/en/tts/faa1b4b30c04.mp3"
  },
  "involve": {
   "tts": "/audio/en/tts/c4c0d19b522d.mp3"
@@ -9468,7 +9471,7 @@
   "tts": "/audio/en/tts/14ef08e63803.mp3"
  },
  "create": {
-  "tts": "/audio/en/tts/7f1c81864b1b.mp3"
+  "tts": "/audio/en/tts/8f13a7566cbd.mp3"
  },
  "The new factory will create two hundred jobs in the area.": {
   "tts": "/audio/en/tts/1f7c61945875.mp3"
@@ -9597,7 +9600,7 @@
   "tts": "/audio/en/tts/2b6e279fcc00.mp3"
  },
  "Please refer to the attached document for more details.": {
-  "tts": "/audio/en/tts/f17b8b3c9269.mp3"
+  "tts": "/audio/en/tts/be3f144fa234.mp3"
  },
  "refuse": {
   "tts": "/audio/en/tts/3bf8840e8b4f.mp3"
@@ -9702,7 +9705,7 @@
   "tts": "/audio/en/tts/1b9e56af598e.mp3"
  },
  "assume": {
-  "tts": "/audio/en/tts/67d9513ca30d.mp3"
+  "tts": "/audio/en/tts/00c5ca658421.mp3"
  },
  "I assumed the meeting was cancelled because nobody came.": {
   "tts": "/audio/en/tts/f80300fa71f7.mp3"
@@ -9738,7 +9741,7 @@
   "tts": "/audio/en/tts/251d5665bcbc.mp3"
  },
  "enable": {
-  "tts": "/audio/en/tts/a58ff5a5355b.mp3"
+  "tts": "/audio/en/tts/18611882c247.mp3"
  },
  "The new software enables staff to work from home.": {
   "tts": "/audio/en/tts/ea5dd1764952.mp3"
@@ -9921,7 +9924,7 @@
   "tts": "/audio/en/tts/f68f558b0929.mp3"
  },
  "Please bring your passport to the first day of work.": {
-  "tts": "/audio/en/tts/819a553e2773.mp3"
+  "tts": "/audio/en/tts/bee83532f557.mp3"
  },
  "deserve": {
   "tts": "/audio/en/tts/75219abd5738.mp3"
@@ -9960,13 +9963,13 @@
   "tts": "/audio/en/tts/e267648ef093.mp3"
  },
  "appropriate": {
-  "tts": "/audio/en/tts/7b5c7851f86a.mp3"
+  "tts": "/audio/en/tts/6569587f3276.mp3"
  },
  "Jeans are not appropriate for a job interview.": {
   "tts": "/audio/en/tts/749cb0381b0f.mp3"
  },
  "convenient": {
-  "tts": "/audio/en/tts/c73b589f2858.mp3"
+  "tts": "/audio/en/tts/663ec076a4df.mp3"
  },
  "Is Monday morning convenient for you?": {
   "tts": "/audio/en/tts/818482e8451f.mp3"
@@ -10146,7 +10149,7 @@
   "tts": "/audio/en/tts/a58d2076ae23.mp3"
  },
  "serious": {
-  "tts": "/audio/en/tts/cfee744c0844.mp3"
+  "tts": "/audio/en/tts/43fd8358b691.mp3"
  },
  "This is a serious mistake, and we need to fix it today.": {
   "tts": "/audio/en/tts/cc309901f7ec.mp3"
@@ -10236,7 +10239,7 @@
   "tts": "/audio/en/tts/e704fa4766fb.mp3"
  },
  "actual": {
-  "tts": "/audio/en/tts/0fe2ec41f02b.mp3"
+  "tts": "/audio/en/tts/ac422077c8f9.mp3"
  },
  "The actual cost was much higher than the estimate.": {
   "tts": "/audio/en/tts/150f5cf32d1a.mp3"
@@ -10386,7 +10389,7 @@
   "tts": "/audio/en/tts/852f8d1ecac2.mp3"
  },
  "immediately": {
-  "tts": "/audio/en/tts/7377a2751f16.mp3"
+  "tts": "/audio/en/tts/50ded367a91f.mp3"
  },
  "Please report any damage to reception immediately.": {
   "tts": "/audio/en/tts/e0daa9f92745.mp3"
@@ -10473,7 +10476,7 @@
   "tts": "/audio/en/tts/8fa1aa201399.mp3"
  },
  "To reset your password, simply click the link below.": {
-  "tts": "/audio/en/tts/e1a61472866c.mp3"
+  "tts": "/audio/en/tts/76e8e522b08d.mp3"
  },
  "properly": {
   "tts": "/audio/en/tts/dc5fd3e5b142.mp3"
@@ -10536,13 +10539,13 @@
   "tts": "/audio/en/tts/e330b6f6872e.mp3"
  },
  "gradually": {
-  "tts": "/audio/en/tts/50d2b84d46d7.mp3"
+  "tts": "/audio/en/tts/a1163acbda95.mp3"
  },
  "My confidence gradually improved after the first month.": {
   "tts": "/audio/en/tts/f91a3ae88316.mp3"
  },
  "increasingly": {
-  "tts": "/audio/en/tts/356b8cee7a31.mp3"
+  "tts": "/audio/en/tts/2d62e2c92eac.mp3"
  },
  "It is becoming increasingly difficult to find cheap rooms.": {
   "tts": "/audio/en/tts/3ba6f02cf1c8.mp3"
@@ -10590,7 +10593,7 @@
   "tts": "/audio/en/tts/9b29fc94183a.mp3"
  },
  "at all": {
-  "tts": "/audio/en/tts/cf16fdcc36f9.mp3"
+  "tts": "/audio/en/tts/39b834bf4b40.mp3"
  },
  "I didn’t understand the instructions at all.": {
   "tts": "/audio/en/tts/d9128e267673.mp3"
@@ -10662,7 +10665,7 @@
   "tts": "/audio/en/tts/09a971432b54.mp3"
  },
  "ideal": {
-  "tts": "/audio/en/tts/1d7aa82c237b.mp3"
+  "tts": "/audio/en/tts/243a50cc7618.mp3"
  },
  "The ideal candidate will have experience in customer service.": {
   "tts": "/audio/en/tts/bd6d771cbf7c.mp3"
@@ -10692,7 +10695,7 @@
   "tts": "/audio/en/tts/d3e4cd78437c.mp3"
  },
  "criterion": {
-  "tts": "/audio/en/tts/ffbaedcbdc88.mp3"
+  "tts": "/audio/en/tts/176c1e391aa7.mp3"
  },
  "The main criterion for selection is relevant experience.": {
   "tts": "/audio/en/tts/68c6324b4811.mp3"
@@ -10728,7 +10731,7 @@
   "tts": "/audio/en/tts/c6e581e12171.mp3"
  },
  "immediate start": {
-  "tts": "/audio/en/tts/72b1f63cc20e.mp3"
+  "tts": "/audio/en/tts/32dd870c4b46.mp3"
  },
  "This vacancy is urgent, with an immediate start for the right person.": {
   "tts": "/audio/en/tts/6b08a9144cdd.mp3"
@@ -10779,13 +10782,13 @@
   "tts": "/audio/en/tts/b910669b839e.mp3"
  },
  "self-employed": {
-  "tts": "/audio/en/tts/f4716625941e.mp3"
+  "tts": "/audio/en/tts/53661ed4baa6.mp3"
  },
  "She is self-employed and cleans houses for several families.": {
   "tts": "/audio/en/tts/b589c6311bd5.mp3"
  },
  "freelance": {
-  "tts": "/audio/en/tts/f7595257f38f.mp3"
+  "tts": "/audio/en/tts/7e0fd0d0e98e.mp3"
  },
  "I do freelance translation work in the evenings.": {
   "tts": "/audio/en/tts/a1be12a4c5c0.mp3"
@@ -10815,13 +10818,13 @@
   "tts": "/audio/en/tts/f48c63a4b8af.mp3"
  },
  "full-time": {
-  "tts": "/audio/en/tts/377f85c4bfef.mp3"
+  "tts": "/audio/en/tts/f0ba418c5ad1.mp3"
  },
  "This is a full-time job, Monday to Friday.": {
   "tts": "/audio/en/tts/ae9ce62ad32b.mp3"
  },
  "part-time": {
-  "tts": "/audio/en/tts/e6c9fdf6d1e9.mp3"
+  "tts": "/audio/en/tts/049f991d9c09.mp3"
  },
  "Many students work part-time in shops and cafés.": {
   "tts": "/audio/en/tts/0a09b8f3e938.mp3"
@@ -10839,7 +10842,7 @@
   "tts": "/audio/en/tts/56fd505f9372.mp3"
  },
  "fixed-term": {
-  "tts": "/audio/en/tts/3d54d393335d.mp3"
+  "tts": "/audio/en/tts/11c315f11a4e.mp3"
  },
  "We are offering a twelve-month fixed-term contract.": {
   "tts": "/audio/en/tts/7267f8f0d1f7.mp3"
@@ -10851,31 +10854,31 @@
   "tts": "/audio/en/tts/5d234cb03df1.mp3"
  },
  "casual": {
-  "tts": "/audio/en/tts/cb9168e0c280.mp3"
+  "tts": "/audio/en/tts/b66d84e79de2.mp3"
  },
  "They offer casual work at weekends during the summer.": {
   "tts": "/audio/en/tts/21c7df38d3da.mp3"
  },
  "live-in": {
-  "tts": "/audio/en/tts/9d764c32cf5f.mp3"
+  "tts": "/audio/en/tts/2b83c3841ef1.mp3"
  },
  "She works as a live-in carer for an elderly man.": {
   "tts": "/audio/en/tts/7a2bd02e2e3d.mp3"
  },
  "internship": {
-  "tts": "/audio/en/tts/bed89addbf91.mp3"
+  "tts": "/audio/en/tts/834748ce95fa.mp3"
  },
  "I did a three-month internship at an engineering firm.": {
   "tts": "/audio/en/tts/eba35a731e67.mp3"
  },
  "entry-level": {
-  "tts": "/audio/en/tts/4b7c0011f60e.mp3"
+  "tts": "/audio/en/tts/355f75404ab5.mp3"
  },
  "This entry-level job requires no previous experience.": {
   "tts": "/audio/en/tts/718cf73024cf.mp3"
  },
  "experienced": {
-  "tts": "/audio/en/tts/91a058853a14.mp3"
+  "tts": "/audio/en/tts/942e7549f8ba.mp3"
  },
  "We are looking for an experienced chef to join our team.": {
   "tts": "/audio/en/tts/a14d7e603348.mp3"
@@ -10917,7 +10920,7 @@
   "tts": "/audio/en/tts/b853dff40c84.mp3"
  },
  "relocate": {
-  "tts": "/audio/en/tts/dc2df8c923ef.mp3"
+  "tts": "/audio/en/tts/9a4d86cc8ffe.mp3"
  },
  "We will help you relocate to the UK.": {
   "tts": "/audio/en/tts/36fcbdefe924.mp3"
@@ -11001,7 +11004,7 @@
   "tts": "/audio/en/tts/402369171520.mp3"
  },
  "opportunity": {
-  "tts": "/audio/en/tts/a5c132bc23e1.mp3"
+  "tts": "/audio/en/tts/cdf8f56b58c3.mp3"
  },
  "This is a great opportunity to work for an international company.": {
   "tts": "/audio/en/tts/a333a31671fb.mp3"
@@ -11109,13 +11112,13 @@
   "tts": "/audio/en/tts/d09fbfec2ca4.mp3"
  },
  "negotiable": {
-  "tts": "/audio/en/tts/7dd4cdd5744c.mp3"
+  "tts": "/audio/en/tts/1aa42a886f46.mp3"
  },
  "The salary is negotiable, depending on experience.": {
   "tts": "/audio/en/tts/9d8d859dbf44.mp3"
  },
  "in demand": {
-  "tts": "/audio/en/tts/8f1f4d9dbc68.mp3"
+  "tts": "/audio/en/tts/5e08b88ef20f.mp3"
  },
  "Electricians and welders are in high demand across Europe.": {
   "tts": "/audio/en/tts/e6ad65028b19.mp3"
@@ -11145,7 +11148,7 @@
   "tts": "/audio/en/tts/97d3e650391e.mp3"
  },
  "experience": {
-  "tts": "/audio/en/tts/99a3d3308c12.mp3"
+  "tts": "/audio/en/tts/b590ec45e7e0.mp3"
  },
  "I have three years' experience of working in a busy hotel.": {
   "tts": "/audio/en/tts/7d95ed0658bf.mp3"
@@ -11247,7 +11250,7 @@
   "tts": "/audio/en/tts/84a100022a05.mp3"
  },
  "education": {
-  "tts": "/audio/en/tts/967423eedde0.mp3"
+  "tts": "/audio/en/tts/ace3c5973ca5.mp3"
  },
  "List your education, starting with the most recent.": {
   "tts": "/audio/en/tts/17d8c1ee18a6.mp3"
@@ -11397,7 +11400,7 @@
   "tts": "/audio/en/tts/db3bb7914601.mp3"
  },
  "problem-solving": {
-  "tts": "/audio/en/tts/94b5293380af.mp3"
+  "tts": "/audio/en/tts/594d44c7494d.mp3"
  },
  "Problem-solving is an important part of working in IT support.": {
   "tts": "/audio/en/tts/f2635c2be304.mp3"
@@ -11427,7 +11430,7 @@
   "tts": "/audio/en/tts/1bfd39388565.mp3"
  },
  "punctual": {
-  "tts": "/audio/en/tts/f0829a40e616.mp3"
+  "tts": "/audio/en/tts/ce2fffe7c6be.mp3"
  },
  "I am always punctual and have never missed a shift.": {
   "tts": "/audio/en/tts/2732978babc4.mp3"
@@ -11451,7 +11454,7 @@
   "tts": "/audio/en/tts/5c155c363090.mp3"
  },
  "enthusiastic": {
-  "tts": "/audio/en/tts/064931a76556.mp3"
+  "tts": "/audio/en/tts/d5b735851797.mp3"
  },
  "The panel liked how enthusiastic she was about the job.": {
   "tts": "/audio/en/tts/5ae12efecf99.mp3"
@@ -11493,7 +11496,7 @@
   "tts": "/audio/en/tts/c537febeb4ea.mp3"
  },
  "creative": {
-  "tts": "/audio/en/tts/63d51e11179c.mp3"
+  "tts": "/audio/en/tts/e1a0c3b3f669.mp3"
  },
  "I enjoy finding creative solutions to everyday problems.": {
   "tts": "/audio/en/tts/53e0cf21be54.mp3"
@@ -11514,7 +11517,7 @@
   "tts": "/audio/en/tts/febc54d67460.mp3"
  },
  "multitask": {
-  "tts": "/audio/en/tts/426bb6af070e.mp3"
+  "tts": "/audio/en/tts/61267c3f7d61.mp3"
  },
  "On reception, you have to multitask all day.": {
   "tts": "/audio/en/tts/25dcfb04e6a0.mp3"
@@ -11556,7 +11559,7 @@
   "tts": "/audio/en/tts/bbffc5a490f7.mp3"
  },
  "challenging": {
-  "tts": "/audio/en/tts/15993b7d167f.mp3"
+  "tts": "/audio/en/tts/81564d8d9be5.mp3"
  },
  "I'm looking for a more challenging role.": {
   "tts": "/audio/en/tts/d0eabdc1350e.mp3"
@@ -11616,7 +11619,7 @@
   "tts": "/audio/en/tts/8e7bd616e0b3.mp3"
  },
  "portfolio": {
-  "tts": "/audio/en/tts/45da4a129584.mp3"
+  "tts": "/audio/en/tts/bb198dc09ce7.mp3"
  },
  "Bring a portfolio of photos of your previous building work.": {
   "tts": "/audio/en/tts/617062e0f449.mp3"
@@ -11631,7 +11634,7 @@
   "tts": "/audio/en/tts/01640c956892.mp3"
  },
  "attitude": {
-  "tts": "/audio/en/tts/0fe30c14d5c2.mp3"
+  "tts": "/audio/en/tts/9edd32a440d2.mp3"
  },
  "We value a positive attitude more than experience.": {
   "tts": "/audio/en/tts/fe3c34b7cabf.mp3"
@@ -11760,7 +11763,7 @@
   "tts": "/audio/en/tts/a3d48e9bb2b1.mp3"
  },
  "time and a half": {
-  "tts": "/audio/en/tts/6c3120daa612.mp3"
+  "tts": "/audio/en/tts/9ec0c96a2211.mp3"
  },
  "Staff are paid time and a half on bank holidays.": {
   "tts": "/audio/en/tts/b80fed0098b1.mp3"
@@ -11784,13 +11787,13 @@
   "tts": "/audio/en/tts/b2a6a5cba44f.mp3"
  },
  "zero-hours contract": {
-  "tts": "/audio/en/tts/26b93e6f2863.mp3"
+  "tts": "/audio/en/tts/0f9abcb3d77a.mp3"
  },
  "On a zero-hours contract, your hours can change every week.": {
   "tts": "/audio/en/tts/f752b68a72f4.mp3"
  },
  "notice period": {
-  "tts": "/audio/en/tts/cd39fe23fe82.mp3"
+  "tts": "/audio/en/tts/21149554f12a.mp3"
  },
  "My notice period is one month, so I can leave in June.": {
   "tts": "/audio/en/tts/77f1963d5ed2.mp3"
@@ -11841,7 +11844,7 @@
   "tts": "/audio/en/tts/07556c068bb2.mp3"
  },
  "Twenty staff were made redundant when the branch closed.": {
-  "tts": "/audio/en/tts/c322d6e2e3b5.mp3"
+  "tts": "/audio/en/tts/ee16d89f0e96.mp3"
  },
  "redundancy pay": {
   "tts": "/audio/en/tts/9e229c61b990.mp3"
@@ -11868,7 +11871,7 @@
   "tts": "/audio/en/tts/2a35960223a9.mp3"
  },
  "contractual": {
-  "tts": "/audio/en/tts/46674bcfc775.mp3"
+  "tts": "/audio/en/tts/f4218a2ac919.mp3"
  },
  "Overtime is not contractual, so you can say no.": {
   "tts": "/audio/en/tts/e98f04c04950.mp3"
@@ -11934,7 +11937,7 @@
   "tts": "/audio/en/tts/429b5ac334fb.mp3"
  },
  "statutory": {
-  "tts": "/audio/en/tts/8e1c16a78a3c.mp3"
+  "tts": "/audio/en/tts/2bfb3c7eb863.mp3"
  },
  "Every employee gets at least the statutory minimum holiday.": {
   "tts": "/audio/en/tts/15ccd3abb1a8.mp3"
@@ -11982,7 +11985,7 @@
   "tts": "/audio/en/tts/c4cac4834352.mp3"
  },
  "take-home pay": {
-  "tts": "/audio/en/tts/d67aedc7aa19.mp3"
+  "tts": "/audio/en/tts/f530fa3b2662.mp3"
  },
  "After tax, my take-home pay is about £1,900 a month.": {
   "tts": "/audio/en/tts/36054b7f3bc7.mp3"
@@ -12102,10 +12105,10 @@
   "tts": "/audio/en/tts/3a4dd04fd526.mp3"
  },
  "length of service": {
-  "tts": "/audio/en/tts/2a3c6d104762.mp3"
+  "tts": "/audio/en/tts/9ad1a95ad20d.mp3"
  },
  "Holiday entitlement increases with length of service.": {
-  "tts": "/audio/en/tts/7357fe0928b1.mp3"
+  "tts": "/audio/en/tts/efb297511718.mp3"
  },
  "negotiate": {
   "tts": "/audio/en/tts/091cfc0303d7.mp3"
@@ -12156,7 +12159,7 @@
   "tts": "/audio/en/tts/fdf3ef38d821.mp3"
  },
  "trial period": {
-  "tts": "/audio/en/tts/f50545048fca.mp3"
+  "tts": "/audio/en/tts/bf41e36a3063.mp3"
  },
  "The first four weeks are a trial period for both sides.": {
   "tts": "/audio/en/tts/bd7eb2e35246.mp3"
@@ -12246,7 +12249,7 @@
   "tts": "/audio/en/tts/7c4a95e56f66.mp3"
  },
  "relocation package": {
-  "tts": "/audio/en/tts/52904d92f839.mp3"
+  "tts": "/audio/en/tts/3ae8b7a45055.mp3"
  },
  "The relocation package covers your flight and first month's rent.": {
   "tts": "/audio/en/tts/de796c36da02.mp3"
@@ -12294,13 +12297,13 @@
   "tts": "/audio/en/tts/1aa59bac3dd5.mp3"
  },
  "last working day": {
-  "tts": "/audio/en/tts/660438556299.mp3"
+  "tts": "/audio/en/tts/a8cd9740c772.mp3"
  },
  "Please return your keys and badge on your last working day.": {
   "tts": "/audio/en/tts/8d88c72fde94.mp3"
  },
  "industrial action": {
-  "tts": "/audio/en/tts/af89cd413b30.mp3"
+  "tts": "/audio/en/tts/65b7f3e4a780.mp3"
  },
  "Train drivers are taking industrial action over pay.": {
   "tts": "/audio/en/tts/f481d4b3e1e1.mp3"
@@ -12348,7 +12351,7 @@
   "tts": "/audio/en/tts/3bb7bed982e1.mp3"
  },
  "staff": {
-  "tts": "/audio/en/tts/45e57f7400c6.mp3"
+  "tts": "/audio/en/tts/da1a783f085f.mp3"
  },
  "All staff must wear their ID badge at all times.": {
   "tts": "/audio/en/tts/18d78f65e4d4.mp3"
@@ -12402,13 +12405,13 @@
   "tts": "/audio/en/tts/ccda42e9f760.mp3"
  },
  "staff handbook": {
-  "tts": "/audio/en/tts/4fd6bd442690.mp3"
+  "tts": "/audio/en/tts/7d5f188aaa56.mp3"
  },
  "The staff handbook explains what to do if you are ill.": {
   "tts": "/audio/en/tts/a4981bb2e089.mp3"
  },
  "code of conduct": {
-  "tts": "/audio/en/tts/dda1daf29513.mp3"
+  "tts": "/audio/en/tts/b4a1262a795d.mp3"
  },
  "Every new employee must read the code of conduct.": {
   "tts": "/audio/en/tts/b75f2133acb5.mp3"
@@ -12486,7 +12489,7 @@
   "tts": "/audio/en/tts/d1adc24231f5.mp3"
  },
  "staff room": {
-  "tts": "/audio/en/tts/5e4344d40bf1.mp3"
+  "tts": "/audio/en/tts/c3752e2391b4.mp3"
  },
  "You can eat your lunch in the staff room.": {
   "tts": "/audio/en/tts/cd8055c5a365.mp3"
@@ -12528,13 +12531,13 @@
   "tts": "/audio/en/tts/9eb7fcd2ab78.mp3"
  },
  "open-plan": {
-  "tts": "/audio/en/tts/d82d2165d4f2.mp3"
+  "tts": "/audio/en/tts/b41c6b30ffb1.mp3"
  },
  "Our open-plan office can be quite noisy.": {
   "tts": "/audio/en/tts/3a6f8a430651.mp3"
  },
  "hot-desking": {
-  "tts": "/audio/en/tts/856c8cbcc5cb.mp3"
+  "tts": "/audio/en/tts/68167dd9da23.mp3"
  },
  "With hot-desking, nobody has their own desk.": {
   "tts": "/audio/en/tts/6f5074b53431.mp3"
@@ -12600,7 +12603,7 @@
   "tts": "/audio/en/tts/3405325e9038.mp3"
  },
  "equal opportunities": {
-  "tts": "/audio/en/tts/423802eb6d65.mp3"
+  "tts": "/audio/en/tts/c6cd6e24bb5f.mp3"
  },
  "We are an equal opportunities employer.": {
   "tts": "/audio/en/tts/afa67162de8b.mp3"
@@ -12666,16 +12669,16 @@
   "tts": "/audio/en/tts/b424afc7ba15.mp3"
  },
  "task": {
-  "tts": "/audio/en/tts/8ac2425c0051.mp3"
+  "tts": "/audio/en/tts/80c336627b19.mp3"
  },
  "The supervisor gives everyone their tasks at the start of the shift.": {
   "tts": "/audio/en/tts/10d95179451a.mp3"
  },
  "implement": {
-  "tts": "/audio/en/tts/79a538bd2c51.mp3"
+  "tts": "/audio/en/tts/e6f06a7c7573.mp3"
  },
  "The store will implement the new booking system in March.": {
-  "tts": "/audio/en/tts/105eb852bd49.mp3"
+  "tts": "/audio/en/tts/0ae5415c277f.mp3"
  },
  "come into effect": {
   "tts": "/audio/en/tts/45de6873d4c5.mp3"
@@ -12858,7 +12861,7 @@
   "tts": "/audio/en/tts/34422969c4c0.mp3"
  },
  "confidentiality": {
-  "tts": "/audio/en/tts/79d2ac71f4e4.mp3"
+  "tts": "/audio/en/tts/364be64692c1.mp3"
  },
  "Patient confidentiality is taken very seriously in our clinic.": {
   "tts": "/audio/en/tts/adf18471c53b.mp3"
@@ -12870,7 +12873,7 @@
   "tts": "/audio/en/tts/b7cdf0f78e09.mp3"
  },
  "conflict of interest": {
-  "tts": "/audio/en/tts/000662b9562e.mp3"
+  "tts": "/audio/en/tts/08b02a2afd72.mp3"
  },
  "Hiring your own cousin could be a conflict of interest.": {
   "tts": "/audio/en/tts/b1dfe9023a7b.mp3"
@@ -12900,7 +12903,7 @@
   "tts": "/audio/en/tts/22f0e4dd6164.mp3"
  },
  "open-door policy": {
-  "tts": "/audio/en/tts/8387d5e943f6.mp3"
+  "tts": "/audio/en/tts/db6e2bae02fb.mp3"
  },
  "Our director has an open-door policy, so just knock.": {
   "tts": "/audio/en/tts/55f9ec2633c1.mp3"
@@ -12930,7 +12933,7 @@
   "tts": "/audio/en/tts/37a3fcba8961.mp3"
  },
  "with immediate effect": {
-  "tts": "/audio/en/tts/33cea1fbb480.mp3"
+  "tts": "/audio/en/tts/a3a949f8f5ee.mp3"
  },
  "With immediate effect, all visitors must wear a badge.": {
   "tts": "/audio/en/tts/a0c1881db363.mp3"
@@ -12960,7 +12963,7 @@
   "tts": "/audio/en/tts/535d444dba9a.mp3"
  },
  "health and safety": {
-  "tts": "/audio/en/tts/10f595b39135.mp3"
+  "tts": "/audio/en/tts/b53bd19d831f.mp3"
  },
  "Health and safety training is given on your first day.": {
   "tts": "/audio/en/tts/83958e2a6d51.mp3"
@@ -12981,7 +12984,7 @@
   "tts": "/audio/en/tts/1f4e0a5c4962.mp3"
  },
  "Lifting heavy boxes increases the risk of back pain.": {
-  "tts": "/audio/en/tts/5e32e8d052f0.mp3"
+  "tts": "/audio/en/tts/ea8a0a318454.mp3"
  },
  "risk assessment": {
   "tts": "/audio/en/tts/aed9537722ff.mp3"
@@ -13080,25 +13083,25 @@
   "tts": "/audio/en/tts/0ff18cc82d61.mp3"
  },
  "raise the alarm": {
-  "tts": "/audio/en/tts/9bdfc7bdad73.mp3"
+  "tts": "/audio/en/tts/ab2044bcddcb.mp3"
  },
  "If you discover a fire, raise the alarm at once.": {
   "tts": "/audio/en/tts/a5bdde6c321a.mp3"
  },
  "evacuate": {
-  "tts": "/audio/en/tts/78516f14cb89.mp3"
+  "tts": "/audio/en/tts/c363085a7659.mp3"
  },
  "The building was evacuated when smoke was seen in the kitchen.": {
   "tts": "/audio/en/tts/8584a9a31000.mp3"
  },
  "evacuation": {
-  "tts": "/audio/en/tts/06ca163f804b.mp3"
+  "tts": "/audio/en/tts/c319b1e36e1e.mp3"
  },
  "Follow the green signs during an evacuation.": {
   "tts": "/audio/en/tts/00f0842b84ad.mp3"
  },
  "assembly point": {
-  "tts": "/audio/en/tts/e944124cd493.mp3"
+  "tts": "/audio/en/tts/9c9982c25858.mp3"
  },
  "Go straight to the assembly point in the car park.": {
   "tts": "/audio/en/tts/60e6cc8846bb.mp3"
@@ -13146,7 +13149,7 @@
   "tts": "/audio/en/tts/b6b6579be68a.mp3"
  },
  "high-visibility": {
-  "tts": "/audio/en/tts/bb26aed82229.mp3"
+  "tts": "/audio/en/tts/fcac2c7c3ca1.mp3"
  },
  "Everyone in the warehouse must wear a high-visibility vest.": {
   "tts": "/audio/en/tts/4bd871d794c2.mp3"
@@ -13164,7 +13167,7 @@
   "tts": "/audio/en/tts/e384af8c18e9.mp3"
  },
  "mask": {
-  "tts": "/audio/en/tts/2b5a28b07fa7.mp3"
+  "tts": "/audio/en/tts/d30d2e48f048.mp3"
  },
  "Wear a dust mask when you sand the walls.": {
   "tts": "/audio/en/tts/207e826f347c.mp3"
@@ -13230,7 +13233,7 @@
   "tts": "/audio/en/tts/a0092367c4d4.mp3"
  },
  "manual handling": {
-  "tts": "/audio/en/tts/67419f4c1e32.mp3"
+  "tts": "/audio/en/tts/57c65921ac55.mp3"
  },
  "Manual handling training teaches you how to lift safely.": {
   "tts": "/audio/en/tts/01b8c621573b.mp3"
@@ -13248,7 +13251,7 @@
   "tts": "/audio/en/tts/3c90a10305b6.mp3"
  },
  "posture": {
-  "tts": "/audio/en/tts/9054a9d7ff1e.mp3"
+  "tts": "/audio/en/tts/a7f050fa5574.mp3"
  },
  "Adjust your chair so you can keep a good posture.": {
   "tts": "/audio/en/tts/fa8032c8d40a.mp3"
@@ -13266,7 +13269,7 @@
   "tts": "/audio/en/tts/0747967f787b.mp3"
  },
  "wellbeing": {
-  "tts": "/audio/en/tts/1c0a18eca4fb.mp3"
+  "tts": "/audio/en/tts/07885e3449f6.mp3"
  },
  "The company offers free counselling to support staff wellbeing.": {
   "tts": "/audio/en/tts/2e6052224e0e.mp3"
@@ -13353,7 +13356,7 @@
   "tts": "/audio/en/tts/ea1e085ef3a9.mp3"
  },
  "Wet hands increase the risk of an electric shock.": {
-  "tts": "/audio/en/tts/f7c01bdf89b9.mp3"
+  "tts": "/audio/en/tts/ddc606ff9385.mp3"
  },
  "defect": {
   "tts": "/audio/en/tts/d0515b278f86.mp3"
@@ -13452,7 +13455,7 @@
   "tts": "/audio/en/tts/f61dcd162adb.mp3"
  },
  "casualty": {
-  "tts": "/audio/en/tts/5709371fd442.mp3"
+  "tts": "/audio/en/tts/02bb8b774513.mp3"
  },
  "Stay with the casualty until the first aider arrives.": {
   "tts": "/audio/en/tts/94690035c36a.mp3"
@@ -13476,7 +13479,7 @@
   "tts": "/audio/en/tts/fed2c290b2c3.mp3"
  },
  "safety glasses": {
-  "tts": "/audio/en/tts/4854342747b4.mp3"
+  "tts": "/audio/en/tts/c80e3be15989.mp3"
  },
  "Safety glasses must be worn when cutting metal.": {
   "tts": "/audio/en/tts/f3502d9a439a.mp3"
@@ -13554,7 +13557,7 @@
   "tts": "/audio/en/tts/bec8a2517e65.mp3"
  },
  "carbon monoxide": {
-  "tts": "/audio/en/tts/e9705af7670a.mp3"
+  "tts": "/audio/en/tts/5b9d01d2e37f.mp3"
  },
  "Carbon monoxide has no smell, so alarms are essential.": {
   "tts": "/audio/en/tts/a095e77c650d.mp3"
@@ -13614,7 +13617,7 @@
   "tts": "/audio/en/tts/14943889e6e6.mp3"
  },
  "trainee": {
-  "tts": "/audio/en/tts/791e73414c4b.mp3"
+  "tts": "/audio/en/tts/d6972518ff1d.mp3"
  },
  "The trainees spend their first month working alongside experienced staff.": {
   "tts": "/audio/en/tts/6d685a8f7090.mp3"
@@ -13662,13 +13665,13 @@
   "tts": "/audio/en/tts/51cd99384bab.mp3"
  },
  "evaluate": {
-  "tts": "/audio/en/tts/bc3b94bdb25e.mp3"
+  "tts": "/audio/en/tts/f4d0ec1a3ea9.mp3"
  },
  "We ask every participant to evaluate the course on the last day.": {
   "tts": "/audio/en/tts/0461a3abd02d.mp3"
  },
  "evaluation": {
-  "tts": "/audio/en/tts/1d312d2c10d0.mp3"
+  "tts": "/audio/en/tts/d4d2210ba736.mp3"
  },
  "Please fill in the evaluation form before you leave.": {
   "tts": "/audio/en/tts/ec921d6e01fd.mp3"
@@ -13710,13 +13713,13 @@
   "tts": "/audio/en/tts/36373f44ce68.mp3"
  },
  "learn on the job": {
-  "tts": "/audio/en/tts/dd8daeb0a26d.mp3"
+  "tts": "/audio/en/tts/09976b52562e.mp3"
  },
  "Most of our kitchen staff learn on the job.": {
   "tts": "/audio/en/tts/9cacbffa3de7.mp3"
  },
  "hands-on": {
-  "tts": "/audio/en/tts/f5816b7644e4.mp3"
+  "tts": "/audio/en/tts/41856d593232.mp3"
  },
  "I prefer hands-on training to reading a manual.": {
   "tts": "/audio/en/tts/948b327f68da.mp3"
@@ -13728,7 +13731,7 @@
   "tts": "/audio/en/tts/b7c15c08de86.mp3"
  },
  "e-learning": {
-  "tts": "/audio/en/tts/de55d7f98b42.mp3"
+  "tts": "/audio/en/tts/68f9c2c375e9.mp3"
  },
  "The fire safety training is done through e-learning.": {
   "tts": "/audio/en/tts/7b10e0351d6e.mp3"
@@ -13740,13 +13743,13 @@
   "tts": "/audio/en/tts/42cc2c8d2559.mp3"
  },
  "upskill": {
-  "tts": "/audio/en/tts/4475d46ba5a3.mp3"
+  "tts": "/audio/en/tts/6546ed6769cf.mp3"
  },
  "The company is upskilling its warehouse staff to use the new system.": {
   "tts": "/audio/en/tts/275981b3f495.mp3"
  },
  "retrain": {
-  "tts": "/audio/en/tts/cfbec82dd270.mp3"
+  "tts": "/audio/en/tts/bd1ec392fc6b.mp3"
  },
  "After the factory closed, he retrained as a lorry driver.": {
   "tts": "/audio/en/tts/97666329b0b3.mp3"
@@ -13782,7 +13785,7 @@
   "tts": "/audio/en/tts/11353f566a27.mp3"
  },
  "career path": {
-  "tts": "/audio/en/tts/e5fe6326ec0a.mp3"
+  "tts": "/audio/en/tts/d0adf30e6d6e.mp3"
  },
  "The company offers a clear career path for support workers.": {
   "tts": "/audio/en/tts/5ef192dbacd3.mp3"
@@ -13824,7 +13827,7 @@
   "tts": "/audio/en/tts/9f55c9228813.mp3"
  },
  "role-play": {
-  "tts": "/audio/en/tts/ba2f76cee2e5.mp3"
+  "tts": "/audio/en/tts/5f1e4d9852dc.mp3"
  },
  "We did a role-play where one person acted as an angry customer.": {
   "tts": "/audio/en/tts/7481e9e7a3e5.mp3"
@@ -13848,13 +13851,13 @@
   "tts": "/audio/en/tts/7d4024f32de3.mp3"
  },
  "manual": {
-  "tts": "/audio/en/tts/23e16a274937.mp3"
+  "tts": "/audio/en/tts/4a4e9d0d605d.mp3"
  },
  "Every new driver receives a copy of the training manual.": {
   "tts": "/audio/en/tts/853eaef46e68.mp3"
  },
  "master": {
-  "tts": "/audio/en/tts/d7646c204b7d.mp3"
+  "tts": "/audio/en/tts/e8321f781b2b.mp3"
  },
  "It took me three months to master the booking system.": {
   "tts": "/audio/en/tts/29a235479b5b.mp3"
@@ -13992,13 +13995,13 @@
   "tts": "/audio/en/tts/456c4a6343c6.mp3"
  },
  "graduate scheme": {
-  "tts": "/audio/en/tts/5043815cb360.mp3"
+  "tts": "/audio/en/tts/6806af3f07e5.mp3"
  },
  "She joined the bank on its two-year graduate scheme.": {
-  "tts": "/audio/en/tts/da95e07e520d.mp3"
+  "tts": "/audio/en/tts/38b1696277dd.mp3"
  },
  "fast-track": {
-  "tts": "/audio/en/tts/ff37a5fb763e.mp3"
+  "tts": "/audio/en/tts/e40fb9d3ed6b.mp3"
  },
  "Strong trainees can join a fast-track programme to management.": {
   "tts": "/audio/en/tts/75b0867bcd92.mp3"
@@ -14064,7 +14067,7 @@
   "tts": "/audio/en/tts/56e5866c4bb0.mp3"
  },
  "know-how": {
-  "tts": "/audio/en/tts/88b118d7bdb2.mp3"
+  "tts": "/audio/en/tts/4677632e1393.mp3"
  },
  "She has the technical know-how to repair most machines.": {
   "tts": "/audio/en/tts/792dd18a1e1a.mp3"
@@ -14076,7 +14079,7 @@
   "tts": "/audio/en/tts/6eac60bf9e6c.mp3"
  },
  "self-assessment": {
-  "tts": "/audio/en/tts/5623a53d7c42.mp3"
+  "tts": "/audio/en/tts/a398e1e035b3.mp3"
  },
  "Before your appraisal, please complete the self-assessment form.": {
   "tts": "/audio/en/tts/f6226db7a03d.mp3"
@@ -14088,7 +14091,7 @@
   "tts": "/audio/en/tts/e141b9c0faba.mp3"
  },
  "trial and error": {
-  "tts": "/audio/en/tts/5b9727a95544.mp3"
+  "tts": "/audio/en/tts/f2d5be60dcc5.mp3"
  },
  "I learnt the booking system mostly by trial and error.": {
   "tts": "/audio/en/tts/3272e9cb21af.mp3"
@@ -14142,7 +14145,7 @@
   "tts": "/audio/en/tts/909966ce639f.mp3"
  },
  "annual leave": {
-  "tts": "/audio/en/tts/44c9feec959e.mp3"
+  "tts": "/audio/en/tts/8fa8b46ec2d2.mp3"
  },
  "I am taking a week of annual leave in August.": {
   "tts": "/audio/en/tts/0f967bf2773c.mp3"
@@ -14172,7 +14175,7 @@
   "tts": "/audio/en/tts/37217db2593b.mp3"
  },
  "reschedule": {
-  "tts": "/audio/en/tts/b8febc86dd3b.mp3"
+  "tts": "/audio/en/tts/a378b72e8a9d.mp3"
  },
  "I'm afraid I need to reschedule our call.": {
   "tts": "/audio/en/tts/0d0b20a7915b.mp3"
@@ -14250,7 +14253,7 @@
   "tts": "/audio/en/tts/f72c82fc66b8.mp3"
  },
  "interrupt": {
-  "tts": "/audio/en/tts/e9f2805f5557.mp3"
+  "tts": "/audio/en/tts/b5ff42d312a9.mp3"
  },
  "Sorry to interrupt, but could I add something?": {
   "tts": "/audio/en/tts/84e4e73461d6.mp3"
@@ -14286,7 +14289,7 @@
   "tts": "/audio/en/tts/70ebb775acf2.mp3"
  },
  "video call": {
-  "tts": "/audio/en/tts/0eb358f2d5c2.mp3"
+  "tts": "/audio/en/tts/85463cdda8c3.mp3"
  },
  "The interview will be by video call, not in person.": {
   "tts": "/audio/en/tts/8c458bfefdf4.mp3"
@@ -14382,7 +14385,7 @@
   "tts": "/audio/en/tts/1badd59646df.mp3"
  },
  "last-minute": {
-  "tts": "/audio/en/tts/bc555be77f0d.mp3"
+  "tts": "/audio/en/tts/ccf23c349b5c.mp3"
  },
  "There has been a last-minute change to the timetable.": {
   "tts": "/audio/en/tts/7602dce6146f.mp3"
@@ -14412,7 +14415,7 @@
   "tts": "/audio/en/tts/318ceca76892.mp3"
  },
  "one-to-one": {
-  "tts": "/audio/en/tts/a3038e13edcd.mp3"
+  "tts": "/audio/en/tts/dc021d1c6d50.mp3"
  },
  "I have a one-to-one with my supervisor every month.": {
   "tts": "/audio/en/tts/da981b19b82a.mp3"
@@ -14430,13 +14433,13 @@
   "tts": "/audio/en/tts/52499cedc941.mp3"
  },
  "object to": {
-  "tts": "/audio/en/tts/9c32ae997446.mp3"
+  "tts": "/audio/en/tts/7616dc6cbccd.mp3"
  },
  "Several staff objected to working every other weekend.": {
   "tts": "/audio/en/tts/3c989bf2bc07.mp3"
  },
  "objection": {
-  "tts": "/audio/en/tts/071824de5c0e.mp3"
+  "tts": "/audio/en/tts/56bbbc9e5aef.mp3"
  },
  "If there are no objections, we will move on to the next item.": {
   "tts": "/audio/en/tts/3ee5cd84ad2a.mp3"
@@ -14460,7 +14463,7 @@
   "tts": "/audio/en/tts/04c523164de5.mp3"
  },
  "draft": {
-  "tts": "/audio/en/tts/fc52457dcd4b.mp3"
+  "tts": "/audio/en/tts/03ea94c4dd33.mp3"
  },
  "Here is a first draft of the agenda for your comments.": {
   "tts": "/audio/en/tts/58e52a7fac30.mp3"
@@ -14478,7 +14481,7 @@
   "tts": "/audio/en/tts/77d3a90e65b9.mp3"
  },
  "out of office": {
-  "tts": "/audio/en/tts/9294643de7cb.mp3"
+  "tts": "/audio/en/tts/bdc5933ddf76.mp3"
  },
  "Remember to set up your out of office before your holiday.": {
   "tts": "/audio/en/tts/20032f49f0cb.mp3"
@@ -14502,7 +14505,7 @@
   "tts": "/audio/en/tts/d85656003141.mp3"
  },
  "attendee": {
-  "tts": "/audio/en/tts/2353306e75d5.mp3"
+  "tts": "/audio/en/tts/349b19838841.mp3"
  },
  "There were forty attendees at the staff conference.": {
   "tts": "/audio/en/tts/35dbc70bf3ef.mp3"
@@ -14616,7 +14619,7 @@
   "tts": "/audio/en/tts/377c09f7025e.mp3"
  },
  "show of hands": {
-  "tts": "/audio/en/tts/669c065cb873.mp3"
+  "tts": "/audio/en/tts/93f525c51349.mp3"
  },
  "We decided the date of the party by a show of hands.": {
   "tts": "/audio/en/tts/50f8311b53b6.mp3"
@@ -14652,7 +14655,7 @@
   "tts": "/audio/en/tts/4b62ea9e5ae0.mp3"
  },
  "double-booked": {
-  "tts": "/audio/en/tts/5be273c92076.mp3"
+  "tts": "/audio/en/tts/62141c854c2a.mp3"
  },
  "Sorry, I'm double-booked at ten. Can we meet at eleven?": {
   "tts": "/audio/en/tts/12498cf79734.mp3"
@@ -14694,7 +14697,7 @@
   "tts": "/audio/en/tts/bc65674ddb81.mp3"
  },
  "kick-off": {
-  "tts": "/audio/en/tts/0625a2a07d64.mp3"
+  "tts": "/audio/en/tts/3c65ed3eab14.mp3"
  },
  "The kick-off meeting for the project is on the third.": {
   "tts": "/audio/en/tts/d4a1af00bd01.mp3"
@@ -14712,7 +14715,7 @@
   "tts": "/audio/en/tts/5c1e3aeecbe0.mp3"
  },
  "ahead of schedule": {
-  "tts": "/audio/en/tts/38cace15c535.mp3"
+  "tts": "/audio/en/tts/0d3de5247c61.mp3"
  },
  "Thanks to the extra staff, we finished ahead of schedule.": {
   "tts": "/audio/en/tts/70cc00c0bae7.mp3"
@@ -14748,7 +14751,7 @@
   "tts": "/audio/en/tts/cef6061c7c2d.mp3"
  },
  "dissatisfied": {
-  "tts": "/audio/en/tts/852ff0f78514.mp3"
+  "tts": "/audio/en/tts/e667d4ea7313.mp3"
  },
  "Customers who are dissatisfied often tell their friends.": {
   "tts": "/audio/en/tts/6da3fd2694f9.mp3"
@@ -14928,7 +14931,7 @@
   "tts": "/audio/en/tts/c8090f0c6669.mp3"
  },
  "query": {
-  "tts": "/audio/en/tts/2fa2d54a3210.mp3"
+  "tts": "/audio/en/tts/e1c400f65b4f.mp3"
  },
  "If you have any queries, please call our team.": {
   "tts": "/audio/en/tts/6a8f5d7231c1.mp3"
@@ -14988,7 +14991,7 @@
   "tts": "/audio/en/tts/34662379e883.mp3"
  },
  "word of mouth": {
-  "tts": "/audio/en/tts/981e38f562e5.mp3"
+  "tts": "/audio/en/tts/8f38a056d89c.mp3"
  },
  "The small bakery became popular through word of mouth.": {
   "tts": "/audio/en/tts/b74d127950c3.mp3"
@@ -15018,13 +15021,13 @@
   "tts": "/audio/en/tts/3f81d19fea2e.mp3"
  },
  "self-service": {
-  "tts": "/audio/en/tts/6325f6f3b3a5.mp3"
+  "tts": "/audio/en/tts/f59363270bed.mp3"
  },
  "You can use the self-service machines to check out faster.": {
   "tts": "/audio/en/tts/bfbab331d4d1.mp3"
  },
  "walk-in": {
-  "tts": "/audio/en/tts/66326453f7cd.mp3"
+  "tts": "/audio/en/tts/31dde7ee80cd.mp3"
  },
  "The advice centre runs a walk-in service on Tuesday mornings.": {
   "tts": "/audio/en/tts/db486e4cb572.mp3"
@@ -15060,7 +15063,7 @@
   "tts": "/audio/en/tts/cc1ad60228ff.mp3"
  },
  "misunderstanding": {
-  "tts": "/audio/en/tts/f34f9658aa78.mp3"
+  "tts": "/audio/en/tts/7f113d829b1e.mp3"
  },
  "I think there has been a misunderstanding about the price.": {
   "tts": "/audio/en/tts/48da8bd3fdc1.mp3"
@@ -15084,7 +15087,7 @@
   "tts": "/audio/en/tts/0d4e4b1dfd37.mp3"
  },
  "no-show": {
-  "tts": "/audio/en/tts/c7ec58c437b5.mp3"
+  "tts": "/audio/en/tts/a721a32f7254.mp3"
  },
  "We charge a fee for no-shows without twenty-four hours' notice.": {
   "tts": "/audio/en/tts/96b63adf6546.mp3"
@@ -15108,19 +15111,19 @@
   "tts": "/audio/en/tts/5d49bd7d209a.mp3"
  },
  "member of the public": {
-  "tts": "/audio/en/tts/3e3af2c18d66.mp3"
+  "tts": "/audio/en/tts/76f145b9d163.mp3"
  },
  "A member of the public handed in a lost wallet at the desk.": {
   "tts": "/audio/en/tts/d6dfbc9a93b3.mp3"
  },
  "customer-facing": {
-  "tts": "/audio/en/tts/2f31de8389cb.mp3"
+  "tts": "/audio/en/tts/89e273a945af.mp3"
  },
  "All customer-facing staff must wear a name badge.": {
   "tts": "/audio/en/tts/80470a6b2eba.mp3"
  },
  "front-line": {
-  "tts": "/audio/en/tts/fc060338d8b3.mp3"
+  "tts": "/audio/en/tts/fd86123b1c59.mp3"
  },
  "Front-line staff often hear complaints before managers do.": {
   "tts": "/audio/en/tts/87e66a0ecb13.mp3"
@@ -15156,7 +15159,7 @@
   "tts": "/audio/en/tts/07eef2ddec01.mp3"
  },
  "go the extra mile": {
-  "tts": "/audio/en/tts/83a35601aed2.mp3"
+  "tts": "/audio/en/tts/9a4d52ca5559.mp3"
  },
  "Our staff always go the extra mile to help older customers.": {
   "tts": "/audio/en/tts/3c49166257fd.mp3"
@@ -15222,7 +15225,7 @@
   "tts": "/audio/en/tts/61c718097d95.mp3"
  },
  "point of contact": {
-  "tts": "/audio/en/tts/e6ea717a51ce.mp3"
+  "tts": "/audio/en/tts/6b9c3c8c7d66.mp3"
  },
  "Amir will be your main point of contact for the move.": {
   "tts": "/audio/en/tts/061c4e5104ab.mp3"
@@ -15279,10 +15282,10 @@
   "tts": "/audio/en/tts/0f2584cf24fe.mp3"
  },
  "A mystery shopper visited the branch and scored our service.": {
-  "tts": "/audio/en/tts/efa599b33731.mp3"
+  "tts": "/audio/en/tts/56d9edd9c632.mp3"
  },
  "testimonial": {
-  "tts": "/audio/en/tts/bf580244757e.mp3"
+  "tts": "/audio/en/tts/083d09848707.mp3"
  },
  "We put customer testimonials on the front page of our website.": {
   "tts": "/audio/en/tts/06ffc6c74deb.mp3"
@@ -15306,7 +15309,7 @@
   "tts": "/audio/en/tts/51a6f6663c96.mp3"
  },
  "language barrier": {
-  "tts": "/audio/en/tts/8d804befc5a2.mp3"
+  "tts": "/audio/en/tts/0146b4be73a7.mp3"
  },
  "Simple words and gestures can help with a language barrier.": {
   "tts": "/audio/en/tts/78008ed57982.mp3"
@@ -15342,7 +15345,7 @@
   "tts": "/audio/en/tts/cc5cc4ab2ef1.mp3"
  },
  "start-up": {
-  "tts": "/audio/en/tts/73e09abdfeff.mp3"
+  "tts": "/audio/en/tts/23c049598b39.mp3"
  },
  "She left her bank job to work for a tech start-up.": {
   "tts": "/audio/en/tts/7116d497c4d2.mp3"
@@ -15429,7 +15432,7 @@
   "tts": "/audio/en/tts/491962c0592f.mp3"
  },
  "The new branch became profitable after only eighteen months.": {
-  "tts": "/audio/en/tts/2b0b708a9c81.mp3"
+  "tts": "/audio/en/tts/966e512a7eef.mp3"
  },
  "loss": {
   "tts": "/audio/en/tts/308d94bc34fa.mp3"
@@ -15444,7 +15447,7 @@
   "tts": "/audio/en/tts/ef5edc5db597.mp3"
  },
  "revenue": {
-  "tts": "/audio/en/tts/4af788b3b403.mp3"
+  "tts": "/audio/en/tts/6d1ba53d9935.mp3"
  },
  "Online sales now make up half of our revenue.": {
   "tts": "/audio/en/tts/2d2178cc478c.mp3"
@@ -15468,13 +15471,13 @@
   "tts": "/audio/en/tts/b2bbc0848761.mp3"
  },
  "overheads": {
-  "tts": "/audio/en/tts/0929c0a12272.mp3"
+  "tts": "/audio/en/tts/cc2ff7e143f1.mp3"
  },
  "Moving to a smaller office will reduce our overheads.": {
   "tts": "/audio/en/tts/f89696be6bcf.mp3"
  },
  "cost-effective": {
-  "tts": "/audio/en/tts/d98f6b75e397.mp3"
+  "tts": "/audio/en/tts/238ee00e4a58.mp3"
  },
  "Video calls are a cost-effective way to meet overseas clients.": {
   "tts": "/audio/en/tts/f9e735fde4a7.mp3"
@@ -15552,7 +15555,7 @@
   "tts": "/audio/en/tts/412e7bc72e29.mp3"
  },
  "entrepreneur": {
-  "tts": "/audio/en/tts/3a904f425b63.mp3"
+  "tts": "/audio/en/tts/a9da43ff829e.mp3"
  },
  "The city offers free advice to young entrepreneurs.": {
   "tts": "/audio/en/tts/08c0238c255c.mp3"
@@ -15567,7 +15570,7 @@
   "tts": "/audio/en/tts/58d4993e5ac4.mp3"
  },
  "She manages a branch of a large supermarket chain.": {
-  "tts": "/audio/en/tts/0f16570ce9ea.mp3"
+  "tts": "/audio/en/tts/0afe21cc5800.mp3"
  },
  "headquarters": {
   "tts": "/audio/en/tts/7baebe249fa8.mp3"
@@ -15606,13 +15609,13 @@
   "tts": "/audio/en/tts/cffd98184c4f.mp3"
  },
  "chief executive": {
-  "tts": "/audio/en/tts/9a0694076ade.mp3"
+  "tts": "/audio/en/tts/91ca9014241d.mp3"
  },
  "The chief executive announced plans to open ten new stores.": {
   "tts": "/audio/en/tts/be06e698222a.mp3"
  },
  "executive": {
-  "tts": "/audio/en/tts/82da7ef1c76a.mp3"
+  "tts": "/audio/en/tts/359ca9667183.mp3"
  },
  "Senior executives travel to the head office every month.": {
   "tts": "/audio/en/tts/5c23485c0d67.mp3"
@@ -15672,7 +15675,7 @@
   "tts": "/audio/en/tts/0843e478bcd9.mp3"
  },
  "annual": {
-  "tts": "/audio/en/tts/7a80b121fe38.mp3"
+  "tts": "/audio/en/tts/37d195c94d24.mp3"
  },
  "Every shareholder receives a copy of the annual report.": {
   "tts": "/audio/en/tts/079393a29eee.mp3"
@@ -15684,10 +15687,10 @@
   "tts": "/audio/en/tts/723c84922d6a.mp3"
  },
  "export": {
-  "tts": "/audio/en/tts/f3e2618162f3.mp3"
+  "tts": "/audio/en/tts/6acde297758a.mp3"
  },
  "The farm exports most of its cheese to France.": {
-  "tts": "/audio/en/tts/2741ae2e1807.mp3"
+  "tts": "/audio/en/tts/bfb0a108b6b7.mp3"
  },
  "import": {
   "tts": "/audio/en/tts/4d1a4ca4f318.mp3"
@@ -15696,13 +15699,13 @@
   "tts": "/audio/en/tts/2be0e774ea03.mp3"
  },
  "manufacture": {
-  "tts": "/audio/en/tts/6ec0b671af74.mp3"
+  "tts": "/audio/en/tts/a6fe8f577d7d.mp3"
  },
  "The company manufactures parts for the car industry.": {
   "tts": "/audio/en/tts/a7cbb568f736.mp3"
  },
  "manufacturer": {
-  "tts": "/audio/en/tts/52a6b8e018a1.mp3"
+  "tts": "/audio/en/tts/dc1168643b67.mp3"
  },
  "Contact the manufacturer if the machine stops working.": {
   "tts": "/audio/en/tts/10d0faf66cce.mp3"
@@ -15744,7 +15747,7 @@
   "tts": "/audio/en/tts/1305d96de34e.mp3"
  },
  "demand": {
-  "tts": "/audio/en/tts/61660eb0822e.mp3"
+  "tts": "/audio/en/tts/e0551a756880.mp3"
  },
  "Demand for electric cars is growing across Europe.": {
   "tts": "/audio/en/tts/fc4f1a832cb9.mp3"
@@ -15804,7 +15807,7 @@
   "tts": "/audio/en/tts/3f206300f4fc.mp3"
  },
  "close down": {
-  "tts": "/audio/en/tts/3b212f58eeae.mp3"
+  "tts": "/audio/en/tts/3f354d92ce94.mp3"
  },
  "The bookshop closed down because of high rents.": {
   "tts": "/audio/en/tts/88d1ec07e68b.mp3"
@@ -15846,7 +15849,7 @@
   "tts": "/audio/en/tts/0e02fa2694b7.mp3"
  },
  "sample": {
-  "tts": "/audio/en/tts/c695fe9903ad.mp3"
+  "tts": "/audio/en/tts/b6f1b773ae3e.mp3"
  },
  "The supplier sent us free samples of the new fabric.": {
   "tts": "/audio/en/tts/595c3ed7d8af.mp3"
@@ -15888,7 +15891,7 @@
   "tts": "/audio/en/tts/2e55b72270e7.mp3"
  },
  "Dear Sir or Madam": {
-  "tts": "/audio/en/tts/5c6487ac4a4d.mp3"
+  "tts": "/audio/en/tts/6276230322d1.mp3"
  },
  "Dear Sir or Madam, I am writing about my recent order.": {
   "tts": "/audio/en/tts/f45e1ba698f0.mp3"
@@ -15912,7 +15915,7 @@
   "tts": "/audio/en/tts/66dc9adc7b36.mp3"
  },
  "Ms": {
-  "tts": "/audio/en/tts/aca8806869a4.mp3"
+  "tts": "/audio/en/tts/b4cea840b054.mp3"
  },
  "Dear Ms Taylor, I am writing to confirm my booking.": {
   "tts": "/audio/en/tts/24c60d04b4d9.mp3"
@@ -15978,31 +15981,31 @@
   "tts": "/audio/en/tts/bceac0ab9e52.mp3"
  },
  "I am writing to": {
-  "tts": "/audio/en/tts/1015af2e3799.mp3"
+  "tts": "/audio/en/tts/0c4ef8d87fe6.mp3"
  },
  "I am writing to ask about the evening Spanish course.": {
   "tts": "/audio/en/tts/a393daeedaa9.mp3"
  },
  "I am writing to complain about": {
-  "tts": "/audio/en/tts/5b426928b2ad.mp3"
+  "tts": "/audio/en/tts/560245373f8c.mp3"
  },
  "I am writing to complain about the noise from the flat above.": {
   "tts": "/audio/en/tts/75c22f043b3d.mp3"
  },
  "I am writing to enquire about": {
-  "tts": "/audio/en/tts/c664b9bcd648.mp3"
+  "tts": "/audio/en/tts/c1e240559b99.mp3"
  },
  "I am writing to enquire about the room advertised on your website.": {
   "tts": "/audio/en/tts/80e56997f40f.mp3"
  },
  "I am writing in response to": {
-  "tts": "/audio/en/tts/5b6912a94876.mp3"
+  "tts": "/audio/en/tts/8ae9b8aed506.mp3"
  },
  "I am writing in response to your advertisement for a kitchen assistant.": {
   "tts": "/audio/en/tts/7f1ec97a136d.mp3"
  },
  "I am writing to let you know": {
-  "tts": "/audio/en/tts/503832c670e0.mp3"
+  "tts": "/audio/en/tts/be814e08cc87.mp3"
  },
  "I am writing to let you know that I will be moving out in June.": {
   "tts": "/audio/en/tts/aa51ec97086b.mp3"
@@ -16035,16 +16038,16 @@
   "tts": "/audio/en/tts/b4727cabf9c9.mp3"
  },
  "As requested, I have attached a copy of my passport.": {
-  "tts": "/audio/en/tts/f0410383908a.mp3"
+  "tts": "/audio/en/tts/4fceac0e8957.mp3"
  },
  "I am writing on behalf of": {
-  "tts": "/audio/en/tts/50f0d9245f75.mp3"
+  "tts": "/audio/en/tts/1c081ea99b36.mp3"
  },
  "I am writing on behalf of the residents of Park Road.": {
   "tts": "/audio/en/tts/c5a409429efa.mp3"
  },
  "the reason I am writing": {
-  "tts": "/audio/en/tts/3cbc5d2a18bf.mp3"
+  "tts": "/audio/en/tts/75bd8a116f5e.mp3"
  },
  "The reason I am writing is to ask for your advice.": {
   "tts": "/audio/en/tts/86b32301d707.mp3"
@@ -16128,13 +16131,13 @@
   "tts": "/audio/en/tts/b16e874799fc.mp3"
  },
  "at your earliest convenience": {
-  "tts": "/audio/en/tts/d3aa82678d13.mp3"
+  "tts": "/audio/en/tts/eee4c72900de.mp3"
  },
  "Please contact me at your earliest convenience to arrange a visit.": {
   "tts": "/audio/en/tts/485a4e9ba8b9.mp3"
  },
  "as a matter of urgency": {
-  "tts": "/audio/en/tts/43f9bf35ae76.mp3"
+  "tts": "/audio/en/tts/00acd3f61238.mp3"
  },
  "Please send someone to repair the lock as a matter of urgency.": {
   "tts": "/audio/en/tts/51c569b51420.mp3"
@@ -16167,16 +16170,16 @@
   "tts": "/audio/en/tts/e67f5c8b839e.mp3"
  },
  "I expect a full refund within fourteen days.": {
-  "tts": "/audio/en/tts/bd3b1287c5e6.mp3"
+  "tts": "/audio/en/tts/0853327a2579.mp3"
  },
  "I believe I am entitled to": {
-  "tts": "/audio/en/tts/0a5b911e2c5c.mp3"
+  "tts": "/audio/en/tts/d0ededafb648.mp3"
  },
  "I believe I am entitled to compensation for the cancelled flight.": {
   "tts": "/audio/en/tts/be0370611c5c.mp3"
  },
  "I apologise for any inconvenience": {
-  "tts": "/audio/en/tts/c1cee5f11d9b.mp3"
+  "tts": "/audio/en/tts/5ce6bacb276a.mp3"
  },
  "I apologise for any inconvenience this change may cause.": {
   "tts": "/audio/en/tts/e376f3b84219.mp3"
@@ -16200,7 +16203,7 @@
   "tts": "/audio/en/tts/cf867cdd4237.mp3"
  },
  "I am sorry to hear": {
-  "tts": "/audio/en/tts/b28e29c78cd9.mp3"
+  "tts": "/audio/en/tts/7b3435819e56.mp3"
  },
  "I am sorry to hear that your father has been ill.": {
   "tts": "/audio/en/tts/98da2d658994.mp3"
@@ -16212,7 +16215,7 @@
   "tts": "/audio/en/tts/7a83b5208ef2.mp3"
  },
  "I am afraid that": {
-  "tts": "/audio/en/tts/3de24dde9c84.mp3"
+  "tts": "/audio/en/tts/907834e10361.mp3"
  },
  "I am afraid that I will not be able to attend.": {
   "tts": "/audio/en/tts/0af5dc341d42.mp3"
@@ -16236,7 +16239,7 @@
   "tts": "/audio/en/tts/83ec58aa406d.mp3"
  },
  "I am very grateful for": {
-  "tts": "/audio/en/tts/b56df37cba3e.mp3"
+  "tts": "/audio/en/tts/01228e571f09.mp3"
  },
  "I am very grateful for all your help during my first month.": {
   "tts": "/audio/en/tts/bb7f00ea330a.mp3"
@@ -16326,7 +16329,7 @@
   "tts": "/audio/en/tts/018dfabedfa7.mp3"
  },
  "Please do not hesitate to contact me": {
-  "tts": "/audio/en/tts/59d3e3287341.mp3"
+  "tts": "/audio/en/tts/79a2427a41a2.mp3"
  },
  "If you need more information, please do not hesitate to contact me.": {
   "tts": "/audio/en/tts/e0e4a38f4318.mp3"
@@ -16368,13 +16371,13 @@
   "tts": "/audio/en/tts/4e0bb9a3316e.mp3"
  },
  "I am writing to confirm": {
-  "tts": "/audio/en/tts/a33988dea5bb.mp3"
+  "tts": "/audio/en/tts/3b9dfcd020ee.mp3"
  },
  "I am writing to confirm my booking for two nights in July.": {
   "tts": "/audio/en/tts/8b998f6dcd33.mp3"
  },
  "I am writing to inform you": {
-  "tts": "/audio/en/tts/7dfe761f8620.mp3"
+  "tts": "/audio/en/tts/13efd63bbd77.mp3"
  },
  "I am writing to inform you that my address has changed.": {
   "tts": "/audio/en/tts/3f4434b6f87a.mp3"
@@ -16386,7 +16389,7 @@
   "tts": "/audio/en/tts/e431398e7f4c.mp3"
  },
  "I am following up on": {
-  "tts": "/audio/en/tts/c3cb347a40a9.mp3"
+  "tts": "/audio/en/tts/8684dd479862.mp3"
  },
  "I am following up on the email I sent last week.": {
   "tts": "/audio/en/tts/882b681a557f.mp3"
@@ -16398,7 +16401,7 @@
   "tts": "/audio/en/tts/1d24bd3bfd68.mp3"
  },
  "at a time convenient for you": {
-  "tts": "/audio/en/tts/506baf0019bf.mp3"
+  "tts": "/audio/en/tts/0a146c02617a.mp3"
  },
  "I would be happy to meet at a time convenient for you.": {
   "tts": "/audio/en/tts/87d3226d34ba.mp3"
@@ -16434,7 +16437,7 @@
   "tts": "/audio/en/tts/4821d2e03099.mp3"
  },
  "paragraph": {
-  "tts": "/audio/en/tts/693a73fa6ba3.mp3"
+  "tts": "/audio/en/tts/b8f1ca2c20a7.mp3"
  },
  "Cover each point from the task in a separate paragraph.": {
   "tts": "/audio/en/tts/9ccdc022d39e.mp3"
@@ -16464,7 +16467,7 @@
   "tts": "/audio/en/tts/d3b858245a5e.mp3"
  },
  "opinion": {
-  "tts": "/audio/en/tts/00f3926093c5.mp3"
+  "tts": "/audio/en/tts/44986ca03e06.mp3"
  },
  "In my opinion, public transport should be free for students.": {
   "tts": "/audio/en/tts/3fe0a886a8ef.mp3"
@@ -16476,7 +16479,7 @@
   "tts": "/audio/en/tts/bb18ddae71b8.mp3"
  },
  "point of view": {
-  "tts": "/audio/en/tts/977aceee1fde.mp3"
+  "tts": "/audio/en/tts/3f82eddf514c.mp3"
  },
  "From an employer's point of view, flexible hours can be difficult to manage.": {
   "tts": "/audio/en/tts/c47a98170e17.mp3"
@@ -16500,7 +16503,7 @@
   "tts": "/audio/en/tts/afaf92d4d88d.mp3"
  },
  "I am convinced that": {
-  "tts": "/audio/en/tts/b8068ddd4e8c.mp3"
+  "tts": "/audio/en/tts/76a64e166bcf.mp3"
  },
  "I am convinced that the benefits of the scheme outweigh its costs.": {
   "tts": "/audio/en/tts/173608818f21.mp3"
@@ -16554,7 +16557,7 @@
   "tts": "/audio/en/tts/ccd947e7d80c.mp3"
  },
  "attitude towards": {
-  "tts": "/audio/en/tts/3094004e0331.mp3"
+  "tts": "/audio/en/tts/f07832314205.mp3"
  },
  "Attitudes towards working from home have changed a lot.": {
   "tts": "/audio/en/tts/ab19747e6d47.mp3"
@@ -16566,7 +16569,7 @@
   "tts": "/audio/en/tts/dc64268fbd74.mp3"
  },
  "argument": {
-  "tts": "/audio/en/tts/1e290a02700f.mp3"
+  "tts": "/audio/en/tts/90d5134bdb08.mp3"
  },
  "There is a strong argument for raising the minimum wage.": {
   "tts": "/audio/en/tts/08b8cbc8b2da.mp3"
@@ -16614,7 +16617,7 @@
   "tts": "/audio/en/tts/c6b2c9c654a2.mp3"
  },
  "counterargument": {
-  "tts": "/audio/en/tts/ec8ba6e15a76.mp3"
+  "tts": "/audio/en/tts/48721954ce1a.mp3"
  },
  "A good essay considers the main counterargument and responds to it.": {
   "tts": "/audio/en/tts/072f71cd5199.mp3"
@@ -16650,19 +16653,19 @@
   "tts": "/audio/en/tts/da12a1e9e921.mp3"
  },
  "underestimate": {
-  "tts": "/audio/en/tts/70ade29d527f.mp3"
+  "tts": "/audio/en/tts/a936940d8854.mp3"
  },
  "We should not underestimate the value of learning a second language.": {
   "tts": "/audio/en/tts/1ac59432e1e5.mp3"
  },
  "advantage": {
-  "tts": "/audio/en/tts/08b817dc852c.mp3"
+  "tts": "/audio/en/tts/1287f270a8eb.mp3"
  },
  "One advantage of living abroad is learning a new language.": {
   "tts": "/audio/en/tts/8b13fd494aee.mp3"
  },
  "disadvantage": {
-  "tts": "/audio/en/tts/bba0503d34af.mp3"
+  "tts": "/audio/en/tts/e39040841d3b.mp3"
  },
  "The main disadvantage of the job is the long commute.": {
   "tts": "/audio/en/tts/d679892edc09.mp3"
@@ -16698,7 +16701,7 @@
   "tts": "/audio/en/tts/dab1f92cdb55.mp3"
  },
  "pros and cons": {
-  "tts": "/audio/en/tts/ef3742f04010.mp3"
+  "tts": "/audio/en/tts/a4cb73f70ce7.mp3"
  },
  "Before moving abroad, you should weigh up the pros and cons.": {
   "tts": "/audio/en/tts/af1822a8ade0.mp3"
@@ -16782,7 +16785,7 @@
   "tts": "/audio/en/tts/2b58c9b93bc0.mp3"
  },
  "address the issue": {
-  "tts": "/audio/en/tts/eca879aee6bf.mp3"
+  "tts": "/audio/en/tts/0734556d0a17.mp3"
  },
  "Schools must address the issue of bullying more seriously.": {
   "tts": "/audio/en/tts/73a2db0575cd.mp3"
@@ -16836,19 +16839,19 @@
   "tts": "/audio/en/tts/f106e711679f.mp3"
  },
  "long-term": {
-  "tts": "/audio/en/tts/5fc1acdcd046.mp3"
+  "tts": "/audio/en/tts/3d41627a5941.mp3"
  },
  "We need long-term solutions, not quick fixes.": {
   "tts": "/audio/en/tts/b71b2cb1dc6a.mp3"
  },
  "short-term": {
-  "tts": "/audio/en/tts/a3ca656d3edf.mp3"
+  "tts": "/audio/en/tts/8bbeced72150.mp3"
  },
  "Cutting staff is only a short-term solution to money problems.": {
   "tts": "/audio/en/tts/a62935d080e5.mp3"
  },
  "in the long run": {
-  "tts": "/audio/en/tts/954966f63949.mp3"
+  "tts": "/audio/en/tts/37765c4fd7de.mp3"
  },
  "Learning a trade may be more useful in the long run.": {
   "tts": "/audio/en/tts/807dfb20cf17.mp3"
@@ -16902,7 +16905,7 @@
   "tts": "/audio/en/tts/81996f8c59d3.mp3"
  },
  "stance": {
-  "tts": "/audio/en/tts/b120efff93db.mp3"
+  "tts": "/audio/en/tts/958158ff8229.mp3"
  },
  "Make your stance clear in both the introduction and the conclusion.": {
   "tts": "/audio/en/tts/99a543512ea2.mp3"
@@ -16992,7 +16995,7 @@
   "tts": "/audio/en/tts/ce2e5fba50a1.mp3"
  },
  "in my experience": {
-  "tts": "/audio/en/tts/c73843e3fab4.mp3"
+  "tts": "/audio/en/tts/d18b08c2755a.mp3"
  },
  "In my experience, small classes help adults learn faster.": {
   "tts": "/audio/en/tts/b6bc5284efd9.mp3"
@@ -17016,7 +17019,7 @@
   "tts": "/audio/en/tts/6ce7992941f9.mp3"
  },
  "at the expense of": {
-  "tts": "/audio/en/tts/99bfbb353248.mp3"
+  "tts": "/audio/en/tts/058a837eac9d.mp3"
  },
  "Profits should not come at the expense of workers' health.": {
   "tts": "/audio/en/tts/03a338cab0fd.mp3"
@@ -17049,7 +17052,7 @@
   "tts": "/audio/en/tts/a04b98c9de37.mp3"
  },
  "The government plans to increase public spending on schools.": {
-  "tts": "/audio/en/tts/58e88177949a.mp3"
+  "tts": "/audio/en/tts/1376177f0a0d.mp3"
  },
  "tax": {
   "tts": "/audio/en/tts/234d7d138809.mp3"
@@ -17271,7 +17274,7 @@
   "tts": "/audio/en/tts/5ec8b3340267.mp3"
  },
  "standard of living": {
-  "tts": "/audio/en/tts/32983405d763.mp3"
+  "tts": "/audio/en/tts/697daac263c5.mp3"
  },
  "The standard of living has risen steadily over the last fifty years.": {
   "tts": "/audio/en/tts/5a2218c59597.mp3"
@@ -17283,7 +17286,7 @@
   "tts": "/audio/en/tts/092438d33f08.mp3"
  },
  "low-income": {
-  "tts": "/audio/en/tts/d85a00601229.mp3"
+  "tts": "/audio/en/tts/a8e0cd663932.mp3"
  },
  "Low-income families can get help with childcare costs.": {
   "tts": "/audio/en/tts/5217dd8efa3a.mp3"
@@ -17322,7 +17325,7 @@
   "tts": "/audio/en/tts/a5818a026c7a.mp3"
  },
  "The housing shortage has pushed rents to record levels.": {
-  "tts": "/audio/en/tts/da92b6748939.mp3"
+  "tts": "/audio/en/tts/ef558fd92650.mp3"
  },
  "burden": {
   "tts": "/audio/en/tts/37edd6ccd0fc.mp3"
@@ -17424,7 +17427,7 @@
   "tts": "/audio/en/tts/b47d96baf248.mp3"
  },
  "anti-social behaviour": {
-  "tts": "/audio/en/tts/f29edd7a78bf.mp3"
+  "tts": "/audio/en/tts/19d8893206d8.mp3"
  },
  "Residents complained about anti-social behaviour in the park at night.": {
   "tts": "/audio/en/tts/9a4f4d73b803.mp3"
@@ -17436,7 +17439,7 @@
   "tts": "/audio/en/tts/40aa6f8d9e94.mp3"
  },
  "education system": {
-  "tts": "/audio/en/tts/60bb7f9fba06.mp3"
+  "tts": "/audio/en/tts/2d029760c1d5.mp3"
  },
  "Many countries are trying to reform their education system.": {
   "tts": "/audio/en/tts/1b2033b79bb1.mp3"
@@ -17448,7 +17451,7 @@
   "tts": "/audio/en/tts/1b2fa2994f0e.mp3"
  },
  "curriculum": {
-  "tts": "/audio/en/tts/9ad3a932cb1a.mp3"
+  "tts": "/audio/en/tts/61734beafb3d.mp3"
  },
  "Some people want cooking to be part of the school curriculum.": {
   "tts": "/audio/en/tts/b19cdcac7703.mp3"
@@ -17466,7 +17469,7 @@
   "tts": "/audio/en/tts/fb268e384ae5.mp3"
  },
  "higher education": {
-  "tts": "/audio/en/tts/e95e088ab170.mp3"
+  "tts": "/audio/en/tts/95ad289449c7.mp3"
  },
  "More young people are going into higher education than ever before.": {
   "tts": "/audio/en/tts/f36c12a9687b.mp3"
@@ -17562,7 +17565,7 @@
   "tts": "/audio/en/tts/7995314faca9.mp3"
  },
  "individual": {
-  "tts": "/audio/en/tts/e4976d8c1d41.mp3"
+  "tts": "/audio/en/tts/f69ef6e8b70b.mp3"
  },
  "Should health be the responsibility of the individual or the government?": {
   "tts": "/audio/en/tts/3bf2cd8f728d.mp3"
@@ -17622,7 +17625,7 @@
   "tts": "/audio/en/tts/14384ec4956c.mp3"
  },
  "whereas": {
-  "tts": "/audio/en/tts/1c9f35f125e1.mp3"
+  "tts": "/audio/en/tts/4ffe161cf64c.mp3"
  },
  "My sister loves city life, whereas I prefer the countryside.": {
   "tts": "/audio/en/tts/1752d9187cd7.mp3"
@@ -17634,25 +17637,25 @@
   "tts": "/audio/en/tts/51791c9ccaa4.mp3"
  },
  "on the one hand": {
-  "tts": "/audio/en/tts/c927e62c2f07.mp3"
+  "tts": "/audio/en/tts/2eeb9c05ec2e.mp3"
  },
  "On the one hand, cars are convenient; on the other hand, they cause pollution.": {
   "tts": "/audio/en/tts/49806cc2e5e7.mp3"
  },
  "on the other hand": {
-  "tts": "/audio/en/tts/3dd0271537da.mp3"
+  "tts": "/audio/en/tts/553997d59dcc.mp3"
  },
  "Living in the city is exciting. On the other hand, it can be very expensive.": {
   "tts": "/audio/en/tts/6be16f0c3fff.mp3"
  },
  "in contrast": {
-  "tts": "/audio/en/tts/f5ca7715afd5.mp3"
+  "tts": "/audio/en/tts/dab52e594770.mp3"
  },
  "Rents in London rose sharply. In contrast, prices in the north stayed the same.": {
   "tts": "/audio/en/tts/8dfbf94d2932.mp3"
  },
  "on the contrary": {
-  "tts": "/audio/en/tts/7828eb248942.mp3"
+  "tts": "/audio/en/tts/abf3aeaff8f3.mp3"
  },
  "The new system is not slower. On the contrary, it saves us a lot of time.": {
   "tts": "/audio/en/tts/87bfee9e8d6c.mp3"
@@ -17937,7 +17940,7 @@
   "tts": "/audio/en/tts/f1850f7c9469.mp3"
  },
  "for example": {
-  "tts": "/audio/en/tts/aa9edb3e4fa6.mp3"
+  "tts": "/audio/en/tts/f934ba1d0452.mp3"
  },
  "Some jobs, for example nursing, require evening shifts.": {
   "tts": "/audio/en/tts/9112405766c4.mp3"
@@ -17985,13 +17988,13 @@
   "tts": "/audio/en/tts/2ccf9c628808.mp3"
  },
  "actually": {
-  "tts": "/audio/en/tts/91c941c26224.mp3"
+  "tts": "/audio/en/tts/c4f2a2b80c75.mp3"
  },
  "I thought the course was full, but actually there were two places left.": {
   "tts": "/audio/en/tts/8ef4e54bf4af.mp3"
  },
  "after all": {
-  "tts": "/audio/en/tts/3cfa07630e26.mp3"
+  "tts": "/audio/en/tts/5bd7ea3f2103.mp3"
  },
  "Don't worry about the mistake. After all, everyone makes them sometimes.": {
   "tts": "/audio/en/tts/1343f334adda.mp3"
@@ -18045,7 +18048,7 @@
   "tts": "/audio/en/tts/cc813dc8419b.mp3"
  },
  "as far as … is concerned": {
-  "tts": "/audio/en/tts/54f1b5ff246a.mp3"
+  "tts": "/audio/en/tts/73c687c0f660.mp3"
  },
  "As far as cost is concerned, renting is cheaper than buying.": {
   "tts": "/audio/en/tts/541a7002d5df.mp3"
@@ -18093,7 +18096,7 @@
   "tts": "/audio/en/tts/e3b06cba55db.mp3"
  },
  "lastly": {
-  "tts": "/audio/en/tts/6ade729c16ba.mp3"
+  "tts": "/audio/en/tts/b5c13085712f.mp3"
  },
  "Lastly, I would like to ask about parking at the office.": {
   "tts": "/audio/en/tts/850be1fb611d.mp3"
@@ -18105,7 +18108,7 @@
   "tts": "/audio/en/tts/d850ef77ea29.mp3"
  },
  "afterwards": {
-  "tts": "/audio/en/tts/62ad77d0c287.mp3"
+  "tts": "/audio/en/tts/6f8dbf2c168b.mp3"
  },
  "We had a short meeting and went for lunch afterwards.": {
   "tts": "/audio/en/tts/2e08c89ef782.mp3"
@@ -18117,13 +18120,13 @@
   "tts": "/audio/en/tts/c1aa59326591.mp3"
  },
  "in the meantime": {
-  "tts": "/audio/en/tts/f8ebafad2aa5.mp3"
+  "tts": "/audio/en/tts/7c2ba3275b40.mp3"
  },
  "Your new card will arrive in a week. In the meantime, you can use online banking.": {
   "tts": "/audio/en/tts/9fa9b33534b0.mp3"
  },
  "eventually": {
-  "tts": "/audio/en/tts/7b1335ff4f41.mp3"
+  "tts": "/audio/en/tts/24bcdaed315d.mp3"
  },
  "After several interviews, she eventually found a job in Manchester.": {
   "tts": "/audio/en/tts/dc0d36e77e9c.mp3"
@@ -18186,7 +18189,7 @@
   "tts": "/audio/en/tts/6af69a35859c.mp3"
  },
  "on the whole": {
-  "tts": "/audio/en/tts/3daf2fe29db9.mp3"
+  "tts": "/audio/en/tts/49789480a0cd.mp3"
  },
  "On the whole, people in the area are friendly and helpful.": {
   "tts": "/audio/en/tts/320395c02759.mp3"
@@ -18627,7 +18630,7 @@
   "tts": "/audio/en/tts/74a5584350a8.mp3"
  },
  "You should bring your passport.": {
-  "tts": "/audio/en/tts/cd4cb6251c1e.mp3"
+  "tts": "/audio/en/tts/b1e8fdf841c9.mp3"
  },
  "He has to start at six tomorrow.": {
   "tts": "/audio/en/tts/93e5875dd4b5.mp3"

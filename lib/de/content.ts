@@ -35,6 +35,8 @@ export interface Word {
   de: string // without article
   id: string // Indonesian meaning
   kind: 'noun' | 'verb' | 'adj' | 'num' | 'other'
+  /** Same spelling, different pronunciation by part of speech. Does not change the answer or progress key. */
+  pronVariant?: boolean
   gender?: Gender
   plural?: string // '–' = no plural, 'Pl.' = plural-only
   forms?: string // verbs: er-form · Perfekt

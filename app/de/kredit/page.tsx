@@ -1,15 +1,11 @@
 import Link from 'next/link'
 import { ArrowLeft, Mic, AudioLines, Smile } from 'lucide-react'
-import MANIFEST from '@/lib/de/audio-manifest.json'
-
-type Native = { word: string; author: string; license: string; page?: string; file: string }
+import NATIVE_AUDIO from '@/lib/de/native-audio.json'
 
 export const metadata = { title: 'Kredit audio & gambar' }
 
 export default function KreditPage() {
-  const natives = Object.values(MANIFEST as Record<string, { native?: Native }>)
-    .map((e) => e.native)
-    .filter((n): n is Native => !!n)
+  const natives = Object.values(NATIVE_AUDIO)
     .sort((a, b) => a.word.localeCompare(b.word, 'de'))
 
   return (
@@ -22,19 +18,17 @@ export default function KreditPage() {
       <section className="paper-card border-2 border-ink-faint rounded-card-lg p-4 flex flex-col gap-2">
         <p className="font-extrabold flex items-center gap-2"><Mic size={18} strokeWidth={2.4} />Rekaman penutur asli</p>
         <p className="text-sm text-ink-muted">
-          Pengucapan kata tunggal memakai rekaman orang Jerman asli dari Wiktionary / Wikimedia Commons. Terima kasih kepada para perekam berikut:
+          Sebagian kata memakai rekaman penutur asli bahasa Jerman dari Wikimedia Commons.
+          Kami menyesuaikan volume, menambahkan jeda di awal dan akhir, lalu mengubah formatnya menjadi MP3.
+          Mode pelan memperlambat pemutaran. Setiap rekaman hasil adaptasi tetap memakai lisensi yang tercantum di bawah ini.
         </p>
         <ul className="text-sm flex flex-col gap-1.5 mt-1">
           {natives.map((n) => (
             <li key={n.file} className="flex flex-wrap gap-x-1.5">
-              <b>{n.word}</b>
-              <span className="text-ink-muted">·</span>
-              {n.page ? (
-                <a href={n.page} target="_blank" rel="noreferrer" className="underline text-sky-dark">{n.author}</a>
-              ) : (
-                <span>{n.author}</span>
-              )}
-              <span className="text-ink-subtle">({n.license})</span>
+              <b lang="de">{n.word}</b>
+              <a href={n.page} target="_blank" rel="noreferrer" className="underline text-sky-dark">{n.file}</a>
+              <span>oleh {n.author}</span>
+              <a href={n.licenseUrl} target="_blank" rel="noreferrer" className="underline text-sky-dark">{n.license}</a>
             </li>
           ))}
         </ul>
@@ -43,7 +37,7 @@ export default function KreditPage() {
       <section className="paper-card border-2 border-ink-faint rounded-card-lg p-4 flex flex-col gap-2">
         <p className="font-extrabold flex items-center gap-2"><AudioLines size={18} strokeWidth={2.4} />Suara kalimat</p>
         <p className="text-sm text-ink-muted">
-          Kalimat contoh memakai suara <b>Thorsten</b>: suara pria Jerman asli dari dataset terbuka Thorsten-Voice (CC0), dibuat dengan mesin open-source Piper TTS. Dialog latihan ujian (Hören) dan dialog di tiap kategori kartu juga memakai suara perempuan <b>Kerstin</b> dari dataset terbuka Piper (CC0).
+          Kata lainnya dan kalimat contoh memakai suara sintetis <b>Thorsten</b> yang dibuat dengan Piper TTS dari dataset terbuka Thorsten-Voice (CC0). Dialog latihan ujian (Hören) dan dialog di tiap kategori kartu juga memakai suara perempuan <b>Kerstin</b> dari dataset terbuka Piper (CC0).
         </p>
       </section>
       <section className="paper-card border-2 border-ink-faint rounded-card-lg p-4 flex flex-col gap-2">

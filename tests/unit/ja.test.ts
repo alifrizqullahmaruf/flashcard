@@ -26,6 +26,12 @@ describe('Japanese text', () => {
   it('makes romaji from the reading, or null when a kanji has no furigana', () => {
     expect(romajiOf('学生[がくせい]')).toBe('gakusei')
     expect(romajiOf('学生')).toBeNull()
+    expect(romajiOf('こんにちは')).toBe('konnichiwa')
+    expect(romajiOf('こんばんは')).toBe('konbanwa')
+    expect(romajiOf('母[はは]は 会社[かいしゃ]へ 行[い]く')).toBe('hahawa kaishae iku')
+    expect(romajiOf('気[き]をつける')).toBe('kiotsukeru')
+    expect(romajiOf('会社[かいしゃ]{{へ}}行[い]く')).toBe('kaishaeiku')
+    expect(romajiOf('はじめまして')).toBe('hajimemashite')
   })
   it('compares typed answers loosely: katakana = hiragana, ー = long vowel, ou = oo', () => {
     expect(sameKana('コーヒー', 'こおひい')).toBe(true)
@@ -39,6 +45,9 @@ describe('Japanese text', () => {
   it('converts romaji to kana while typing', () => {
     expect(typedToKana('gakusei')).toBe('がくせい')
     expect(typedToKana('kon')).toBe('こn') // IME mode keeps a lone n until the next letter
+    expect(typedToKana('konnichiwa')).toBe('こんにちわ')
+    expect(typedToKana('onna')).toBe('おんな')
+    expect(sameKana(typedToKana('kann'), 'かん')).toBe(true)
   })
 })
 
@@ -73,6 +82,14 @@ describe('Japanese decks', () => {
     expect(pron['こんばんは'][0]).toBe('konbanwa')
     expect(pron['あ']).toBeUndefined()
     for (const lv of ['a1', 'a21', 'a22'] as const) for (const c of JA_CATEGORIES[lv]) for (const w of c.words) expect(pron[w.de], w.de).toBeTruthy()
+  })
+  it('accepts the displayed romaji letter by letter through the live kana input', () => {
+    const pron = buildJaPron()
+    for (const lv of ['a1', 'a21', 'a22'] as const) for (const c of JA_CATEGORIES[lv]) for (const w of c.words) {
+      const [romaji] = pron[w.de]
+      const typed = [...romaji].reduce((input, letter) => typedToKana(input + letter), '')
+      expect(sameKana(typed, readingOf(w)), `${w.de}: ${romaji} → ${typed}`).toBe(true)
+    }
   })
   it('hints never contain raw furigana markup', () => {
     for (const cats of Object.values(JA_CATEGORIES)) for (const c of cats) for (const w of c.words) expect(w.hint ?? '', w.de).not.toMatch(/\[/)

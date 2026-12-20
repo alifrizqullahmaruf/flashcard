@@ -12,7 +12,7 @@ import { playUi } from '@/lib/learn/sound'
 import { solution } from '@/lib/de/speech-texts'
 import Speak from '@/components/de/Speak'
 import { ExerciseBody } from '@/components/de/TopicPractice'
-import { BottomSheet, Confetti, Details, IconBadge, haptic, spoken } from '@/components/de/WordFaces'
+import { BottomSheet, Confetti, Details, IconBadge, haptic } from '@/components/de/WordFaces'
 
 /**
  * "Hari ini" — one daily queue (Anki-style):
@@ -208,7 +208,7 @@ function RecallCard({ item, onRate }: { item: Extract<Item, { kind: 'card' }>; o
         <button
           onClick={() => {
             setShown(true)
-            speaker.speak(spoken(w))
+            speaker.speak(w)
           }}
           className="py-3.5 rounded-btn bg-ink text-white font-extrabold btn-press flex items-center justify-center gap-1.5"
         >

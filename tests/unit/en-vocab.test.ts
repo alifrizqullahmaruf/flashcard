@@ -1,5 +1,8 @@
+import { statSync } from 'node:fs'
+import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { EN_CATEGORIES } from '@/lib/en/content'
+import { pronunciationKey } from '@/lib/de/speech-texts'
 import { HOMOGRAPHS } from '../../scripts/en-vocab/homographs'
 
 const decks = Object.values(EN_CATEGORIES).flat()
@@ -48,7 +51,11 @@ describe('English audio', () => {
   it('every word and example has a recording (Piper "cori")', async () => {
     const manifest = (await import('@/lib/en/audio-manifest.json')).default as Record<string, { tts: string }>
     const { enAudioKey } = await import('@/lib/en/speech')
-    const missing = words.flatMap((w) => [w.de, w.example]).map(enAudioKey).filter((k) => !manifest[k])
+    const keys = new Set(words.flatMap((w) => [pronunciationKey(w), enAudioKey(w.example)]))
+    const missing = [...keys].filter((k) => {
+      const src = manifest[k]?.tts
+      return !src || !statSync(join('public', src), { throwIfNoEntry: false })?.size
+    })
     expect(missing.length, `run scripts/en-audio/collect.ts + build.py --course en (e.g. ${missing.slice(0, 3).join(' | ')})`).toBe(0)
   })
 })

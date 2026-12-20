@@ -1,0 +1,65 @@
+{
+  "Deutschland": {
+    "author": "joni",
+    "file": "De-Deutschland.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:De-Deutschland.ogg",
+    "src": "/audio/de/native/482aa90c62d79adc.mp3",
+    "word": "Deutschland"
+  },
+  "acht": {
+    "author": "joni",
+    "file": "De-acht.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:De-acht.ogg",
+    "src": "/audio/de/native/5902d98fd8ba18f7.mp3",
+    "word": "acht"
+  },
+  "achtzehn": {
+    "author": "joni",
+    "file": "De-achtzehn.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:De-achtzehn.ogg",
+    "src": "/audio/de/native/c08bdd7cc528f49f.mp3",
+    "word": "achtzehn"
+  },
+  "drei": {
+    "author": "joni",
+    "file": "De-drei.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:De-drei.ogg",
+    "src": "/audio/de/native/c1b647f0c3c8c295.mp3",
+    "word": "drei"
+  },
+  "eins": {
+    "author": "joni",
+    "file": "De-eins.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:De-eins.ogg",
+    "src": "/audio/de/native/5c728d3b837c39d0.mp3",
+    "word": "eins"
+  },
+  "elf": {
+    "author": "joni",
+    "file": "De-elf.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:De-elf.ogg",
+    "src": "/audio/de/native/db289e74a3987b3c.mp3",
+    "word": "elf"
+  },
+  "fünf": {
+    "author": "joni",
+    "file": "De-fünf.ogg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%BCnf.ogg",
+    "src": "/audio/de/native/9e006e3bbb948abe.mp3",
+    "word": "fünf"
+  }
+}

@@ -1,4 +1,352 @@
 {
+ "die Zahl": {
+  "tts": "/audio/de/tts/ade50f47eba2.mp3"
+ },
+ "Die Zahl ist zu groß.": {
+  "tts": "/audio/de/tts/e1e27fe3532a.mp3"
+ },
+ "null": {
+  "tts": "/audio/de/tts/0d7fdb1b5261.mp3"
+ },
+ "Meine Nummer beginnt mit null.": {
+  "tts": "/audio/de/tts/e6178d428227.mp3"
+ },
+ "eins": {
+  "tts": "/audio/de/tts/412f156a747e.mp3",
+  "native": {
+   "author": "joni",
+   "file": "De-eins.ogg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De-eins.ogg",
+   "src": "/audio/de/native/5c728d3b837c39d0.mp3",
+   "word": "eins"
+  }
+ },
+ "Eins, zwei, drei – los!": {
+  "tts": "/audio/de/tts/e2e0548efa67.mp3"
+ },
+ "zwei": {
+  "tts": "/audio/de/tts/43b3a5bf0050.mp3"
+ },
+ "Ich habe zwei Brüder.": {
+  "tts": "/audio/de/tts/e1d9cb6e5f1d.mp3"
+ },
+ "drei": {
+  "tts": "/audio/de/tts/c1522f71d209.mp3",
+  "native": {
+   "author": "joni",
+   "file": "De-drei.ogg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De-drei.ogg",
+   "src": "/audio/de/native/c1b647f0c3c8c295.mp3",
+   "word": "drei"
+  }
+ },
+ "Das kostet drei Euro.": {
+  "tts": "/audio/de/tts/808a1f792b55.mp3"
+ },
+ "zehn": {
+  "tts": "/audio/de/tts/46b7caba9a59.mp3"
+ },
+ "Der Kurs hat zehn Teilnehmer.": {
+  "tts": "/audio/de/tts/a0422541b791.mp3"
+ },
+ "zwölf": {
+  "tts": "/audio/de/tts/2843bfd45ed4.mp3"
+ },
+ "Es ist zwölf Uhr.": {
+  "tts": "/audio/de/tts/201378d7ea5d.mp3"
+ },
+ "zwanzig": {
+  "tts": "/audio/de/tts/8375bb3a08dd.mp3"
+ },
+ "Ich bin zwanzig Jahre alt.": {
+  "tts": "/audio/de/tts/da5fa7a04906.mp3"
+ },
+ "einundzwanzig": {
+  "tts": "/audio/de/tts/a360fbafe21a.mp3"
+ },
+ "Bus einundzwanzig kommt gleich.": {
+  "tts": "/audio/de/tts/3e55f01b4d92.mp3"
+ },
+ "hundert": {
+  "tts": "/audio/de/tts/d14d96519284.mp3"
+ },
+ "Das Buch hat hundert Seiten.": {
+  "tts": "/audio/de/tts/6d7a4c4233ef.mp3"
+ },
+ "vier": {
+  "tts": "/audio/de/tts/720b61fade31.mp3"
+ },
+ "Wir sind vier Personen.": {
+  "tts": "/audio/de/tts/23b99f10ca63.mp3"
+ },
+ "fünf": {
+  "tts": "/audio/de/tts/42b68400cee8.mp3",
+  "native": {
+   "author": "joni",
+   "file": "De-fünf.ogg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De-f%C3%BCnf.ogg",
+   "src": "/audio/de/native/9e006e3bbb948abe.mp3",
+   "word": "fünf"
+  }
+ },
+ "Das kostet fünf Euro.": {
+  "tts": "/audio/de/tts/ca84a8d38a32.mp3"
+ },
+ "sechs": {
+  "tts": "/audio/de/tts/1c10bde4489d.mp3"
+ },
+ "Ich stehe um sechs Uhr auf.": {
+  "tts": "/audio/de/tts/587be34758c9.mp3"
+ },
+ "sieben": {
+  "tts": "/audio/de/tts/5d6076ace375.mp3"
+ },
+ "Die Woche hat sieben Tage.": {
+  "tts": "/audio/de/tts/1073b73cde18.mp3"
+ },
+ "acht": {
+  "tts": "/audio/de/tts/b340e0822eb3.mp3",
+  "native": {
+   "author": "joni",
+   "file": "De-acht.ogg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De-acht.ogg",
+   "src": "/audio/de/native/5902d98fd8ba18f7.mp3",
+   "word": "acht"
+  }
+ },
+ "Der Kurs beginnt um acht.": {
+  "tts": "/audio/de/tts/54bd75859648.mp3"
+ },
+ "neun": {
+  "tts": "/audio/de/tts/eb1e6c4176d3.mp3"
+ },
+ "Mein Sohn ist neun Jahre alt.": {
+  "tts": "/audio/de/tts/9ee52b659d86.mp3"
+ },
+ "elf": {
+  "tts": "/audio/de/tts/e18fc7f34bf5.mp3",
+  "native": {
+   "author": "joni",
+   "file": "De-elf.ogg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De-elf.ogg",
+   "src": "/audio/de/native/db289e74a3987b3c.mp3",
+   "word": "elf"
+  }
+ },
+ "Im Team sind elf Spieler.": {
+  "tts": "/audio/de/tts/98ec9c51b2a1.mp3"
+ },
+ "dreizehn": {
+  "tts": "/audio/de/tts/a5fcd08e50e7.mp3"
+ },
+ "Sie ist dreizehn.": {
+  "tts": "/audio/de/tts/94b5c89093ea.mp3"
+ },
+ "vierzehn": {
+  "tts": "/audio/de/tts/b248966bf972.mp3"
+ },
+ "Der Kurs dauert vierzehn Tage.": {
+  "tts": "/audio/de/tts/b52b8030e88d.mp3"
+ },
+ "fünfzehn": {
+  "tts": "/audio/de/tts/f78e9c2bdef5.mp3"
+ },
+ "Der Bus kommt in fünfzehn Minuten.": {
+  "tts": "/audio/de/tts/ea43a2518aee.mp3"
+ },
+ "sechzehn": {
+  "tts": "/audio/de/tts/6c6850bfade3.mp3"
+ },
+ "Er ist sechzehn Jahre alt.": {
+  "tts": "/audio/de/tts/3699d6a24e9b.mp3"
+ },
+ "siebzehn": {
+  "tts": "/audio/de/tts/77961d765815.mp3"
+ },
+ "Bus siebzehn fährt zum Bahnhof.": {
+  "tts": "/audio/de/tts/bb25f3460d60.mp3"
+ },
+ "achtzehn": {
+  "tts": "/audio/de/tts/7e75d35856ad.mp3",
+  "native": {
+   "author": "joni",
+   "file": "De-achtzehn.ogg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De-achtzehn.ogg",
+   "src": "/audio/de/native/c08bdd7cc528f49f.mp3",
+   "word": "achtzehn"
+  }
+ },
+ "Mit achtzehn darf man Auto fahren.": {
+  "tts": "/audio/de/tts/f0de10c3deab.mp3"
+ },
+ "neunzehn": {
+  "tts": "/audio/de/tts/1361a9b6fa52.mp3"
+ },
+ "Meine Schwester ist neunzehn.": {
+  "tts": "/audio/de/tts/f54ab81225e5.mp3"
+ },
+ "dreißig": {
+  "tts": "/audio/de/tts/4b15263011d0.mp3"
+ },
+ "Meine Mutter ist dreißig.": {
+  "tts": "/audio/de/tts/17537f12b207.mp3"
+ },
+ "vierzig": {
+  "tts": "/audio/de/tts/7089fdc0efff.mp3"
+ },
+ "Das Zimmer hat vierzig Quadratmeter.": {
+  "tts": "/audio/de/tts/f31e6eab53cb.mp3"
+ },
+ "fünfzig": {
+  "tts": "/audio/de/tts/ceddc9120d9b.mp3"
+ },
+ "Das kostet fünfzig Euro.": {
+  "tts": "/audio/de/tts/969abbe846e2.mp3"
+ },
+ "sechzig": {
+  "tts": "/audio/de/tts/80342eaeff3a.mp3"
+ },
+ "Mein Opa ist sechzig.": {
+  "tts": "/audio/de/tts/eb0b9e77d787.mp3"
+ },
+ "siebzig": {
+  "tts": "/audio/de/tts/835c96ca2bc6.mp3"
+ },
+ "Er wird siebzig.": {
+  "tts": "/audio/de/tts/162f9f7d5937.mp3"
+ },
+ "achtzig": {
+  "tts": "/audio/de/tts/583de1d06e38.mp3"
+ },
+ "Meine Oma ist achtzig.": {
+  "tts": "/audio/de/tts/a2c95c3d79cc.mp3"
+ },
+ "neunzig": {
+  "tts": "/audio/de/tts/980942ac2319.mp3"
+ },
+ "Das Buch hat neunzig Seiten.": {
+  "tts": "/audio/de/tts/c0b7b3227a90.mp3"
+ },
+ "tausend": {
+  "tts": "/audio/de/tts/804118a1a0d6.mp3"
+ },
+ "Das Auto kostet zehntausend Euro.": {
+  "tts": "/audio/de/tts/048a00c031b2.mp3"
+ },
+ "die Million": {
+  "tts": "/audio/de/tts/30af4677609c.mp3"
+ },
+ "Berlin hat fast vier Millionen Einwohner.": {
+  "tts": "/audio/de/tts/11b7b002684a.mp3"
+ },
+ "die Milliarde": {
+  "tts": "/audio/de/tts/2220749aa491.mp3"
+ },
+ "Auf der Welt leben acht Milliarden Menschen.": {
+  "tts": "/audio/de/tts/40c89488d49f.mp3"
+ },
+ "erste": {
+  "tts": "/audio/de/tts/66910c5088cb.mp3"
+ },
+ "Das ist mein erster Tag.": {
+  "tts": "/audio/de/tts/41f5a2f77ee9.mp3"
+ },
+ "zweite": {
+  "tts": "/audio/de/tts/60c8402c81d1.mp3"
+ },
+ "Wir wohnen im zweiten Stock.": {
+  "tts": "/audio/de/tts/445c84f7bcf0.mp3"
+ },
+ "dritte": {
+  "tts": "/audio/de/tts/0b966efd28f1.mp3"
+ },
+ "Heute ist der dritte Mai.": {
+  "tts": "/audio/de/tts/eee97aa40734.mp3"
+ },
+ "vierte": {
+  "tts": "/audio/de/tts/68d1edcf05c3.mp3"
+ },
+ "Heute ist der vierte Juli.": {
+  "tts": "/audio/de/tts/ff97a65dbdae.mp3"
+ },
+ "der Euro": {
+  "tts": "/audio/de/tts/cab5bb46be24.mp3"
+ },
+ "Das kostet zehn Euro.": {
+  "tts": "/audio/de/tts/f8e4dc4a73fb.mp3"
+ },
+ "der Cent": {
+  "tts": "/audio/de/tts/cef25a7fb63a.mp3"
+ },
+ "Der Apfel kostet 50 Cent.": {
+  "tts": "/audio/de/tts/89191ee22aad.mp3"
+ },
+ "der Preis": {
+  "tts": "/audio/de/tts/0b6aea2d737f.mp3"
+ },
+ "Wie ist der Preis?": {
+  "tts": "/audio/de/tts/4422775c7955.mp3"
+ },
+ "kosten": {
+  "tts": "/audio/de/tts/7e59cf9cda57.mp3"
+ },
+ "Was kostet das?": {
+  "tts": "/audio/de/tts/e0fb729f7c1e.mp3"
+ },
+ "wie viel": {
+  "tts": "/audio/de/tts/5e174050d0b6.mp3"
+ },
+ "Wie viel kostet der Kaffee?": {
+  "tts": "/audio/de/tts/f0119cc99914.mp3"
+ },
+ "die Hälfte": {
+  "tts": "/audio/de/tts/f8c688f71e2a.mp3"
+ },
+ "Ich nehme die Hälfte.": {
+  "tts": "/audio/de/tts/283597dfe2ce.mp3"
+ },
+ "halb": {
+  "tts": "/audio/de/tts/2e9f10516046.mp3"
+ },
+ "Es ist halb acht.": {
+  "tts": "/audio/de/tts/3fef87b93caa.mp3"
+ },
+ "das Viertel": {
+  "tts": "/audio/de/tts/48aec18b01fa.mp3"
+ },
+ "Es ist Viertel nach drei.": {
+  "tts": "/audio/de/tts/bfb4c6f6616f.mp3"
+ },
+ "das Prozent": {
+  "tts": "/audio/de/tts/39f808b5ee2e.mp3"
+ },
+ "Heute gibt es 20 Prozent Rabatt.": {
+  "tts": "/audio/de/tts/e4053b66ac5e.mp3"
+ },
+ "die Nummer": {
+  "tts": "/audio/de/tts/cec652127815.mp3"
+ },
+ "Meine Nummer ist 0171 2345.": {
+  "tts": "/audio/de/tts/e5b85366bd0a.mp3"
+ },
+ "zählen": {
+  "tts": "/audio/de/tts/2cd479f01eae.mp3"
+ },
+ "Das Kind zählt bis zehn.": {
+  "tts": "/audio/de/tts/21b85a309659.mp3"
+ },
  "der Name": {
   "tts": "/audio/de/tts/c1855dd77f0e.mp3"
  },
@@ -6,16 +354,16 @@
   "tts": "/audio/de/tts/05a83ebd9a81.mp3"
  },
  "der Vorname": {
-  "tts": "/audio/de/tts/06b890752d17.mp3"
+  "tts": "/audio/de/tts/e74762fe660e.mp3"
  },
  "Wie ist Ihr Vorname?": {
-  "tts": "/audio/de/tts/f283c9dfb9c2.mp3"
+  "tts": "/audio/de/tts/143c4da32843.mp3"
  },
  "der Familienname": {
-  "tts": "/audio/de/tts/e2bb293f4b19.mp3"
+  "tts": "/audio/de/tts/76413da29e36.mp3"
  },
  "Wie ist Ihr Familienname?": {
-  "tts": "/audio/de/tts/60cc7f79dc37.mp3"
+  "tts": "/audio/de/tts/1a31b0c0626b.mp3"
  },
  "das Alter": {
   "tts": "/audio/de/tts/879e37713778.mp3"
@@ -42,16 +390,16 @@
   "tts": "/audio/de/tts/bb39e4bdcf27.mp3"
  },
  "die Postleitzahl": {
-  "tts": "/audio/de/tts/f13f510bb40e.mp3"
+  "tts": "/audio/de/tts/ea1e239065b5.mp3"
  },
  "Wie ist die Postleitzahl?": {
-  "tts": "/audio/de/tts/900b8edcfa76.mp3"
+  "tts": "/audio/de/tts/c2cacb2ce2d1.mp3"
  },
  "die Telefonnummer": {
-  "tts": "/audio/de/tts/32da48451711.mp3"
+  "tts": "/audio/de/tts/f7aedbb23201.mp3"
  },
  "Wie ist deine Telefonnummer?": {
-  "tts": "/audio/de/tts/ebfcd16f1d45.mp3"
+  "tts": "/audio/de/tts/ef028faacca3.mp3"
  },
  "das Land": {
   "tts": "/audio/de/tts/d677fa8b65fd.mp3"
@@ -60,7 +408,16 @@
   "tts": "/audio/de/tts/278370fe2d0d.mp3"
  },
  "Deutschland": {
-  "tts": "/audio/de/tts/ac87ea886903.mp3"
+  "tts": "/audio/de/tts/ac87ea886903.mp3",
+  "native": {
+   "author": "joni",
+   "file": "De-Deutschland.ogg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:De-Deutschland.ogg",
+   "src": "/audio/de/native/482aa90c62d79adc.mp3",
+   "word": "Deutschland"
+  }
  },
  "Ich möchte in Deutschland arbeiten.": {
   "tts": "/audio/de/tts/1f4dab3d040b.mp3"
@@ -69,7 +426,7 @@
   "tts": "/audio/de/tts/6598375a7e99.mp3"
  },
  "Mein Nachbar ist Deutscher.": {
-  "tts": "/audio/de/tts/3a3dfe2901b7.mp3"
+  "tts": "/audio/de/tts/b143947db46a.mp3"
  },
  "deutsch": {
   "tts": "/audio/de/tts/9a43f58aed74.mp3"
@@ -120,10 +477,10 @@
   "tts": "/audio/de/tts/2b4f6a3b59d0.mp3"
  },
  "der Geburtstag": {
-  "tts": "/audio/de/tts/1d0be7969068.mp3"
+  "tts": "/audio/de/tts/369916a5bc18.mp3"
  },
  "Wann hast du Geburtstag?": {
-  "tts": "/audio/de/tts/a3147e70e38b.mp3"
+  "tts": "/audio/de/tts/b6f251d4e381.mp3"
  },
  "das Hobby": {
   "tts": "/audio/de/tts/140e66c8e111.mp3"
@@ -150,16 +507,16 @@
   "tts": "/audio/de/tts/702678c14add.mp3"
  },
  "die Studentin": {
-  "tts": "/audio/de/tts/2a9bb468c2a0.mp3"
+  "tts": "/audio/de/tts/c4cb78e581a8.mp3"
  },
  "Sie ist Studentin.": {
-  "tts": "/audio/de/tts/e318f0fc564d.mp3"
+  "tts": "/audio/de/tts/9288ac78dfe5.mp3"
  },
  "die Entschuldigung": {
   "tts": "/audio/de/tts/f36a271b40cf.mp3"
  },
  "Entschuldigung, wo ist der Bahnhof?": {
-  "tts": "/audio/de/tts/cf846919599a.mp3"
+  "tts": "/audio/de/tts/5e5e7d35124d.mp3"
  },
  "heißen": {
   "tts": "/audio/de/tts/93278c8d1d93.mp3"
@@ -195,7 +552,7 @@
   "tts": "/audio/de/tts/ff6112cb6db3.mp3"
  },
  "Ich bin Studentin. Du bist nett.": {
-  "tts": "/audio/de/tts/54030eb4398c.mp3"
+  "tts": "/audio/de/tts/299fa341e4d2.mp3"
  },
  "haben": {
   "tts": "/audio/de/tts/7a18d7d9a175.mp3"
@@ -282,10 +639,10 @@
   "tts": "/audio/de/tts/a27014ca8dff.mp3"
  },
  "der Familienstand": {
-  "tts": "/audio/de/tts/a145b5ca15c0.mp3"
+  "tts": "/audio/de/tts/528ebf4bb143.mp3"
  },
  "Familienstand: ledig.": {
-  "tts": "/audio/de/tts/d41e6c568e39.mp3"
+  "tts": "/audio/de/tts/19c95dac620a.mp3"
  },
  "geboren": {
   "tts": "/audio/de/tts/58115664f9ae.mp3"
@@ -294,16 +651,16 @@
   "tts": "/audio/de/tts/0061dab43c33.mp3"
  },
  "der Geburtsort": {
-  "tts": "/audio/de/tts/89aff1be9a4f.mp3"
+  "tts": "/audio/de/tts/cb77d8f6bd6a.mp3"
  },
  "Geburtsort: Bandung.": {
-  "tts": "/audio/de/tts/1cfa8fed763d.mp3"
+  "tts": "/audio/de/tts/fc31d690635c.mp3"
  },
  "das Geburtsjahr": {
-  "tts": "/audio/de/tts/1c9db23a9b4f.mp3"
+  "tts": "/audio/de/tts/f139cffcfac1.mp3"
  },
  "Bitte schreiben Sie Ihr Geburtsjahr.": {
-  "tts": "/audio/de/tts/5ccc59b89ba6.mp3"
+  "tts": "/audio/de/tts/17a61dfb9f30.mp3"
  },
  "männlich": {
   "tts": "/audio/de/tts/763b3eb2a27d.mp3"
@@ -327,7 +684,7 @@
   "tts": "/audio/de/tts/aed7ec8c40c3.mp3"
  },
  "Ich möchte mich für den Kurs anmelden.": {
-  "tts": "/audio/de/tts/f9da2bce32f3.mp3"
+  "tts": "/audio/de/tts/b220d15187a0.mp3"
  },
  "die Anmeldung": {
   "tts": "/audio/de/tts/822d353b4e6f.mp3"
@@ -390,16 +747,16 @@
   "tts": "/audio/de/tts/2a017d5c7473.mp3"
  },
  "der Erwachsene": {
-  "tts": "/audio/de/tts/29bf9ce63f92.mp3"
+  "tts": "/audio/de/tts/5a93e2f530fc.mp3"
  },
  "Erwachsene zahlen fünf Euro.": {
-  "tts": "/audio/de/tts/1c8d8ba0a21b.mp3"
+  "tts": "/audio/de/tts/04b121289e69.mp3"
  },
  "der Jugendliche": {
   "tts": "/audio/de/tts/fa10ad2310f1.mp3"
  },
  "Der Kurs ist für Jugendliche.": {
-  "tts": "/audio/de/tts/f6a7f84b7864.mp3"
+  "tts": "/audio/de/tts/08ad87987834.mp3"
  },
  "das Konto": {
   "tts": "/audio/de/tts/87bf024d69b7.mp3"
@@ -522,16 +879,16 @@
   "tts": "/audio/de/tts/99f1ec434f64.mp3"
  },
  "der Ehemann": {
-  "tts": "/audio/de/tts/79f987afd5b2.mp3"
+  "tts": "/audio/de/tts/2663a8652a81.mp3"
  },
  "Ihr Ehemann arbeitet in Bonn.": {
-  "tts": "/audio/de/tts/49a363324221.mp3"
+  "tts": "/audio/de/tts/360d78c035d8.mp3"
  },
  "die Ehefrau": {
-  "tts": "/audio/de/tts/85a9440b8a1b.mp3"
+  "tts": "/audio/de/tts/4b2c03d09098.mp3"
  },
  "Seine Ehefrau kommt aus Bali.": {
-  "tts": "/audio/de/tts/003c884b24c4.mp3"
+  "tts": "/audio/de/tts/8ab671a1f879.mp3"
  },
  "der Großvater": {
   "tts": "/audio/de/tts/792f71945d75.mp3"
@@ -546,16 +903,16 @@
   "tts": "/audio/de/tts/5689d034165f.mp3"
  },
  "die Großeltern": {
-  "tts": "/audio/de/tts/f1948e647892.mp3"
+  "tts": "/audio/de/tts/1ac99e69b3e3.mp3"
  },
  "Am Sonntag besuche ich meine Großeltern.": {
-  "tts": "/audio/de/tts/dc6129af1b72.mp3"
+  "tts": "/audio/de/tts/6ee177427191.mp3"
  },
  "der Opa": {
   "tts": "/audio/de/tts/6d0501fae476.mp3"
  },
  "Opa liest die Zeitung.": {
-  "tts": "/audio/de/tts/2ed0388b4af1.mp3"
+  "tts": "/audio/de/tts/b847a5a103f7.mp3"
  },
  "die Oma": {
   "tts": "/audio/de/tts/6752c91b7b54.mp3"
@@ -564,16 +921,16 @@
   "tts": "/audio/de/tts/584efe82b720.mp3"
  },
  "das Baby": {
-  "tts": "/audio/de/tts/66b309924157.mp3"
+  "tts": "/audio/de/tts/99cf903298ca.mp3"
  },
  "Das Baby schläft.": {
-  "tts": "/audio/de/tts/746707ccb672.mp3"
+  "tts": "/audio/de/tts/1a6e2f88a4cd.mp3"
  },
  "der Junge": {
   "tts": "/audio/de/tts/7cc8eb82924a.mp3"
  },
  "Der Junge spielt Fußball.": {
-  "tts": "/audio/de/tts/bd00958dbabc.mp3"
+  "tts": "/audio/de/tts/b76aa74380aa.mp3"
  },
  "die Geschwister": {
   "tts": "/audio/de/tts/d2cfe4ca9508.mp3"
@@ -582,10 +939,10 @@
   "tts": "/audio/de/tts/1733c9fced51.mp3"
  },
  "der Onkel": {
-  "tts": "/audio/de/tts/0185a74853af.mp3"
+  "tts": "/audio/de/tts/0ab3a518e2d3.mp3"
  },
  "Mein Onkel wohnt in Hamburg.": {
-  "tts": "/audio/de/tts/c3bdd2416165.mp3"
+  "tts": "/audio/de/tts/40f728d86fac.mp3"
  },
  "die Tante": {
   "tts": "/audio/de/tts/22112257ef01.mp3"
@@ -612,7 +969,7 @@
   "tts": "/audio/de/tts/1d53d97087c3.mp3"
  },
  "verheiratet": {
-  "tts": "/audio/de/tts/717a2ac17fb7.mp3"
+  "tts": "/audio/de/tts/2d042c0c2f55.mp3"
  },
  "Sind Sie verheiratet?": {
   "tts": "/audio/de/tts/7b1c327b2f9a.mp3"
@@ -663,7 +1020,7 @@
   "tts": "/audio/de/tts/71dcceca8f12.mp3"
  },
  "Die Beamten arbeiten im Rathaus.": {
-  "tts": "/audio/de/tts/ff7ab313108b.mp3"
+  "tts": "/audio/de/tts/0c8ea629f46d.mp3"
  },
  "der Doktor": {
   "tts": "/audio/de/tts/f100eaaafb27.mp3"
@@ -678,7 +1035,7 @@
   "tts": "/audio/de/tts/7d3b20bedd3e.mp3"
  },
  "kennenlernen": {
-  "tts": "/audio/de/tts/0af888c6421b.mp3"
+  "tts": "/audio/de/tts/fd541655b499.mp3"
  },
  "Ich möchte dich gern kennenlernen.": {
   "tts": "/audio/de/tts/189d492b70c7.mp3"
@@ -699,19 +1056,19 @@
   "tts": "/audio/de/tts/88bce1a63abe.mp3"
  },
  "Wir feiern meinen Geburtstag.": {
-  "tts": "/audio/de/tts/20f705464d79.mp3"
+  "tts": "/audio/de/tts/176f8e38403b.mp3"
  },
  "die Hochzeit": {
-  "tts": "/audio/de/tts/29b92cf2684e.mp3"
+  "tts": "/audio/de/tts/b2be2619ab1b.mp3"
  },
  "Die Hochzeit ist im Mai.": {
-  "tts": "/audio/de/tts/141b69a9ab2d.mp3"
+  "tts": "/audio/de/tts/a5649ea0f4d2.mp3"
  },
  "die Einladung": {
-  "tts": "/audio/de/tts/a80c0b5d5a9e.mp3"
+  "tts": "/audio/de/tts/f7f535b10f3b.mp3"
  },
  "Danke für die Einladung!": {
-  "tts": "/audio/de/tts/3eac4e9bb6f7.mp3"
+  "tts": "/audio/de/tts/6d1a26dbc13c.mp3"
  },
  "das Geschenk": {
   "tts": "/audio/de/tts/53f10cd7de21.mp3"
@@ -720,16 +1077,16 @@
   "tts": "/audio/de/tts/cbbe58d0c339.mp3"
  },
  "der Glückwunsch": {
-  "tts": "/audio/de/tts/11340ffd54d6.mp3"
+  "tts": "/audio/de/tts/f2b86b3fbb9b.mp3"
  },
  "Herzlichen Glückwunsch zum Geburtstag!": {
-  "tts": "/audio/de/tts/8c83facc23b2.mp3"
+  "tts": "/audio/de/tts/f95e3287439c.mp3"
  },
  "gratulieren": {
   "tts": "/audio/de/tts/ec016e54ee3a.mp3"
  },
  "Ich gratuliere dir zur Hochzeit.": {
-  "tts": "/audio/de/tts/f696aad69db5.mp3"
+  "tts": "/audio/de/tts/b7d87d607a6c.mp3"
  },
  "mitbringen": {
   "tts": "/audio/de/tts/950ad4990b56.mp3"
@@ -771,7 +1128,7 @@
   "tts": "/audio/de/tts/f687f4f9df21.mp3"
  },
  "Am Wochenende wandern wir in den Bergen.": {
-  "tts": "/audio/de/tts/4002d45141f7.mp3"
+  "tts": "/audio/de/tts/f5eb9b3a00cb.mp3"
  },
  "Rad fahren": {
   "tts": "/audio/de/tts/e827a045cc71.mp3"
@@ -819,7 +1176,7 @@
   "tts": "/audio/de/tts/7614d01e42cf.mp3"
  },
  "Bist du mit dem Hotel zufrieden?": {
-  "tts": "/audio/de/tts/cf17c083b7af.mp3"
+  "tts": "/audio/de/tts/3b676da2fa2b.mp3"
  },
  "lachen": {
   "tts": "/audio/de/tts/f89394b6b4db.mp3"
@@ -831,7 +1188,7 @@
   "tts": "/audio/de/tts/98cf5be88d12.mp3"
  },
  "Ich freue mich auf das Wochenende.": {
-  "tts": "/audio/de/tts/318a99011cfc.mp3"
+  "tts": "/audio/de/tts/23a8793e7309.mp3"
  },
  "willkommen": {
   "tts": "/audio/de/tts/80ac1c76f7a6.mp3"
@@ -861,7 +1218,7 @@
   "tts": "/audio/de/tts/2c03b711120c.mp3"
  },
  "Die Blume ist tot.": {
-  "tts": "/audio/de/tts/29bc04a32db1.mp3"
+  "tts": "/audio/de/tts/bb8373576108.mp3"
  },
  "international": {
   "tts": "/audio/de/tts/12f0493b3dbf.mp3"
@@ -881,300 +1238,6 @@
  "Ich bin fremd hier.": {
   "tts": "/audio/de/tts/fd2b77b541ca.mp3"
  },
- "die Zahl": {
-  "tts": "/audio/de/tts/ade50f47eba2.mp3"
- },
- "Die Zahl ist zu groß.": {
-  "tts": "/audio/de/tts/e1e27fe3532a.mp3"
- },
- "null": {
-  "tts": "/audio/de/tts/0d7fdb1b5261.mp3"
- },
- "Meine Nummer beginnt mit null.": {
-  "tts": "/audio/de/tts/e6178d428227.mp3"
- },
- "eins": {
-  "tts": "/audio/de/tts/412f156a747e.mp3"
- },
- "Eins, zwei, drei – los!": {
-  "tts": "/audio/de/tts/e2e0548efa67.mp3"
- },
- "zwei": {
-  "tts": "/audio/de/tts/43b3a5bf0050.mp3"
- },
- "Ich habe zwei Brüder.": {
-  "tts": "/audio/de/tts/e1d9cb6e5f1d.mp3"
- },
- "drei": {
-  "tts": "/audio/de/tts/c1522f71d209.mp3"
- },
- "Das kostet drei Euro.": {
-  "tts": "/audio/de/tts/808a1f792b55.mp3"
- },
- "zehn": {
-  "tts": "/audio/de/tts/46b7caba9a59.mp3"
- },
- "Der Kurs hat zehn Teilnehmer.": {
-  "tts": "/audio/de/tts/2ef002274de8.mp3"
- },
- "zwölf": {
-  "tts": "/audio/de/tts/2843bfd45ed4.mp3"
- },
- "Es ist zwölf Uhr.": {
-  "tts": "/audio/de/tts/201378d7ea5d.mp3"
- },
- "zwanzig": {
-  "tts": "/audio/de/tts/8375bb3a08dd.mp3"
- },
- "Ich bin zwanzig Jahre alt.": {
-  "tts": "/audio/de/tts/da5fa7a04906.mp3"
- },
- "einundzwanzig": {
-  "tts": "/audio/de/tts/184015edfbc7.mp3"
- },
- "Bus einundzwanzig kommt gleich.": {
-  "tts": "/audio/de/tts/aa9f5ccd347c.mp3"
- },
- "hundert": {
-  "tts": "/audio/de/tts/d14d96519284.mp3"
- },
- "Das Buch hat hundert Seiten.": {
-  "tts": "/audio/de/tts/6d7a4c4233ef.mp3"
- },
- "vier": {
-  "tts": "/audio/de/tts/720b61fade31.mp3"
- },
- "Wir sind vier Personen.": {
-  "tts": "/audio/de/tts/23b99f10ca63.mp3"
- },
- "fünf": {
-  "tts": "/audio/de/tts/42b68400cee8.mp3"
- },
- "Das kostet fünf Euro.": {
-  "tts": "/audio/de/tts/ca84a8d38a32.mp3"
- },
- "sechs": {
-  "tts": "/audio/de/tts/1c10bde4489d.mp3"
- },
- "Ich stehe um sechs Uhr auf.": {
-  "tts": "/audio/de/tts/587be34758c9.mp3"
- },
- "sieben": {
-  "tts": "/audio/de/tts/5d6076ace375.mp3"
- },
- "Die Woche hat sieben Tage.": {
-  "tts": "/audio/de/tts/1073b73cde18.mp3"
- },
- "acht": {
-  "tts": "/audio/de/tts/b340e0822eb3.mp3"
- },
- "Der Kurs beginnt um acht.": {
-  "tts": "/audio/de/tts/e92282db0d2e.mp3"
- },
- "neun": {
-  "tts": "/audio/de/tts/eb1e6c4176d3.mp3"
- },
- "Mein Sohn ist neun Jahre alt.": {
-  "tts": "/audio/de/tts/9ee52b659d86.mp3"
- },
- "elf": {
-  "tts": "/audio/de/tts/e18fc7f34bf5.mp3"
- },
- "Im Team sind elf Spieler.": {
-  "tts": "/audio/de/tts/98ec9c51b2a1.mp3"
- },
- "dreizehn": {
-  "tts": "/audio/de/tts/a5fcd08e50e7.mp3"
- },
- "Sie ist dreizehn.": {
-  "tts": "/audio/de/tts/94b5c89093ea.mp3"
- },
- "vierzehn": {
-  "tts": "/audio/de/tts/b248966bf972.mp3"
- },
- "Der Kurs dauert vierzehn Tage.": {
-  "tts": "/audio/de/tts/87dbe82523a2.mp3"
- },
- "fünfzehn": {
-  "tts": "/audio/de/tts/f78e9c2bdef5.mp3"
- },
- "Der Bus kommt in fünfzehn Minuten.": {
-  "tts": "/audio/de/tts/ea43a2518aee.mp3"
- },
- "sechzehn": {
-  "tts": "/audio/de/tts/6c6850bfade3.mp3"
- },
- "Er ist sechzehn Jahre alt.": {
-  "tts": "/audio/de/tts/3699d6a24e9b.mp3"
- },
- "siebzehn": {
-  "tts": "/audio/de/tts/77961d765815.mp3"
- },
- "Bus siebzehn fährt zum Bahnhof.": {
-  "tts": "/audio/de/tts/bb25f3460d60.mp3"
- },
- "achtzehn": {
-  "tts": "/audio/de/tts/7e75d35856ad.mp3"
- },
- "Mit achtzehn darf man Auto fahren.": {
-  "tts": "/audio/de/tts/f0de10c3deab.mp3"
- },
- "neunzehn": {
-  "tts": "/audio/de/tts/1361a9b6fa52.mp3"
- },
- "Meine Schwester ist neunzehn.": {
-  "tts": "/audio/de/tts/f54ab81225e5.mp3"
- },
- "dreißig": {
-  "tts": "/audio/de/tts/4b15263011d0.mp3"
- },
- "Meine Mutter ist dreißig.": {
-  "tts": "/audio/de/tts/17537f12b207.mp3"
- },
- "vierzig": {
-  "tts": "/audio/de/tts/7089fdc0efff.mp3"
- },
- "Das Zimmer hat vierzig Quadratmeter.": {
-  "tts": "/audio/de/tts/1d9f1fe05763.mp3"
- },
- "fünfzig": {
-  "tts": "/audio/de/tts/ceddc9120d9b.mp3"
- },
- "Das kostet fünfzig Euro.": {
-  "tts": "/audio/de/tts/969abbe846e2.mp3"
- },
- "sechzig": {
-  "tts": "/audio/de/tts/80342eaeff3a.mp3"
- },
- "Mein Opa ist sechzig.": {
-  "tts": "/audio/de/tts/eb0b9e77d787.mp3"
- },
- "siebzig": {
-  "tts": "/audio/de/tts/835c96ca2bc6.mp3"
- },
- "Er wird siebzig.": {
-  "tts": "/audio/de/tts/162f9f7d5937.mp3"
- },
- "achtzig": {
-  "tts": "/audio/de/tts/583de1d06e38.mp3"
- },
- "Meine Oma ist achtzig.": {
-  "tts": "/audio/de/tts/a2c95c3d79cc.mp3"
- },
- "neunzig": {
-  "tts": "/audio/de/tts/980942ac2319.mp3"
- },
- "Das Buch hat neunzig Seiten.": {
-  "tts": "/audio/de/tts/c0b7b3227a90.mp3"
- },
- "tausend": {
-  "tts": "/audio/de/tts/804118a1a0d6.mp3"
- },
- "Das Auto kostet zehntausend Euro.": {
-  "tts": "/audio/de/tts/048a00c031b2.mp3"
- },
- "die Million": {
-  "tts": "/audio/de/tts/30af4677609c.mp3"
- },
- "Berlin hat fast vier Millionen Einwohner.": {
-  "tts": "/audio/de/tts/11b7b002684a.mp3"
- },
- "die Milliarde": {
-  "tts": "/audio/de/tts/3c58578441ca.mp3"
- },
- "Auf der Welt leben acht Milliarden Menschen.": {
-  "tts": "/audio/de/tts/40c89488d49f.mp3"
- },
- "erste": {
-  "tts": "/audio/de/tts/66910c5088cb.mp3"
- },
- "Das ist mein erster Tag.": {
-  "tts": "/audio/de/tts/41f5a2f77ee9.mp3"
- },
- "zweite": {
-  "tts": "/audio/de/tts/60c8402c81d1.mp3"
- },
- "Wir wohnen im zweiten Stock.": {
-  "tts": "/audio/de/tts/445c84f7bcf0.mp3"
- },
- "dritte": {
-  "tts": "/audio/de/tts/0b966efd28f1.mp3"
- },
- "Heute ist der dritte Mai.": {
-  "tts": "/audio/de/tts/eee97aa40734.mp3"
- },
- "vierte": {
-  "tts": "/audio/de/tts/68d1edcf05c3.mp3"
- },
- "Heute ist der vierte Juli.": {
-  "tts": "/audio/de/tts/ff97a65dbdae.mp3"
- },
- "der Euro": {
-  "tts": "/audio/de/tts/cab5bb46be24.mp3"
- },
- "Das kostet zehn Euro.": {
-  "tts": "/audio/de/tts/f8e4dc4a73fb.mp3"
- },
- "der Cent": {
-  "tts": "/audio/de/tts/cef25a7fb63a.mp3"
- },
- "Der Apfel kostet 50 Cent.": {
-  "tts": "/audio/de/tts/89191ee22aad.mp3"
- },
- "der Preis": {
-  "tts": "/audio/de/tts/0b6aea2d737f.mp3"
- },
- "Wie ist der Preis?": {
-  "tts": "/audio/de/tts/4422775c7955.mp3"
- },
- "kosten": {
-  "tts": "/audio/de/tts/7e59cf9cda57.mp3"
- },
- "Was kostet das?": {
-  "tts": "/audio/de/tts/e0fb729f7c1e.mp3"
- },
- "wie viel": {
-  "tts": "/audio/de/tts/5e174050d0b6.mp3"
- },
- "Wie viel kostet der Kaffee?": {
-  "tts": "/audio/de/tts/f0119cc99914.mp3"
- },
- "die Hälfte": {
-  "tts": "/audio/de/tts/f8c688f71e2a.mp3"
- },
- "Ich nehme die Hälfte.": {
-  "tts": "/audio/de/tts/283597dfe2ce.mp3"
- },
- "halb": {
-  "tts": "/audio/de/tts/2e9f10516046.mp3"
- },
- "Es ist halb acht.": {
-  "tts": "/audio/de/tts/3fef87b93caa.mp3"
- },
- "das Viertel": {
-  "tts": "/audio/de/tts/bb6c466706d2.mp3"
- },
- "Es ist Viertel nach drei.": {
-  "tts": "/audio/de/tts/b02bf77284b5.mp3"
- },
- "das Prozent": {
-  "tts": "/audio/de/tts/39f808b5ee2e.mp3"
- },
- "Heute gibt es 20 Prozent Rabatt.": {
-  "tts": "/audio/de/tts/e4053b66ac5e.mp3"
- },
- "die Nummer": {
-  "tts": "/audio/de/tts/cec652127815.mp3"
- },
- "Meine Nummer ist 0171 2345.": {
-  "tts": "/audio/de/tts/e5b85366bd0a.mp3"
- },
- "zählen": {
-  "tts": "/audio/de/tts/2cd479f01eae.mp3"
- },
- "Das Kind zählt bis zehn.": {
-  "tts": "/audio/de/tts/21b85a309659.mp3"
- },
  "der Montag": {
   "tts": "/audio/de/tts/9d0147bfd1a1.mp3"
  },
@@ -1185,7 +1248,7 @@
   "tts": "/audio/de/tts/043b3dd31ebc.mp3"
  },
  "Der Kurs ist am Dienstag.": {
-  "tts": "/audio/de/tts/862e23048ae0.mp3"
+  "tts": "/audio/de/tts/c378daaf03d8.mp3"
  },
  "der Mittwoch": {
   "tts": "/audio/de/tts/7ff4b0178fe6.mp3"
@@ -1212,10 +1275,10 @@
   "tts": "/audio/de/tts/f6926a8ee289.mp3"
  },
  "der Sonnabend": {
-  "tts": "/audio/de/tts/cfe4ee17c124.mp3"
+  "tts": "/audio/de/tts/5f17b0dd281a.mp3"
  },
  "Am Sonnabend ist der Markt offen.": {
-  "tts": "/audio/de/tts/2d974a2a06e3.mp3"
+  "tts": "/audio/de/tts/7f7dd8dd9a06.mp3"
  },
  "der Sonntag": {
   "tts": "/audio/de/tts/264774238dca.mp3"
@@ -1230,22 +1293,22 @@
   "tts": "/audio/de/tts/33334be07dd4.mp3"
  },
  "der Februar": {
-  "tts": "/audio/de/tts/9108e7334e9c.mp3"
+  "tts": "/audio/de/tts/6577e9e630ba.mp3"
  },
  "Mein Geburtstag ist im Februar.": {
-  "tts": "/audio/de/tts/6fff5d05f850.mp3"
+  "tts": "/audio/de/tts/1567f59835f3.mp3"
  },
  "der März": {
   "tts": "/audio/de/tts/7a1e8cbd036c.mp3"
  },
  "Im März beginnt der Kurs.": {
-  "tts": "/audio/de/tts/7d0ac939ea2d.mp3"
+  "tts": "/audio/de/tts/07f1116298e3.mp3"
  },
  "der April": {
-  "tts": "/audio/de/tts/0e42ac05c66d.mp3"
+  "tts": "/audio/de/tts/0a2a561ac59f.mp3"
  },
  "Im April regnet es oft.": {
-  "tts": "/audio/de/tts/6c715c7da18f.mp3"
+  "tts": "/audio/de/tts/6eac8a0ff789.mp3"
  },
  "der Mai": {
   "tts": "/audio/de/tts/9a1f03e3c03d.mp3"
@@ -1263,13 +1326,13 @@
   "tts": "/audio/de/tts/3b9e85bf58ad.mp3"
  },
  "Im Juli haben wir Ferien.": {
-  "tts": "/audio/de/tts/d88294a94e91.mp3"
+  "tts": "/audio/de/tts/045c4ac735d5.mp3"
  },
  "der August": {
-  "tts": "/audio/de/tts/c7b40350ead0.mp3"
+  "tts": "/audio/de/tts/ba4315603dca.mp3"
  },
  "Im August ist es heiß.": {
-  "tts": "/audio/de/tts/37688d586625.mp3"
+  "tts": "/audio/de/tts/a6f170b2f71c.mp3"
  },
  "der September": {
   "tts": "/audio/de/tts/4a7a18f183d1.mp3"
@@ -1338,7 +1401,7 @@
   "tts": "/audio/de/tts/d7ba423c6d76.mp3"
  },
  "Der Kurs dauert einen Monat.": {
-  "tts": "/audio/de/tts/a286363fa5d9.mp3"
+  "tts": "/audio/de/tts/d4f633ae5093.mp3"
  },
  "das Jahr": {
   "tts": "/audio/de/tts/4af9436c6a55.mp3"
@@ -1380,7 +1443,7 @@
   "tts": "/audio/de/tts/4395ba409109.mp3"
  },
  "Am Vormittag habe ich Kurs.": {
-  "tts": "/audio/de/tts/f073a8ad0ded.mp3"
+  "tts": "/audio/de/tts/14a60fe21386.mp3"
  },
  "der Mittag": {
   "tts": "/audio/de/tts/e2b61f8bdbfa.mp3"
@@ -1389,10 +1452,10 @@
   "tts": "/audio/de/tts/7f88a5996547.mp3"
  },
  "der Nachmittag": {
-  "tts": "/audio/de/tts/8d63d6e24394.mp3"
+  "tts": "/audio/de/tts/1e4e3752b707.mp3"
  },
  "Am Nachmittag spiele ich Fußball.": {
-  "tts": "/audio/de/tts/d7e45562a722.mp3"
+  "tts": "/audio/de/tts/5ddc265b6745.mp3"
  },
  "der Abend": {
   "tts": "/audio/de/tts/3ec3066c9e14.mp3"
@@ -1407,10 +1470,10 @@
   "tts": "/audio/de/tts/295531dca719.mp3"
  },
  "das Wochenende": {
-  "tts": "/audio/de/tts/3b18c58e4d3c.mp3"
+  "tts": "/audio/de/tts/d4dd17d623af.mp3"
  },
  "Was machst du am Wochenende?": {
-  "tts": "/audio/de/tts/68bac61f6acf.mp3"
+  "tts": "/audio/de/tts/a18b45af6412.mp3"
  },
  "der Wochentag": {
   "tts": "/audio/de/tts/8c7e745fb891.mp3"
@@ -1419,10 +1482,10 @@
   "tts": "/audio/de/tts/72cb747fc314.mp3"
  },
  "das Datum": {
-  "tts": "/audio/de/tts/4a55b05ca735.mp3"
+  "tts": "/audio/de/tts/314d77f94fd0.mp3"
  },
  "Welches Datum ist heute?": {
-  "tts": "/audio/de/tts/fa6fb4d21e56.mp3"
+  "tts": "/audio/de/tts/d32655782b25.mp3"
  },
  "der Termin": {
   "tts": "/audio/de/tts/7948ffc76406.mp3"
@@ -1623,10 +1686,10 @@
   "tts": "/audio/de/tts/c4a017464cd0.mp3"
  },
  "die Orange": {
-  "tts": "/audio/de/tts/a5db9af7f3a4.mp3"
+  "tts": "/audio/de/tts/ea3f3a506524.mp3"
  },
  "Eine Orange kostet 60 Cent.": {
-  "tts": "/audio/de/tts/3c51ded1f07f.mp3"
+  "tts": "/audio/de/tts/ee98ac8fa90c.mp3"
  },
  "die Tomate": {
   "tts": "/audio/de/tts/379591971835.mp3"
@@ -1653,10 +1716,10 @@
   "tts": "/audio/de/tts/a4fc23079fec.mp3"
  },
  "die Wurst": {
-  "tts": "/audio/de/tts/311b131760db.mp3"
+  "tts": "/audio/de/tts/c5a4eb7367c6.mp3"
  },
  "Die Wurst ist aus Berlin.": {
-  "tts": "/audio/de/tts/0a03b346829a.mp3"
+  "tts": "/audio/de/tts/688bd6b9cc09.mp3"
  },
  "die Butter": {
   "tts": "/audio/de/tts/885c486275ab.mp3"
@@ -1695,16 +1758,16 @@
   "tts": "/audio/de/tts/7f955f00858e.mp3"
  },
  "das Mittagessen": {
-  "tts": "/audio/de/tts/6ca6df20d0c2.mp3"
+  "tts": "/audio/de/tts/101869b80124.mp3"
  },
  "Das Mittagessen ist fertig.": {
-  "tts": "/audio/de/tts/109de3d73c78.mp3"
+  "tts": "/audio/de/tts/45c098d99301.mp3"
  },
  "das Abendessen": {
-  "tts": "/audio/de/tts/ae94e480ec20.mp3"
+  "tts": "/audio/de/tts/597e09e020c6.mp3"
  },
  "Zum Abendessen gibt es Suppe.": {
-  "tts": "/audio/de/tts/213a2e018e34.mp3"
+  "tts": "/audio/de/tts/f22a2082f9ac.mp3"
  },
  "das Restaurant": {
   "tts": "/audio/de/tts/e5771c33b4c2.mp3"
@@ -1743,10 +1806,10 @@
   "tts": "/audio/de/tts/ebfc09fb8760.mp3"
  },
  "die Speisekarte": {
-  "tts": "/audio/de/tts/2b2f7daca8b1.mp3"
+  "tts": "/audio/de/tts/3a3987b1199b.mp3"
  },
  "Die Speisekarte, bitte.": {
-  "tts": "/audio/de/tts/acbf9c0a0111.mp3"
+  "tts": "/audio/de/tts/ee6e1952f57e.mp3"
  },
  "die Rechnung": {
   "tts": "/audio/de/tts/d522a2f8ef63.mp3"
@@ -1761,10 +1824,10 @@
   "tts": "/audio/de/tts/a82bd6dc3141.mp3"
  },
  "der Durst": {
-  "tts": "/audio/de/tts/b1f91845152a.mp3"
+  "tts": "/audio/de/tts/8940e52cacc1.mp3"
  },
  "Hast du Durst?": {
-  "tts": "/audio/de/tts/6d30a63efe8b.mp3"
+  "tts": "/audio/de/tts/b8508c95c80c.mp3"
  },
  "lecker": {
   "tts": "/audio/de/tts/b1e1970cb2ad.mp3"
@@ -1815,10 +1878,10 @@
   "tts": "/audio/de/tts/4f4100f1ccdf.mp3"
  },
  "die Bäckerei": {
-  "tts": "/audio/de/tts/9f7a562477da.mp3"
+  "tts": "/audio/de/tts/9b3c1f6a2104.mp3"
  },
  "Die Bäckerei öffnet um sechs.": {
-  "tts": "/audio/de/tts/0d43cedff890.mp3"
+  "tts": "/audio/de/tts/ba205461952d.mp3"
  },
  "die Kasse": {
   "tts": "/audio/de/tts/6ea7d8d97d1c.mp3"
@@ -1935,10 +1998,10 @@
   "tts": "/audio/de/tts/036e1d10d855.mp3"
  },
  "das T-Shirt": {
-  "tts": "/audio/de/tts/52adc5a2ece6.mp3"
+  "tts": "/audio/de/tts/4eda448d825d.mp3"
  },
  "Das T-Shirt kostet zehn Euro.": {
-  "tts": "/audio/de/tts/1d1b9e1796f0.mp3"
+  "tts": "/audio/de/tts/c478c849642d.mp3"
  },
  "die Jacke": {
   "tts": "/audio/de/tts/7ee19ce7262a.mp3"
@@ -1971,10 +2034,10 @@
   "tts": "/audio/de/tts/0e6a38a3c7b7.mp3"
  },
  "der Pullover": {
-  "tts": "/audio/de/tts/6437b14f258c.mp3"
+  "tts": "/audio/de/tts/9f68410a91fb.mp3"
  },
  "Der Pullover ist warm.": {
-  "tts": "/audio/de/tts/34cb712ce2d9.mp3"
+  "tts": "/audio/de/tts/8209b3395d4a.mp3"
  },
  "die Größe": {
   "tts": "/audio/de/tts/40792ebb968a.mp3"
@@ -1992,7 +2055,7 @@
   "tts": "/audio/de/tts/a3ea9e8e50e6.mp3"
  },
  "Er verkauft sein Fahrrad.": {
-  "tts": "/audio/de/tts/8763f771a913.mp3"
+  "tts": "/audio/de/tts/185916ec6b41.mp3"
  },
  "brauchen": {
   "tts": "/audio/de/tts/29b2b87fe372.mp3"
@@ -2085,10 +2148,10 @@
   "tts": "/audio/de/tts/557ba536de44.mp3"
  },
  "das Schlafzimmer": {
-  "tts": "/audio/de/tts/43378065553f.mp3"
+  "tts": "/audio/de/tts/57fe10770ac0.mp3"
  },
  "Das Schlafzimmer ist ruhig.": {
-  "tts": "/audio/de/tts/74a8c4316e49.mp3"
+  "tts": "/audio/de/tts/367ba694859f.mp3"
  },
  "das Wohnzimmer": {
   "tts": "/audio/de/tts/20546d2f8607.mp3"
@@ -2109,10 +2172,10 @@
   "tts": "/audio/de/tts/176ebb9c2846.mp3"
  },
  "die Toilette": {
-  "tts": "/audio/de/tts/dc02ecc33f4c.mp3"
+  "tts": "/audio/de/tts/19842278de64.mp3"
  },
  "Wo ist die Toilette, bitte?": {
-  "tts": "/audio/de/tts/3864c9725034.mp3"
+  "tts": "/audio/de/tts/e032b5c6784c.mp3"
  },
  "das Fenster": {
   "tts": "/audio/de/tts/df6e3281dabc.mp3"
@@ -2163,10 +2226,10 @@
   "tts": "/audio/de/tts/59668c31067f.mp3"
  },
  "der Nachbar": {
-  "tts": "/audio/de/tts/32cc4c65f0ed.mp3"
+  "tts": "/audio/de/tts/d6de43948301.mp3"
  },
  "Mein Nachbar ist sehr nett.": {
-  "tts": "/audio/de/tts/fd268ae951a5.mp3"
+  "tts": "/audio/de/tts/9441d9f7e482.mp3"
  },
  "die Nachbarin": {
   "tts": "/audio/de/tts/6b279eaffdaa.mp3"
@@ -2226,7 +2289,7 @@
   "tts": "/audio/de/tts/e327b688cb9a.mp3"
  },
  "Die Waschmaschine ist im Keller.": {
-  "tts": "/audio/de/tts/82574a48e523.mp3"
+  "tts": "/audio/de/tts/f8b10ba89604.mp3"
  },
  "die Heizung": {
   "tts": "/audio/de/tts/948b9b4cad3d.mp3"
@@ -2241,10 +2304,10 @@
   "tts": "/audio/de/tts/de6a0128a6fa.mp3"
  },
  "der Quadratmeter": {
-  "tts": "/audio/de/tts/95cfc4df7e8d.mp3"
+  "tts": "/audio/de/tts/6c976317cf01.mp3"
  },
  "Die Wohnung hat 60 Quadratmeter.": {
-  "tts": "/audio/de/tts/6ca6929cf1be.mp3"
+  "tts": "/audio/de/tts/72f7f91d66fd.mp3"
  },
  "mieten": {
   "tts": "/audio/de/tts/f43938660437.mp3"
@@ -2277,7 +2340,7 @@
   "tts": "/audio/de/tts/00d12b80044f.mp3"
  },
  "dunkel": {
-  "tts": "/audio/de/tts/b01933a3ec2f.mp3"
+  "tts": "/audio/de/tts/5d943aecc421.mp3"
  },
  "Die Küche ist sehr dunkel.": {
   "tts": "/audio/de/tts/2352fd15d0ef.mp3"
@@ -2343,10 +2406,10 @@
   "tts": "/audio/de/tts/193f57d9f532.mp3"
  },
  "die Zigarette": {
-  "tts": "/audio/de/tts/6aa5ee683675.mp3"
+  "tts": "/audio/de/tts/c69a641db202.mp3"
  },
  "Er kauft Zigaretten am Kiosk.": {
-  "tts": "/audio/de/tts/c9ca7a4f8b86.mp3"
+  "tts": "/audio/de/tts/12eda5de07a2.mp3"
  },
  "riechen": {
   "tts": "/audio/de/tts/41bac0f523bc.mp3"
@@ -2382,7 +2445,7 @@
   "tts": "/audio/de/tts/6c04b2d143b1.mp3"
  },
  "Kannst du mein Fahrrad reparieren?": {
-  "tts": "/audio/de/tts/080d25488e9f.mp3"
+  "tts": "/audio/de/tts/1fc03bd37f28.mp3"
  },
  "die Reparatur": {
   "tts": "/audio/de/tts/f3e97cd09376.mp3"
@@ -2442,7 +2505,7 @@
   "tts": "/audio/de/tts/1427a67e9f21.mp3"
  },
  "Vielen Dank für die Einladung!": {
-  "tts": "/audio/de/tts/c47c198abfc8.mp3"
+  "tts": "/audio/de/tts/1814e4d7e7d7.mp3"
  },
  "empfehlen": {
   "tts": "/audio/de/tts/e68c53aea2bf.mp3"
@@ -2502,7 +2565,7 @@
   "tts": "/audio/de/tts/f9e49de22e75.mp3"
  },
  "Der Kurs endet im Juli.": {
-  "tts": "/audio/de/tts/6fe4324c9b2d.mp3"
+  "tts": "/audio/de/tts/89fbf8989257.mp3"
  },
  "vermieten": {
   "tts": "/audio/de/tts/b70a23c4b0ee.mp3"
@@ -2562,7 +2625,7 @@
   "tts": "/audio/de/tts/464f6f6f89b7.mp3"
  },
  "Das Hotel liegt in der Mitte der Stadt.": {
-  "tts": "/audio/de/tts/ddf5ef25f1f0.mp3"
+  "tts": "/audio/de/tts/1582742a7945.mp3"
  },
  "der Schluss": {
   "tts": "/audio/de/tts/cbe44b20f245.mp3"
@@ -2589,10 +2652,10 @@
   "tts": "/audio/de/tts/ff5ab313c4b5.mp3"
  },
  "die Ordnung": {
-  "tts": "/audio/de/tts/c1829e9fe8ce.mp3"
+  "tts": "/audio/de/tts/e0685de12669.mp3"
  },
  "Alles in Ordnung?": {
-  "tts": "/audio/de/tts/4b67aaf66a7a.mp3"
+  "tts": "/audio/de/tts/293ee89d0e82.mp3"
  },
  "der Plan": {
   "tts": "/audio/de/tts/53bf265ee49e.mp3"
@@ -2631,7 +2694,7 @@
   "tts": "/audio/de/tts/b24c3f7b7795.mp3"
  },
  "die Blume": {
-  "tts": "/audio/de/tts/3ace5f401e2c.mp3"
+  "tts": "/audio/de/tts/53246805572c.mp3"
  },
  "Ich kaufe Blumen für meine Mutter.": {
   "tts": "/audio/de/tts/786ab138c17d.mp3"
@@ -2661,10 +2724,10 @@
   "tts": "/audio/de/tts/c3dc776fc8f7.mp3"
  },
  "der Appetit": {
-  "tts": "/audio/de/tts/a82e3302792d.mp3"
+  "tts": "/audio/de/tts/db73f05fbae8.mp3"
  },
  "Guten Appetit!": {
-  "tts": "/audio/de/tts/7dae3889f898.mp3"
+  "tts": "/audio/de/tts/67494ee2485a.mp3"
  },
  "die Birne": {
   "tts": "/audio/de/tts/72c5f14df30e.mp3"
@@ -2685,16 +2748,16 @@
   "tts": "/audio/de/tts/e4b0b70db425.mp3"
  },
  "das Apartment": {
-  "tts": "/audio/de/tts/bbf595524aa1.mp3"
+  "tts": "/audio/de/tts/7f925121991b.mp3"
  },
  "Das Apartment hat ein Zimmer und eine Küche.": {
-  "tts": "/audio/de/tts/9abef85d8a47.mp3"
+  "tts": "/audio/de/tts/2d11e3e1139f.mp3"
  },
  "der Raum": {
   "tts": "/audio/de/tts/ef8f0b2cdde4.mp3"
  },
  "Der Kurs ist in Raum 12.": {
-  "tts": "/audio/de/tts/e51fafd48731.mp3"
+  "tts": "/audio/de/tts/cd903a5e22b2.mp3"
  },
  "der Stock": {
   "tts": "/audio/de/tts/3e956bcb7173.mp3"
@@ -2715,10 +2778,10 @@
   "tts": "/audio/de/tts/3fa4f430ed6f.mp3"
  },
  "das Fax": {
-  "tts": "/audio/de/tts/766da0883037.mp3"
+  "tts": "/audio/de/tts/27d0552ad975.mp3"
  },
  "Schicken Sie mir bitte ein Fax.": {
-  "tts": "/audio/de/tts/1cae490c45c3.mp3"
+  "tts": "/audio/de/tts/3ba89b4726f3.mp3"
  },
  "die CD": {
   "tts": "/audio/de/tts/24b6a5c9dd00.mp3"
@@ -2736,7 +2799,7 @@
   "tts": "/audio/de/tts/e2e13ebaf0c2.mp3"
  },
  "Ich lese die Anzeigen in der Zeitung.": {
-  "tts": "/audio/de/tts/18f354363e19.mp3"
+  "tts": "/audio/de/tts/3325f809b666.mp3"
  },
  "die Aussage": {
   "tts": "/audio/de/tts/0d970b7d63a2.mp3"
@@ -2760,22 +2823,22 @@
   "tts": "/audio/de/tts/9f54cd6754f7.mp3"
  },
  "die U-Bahn": {
-  "tts": "/audio/de/tts/108db0af8d0b.mp3"
+  "tts": "/audio/de/tts/655998043709.mp3"
  },
  "Ich fahre mit der U-Bahn.": {
-  "tts": "/audio/de/tts/1b278c553114.mp3"
+  "tts": "/audio/de/tts/4ff6841131d8.mp3"
  },
  "die S-Bahn": {
-  "tts": "/audio/de/tts/011a928fe6db.mp3"
+  "tts": "/audio/de/tts/85237c5682a3.mp3"
  },
  "Die S-Bahn fährt zum Flughafen.": {
-  "tts": "/audio/de/tts/a54ab132a2cd.mp3"
+  "tts": "/audio/de/tts/ee079e1c3499.mp3"
  },
  "die Straßenbahn": {
-  "tts": "/audio/de/tts/7e110f2bcae3.mp3"
+  "tts": "/audio/de/tts/8d429b72cc24.mp3"
  },
  "Die Straßenbahn ist voll.": {
-  "tts": "/audio/de/tts/527c17745e2d.mp3"
+  "tts": "/audio/de/tts/f3c8fbcbc4e0.mp3"
  },
  "das Taxi": {
   "tts": "/audio/de/tts/264eab1d08e1.mp3"
@@ -2790,16 +2853,16 @@
   "tts": "/audio/de/tts/f1e1e6181a78.mp3"
  },
  "das Fahrrad": {
-  "tts": "/audio/de/tts/998c9034a966.mp3"
+  "tts": "/audio/de/tts/71aa5fc00b91.mp3"
  },
  "Ich fahre mit dem Fahrrad zur Arbeit.": {
-  "tts": "/audio/de/tts/44f88ca3437a.mp3"
+  "tts": "/audio/de/tts/999b7170b171.mp3"
  },
  "die Haltestelle": {
-  "tts": "/audio/de/tts/ae25d760a0a5.mp3"
+  "tts": "/audio/de/tts/d6eac5dcf97e.mp3"
  },
  "Wo ist die Haltestelle?": {
-  "tts": "/audio/de/tts/1b675a25fb99.mp3"
+  "tts": "/audio/de/tts/11716ab374df.mp3"
  },
  "die Fahrkarte": {
   "tts": "/audio/de/tts/60f95d2dc740.mp3"
@@ -2880,10 +2943,10 @@
   "tts": "/audio/de/tts/d855f7f43f0b.mp3"
  },
  "das Rathaus": {
-  "tts": "/audio/de/tts/a342c024ee7b.mp3"
+  "tts": "/audio/de/tts/17bae3391845.mp3"
  },
  "Das Rathaus ist im Zentrum.": {
-  "tts": "/audio/de/tts/66b8eef314eb.mp3"
+  "tts": "/audio/de/tts/8c823ed53f03.mp3"
  },
  "die Polizei": {
   "tts": "/audio/de/tts/c143b3e301eb.mp3"
@@ -2895,7 +2958,7 @@
   "tts": "/audio/de/tts/35977fc239f3.mp3"
  },
  "Das Hotel liegt im Zentrum.": {
-  "tts": "/audio/de/tts/50ba4a5c38a4.mp3"
+  "tts": "/audio/de/tts/23ebfb2e6f20.mp3"
  },
  "die Ecke": {
   "tts": "/audio/de/tts/b6cf96388789.mp3"
@@ -2982,10 +3045,10 @@
   "tts": "/audio/de/tts/788def2bc306.mp3"
  },
  "geradeaus": {
-  "tts": "/audio/de/tts/b935511ae90a.mp3"
+  "tts": "/audio/de/tts/b5a57a6c48c3.mp3"
  },
  "Gehen Sie immer geradeaus.": {
-  "tts": "/audio/de/tts/e4107ae3c500.mp3"
+  "tts": "/audio/de/tts/a3c73a47575a.mp3"
  },
  "hier": {
   "tts": "/audio/de/tts/c7c6f5332b3e.mp3"
@@ -2997,7 +3060,7 @@
   "tts": "/audio/de/tts/137068969dd0.mp3"
  },
  "Dort ist die Haltestelle.": {
-  "tts": "/audio/de/tts/a47672f8e814.mp3"
+  "tts": "/audio/de/tts/fe371704519b.mp3"
  },
  "weit": {
   "tts": "/audio/de/tts/110fceb4b2ba.mp3"
@@ -3021,7 +3084,7 @@
   "tts": "/audio/de/tts/7488152b9b79.mp3"
  },
  "Im August mache ich Urlaub.": {
-  "tts": "/audio/de/tts/621d3395eba9.mp3"
+  "tts": "/audio/de/tts/41a94aef091e.mp3"
  },
  "der Norden": {
   "tts": "/audio/de/tts/80fc0ec4e0c2.mp3"
@@ -3048,22 +3111,22 @@
   "tts": "/audio/de/tts/0fcc260ad42d.mp3"
  },
  "die Ferien": {
-  "tts": "/audio/de/tts/4ee99a4d4f16.mp3"
+  "tts": "/audio/de/tts/1cb6a0971c5d.mp3"
  },
  "Die Ferien beginnen im Juli.": {
-  "tts": "/audio/de/tts/e62200fe290b.mp3"
+  "tts": "/audio/de/tts/b6eff6c71c95.mp3"
  },
  "das Hotel": {
-  "tts": "/audio/de/tts/899aec066947.mp3"
+  "tts": "/audio/de/tts/970cce84cfef.mp3"
  },
  "Das Hotel ist sehr schön.": {
-  "tts": "/audio/de/tts/f428e0293ebb.mp3"
+  "tts": "/audio/de/tts/31caec28acc8.mp3"
  },
  "das Einzelzimmer": {
-  "tts": "/audio/de/tts/ed19a87db64b.mp3"
+  "tts": "/audio/de/tts/382f06a03866.mp3"
  },
  "Ich möchte ein Einzelzimmer.": {
-  "tts": "/audio/de/tts/427d3f4a1d06.mp3"
+  "tts": "/audio/de/tts/9d46774588b1.mp3"
  },
  "das Doppelzimmer": {
   "tts": "/audio/de/tts/ffb1564c7b54.mp3"
@@ -3156,10 +3219,10 @@
   "tts": "/audio/de/tts/5bf98eba0944.mp3"
  },
  "der Stadtplan": {
-  "tts": "/audio/de/tts/e8017b41a9cd.mp3"
+  "tts": "/audio/de/tts/fe767364da0d.mp3"
  },
  "Haben Sie einen Stadtplan?": {
-  "tts": "/audio/de/tts/5c30a50adea2.mp3"
+  "tts": "/audio/de/tts/50c265b8ccf6.mp3"
  },
  "die Reservierung": {
   "tts": "/audio/de/tts/1f7ef8cb7de2.mp3"
@@ -3183,7 +3246,7 @@
   "tts": "/audio/de/tts/e09ba066d7b9.mp3"
  },
  "Ich buche ein Hotel.": {
-  "tts": "/audio/de/tts/9c199af1e068.mp3"
+  "tts": "/audio/de/tts/415709beace7.mp3"
  },
  "reservieren": {
   "tts": "/audio/de/tts/17b9b15a1c3e.mp3"
@@ -3237,7 +3300,7 @@
   "tts": "/audio/de/tts/0d0c7f0d46d9.mp3"
  },
  "Die Haltestelle ist 100 Meter weiter.": {
-  "tts": "/audio/de/tts/7258944199b2.mp3"
+  "tts": "/audio/de/tts/a88d0016cced.mp3"
  },
  "der Zentimeter": {
   "tts": "/audio/de/tts/15b8b67fa16c.mp3"
@@ -3264,10 +3327,10 @@
   "tts": "/audio/de/tts/5d070be60021.mp3"
  },
  "der Bahnsteig": {
-  "tts": "/audio/de/tts/a97f2ffd29e3.mp3"
+  "tts": "/audio/de/tts/23c09e891f97.mp3"
  },
  "Der Zug fährt von Bahnsteig 4 ab.": {
-  "tts": "/audio/de/tts/6e26e81b0077.mp3"
+  "tts": "/audio/de/tts/c19d07536b00.mp3"
  },
  "der Anschluss": {
   "tts": "/audio/de/tts/9dd6f412ab54.mp3"
@@ -3276,10 +3339,10 @@
   "tts": "/audio/de/tts/a58fb8e6b7cc.mp3"
  },
  "die Durchsage": {
-  "tts": "/audio/de/tts/d28849727395.mp3"
+  "tts": "/audio/de/tts/a5e1ef66ba4c.mp3"
  },
  "Hören Sie die Durchsage.": {
-  "tts": "/audio/de/tts/9c36d29b999c.mp3"
+  "tts": "/audio/de/tts/2fd4d8ead052.mp3"
  },
  "die Ansage": {
   "tts": "/audio/de/tts/ef06ca4454ed.mp3"
@@ -3288,10 +3351,10 @@
   "tts": "/audio/de/tts/97139f5eadd8.mp3"
  },
  "der Anrufbeantworter": {
-  "tts": "/audio/de/tts/f58eb2541839.mp3"
+  "tts": "/audio/de/tts/d412aabc0f73.mp3"
  },
  "Sprechen Sie bitte auf den Anrufbeantworter.": {
-  "tts": "/audio/de/tts/7867b1c8e3da.mp3"
+  "tts": "/audio/de/tts/def351810b22.mp3"
  },
  "die Vorwahl": {
   "tts": "/audio/de/tts/d1bb39b7c24f.mp3"
@@ -3339,7 +3402,7 @@
   "tts": "/audio/de/tts/aae921c30b2a.mp3"
  },
  "Der Fahrer wartet vor dem Hotel.": {
-  "tts": "/audio/de/tts/6da90c052bf4.mp3"
+  "tts": "/audio/de/tts/d734f18e2e04.mp3"
  },
  "der Lkw": {
   "tts": "/audio/de/tts/95e8b73bf0c7.mp3"
@@ -3354,28 +3417,28 @@
   "tts": "/audio/de/tts/2c2618b7164c.mp3"
  },
  "das Reisebüro": {
-  "tts": "/audio/de/tts/a7af708320ff.mp3"
+  "tts": "/audio/de/tts/a54815be7c98.mp3"
  },
  "Wir buchen die Reise im Reisebüro.": {
-  "tts": "/audio/de/tts/5d0b42c63b10.mp3"
+  "tts": "/audio/de/tts/56d9b50db802.mp3"
  },
  "der Reiseführer": {
-  "tts": "/audio/de/tts/e5757407af63.mp3"
+  "tts": "/audio/de/tts/549699df704c.mp3"
  },
  "Der Reiseführer zeigt uns die Stadt.": {
-  "tts": "/audio/de/tts/a6367fe13f5d.mp3"
+  "tts": "/audio/de/tts/71941e112a27.mp3"
  },
  "übernachten": {
   "tts": "/audio/de/tts/611765132ebd.mp3"
  },
  "Wir übernachten in einem Hotel.": {
-  "tts": "/audio/de/tts/024016bf2134.mp3"
+  "tts": "/audio/de/tts/0fe21f4918b8.mp3"
  },
  "die Halbpension": {
-  "tts": "/audio/de/tts/397bc5e6a4ef.mp3"
+  "tts": "/audio/de/tts/24aead736b8e.mp3"
  },
  "Das Zimmer mit Halbpension kostet 80 Euro.": {
-  "tts": "/audio/de/tts/1599ad3a8e8b.mp3"
+  "tts": "/audio/de/tts/d9a5fb04ca87.mp3"
  },
  "der Eintritt": {
   "tts": "/audio/de/tts/ee8e4c558d51.mp3"
@@ -3414,10 +3477,10 @@
   "tts": "/audio/de/tts/d53c41530a7d.mp3"
  },
  "der Kiosk": {
-  "tts": "/audio/de/tts/37b0f701ab77.mp3"
+  "tts": "/audio/de/tts/55fca40adbdc.mp3"
  },
  "Die Zeitung kaufe ich am Kiosk.": {
-  "tts": "/audio/de/tts/abbc1918a4a8.mp3"
+  "tts": "/audio/de/tts/980ce09fd624.mp3"
  },
  "drücken": {
   "tts": "/audio/de/tts/ab307a0d9d6a.mp3"
@@ -3492,7 +3555,7 @@
   "tts": "/audio/de/tts/a71a9c12ed00.mp3"
  },
  "der Hals": {
-  "tts": "/audio/de/tts/1624d3170cef.mp3"
+  "tts": "/audio/de/tts/53891c4d5f68.mp3"
  },
  "Ich habe Halsschmerzen.": {
   "tts": "/audio/de/tts/06957812da9b.mp3"
@@ -3567,10 +3630,10 @@
   "tts": "/audio/de/tts/5ee3e1c14c33.mp3"
  },
  "das Krankenhaus": {
-  "tts": "/audio/de/tts/b70c74e7bc10.mp3"
+  "tts": "/audio/de/tts/46351881152a.mp3"
  },
  "Er liegt im Krankenhaus.": {
-  "tts": "/audio/de/tts/9b5acaa269cd.mp3"
+  "tts": "/audio/de/tts/acdfa25619b6.mp3"
  },
  "die Apotheke": {
   "tts": "/audio/de/tts/6c32dd6f4d48.mp3"
@@ -3585,10 +3648,10 @@
   "tts": "/audio/de/tts/8c8ea93ff7f4.mp3"
  },
  "die Tablette": {
-  "tts": "/audio/de/tts/cbd6caae448d.mp3"
+  "tts": "/audio/de/tts/715498ad7950.mp3"
  },
  "Ich nehme eine Tablette.": {
-  "tts": "/audio/de/tts/cb98b7aec5d2.mp3"
+  "tts": "/audio/de/tts/afb304d3cd06.mp3"
  },
  "der Schmerz": {
   "tts": "/audio/de/tts/c84842a28f9d.mp3"
@@ -3657,10 +3720,10 @@
   "tts": "/audio/de/tts/bc65f5c1c1da.mp3"
  },
  "der Job": {
-  "tts": "/audio/de/tts/2ac766150fc2.mp3"
+  "tts": "/audio/de/tts/4d80141a4041.mp3"
  },
  "Ich suche einen neuen Job.": {
-  "tts": "/audio/de/tts/b00d9f78e19e.mp3"
+  "tts": "/audio/de/tts/ffd7fbaf04da.mp3"
  },
  "die Firma": {
   "tts": "/audio/de/tts/05d749ac1f04.mp3"
@@ -3669,10 +3732,10 @@
   "tts": "/audio/de/tts/ba583f47631e.mp3"
  },
  "das Büro": {
-  "tts": "/audio/de/tts/5f41efb67ed3.mp3"
+  "tts": "/audio/de/tts/5779e0475539.mp3"
  },
  "Ich arbeite im Büro.": {
-  "tts": "/audio/de/tts/24eaec836056.mp3"
+  "tts": "/audio/de/tts/7bd33bf31465.mp3"
  },
  "die Fabrik": {
   "tts": "/audio/de/tts/b039bde401c7.mp3"
@@ -3711,10 +3774,10 @@
   "tts": "/audio/de/tts/f9e579f235af.mp3"
  },
  "die Chefin": {
-  "tts": "/audio/de/tts/33a48275bd1f.mp3"
+  "tts": "/audio/de/tts/3df262760171.mp3"
  },
  "Die Chefin hat eine Besprechung.": {
-  "tts": "/audio/de/tts/0eb46ab267a2.mp3"
+  "tts": "/audio/de/tts/feb9f826ebdb.mp3"
  },
  "der Computer": {
   "tts": "/audio/de/tts/24ed2f46c17c.mp3"
@@ -3735,10 +3798,10 @@
   "tts": "/audio/de/tts/260a6b1fd95d.mp3"
  },
  "der Feierabend": {
-  "tts": "/audio/de/tts/34cdea3c827c.mp3"
+  "tts": "/audio/de/tts/3110ccd4ddd6.mp3"
  },
  "Um fünf habe ich Feierabend.": {
-  "tts": "/audio/de/tts/96be98b6c6a7.mp3"
+  "tts": "/audio/de/tts/adaeb78403ab.mp3"
  },
  "die Besprechung": {
   "tts": "/audio/de/tts/a1979e35c9ee.mp3"
@@ -3765,22 +3828,22 @@
   "tts": "/audio/de/tts/c3cf6fb403e5.mp3"
  },
  "der Ingenieur": {
-  "tts": "/audio/de/tts/6b829e48b094.mp3"
+  "tts": "/audio/de/tts/b0772acbeafe.mp3"
  },
  "Mein Bruder ist Ingenieur.": {
-  "tts": "/audio/de/tts/fa94fc1e0948.mp3"
+  "tts": "/audio/de/tts/2694b8092b6b.mp3"
  },
  "die Krankenschwester": {
-  "tts": "/audio/de/tts/9a269627c50b.mp3"
+  "tts": "/audio/de/tts/7271777f9aac.mp3"
  },
  "Sie ist Krankenschwester.": {
-  "tts": "/audio/de/tts/ea5a038db8b4.mp3"
+  "tts": "/audio/de/tts/414b1f74fe08.mp3"
  },
  "der Krankenpfleger": {
-  "tts": "/audio/de/tts/8d5fcff36d5f.mp3"
+  "tts": "/audio/de/tts/05fa4ede0c3a.mp3"
  },
  "Er arbeitet als Krankenpfleger.": {
-  "tts": "/audio/de/tts/0cb9d77e8d39.mp3"
+  "tts": "/audio/de/tts/2144fca3d1ca.mp3"
  },
  "der Kellner": {
   "tts": "/audio/de/tts/8df46a9a69a6.mp3"
@@ -3795,10 +3858,10 @@
   "tts": "/audio/de/tts/4f39f4851ee4.mp3"
  },
  "der Mechaniker": {
-  "tts": "/audio/de/tts/83c8c52de018.mp3"
+  "tts": "/audio/de/tts/d295f92f2f0f.mp3"
  },
  "Der Mechaniker repariert das Auto.": {
-  "tts": "/audio/de/tts/917a2a1e8e41.mp3"
+  "tts": "/audio/de/tts/ee90ba5d97f7.mp3"
  },
  "der Friseur": {
   "tts": "/audio/de/tts/e09a48093911.mp3"
@@ -3951,7 +4014,7 @@
   "tts": "/audio/de/tts/8b652b61b7a4.mp3"
  },
  "der Kurs": {
-  "tts": "/audio/de/tts/4baf40fa29d0.mp3"
+  "tts": "/audio/de/tts/0e8e95f0b9ad.mp3"
  },
  "Der Deutschkurs beginnt im März.": {
   "tts": "/audio/de/tts/7cc96c04bcdd.mp3"
@@ -3963,10 +4026,10 @@
   "tts": "/audio/de/tts/c6688690e128.mp3"
  },
  "der Unterricht": {
-  "tts": "/audio/de/tts/82c5a4801a85.mp3"
+  "tts": "/audio/de/tts/71a9818d546d.mp3"
  },
  "Der Unterricht beginnt um acht.": {
-  "tts": "/audio/de/tts/aaee8895f85f.mp3"
+  "tts": "/audio/de/tts/b8791ed18cbe.mp3"
  },
  "die Hausaufgabe": {
   "tts": "/audio/de/tts/c0a73d9795c9.mp3"
@@ -3975,10 +4038,10 @@
   "tts": "/audio/de/tts/ffbc7789eccf.mp3"
  },
  "das Wörterbuch": {
-  "tts": "/audio/de/tts/1311875750e2.mp3"
+  "tts": "/audio/de/tts/adc0b7e0c4e9.mp3"
  },
  "Ich brauche ein Wörterbuch.": {
-  "tts": "/audio/de/tts/74c29c19892f.mp3"
+  "tts": "/audio/de/tts/2d883ced4e7f.mp3"
  },
  "die Seite": {
   "tts": "/audio/de/tts/6132f361d9a8.mp3"
@@ -4089,10 +4152,10 @@
   "tts": "/audio/de/tts/cb7711a6bb3c.mp3"
  },
  "das Ergebnis": {
-  "tts": "/audio/de/tts/2857f9e721f1.mp3"
+  "tts": "/audio/de/tts/1faaff027090.mp3"
  },
  "Das Ergebnis kommt in zwei Wochen.": {
-  "tts": "/audio/de/tts/61493b2324b6.mp3"
+  "tts": "/audio/de/tts/2577dc119f73.mp3"
  },
  "der Test": {
   "tts": "/audio/de/tts/c0a346c3565b.mp3"
@@ -4122,10 +4185,10 @@
   "tts": "/audio/de/tts/f992e7def204.mp3"
  },
  "der Bleistift": {
-  "tts": "/audio/de/tts/b089649c45bc.mp3"
+  "tts": "/audio/de/tts/3f9f46dd9509.mp3"
  },
  "Schreiben Sie bitte mit Bleistift.": {
-  "tts": "/audio/de/tts/f8f87f880ca0.mp3"
+  "tts": "/audio/de/tts/90bc6a7dce77.mp3"
  },
  "das Papier": {
   "tts": "/audio/de/tts/0b017f0d5cad.mp3"
@@ -4158,10 +4221,10 @@
   "tts": "/audio/de/tts/da982cd9512e.mp3"
  },
  "der Fußball": {
-  "tts": "/audio/de/tts/771e0046de5a.mp3"
+  "tts": "/audio/de/tts/909b444f2dc3.mp3"
  },
  "Am Samstag spielen wir Fußball.": {
-  "tts": "/audio/de/tts/9654f293d2fb.mp3"
+  "tts": "/audio/de/tts/d7717c343fe2.mp3"
  },
  "der Ball": {
   "tts": "/audio/de/tts/1760df836c2e.mp3"
@@ -4194,10 +4257,10 @@
   "tts": "/audio/de/tts/203759444628.mp3"
  },
  "die Party": {
-  "tts": "/audio/de/tts/8dd404936578.mp3"
+  "tts": "/audio/de/tts/c304f37de80d.mp3"
  },
  "Kommst du zu meiner Party?": {
-  "tts": "/audio/de/tts/c30b9f21a8cc.mp3"
+  "tts": "/audio/de/tts/1190bf21c78c.mp3"
  },
  "das Spiel": {
   "tts": "/audio/de/tts/bebdac7bb51c.mp3"
@@ -4206,10 +4269,10 @@
   "tts": "/audio/de/tts/2c6dd4e8cc5c.mp3"
  },
  "die Zeitung": {
-  "tts": "/audio/de/tts/b0a5ed14b2c8.mp3"
+  "tts": "/audio/de/tts/c71e6dffc370.mp3"
  },
  "Opa liest jeden Morgen die Zeitung.": {
-  "tts": "/audio/de/tts/9a96e5ef12cc.mp3"
+  "tts": "/audio/de/tts/16fa2a02795a.mp3"
  },
  "der Fernseher": {
   "tts": "/audio/de/tts/36c9e9e2841b.mp3"
@@ -4218,10 +4281,10 @@
   "tts": "/audio/de/tts/0523718c0d34.mp3"
  },
  "der Spaziergang": {
-  "tts": "/audio/de/tts/d9cbf1520538.mp3"
+  "tts": "/audio/de/tts/cf4b93410430.mp3"
  },
  "Wir machen einen Spaziergang.": {
-  "tts": "/audio/de/tts/6b53fff6cc4e.mp3"
+  "tts": "/audio/de/tts/bda9f2d2507b.mp3"
  },
  "der Ausflug": {
   "tts": "/audio/de/tts/6306b8b40f37.mp3"
@@ -4239,7 +4302,7 @@
   "tts": "/audio/de/tts/af99ba7370a9.mp3"
  },
  "Ich spiele in einem Verein.": {
-  "tts": "/audio/de/tts/e1209d9801b7.mp3"
+  "tts": "/audio/de/tts/9235e5c40502.mp3"
  },
  "die Gitarre": {
   "tts": "/audio/de/tts/218ee06a3477.mp3"
@@ -4365,16 +4428,16 @@
   "tts": "/audio/de/tts/8919c96b4708.mp3"
  },
  "die Nachricht": {
-  "tts": "/audio/de/tts/8e86a62fdcc3.mp3"
+  "tts": "/audio/de/tts/26c73c05fcf4.mp3"
  },
  "Ich schicke dir eine Nachricht.": {
-  "tts": "/audio/de/tts/1f94f7251168.mp3"
+  "tts": "/audio/de/tts/90b238320c29.mp3"
  },
  "die E-Mail": {
-  "tts": "/audio/de/tts/fc6b6f40e63d.mp3"
+  "tts": "/audio/de/tts/347da90399f9.mp3"
  },
  "Ich schreibe eine E-Mail.": {
-  "tts": "/audio/de/tts/ba2457f13005.mp3"
+  "tts": "/audio/de/tts/ba8390b35d2d.mp3"
  },
  "der Brief": {
   "tts": "/audio/de/tts/5f825c7e51c7.mp3"
@@ -4401,10 +4464,10 @@
   "tts": "/audio/de/tts/1a35d6552e99.mp3"
  },
  "der Absender": {
-  "tts": "/audio/de/tts/df5dcda9c808.mp3"
+  "tts": "/audio/de/tts/47cb2dbed983.mp3"
  },
  "Der Absender steht oben links.": {
-  "tts": "/audio/de/tts/04644ea25d82.mp3"
+  "tts": "/audio/de/tts/6d27c8419ea9.mp3"
  },
  "der Empfänger": {
   "tts": "/audio/de/tts/a7ae08bc58c2.mp3"
@@ -4527,7 +4590,7 @@
   "tts": "/audio/de/tts/05ed7a618bef.mp3"
  },
  "kaputt": {
-  "tts": "/audio/de/tts/bdd46e06953d.mp3"
+  "tts": "/audio/de/tts/ce52a0cf40bf.mp3"
  },
  "Der Drucker ist kaputt.": {
   "tts": "/audio/de/tts/303c77acd3a1.mp3"
@@ -4581,10 +4644,10 @@
   "tts": "/audio/de/tts/821a1c35a930.mp3"
  },
  "die Temperatur": {
-  "tts": "/audio/de/tts/4141927b9fc0.mp3"
+  "tts": "/audio/de/tts/504977cfa4c1.mp3"
  },
  "Die Temperatur ist heute hoch.": {
-  "tts": "/audio/de/tts/d507d0db649d.mp3"
+  "tts": "/audio/de/tts/cea410b69b87.mp3"
  },
  "der Grad": {
   "tts": "/audio/de/tts/3cbb867caebf.mp3"
@@ -4593,7 +4656,7 @@
   "tts": "/audio/de/tts/f765f82eb165.mp3"
  },
  "regnen": {
-  "tts": "/audio/de/tts/062d1ff57c23.mp3"
+  "tts": "/audio/de/tts/0f4cb35933d0.mp3"
  },
  "Es regnet seit gestern.": {
   "tts": "/audio/de/tts/63e038e4ad88.mp3"
@@ -4698,10 +4761,10 @@
   "tts": "/audio/de/tts/229d3d1c49a1.mp3"
  },
  "orange": {
-  "tts": "/audio/de/tts/5869df4f01c4.mp3"
+  "tts": "/audio/de/tts/9d2bbd3cae12.mp3"
  },
  "Die Orange ist orange.": {
-  "tts": "/audio/de/tts/a5c9562a8d1c.mp3"
+  "tts": "/audio/de/tts/a89ed38ca87b.mp3"
  },
  "rosa": {
   "tts": "/audio/de/tts/2a72ea7b9a69.mp3"
@@ -4740,7 +4803,7 @@
   "tts": "/audio/de/tts/f0e3593f564b.mp3"
  },
  "kurz": {
-  "tts": "/audio/de/tts/31112004afdf.mp3"
+  "tts": "/audio/de/tts/e159488e8991.mp3"
  },
  "Die Pause ist kurz.": {
   "tts": "/audio/de/tts/ac3e5e357510.mp3"
@@ -4839,7 +4902,7 @@
   "tts": "/audio/de/tts/34399ef81b6a.mp3"
  },
  "wollen": {
-  "tts": "/audio/de/tts/cf14e7266caa.mp3"
+  "tts": "/audio/de/tts/e304f8d9e0c5.mp3"
  },
  "Wir wollen nach Berlin fahren.": {
   "tts": "/audio/de/tts/2c6e09297026.mp3"
@@ -4851,7 +4914,7 @@
   "tts": "/audio/de/tts/2f0d26723598.mp3"
  },
  "sollen": {
-  "tts": "/audio/de/tts/798a04ee81b2.mp3"
+  "tts": "/audio/de/tts/e588e2a99605.mp3"
  },
  "Der Arzt sagt, ich soll viel trinken.": {
   "tts": "/audio/de/tts/511c0bbc092c.mp3"
@@ -4863,7 +4926,7 @@
   "tts": "/audio/de/tts/f6b7236bf17d.mp3"
  },
  "werden": {
-  "tts": "/audio/de/tts/55d6e3935c0f.mp3"
+  "tts": "/audio/de/tts/fa86cdaa2054.mp3"
  },
  "Er wird Arzt.": {
   "tts": "/audio/de/tts/18400295c11c.mp3"
@@ -4956,10 +5019,10 @@
   "tts": "/audio/de/tts/daa80adf6a8b.mp3"
  },
  "zumachen": {
-  "tts": "/audio/de/tts/58c36929ca7f.mp3"
+  "tts": "/audio/de/tts/56b9b7b6667a.mp3"
  },
  "Ich will das Fenster zumachen.": {
-  "tts": "/audio/de/tts/e317f946b071.mp3"
+  "tts": "/audio/de/tts/08bc260c7153.mp3"
  },
  "aufstehen": {
   "tts": "/audio/de/tts/fe173e70ea4d.mp3"
@@ -5001,10 +5064,10 @@
   "tts": "/audio/de/tts/5fd8ac704f55.mp3"
  },
  "Das Fahrrad gehört mir.": {
-  "tts": "/audio/de/tts/e5deee9f81db.mp3"
+  "tts": "/audio/de/tts/932809313654.mp3"
  },
  "heiraten": {
-  "tts": "/audio/de/tts/6a322dde9e1a.mp3"
+  "tts": "/audio/de/tts/236ac03e3a31.mp3"
  },
  "Sie heiraten im Juni.": {
   "tts": "/audio/de/tts/f7386b819fe2.mp3"
@@ -5013,7 +5076,7 @@
   "tts": "/audio/de/tts/f26ccd72aa85.mp3"
  },
  "Der Kurs beginnt um neun.": {
-  "tts": "/audio/de/tts/66541ae781b0.mp3"
+  "tts": "/audio/de/tts/90a49c7bf277.mp3"
  },
  "dauern": {
   "tts": "/audio/de/tts/dda9e70a8c26.mp3"
@@ -5067,7 +5130,7 @@
   "tts": "/audio/de/tts/621c647fd9cb.mp3"
  },
  "Das Hotel ist sehr günstig.": {
-  "tts": "/audio/de/tts/577bc5bd42a6.mp3"
+  "tts": "/audio/de/tts/78864b1a502c.mp3"
  },
  "pünktlich": {
   "tts": "/audio/de/tts/534d04b44d5e.mp3"
@@ -5127,7 +5190,7 @@
   "tts": "/audio/de/tts/07f8af196d80.mp3"
  },
  "Am besten fahren Sie mit der U-Bahn.": {
-  "tts": "/audio/de/tts/db83320a56e3.mp3"
+  "tts": "/audio/de/tts/258f7341af77.mp3"
  },
  "lieber": {
   "tts": "/audio/de/tts/4eef95455c68.mp3"
@@ -5229,7 +5292,7 @@
   "tts": "/audio/de/tts/6ca3298cbe37.mp3"
  },
  "Gehen Sie geradeaus weiter.": {
-  "tts": "/audio/de/tts/d4036fe40d5d.mp3"
+  "tts": "/audio/de/tts/c9c5081c20a0.mp3"
  },
  "oben": {
   "tts": "/audio/de/tts/6e725a7632ea.mp3"
@@ -5310,7 +5373,7 @@
   "tts": "/audio/de/tts/d33b77035202.mp3"
  },
  "wohin": {
-  "tts": "/audio/de/tts/312682b7c8f0.mp3"
+  "tts": "/audio/de/tts/c00d22525641.mp3"
  },
  "Wohin fährst du im Urlaub?": {
   "tts": "/audio/de/tts/f99d43bc653d.mp3"
@@ -5397,7 +5460,7 @@
   "tts": "/audio/de/tts/f918e0afa5e0.mp3"
  },
  "vor": {
-  "tts": "/audio/de/tts/373af99f6ad9.mp3"
+  "tts": "/audio/de/tts/729a1460be4e.mp3"
  },
  "Wir treffen uns vor dem Kino.": {
   "tts": "/audio/de/tts/568679476d87.mp3"
@@ -5421,7 +5484,7 @@
   "tts": "/audio/de/tts/f2366b76fd2b.mp3"
  },
  "Das Hotel ist schön, aber teuer.": {
-  "tts": "/audio/de/tts/2e692197903b.mp3"
+  "tts": "/audio/de/tts/f0629167deed.mp3"
  },
  "denn": {
   "tts": "/audio/de/tts/3b59e2d3f52b.mp3"
@@ -5466,7 +5529,7 @@
   "tts": "/audio/de/tts/e8bcf9448371.mp3"
  },
  "etwas": {
-  "tts": "/audio/de/tts/abe334a38593.mp3"
+  "tts": "/audio/de/tts/ab65aa15e0c4.mp3"
  },
  "Möchtest du etwas trinken?": {
   "tts": "/audio/de/tts/8e6002ce9fb9.mp3"
@@ -5481,7 +5544,7 @@
   "tts": "/audio/de/tts/e463152fc55e.mp3"
  },
  "Ist alles in Ordnung?": {
-  "tts": "/audio/de/tts/344653bed046.mp3"
+  "tts": "/audio/de/tts/5bf943e14b40.mp3"
  },
  "vielleicht": {
   "tts": "/audio/de/tts/9a924a355d86.mp3"
@@ -5508,7 +5571,7 @@
   "tts": "/audio/de/tts/2582189d2e8a.mp3"
  },
  "er": {
-  "tts": "/audio/de/tts/9aa6626a8708.mp3"
+  "tts": "/audio/de/tts/922691905555.mp3"
  },
  "Er kommt aus Spanien.": {
   "tts": "/audio/de/tts/a45b411f47dd.mp3"
@@ -5580,7 +5643,7 @@
   "tts": "/audio/de/tts/aa5af4d3e5e8.mp3"
  },
  "unser": {
-  "tts": "/audio/de/tts/05a71378735c.mp3"
+  "tts": "/audio/de/tts/41ac8e45375d.mp3"
  },
  "Unser Haus ist klein.": {
   "tts": "/audio/de/tts/50c01e78b3ed.mp3"
@@ -5601,7 +5664,7 @@
   "tts": "/audio/de/tts/7b5a699e00ee.mp3"
  },
  "Ich habe ein Fahrrad.": {
-  "tts": "/audio/de/tts/5547d0093032.mp3"
+  "tts": "/audio/de/tts/6500d227f1e7.mp3"
  },
  "kein": {
   "tts": "/audio/de/tts/77c3d91c1aa6.mp3"
@@ -5616,7 +5679,7 @@
   "tts": "/audio/de/tts/7baeb13c56eb.mp3"
  },
  "dieser": {
-  "tts": "/audio/de/tts/9b8689cccde8.mp3"
+  "tts": "/audio/de/tts/a911a0d531d1.mp3"
  },
  "Dieser Tisch kostet 50 Euro.": {
   "tts": "/audio/de/tts/35b00fba63f3.mp3"
@@ -5670,7 +5733,7 @@
   "tts": "/audio/de/tts/09d0fed1e216.mp3"
  },
  "durch": {
-  "tts": "/audio/de/tts/5dd32e01644d.mp3"
+  "tts": "/audio/de/tts/50b10492d608.mp3"
  },
  "Wir gehen durch den Park.": {
   "tts": "/audio/de/tts/c807737eeb63.mp3"
@@ -5697,7 +5760,7 @@
   "tts": "/audio/de/tts/ad82549a1adb.mp3"
  },
  "Die Bank ist zwischen der Post und dem Hotel.": {
-  "tts": "/audio/de/tts/f0805dadf960.mp3"
+  "tts": "/audio/de/tts/11e54a176ab5.mp3"
  },
  "Mit freundlichen Grüßen": {
   "tts": "/audio/de/tts/e0abfd13c544.mp3"
@@ -5730,7 +5793,7 @@
   "tts": "/audio/de/tts/ab5c9952c8a5.mp3"
  },
  "Die Mutter liest. Sie liest eine Zeitung.": {
-  "tts": "/audio/de/tts/3206cb7bc1f3.mp3"
+  "tts": "/audio/de/tts/5224df7809de.mp3"
  },
  "Die Universität ist groß.": {
   "tts": "/audio/de/tts/5eb73a12af37.mp3"
@@ -5739,7 +5802,7 @@
   "tts": "/audio/de/tts/a8194533924b.mp3"
  },
  "Das Hotel ist im Zentrum.": {
-  "tts": "/audio/de/tts/09b7f616fc35.mp3"
+  "tts": "/audio/de/tts/828d8cfe2814.mp3"
  },
  "der Tisch , die Tische": {
   "tts": "/audio/de/tts/7bb68973e7ef.mp3"
@@ -5754,7 +5817,7 @@
   "tts": "/audio/de/tts/008f4c4c1c82.mp3"
  },
  "Wir spielen Fußball.": {
-  "tts": "/audio/de/tts/2fd44454eb22.mp3"
+  "tts": "/audio/de/tts/20c27221b932.mp3"
  },
  "Er arbeitet in einem Café.": {
   "tts": "/audio/de/tts/f3456de02ba8.mp3"
@@ -5802,7 +5865,7 @@
   "tts": "/audio/de/tts/102dff38c2a0.mp3"
  },
  "Wann beginnt der Kurs? , Um neun Uhr.": {
-  "tts": "/audio/de/tts/6779bc6a4a7b.mp3"
+  "tts": "/audio/de/tts/9ea595b0681d.mp3"
  },
  "Wohnst du in Jakarta? , Ja, ich wohne in Jakarta.": {
   "tts": "/audio/de/tts/cdcbb96d08e3.mp3"
@@ -6027,7 +6090,7 @@
   "tts": "/audio/de/tts/2ecd901be239.mp3"
  },
  "Es ist Viertel nach acht.": {
-  "tts": "/audio/de/tts/2cc554c1c391.mp3"
+  "tts": "/audio/de/tts/614a8d338c5e.mp3"
  },
  "Wir treffen uns um halb neun.": {
   "tts": "/audio/de/tts/a9d20b0bda00.mp3"
@@ -6036,7 +6099,7 @@
   "tts": "/audio/de/tts/f378c9367439.mp3"
  },
  "Der Kurs beginnt am Montag um neun Uhr.": {
-  "tts": "/audio/de/tts/bf7db46965b7.mp3"
+  "tts": "/audio/de/tts/4db4b61e400d.mp3"
  },
  "Im Sommer fahren wir nach Bali.": {
   "tts": "/audio/de/tts/bc665d3cff21.mp3"
@@ -6048,13 +6111,13 @@
   "tts": "/audio/de/tts/e4b0174ecc40.mp3"
  },
  "Mein Geburtstag ist am zwanzigsten Juli.": {
-  "tts": "/audio/de/tts/bfc80f674e87.mp3"
+  "tts": "/audio/de/tts/a7a2a599a443.mp3"
  },
  "Ich habe gestern Deutsch gelernt.": {
   "tts": "/audio/de/tts/a410235d31c4.mp3"
  },
  "Wir sind am Wochenende nach Hamburg gefahren.": {
-  "tts": "/audio/de/tts/8b2ece3f35b9.mp3"
+  "tts": "/audio/de/tts/85263868413e.mp3"
  },
  "Hast du das Buch gelesen?": {
   "tts": "/audio/de/tts/174533c267bd.mp3"
@@ -6081,7 +6144,7 @@
   "tts": "/audio/de/tts/d2e7b4145376.mp3"
  },
  "Wo warst du am Wochenende?": {
-  "tts": "/audio/de/tts/f409d6bcae80.mp3"
+  "tts": "/audio/de/tts/1c4f2b2cca66.mp3"
  },
  "Ich hatte keine Zeit.": {
   "tts": "/audio/de/tts/7e068979b9e7.mp3"
@@ -6192,7 +6255,7 @@
   "tts": "/audio/de/tts/c7f6fc1ce54c.mp3"
  },
  "Die Zeitung": {
-  "tts": "/audio/de/tts/b464f27c233c.mp3"
+  "tts": "/audio/de/tts/a116d01c0867.mp3"
  },
  "Die Universität": {
   "tts": "/audio/de/tts/96a33d603bc3.mp3"
@@ -6210,7 +6273,7 @@
   "tts": "/audio/de/tts/dcdef0e62b46.mp3"
  },
  "Die Mutter liest eine Zeitung.": {
-  "tts": "/audio/de/tts/03d33d5e2523.mp3"
+  "tts": "/audio/de/tts/732b1ca761ef.mp3"
  },
  "Das Mädchen": {
   "tts": "/audio/de/tts/edcb677680a1.mp3"
@@ -6219,7 +6282,7 @@
   "tts": "/audio/de/tts/51f41c81a2c8.mp3"
  },
  "Das ist ein Hotel.": {
-  "tts": "/audio/de/tts/cda7d042cd60.mp3"
+  "tts": "/audio/de/tts/942787aad2ee.mp3"
  },
  "Es ist neun.": {
   "tts": "/audio/de/tts/a130507f3d49.mp3"
@@ -6252,13 +6315,13 @@
   "tts": "/audio/de/tts/cfca1f787e3f.mp3"
  },
  "Wir spielen heute Fußball.": {
-  "tts": "/audio/de/tts/7495c673b352.mp3"
+  "tts": "/audio/de/tts/f421a9357f3e.mp3"
  },
  "Ihr seid sehr nett.": {
   "tts": "/audio/de/tts/614bd71aea19.mp3"
  },
  "Anna hat heute Geburtstag.": {
-  "tts": "/audio/de/tts/a89a18a67df6.mp3"
+  "tts": "/audio/de/tts/d12f8149cc8c.mp3"
  },
  "Du liest gern Bücher.": {
   "tts": "/audio/de/tts/42b96eb22d7e.mp3"
@@ -6270,7 +6333,7 @@
   "tts": "/audio/de/tts/3e4cbd669b69.mp3"
  },
  "Am Wochenende spiele ich Tennis.": {
-  "tts": "/audio/de/tts/c8a27074c739.mp3"
+  "tts": "/audio/de/tts/b85b11428936.mp3"
  },
  "Ich": {
   "tts": "/audio/de/tts/a52f2b2e94cf.mp3"
@@ -6294,7 +6357,7 @@
   "tts": "/audio/de/tts/fded79b55834.mp3"
  },
  "Wann beginnt der Kurs?": {
-  "tts": "/audio/de/tts/9cc23fed9584.mp3"
+  "tts": "/audio/de/tts/2b8f6c3cd9fd.mp3"
  },
  "Sprichst du Deutsch?": {
   "tts": "/audio/de/tts/d13a928dc8ec.mp3"
@@ -6498,13 +6561,13 @@
   "tts": "/audio/de/tts/aba9629521ec.mp3"
  },
  "Viertel nach acht": {
-  "tts": "/audio/de/tts/7e31daab8a8e.mp3"
+  "tts": "/audio/de/tts/9a7c9ef6aee1.mp3"
  },
  "Viertel vor neun": {
-  "tts": "/audio/de/tts/418c41961737.mp3"
+  "tts": "/audio/de/tts/a89e432fc15c.mp3"
  },
  "Der Kurs beginnt um neun Uhr.": {
-  "tts": "/audio/de/tts/0dc5e903d2ad.mp3"
+  "tts": "/audio/de/tts/7831e20e778c.mp3"
  },
  "Wir kommen am Samstag.": {
   "tts": "/audio/de/tts/498b66619ed9.mp3"
@@ -6552,7 +6615,7 @@
   "tts": "/audio/de/tts/e8be6ee9a3d7.mp3"
  },
  "Am Wochenende sind wir nach Hamburg gefahren.": {
-  "tts": "/audio/de/tts/2165d10b3a99.mp3"
+  "tts": "/audio/de/tts/a632e53dc4a0.mp3"
  },
  "Gestern war ich sehr müde.": {
   "tts": "/audio/de/tts/6fc33e45372e.mp3"

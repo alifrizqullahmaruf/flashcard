@@ -13,6 +13,7 @@ import hashlib
 import json
 import subprocess
 from concurrent.futures import ProcessPoolExecutor
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -63,6 +64,40 @@ def render(job: tuple[str, str, Path]):
     return target.name
 
 
+def card_reader():
+    """Keep dictionary pitch only if the model's reading matches the card."""
+    import pyopenjtalk
+    from misaki.ja import JAG2P
+
+    phonemes = JAG2P(version="pyopenjtalk")
+    homophones = str.maketrans("ヲヂヅ", "オジズ")
+
+    def matches(text: str, expected: str):
+        kana = pyopenjtalk.g2p(text, kana=True).translate(homophones)
+        # Open JTalk spells long vowels with ー (キョウ → キョー).
+        return len(kana) == len(expected) and all(
+            a == b or (a == "ー" and b in "アイウエオ") for a, b in zip(kana, expected)
+        )
+
+    @cache
+    def choose(source: str, reading: str, speech: str):
+        expected = speech.translate(homophones)
+        if matches(source, expected):
+            # Reuse the kana clip if the model input, including pitch, is identical.
+            if source != speech and source != reading and not source.endswith("。"):
+                if phonemes(source)[0] == phonemes(reading)[0]:
+                    return reading
+            return source
+        # e.g. 九じ → くじ, not きゅうじ; 何時 → なんじ, not なにじ.
+        if matches(reading, expected):
+            return reading
+        if matches(speech, expected):
+            return speech
+        raise ValueError(f"Cannot render {source} as {speech}")
+
+    return choose
+
+
 def main(model_dir: Path, cards: bool, workers: int):
     collector = Path(__file__).with_name("collect-cards.ts" if cards else "collect-dialogs.ts")
     tsx = ROOT / "node_modules" / "tsx" / "dist" / "cli.mjs"
@@ -74,16 +109,20 @@ def main(model_dir: Path, cards: bool, workers: int):
 
     manifest = {}
     jobs = {}
+    choose = card_reader() if cards else None
     for line in lines:
         voice = VOICES[line["voice"]]
-        fingerprint = f"{REVISION}|misaki-pyopenjtalk|{voice}|{line['speech']}"
+        speech = line["speech"]
+        if choose:
+            speech = choose(line["source"], line["reading"], speech)
+        fingerprint = f"{REVISION}|misaki-pyopenjtalk|{voice}|{speech}"
         filename = hashlib.sha256(fingerprint.encode("utf-8")).hexdigest()[:16] + ".mp3"
         target = output / filename
         shared = AUDIO / "dialog" / filename
         if cards and shared.is_file():
             target = shared
         if not target.exists():
-            jobs[target] = (voice, line["speech"], target)
+            jobs[target] = (voice, speech, target)
         manifest[line["key"]] = f"/audio/ja/{target.parent.name}/{filename}"
 
     if jobs:

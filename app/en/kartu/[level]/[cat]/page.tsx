@@ -1,17 +1,19 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, Layers } from 'lucide-react'
-import CardStudy from '@/components/de/CardStudy'
+import CardGroups from '@/components/learn/CardGroups'
+import { EN_GROUPS } from '@/lib/en/card-groups'
+import { groupsFor } from '@/lib/learn/card-groups'
 import CardStats from '@/components/de/CardStats'
 import { getEnCategory } from '@/lib/en/content'
 import { EN_LEVELS } from '@/lib/en/levels'
 
-/** One English deck — the same study screen as Klar Deutsch (Sesi Pintar · Flashcard), running on course "en". */
 export default async function EnCategoryPage({ params }: { params: Promise<{ level: string; cat: string }> }) {
   const { level, cat } = await params
   const lv = EN_LEVELS.find((l) => l.id === level)
-  const c = getEnCategory(level, cat)
-  if (!lv || !c) notFound()
+  if (!lv) notFound()
+  const c = getEnCategory(lv.id, cat)
+  if (!c?.words.length) notFound()
 
   return (
     <div className="flex flex-col gap-4">
@@ -29,7 +31,7 @@ export default async function EnCategoryPage({ params }: { params: Promise<{ lev
         </div>
       </div>
       <CardStats level={lv.id} cat={c} />
-      <CardStudy level={lv.id} cat={c} />
+      <CardGroups course="en" level={lv.id} cat={c} groups={groupsFor(EN_GROUPS, lv.id, c.slug)} />
     </div>
   )
 }

@@ -18,6 +18,7 @@ describe('Japanese context practice', () => {
       const c = jaCloze(w)
       expect(c, w.de).not.toBeNull()
       expect(c!.before + w.de + c!.after, w.de).toBe(w.example)
+      expect(c!.readingBefore + c!.readingAnswer + c!.readingAfter, w.de).toBe(sentenceReading(w))
     }
   })
   it('reads example sentences in kana only', () => {
@@ -25,12 +26,22 @@ describe('Japanese context practice', () => {
   })
   it('accepts the kana reading or the written headword for cloze, and the kana sentence for dictation', () => {
     for (const w of words) {
-      expect(checkJaCloze(readingOf(w), w), w.de).toBe(true)
+      expect(checkJaCloze(jaCloze(w)!.readingAnswer, w), w.de).toBe(true)
       expect(checkJaCloze(w.de, w), w.de).toBe(true)
       expect(checkJaCloze('ちがう', w), w.de).toBe(false)
       expect(checkJaDikte(sentenceReading(w), w), w.de).toBe(true)
       expect(checkJaDikte('ちがう', w), w.de).toBe(false)
     }
+  })
+  it('uses the contracted reading of ten in a counter blank, not its standalone reading', () => {
+    const ten = words.find((w) => w.de === '十')!
+    expect(readingOf(ten)).toBe('じゅう')
+    expect(jaCloze(ten)).toMatchObject({ readingAnswer: 'じゅっ', readingAfter: 'ぷん まってください。' })
+    expect(checkJaCloze('じゅっ', ten)).toBe(true)
+    expect(checkJaCloze('じゅう', ten)).toBe(false)
+    expect(checkJaCloze('じゅ', ten)).toBe(false)
+    expect(checkJaDikte('juppun mattekudasai', ten)).toBe(true)
+    expect(checkJaDikte('juufun mattekudasai', ten)).toBe(false)
   })
   it('builds a 10-question session of either kind', () => {
     const cloze = makeJaSession(pool, 'cloze', 10)

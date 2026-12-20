@@ -5,6 +5,8 @@ import { Heading, ListCard } from '@/components/learn/ui'
 import { DeckProgressBar, LevelProgressBar } from '@/components/learn/CourseProgress'
 import { EN_CATEGORIES } from '@/lib/en/content'
 import { EN_LEVELS } from '@/lib/en/levels'
+import { EN_GROUPS } from '@/lib/en/card-groups'
+import { groupsFor } from '@/lib/learn/card-groups'
 
 export const metadata = { title: 'Kartu' }
 
@@ -49,6 +51,7 @@ export default function EnKartu() {
                   <Layers size={16} className="text-ink-muted" />
                   <span className="flex-1 min-w-0 font-medium">
                     <span className="block leading-tight">{c.title}</span>
+                    <span className="block text-xs font-normal text-ink-subtle">{groupsFor(EN_GROUPS, lv.id, c.slug).length} subkategori</span>
                     <span className="mt-1.5 block">
                       <DeckProgressBar level={lv.id} cat={{ slug: c.slug, words: c.words.map((w) => w.de) }} />
                     </span>

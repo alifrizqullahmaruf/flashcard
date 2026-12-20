@@ -7,16 +7,17 @@
  * headword exactly (enforced in tests), so the blank is always unambiguous.
  */
 import type { Word } from '@/lib/de/content'
-import { JA_CATEGORIES, readingOf } from './content'
-import { normalizeKana, sameKana, toSpokenText } from './text'
+import { JA_CATEGORIES } from './content'
+import { normalizeKana, parseRuby, sameKana, toSpokenText } from './text'
 
 export type JaCtxRef = { level: string; cat: string; w: Word }
 export type JaCloze = JaCtxRef & {
   kind: 'cloze'
   before: string
   after: string
-  /** Kana reading of the full sentence, split around the blank ('' when unreadable). */
+  /** The sentence may use a different reading than the word in isolation. */
   readingBefore: string
+  readingAnswer: string
   readingAfter: string
 }
 export type JaDikte = JaCtxRef & { kind: 'dikte' }
@@ -40,24 +41,42 @@ export function buildJaPool(studied: (level: string, cat: string) => Set<string>
 }
 
 /** Split the sentence around its headword; null when the headword is not written as-is. */
-export function jaCloze(w: Word): Pick<JaCloze, 'before' | 'after' | 'readingBefore' | 'readingAfter'> | null {
+export function jaCloze(w: Word): Omit<JaCloze, keyof JaCtxRef | 'kind'> | null {
   const i = w.example.indexOf(w.de)
   if (i < 0) return null
+  const end = i + w.de.length
+  // Map the written blank into the kana sentence, including sound changes
+  // such as 十 (じゅう) → 十ぷん (じゅっぷん). Never cut through a ruby run.
+  let startKana = i
+  let endKana = end
+  let pos = 0
+  if (w.exampleRuby) {
+    for (const { text, ruby } of parseRuby(w.exampleRuby)) {
+      if (pos >= end) break
+      const next = pos + text.length
+      if (ruby) {
+        if ((pos < i && i < next) || next > end) return null
+        const delta = ruby.length - text.length
+        if (next <= i) startKana += delta
+        endKana += delta
+      }
+      pos = next
+    }
+  }
   const reading = sentenceReading(w)
-  const answer = readingOf(w)
-  const ri = reading && answer ? reading.indexOf(answer) : -1
   return {
     before: w.example.slice(0, i),
-    after: w.example.slice(i + w.de.length),
-    readingBefore: ri >= 0 ? reading.slice(0, ri) : '',
-    readingAfter: ri >= 0 ? reading.slice(ri + answer.length) : '',
+    after: w.example.slice(end),
+    readingBefore: reading.slice(0, startKana),
+    readingAnswer: reading.slice(startKana, endKana),
+    readingAfter: reading.slice(endKana),
   }
 }
 
 /** Typed cloze answer: the kana reading counts, and so does the written headword. */
 export function checkJaCloze(input: string, w: Word): boolean {
   const typed = input.trim()
-  return typed === w.de || sameKana(typed, readingOf(w))
+  return typed === w.de || sameKana(typed, jaCloze(w)?.readingAnswer ?? '')
 }
 
 /** Typed dictation: compare the whole sentence as kana (katakana = hiragana, long vowels, punctuation ignored). */

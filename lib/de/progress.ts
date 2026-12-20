@@ -4,7 +4,7 @@
  * content (levels, categories, official word list) and the course id 'de'.
  * Every export keeps its old signature, so callers did not change.
  */
-import { CATEGORIES, LEVELS, type LevelId } from './content'
+import { CATEGORIES, LEVELS, type LevelId, type Word } from './content'
 import { PRACTICE } from './exercises'
 import { isOfficial } from './official'
 import { key } from '@/lib/learn/keys'
@@ -122,10 +122,14 @@ export function newLeftToday(): number {
   return Math.max(0, dailyNewTarget() - newToday())
 }
 
-export function nextDueLabel(level: string, cat: string): string | null {
-  const dues = Object.values(srs.getSrs(C, level, cat)).map((c) => c.due.getTime())
-  if (!dues.length) return null
-  return srs.dueLabel(Math.min(...dues))
+export function nextDueLabel(level: string, cat: string, words: Word[]): string | null {
+  const cards = srs.getSrs(C, level, cat)
+  let next = Infinity
+  for (const w of words) {
+    const card = cards[w.de]
+    if (card) next = Math.min(next, card.due.getTime())
+  }
+  return next === Infinity ? null : srs.dueLabel(next)
 }
 
 /* ── grammar topics (shared core: lib/learn/topics) ── */

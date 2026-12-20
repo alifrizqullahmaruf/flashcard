@@ -5,7 +5,6 @@ import { ArrowLeft, ArrowRight, Headphones, PencilLine, Trophy, Volume2 } from '
 import { BottomSheet, Confetti, IconBadge, haptic } from '@/components/de/WordFaces'
 import { useCourse } from '@/components/learn/course'
 import { useProgress } from '@/lib/de/useProgress'
-import { readingOf } from '@/lib/ja/content'
 import {
   buildJaPool,
   checkJaCloze,
@@ -148,7 +147,7 @@ function Session({ items, onAgain, onExit }: { items: JaCtxItem[]; onAgain: () =
     const ok = item!.kind === 'cloze' ? checkJaCloze(value, item!.w) : checkJaDikte(value, item!.w)
     const msg =
       item!.kind === 'cloze'
-        ? `Jawaban: ${item!.w.de}（${readingOf(item!.w)}）`
+        ? `Jawaban: ${item!.w.de}（${item!.readingAnswer}）`
         : `Kalimat: ${sentenceReading(item!.w)}`
     if (ok) setScore((s) => s + 1)
     else review(item!.level, item!.cat, item!.w.de, false)

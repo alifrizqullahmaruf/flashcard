@@ -73,10 +73,24 @@ export function kanaReading(term: string): string | null {
   return hasKanji(spoken) ? null : spoken
 }
 
-/** Hepburn romaji of marked-up text (null when a kanji has no furigana). は/へ particles are not special-cased. */
+/**
+ * Pronunciation, not spelling. In the decks, topic は and directional へ end
+ * a phrase; lexical は/へ (母, はじめまして, へや) and kana drills stay intact.
+ */
+export function pronouncedKana(kana: string): string {
+  if (kana.length === 1) return kana
+  return kana
+    .replace(/(こんにち|こんばん)は/g, '$1わ')
+    .replace(/は(?=[\s、。！？])/g, 'わ')
+    .replace(/へ(?=[\s、。！？])/g, 'え')
+    .replace(/を/g, 'お')
+}
+
+/** Hepburn romaji of marked-up text (null when a kanji has no furigana). */
 export function romajiOf(term: string): string | null {
-  const kana = kanaReading(term)
-  return kana == null ? null : toRomaji(kana).replace(/\s+/g, ' ').trim()
+  // A grammar blank marks particles even when no spaces separate the words.
+  const kana = kanaReading(term.replace(/\{\{は\}\}/g, 'わ').replace(/\{\{へ\}\}/g, 'え'))
+  return kana == null ? null : toRomaji(pronouncedKana(kana)).replace(/\s+/g, ' ').trim()
 }
 
 const VOWEL_KANA: Record<string, string> = { a: 'あ', i: 'い', u: 'う', e: 'え', o: 'お' }
@@ -96,13 +110,19 @@ function expandChoon(h: string): string {
  * katakana = hiragana, ー = long vowel, "ou" = "oo" (とうきょう ≈ tookyoo), punctuation ignored.
  */
 export function normalizeKana(s: string): string {
-  const hira = expandChoon(toHiragana(s.trim().toLowerCase().replace(PUNCT_RE, ''), { passRomaji: false }))
-  return toRomaji(hira).replace(/ou/g, 'oo').replace(/[^a-z']/g, '')
+  const input = s.trim().toLowerCase().replace(PUNCT_RE, '').replace(/んn$/, 'ん')
+  const hira = expandChoon(toHiragana(input, { passRomaji: false }))
+  // WanaKana drops a final small っ unless the next consonant is present.
+  const romaji = toRomaji(hira).replace(/ou/g, 'oo').replace(/[^a-z']/g, '')
+  return hira.endsWith('っ') ? romaji + 'xtu' : romaji
 }
 
 export function sameKana(input: string, expected: string): boolean {
   const a = normalizeKana(input)
-  return a.length > 0 && a === normalizeKana(expected)
+  if (!a) return false
+  if (a === normalizeKana(expected)) return true
+  const spoken = pronouncedKana(expected)
+  return spoken !== expected && a === normalizeKana(spoken)
 }
 
 export const isKanaOnly = (s: string) => {
@@ -110,5 +130,8 @@ export const isKanaOnly = (s: string) => {
   return plain.length > 0 && isKana(plain)
 }
 
-/** Live romaji → kana while typing (IME mode keeps a trailing "n" until the next letter). */
-export const typedToKana = (s: string) => toKana(s, { IMEMode: true })
+/** Keep the second n pending for the next syllable: konn + i → こんに, not こんい. */
+export function typedToKana(s: string) {
+  const input = s.replace(/んn(?=[^aeiouy])/gi, 'ん').replace(/n(?=n(?:[aeiouy]|$))/gi, 'ん')
+  return toKana(input, { IMEMode: true })
+}

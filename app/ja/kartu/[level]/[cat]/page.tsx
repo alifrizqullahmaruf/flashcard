@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, Layers } from 'lucide-react'
-import CardStudy from '@/components/de/CardStudy'
+import CardGroups from '@/components/learn/CardGroups'
+import { JA_GROUPS } from '@/lib/ja/card-groups'
+import { groupsFor } from '@/lib/learn/card-groups'
 import CardStats from '@/components/de/CardStats'
 import { KanjiStrip } from '@/components/ja/KanjiStroke'
 import { TrackLastRoute } from '@/components/learn/Engagement'
@@ -13,12 +15,12 @@ export function generateStaticParams() {
   return JA_LEVELS.flatMap((lv) => JA_CATEGORIES[lv.id].map((c) => ({ level: lv.id, cat: c.slug })))
 }
 
-/** One Japanese deck — the same study screen as the other courses (Sesi Pintar · Flashcard), on course "ja". */
 export default async function JaCategoryPage({ params }: { params: Promise<{ level: string; cat: string }> }) {
   const { level, cat } = await params
   const lv = JA_LEVELS.find((l) => l.id === level)
-  const c = getJaCategory(level, cat)
-  if (!lv || !c) notFound()
+  if (!lv) notFound()
+  const c = getJaCategory(lv.id, cat)
+  if (!c?.words.length) notFound()
   const kanji = kanjiChars(c.words.map((w) => w.de).join(''))
 
   return (
@@ -38,7 +40,7 @@ export default async function JaCategoryPage({ params }: { params: Promise<{ lev
         </div>
       </div>
       <CardStats level={lv.id} cat={c} />
-      <CardStudy level={lv.id} cat={c} />
+      <CardGroups course="ja" level={lv.id} cat={c} groups={groupsFor(JA_GROUPS, lv.id, c.slug)} />
       <KanjiStrip kanji={kanji} />
     </div>
   )

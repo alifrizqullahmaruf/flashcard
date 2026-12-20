@@ -2,6 +2,8 @@ import Link from 'next/link'
 import { ChevronRight, Lock } from 'lucide-react'
 import { CATEGORIES, LEVELS, type Category } from '@/lib/de/content'
 import { CategoryIcon } from '@/components/de/icons'
+import { DE_GROUPS } from '@/lib/de/card-groups'
+import { groupsFor } from '@/lib/learn/card-groups'
 import { DeckProgressBar, LevelProgressBar } from '@/components/learn/CourseProgress'
 
 /** Theme groups so a long category list stays scannable. Unknown slugs fall into "Lainnya". */
@@ -53,7 +55,9 @@ export default function KartuPage() {
                       <CategoryIcon slug={c.slug} size={16} />
                       <div className="flex-1 min-w-0">
                         <p className="font-medium leading-tight">{c.title}</p>
-                        <p className="text-[13px] text-ink-subtle">{c.titleDe} · {c.words.length} kata</p>
+                        <p className="text-[13px] text-ink-subtle">
+                          {c.titleDe} · {c.words.length} kata · {groupsFor(DE_GROUPS, lv.id, c.slug).length} subkategori
+                        </p>
                         <span className="mt-1.5 block">
                           <DeckProgressBar level={lv.id} cat={{ slug: c.slug, words: c.words.map((w) => w.de) }} />
                         </span>

@@ -1,4 +1,6 @@
 import { CATEGORIES, LEVELS } from '@/lib/de/content'
+import { DE_GROUPS } from '@/lib/de/card-groups'
+import { groupsFor, groupSlugs } from '@/lib/learn/card-groups'
 import { PRACTICE } from '@/lib/de/exercises'
 import MANIFEST from '@/lib/de/audio-manifest.json'
 import EXAM_AUDIO from '@/lib/de/exam-audio.json'
@@ -14,7 +16,11 @@ export function deOfflineUrls(): string[] {
       pages.push(`/de/materi/${lv.id}/${t.slug}`)
       if (PRACTICE[lv.id]?.[t.slug]) pages.push(`/de/materi/${lv.id}/${t.slug}/latihan`)
     }
-    for (const c of CATEGORIES[lv.id]) pages.push(`/de/kartu/${lv.id}/${c.slug}`)
+    for (const c of CATEGORIES[lv.id]) {
+      const parent = `/de/kartu/${lv.id}/${c.slug}`
+      pages.push(parent)
+      for (const slug of groupSlugs(groupsFor(DE_GROUPS, lv.id, c.slug))) pages.push(`${parent}/${slug}`)
+    }
   }
   const audio = Object.values(MANIFEST as Record<string, { tts: string; native?: { src: string } }>).flatMap((e) =>
     e.native ? [e.tts, e.native.src] : [e.tts],

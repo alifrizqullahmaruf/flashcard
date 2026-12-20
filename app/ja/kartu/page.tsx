@@ -4,6 +4,8 @@ import { Heading, ListCard, RowLink } from '@/components/learn/ui'
 import { DeckProgressBar, LevelProgressBar } from '@/components/learn/CourseProgress'
 import { JA_CATEGORIES } from '@/lib/ja/content'
 import { JA_LEVELS } from '@/lib/ja/levels'
+import { JA_GROUPS } from '@/lib/ja/card-groups'
+import { groupsFor } from '@/lib/learn/card-groups'
 
 export const metadata = { title: 'Kartu' }
 
@@ -32,7 +34,9 @@ export default function JaKartu() {
                   <Layers size={16} className="text-ink-muted" />
                   <span className="flex-1 min-w-0">
                     <span className="block font-medium">{c.title}</span>
-                    <span lang="ja" className="block text-xs text-ink-subtle">{c.titleDe}</span>
+                    <span className="block text-xs text-ink-subtle">
+                      <span lang="ja">{c.titleDe}</span> · {groupsFor(JA_GROUPS, lv.id, c.slug).length} subkategori
+                    </span>
                     <span className="mt-1.5 block">
                       <DeckProgressBar level={lv.id} cat={{ slug: c.slug, words: c.words.map((w) => w.de) }} />
                     </span>

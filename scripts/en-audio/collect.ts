@@ -13,7 +13,7 @@ import { join } from 'node:path'
 import { EN_CATEGORIES } from '../../lib/en/content'
 import { enAudioKey } from '../../lib/en/speech'
 import { EN_GRAMMAR, EN_PRACTICE } from '../../lib/en/grammar'
-import { lessonExamples, lessonSpeech, matchSpeakable, pairSpeech, solution } from '../../lib/de/speech-texts'
+import { lessonExamples, lessonSpeech, matchSpeakable, pairSpeech, pronunciationKey, solution } from '../../lib/de/speech-texts'
 
 const items = new Map<string, { key: string }>()
 const add = (t?: string | null) => {
@@ -22,7 +22,7 @@ const add = (t?: string | null) => {
   if (key) items.set(key, { key })
 }
 for (const cats of Object.values(EN_CATEGORIES)) for (const c of cats) for (const w of c.words) {
-  add(w.de)
+  add(pronunciationKey(w))
   add(w.example)
 }
 // grammar (Materi): lesson example lines, the sentence read after each answer, matched items
